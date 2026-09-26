@@ -1,0 +1,555 @@
+<title>Leaf to Cup</title>
+<meta name="description" content="Interactive cause-and-effect matrices for Camellia sinensis: from plant biology to what ends up in the cup.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root {
+  --bg: #f1f4ef;
+  --surface: #fbfcf9;
+  --surface-2: #e8ede5;
+  --ink: #17221b;
+  --muted: #56655a;
+  --faint: #8a988d;
+  --line: #d3dbd0;
+  --accent: #284a78;
+  --accent-soft: #dfe6f2;
+  --pos: #357547;
+  --neg: #ad6225;
+  --conflict: #7456a3;
+  --cell-empty: #eef2ec;
+  --on-strong: #ffffff;
+  --focus: #284a78;
+  --shadow: 0 1px 2px rgba(23, 34, 27, 0.06), 0 6px 24px rgba(23, 34, 27, 0.06);
+  --font-display: "Spectral", "Iowan Old Style", Georgia, serif;
+  --font-ui: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1411;
+    --surface: #161d18;
+    --surface-2: #1d2620;
+    --ink: #e2e9e1;
+    --muted: #a0aea3;
+    --faint: #6f7d72;
+    --line: #2a342d;
+    --accent: #93b2e2;
+    --accent-soft: #1f2a3b;
+    --pos: #62ad76;
+    --neg: #d8914c;
+    --conflict: #a98ad8;
+    --cell-empty: #1a221c;
+    --on-strong: #0f1411;
+    --focus: #93b2e2;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 24px rgba(0, 0, 0, 0.3);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1411;
+  --surface: #161d18;
+  --surface-2: #1d2620;
+  --ink: #e2e9e1;
+  --muted: #a0aea3;
+  --faint: #6f7d72;
+  --line: #2a342d;
+  --accent: #93b2e2;
+  --accent-soft: #1f2a3b;
+  --pos: #62ad76;
+  --neg: #d8914c;
+  --conflict: #a98ad8;
+  --cell-empty: #1a221c;
+  --on-strong: #0f1411;
+  --focus: #93b2e2;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 24px rgba(0, 0, 0, 0.3);
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.5 var(--font-ui);
+  padding-inline: clamp(16px, 3vw, 40px);
+  padding-block: 28px 64px;
+}
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: var(--accent); }
+
+.wrap { max-width: 1480px; margin-inline: auto; display: grid; gap: 20px; }
+
+header.top { display: grid; gap: 10px; }
+.eyebrow { font: 500 11px/1 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 clamp(28px, 4vw, 40px)/1.1 var(--font-display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 em { font-style: italic; font-weight: 500; color: var(--pos); }
+.lede { margin: 0; max-width: 72ch; color: var(--muted); font-size: 15px; }
+
+nav.levels { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 1px solid var(--line); }
+nav.levels button {
+  border: 0; background: none; cursor: pointer;
+  padding: 10px 14px 12px; border-bottom: 2px solid transparent; margin-bottom: -1px;
+  color: var(--muted); font-weight: 500; display: flex; gap: 8px; align-items: baseline;
+}
+nav.levels button .num { font: 500 12px var(--font-mono); color: var(--faint); }
+nav.levels button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+nav.levels button[aria-selected="true"] .num { color: var(--accent); }
+nav.levels .sep { flex: 1; }
+
+.intro { max-width: 80ch; color: var(--muted); margin: 0; }
+.intro strong { color: var(--ink); font-weight: 600; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field label, .legend-title { font: 500 11px/1 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.search { position: relative; }
+.search input {
+  width: min(280px, 80vw); padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--surface);
+}
+.hint { font-size: 12px; color: var(--muted); min-height: 1.2em; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: none; padding: 7px 11px; cursor: pointer; color: var(--muted); font-size: 13px; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); font-weight: 500; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+  padding: 4px 10px; font-size: 12px; cursor: pointer; color: var(--muted);
+}
+.chip[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
+.reset { border: 0; background: none; color: var(--accent); cursor: pointer; font-size: 13px; padding: 6px 0; text-decoration: underline; text-underline-offset: 3px; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; font-size: 12px; color: var(--muted); }
+.scale { display: grid; gap: 4px; }
+.scale-bar { width: 240px; height: 10px; border-radius: 3px; background: linear-gradient(90deg, var(--neg), var(--cell-empty) 50%, var(--pos)); }
+.scale-ticks { width: 240px; display: flex; justify-content: space-between; font: 400 11px var(--font-mono); font-variant-numeric: tabular-nums; }
+.scale-words { width: 240px; display: flex; justify-content: space-between; }
+.marks { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.marks span b { font: 500 12px var(--font-mono); color: var(--ink); margin-right: 4px; }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; align-items: start; }
+@media (max-width: 1080px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+
+.matrix-box {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  overflow: auto; max-height: min(78vh, 900px); box-shadow: var(--shadow);
+}
+table.matrix { border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; }
+table.matrix th, table.matrix td { padding: 0; }
+table.matrix thead th {
+  position: sticky; top: 0; z-index: 2; background: var(--surface);
+  border-bottom: 1px solid var(--line); vertical-align: bottom;
+}
+table.matrix thead th.corner { left: 0; z-index: 3; text-align: left; padding: 10px 12px; font-weight: 500; color: var(--muted); font-size: 12px; }
+.colhead {
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  border: 0; background: none; cursor: pointer; padding: 10px 6px; width: 46px;
+  font: 500 11.5px/1.2 var(--font-mono); letter-spacing: 0.02em; color: var(--muted); text-align: left;
+  max-height: 150px; white-space: nowrap;
+}
+.colhead:hover, .colhead.on { color: var(--ink); }
+.colhead.on { background: var(--accent-soft); }
+.colhead .cat { display: block; }
+tbody th {
+  position: sticky; left: 0; z-index: 1; background: var(--surface);
+  text-align: left; font-weight: 400; border-right: 1px solid var(--line);
+}
+.rowhead {
+  border: 0; background: none; cursor: pointer; text-align: left; width: 100%;
+  padding: 6px 12px; min-width: 230px; max-width: 290px; display: grid; gap: 1px;
+}
+.rowhead .l { font-weight: 500; font-size: 13px; line-height: 1.3; }
+.rowhead .s { font-size: 11px; color: var(--faint); line-height: 1.3; }
+.rowhead.sorted .l::after { content: " ↓ sorted"; font: 400 11px var(--font-mono); color: var(--accent); }
+tbody tr + tr th, tbody tr + tr td { border-top: 1px solid var(--line); }
+tr.grp th { background: var(--surface-2); }
+.cell {
+  width: 46px; height: 38px; border: 0; cursor: pointer; display: grid; place-items: center;
+  font: 500 11.5px var(--font-mono); position: relative; background: var(--cell-empty); color: var(--ink);
+  border-left: 1px solid var(--surface);
+}
+.cell.empty { cursor: default; background: transparent; }
+.cell sup { font-size: 9.5px; position: absolute; top: 3px; right: 4px; line-height: 1; }
+.cell.faded { opacity: 0.18; }
+.cell.sel { outline: 2px solid var(--accent); outline-offset: -2px; z-index: 1; }
+.cell.conflict { background-image: repeating-linear-gradient(135deg, transparent 0 5px, color-mix(in oklab, var(--conflict) 40%, transparent) 5px 6px); }
+td.hot { box-shadow: inset 0 0 0 999px color-mix(in oklab, var(--accent) 6%, transparent); }
+
+aside.detail {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px;
+  display: grid; gap: 14px; max-height: min(78vh, 900px); overflow: auto; box-shadow: var(--shadow);
+}
+aside h2 { font: 600 20px/1.2 var(--font-display); margin: 0; text-wrap: balance; }
+aside h3 { font: 500 11px/1 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.path { font-size: 13px; color: var(--muted); }
+.path b { color: var(--ink); font-weight: 600; }
+.bigval { display: flex; align-items: center; gap: 12px; }
+.bigval .n { font: 500 30px/1 var(--font-mono); }
+.meter { flex: 1; height: 8px; border-radius: 4px; background: var(--cell-empty); position: relative; }
+.meter::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--faint); }
+.meter i { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge { font-size: 11.5px; padding: 3px 8px; border-radius: 4px; background: var(--surface-2); color: var(--ink); }
+.badge.warn { background: color-mix(in oklab, var(--neg) 18%, var(--surface)); }
+.badge.conf { background: color-mix(in oklab, var(--conflict) 20%, var(--surface)); }
+ul.notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+ul.notes li { font-size: 13px; border-left: 2px solid var(--line); padding-left: 10px; }
+ul.notes .src { display: block; margin-top: 3px; font: 400 11.5px var(--font-mono); color: var(--muted); }
+.cites { display: grid; gap: 8px; font-size: 12px; color: var(--muted); }
+.cites a { word-break: break-all; }
+.summary { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.summary li { display: flex; gap: 8px; align-items: baseline; font-size: 13.5px; }
+.summary .dot { width: 9px; height: 9px; border-radius: 2px; flex: none; transform: translateY(1px); }
+.muted { color: var(--muted); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); overflow-x: auto; }
+table.plain { border-collapse: collapse; width: 100%; font-size: 13px; }
+table.plain th, table.plain td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.plain th { font: 500 11px var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); background: var(--surface); position: sticky; top: 0; }
+.pill { display: inline-block; font-size: 11.5px; font-weight: 500; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.pill.key { background: color-mix(in oklab, var(--pos) 22%, var(--surface)); }
+.pill.contrib { background: color-mix(in oklab, var(--pos) 12%, var(--surface)); }
+.pill.minor { background: var(--surface-2); }
+.pill.none { background: color-mix(in oklab, var(--neg) 16%, var(--surface)); }
+.pill.mech { background: transparent; border: 1px dashed var(--line); color: var(--muted); }
+.drives { display: grid; gap: 4px; min-width: 220px; }
+.drive { display: grid; grid-template-columns: 120px 90px 36px; gap: 8px; align-items: center; font-size: 12px; }
+.drive .bar { height: 7px; background: var(--cell-empty); border-radius: 3px; position: relative; }
+.drive .bar i { position: absolute; top: 0; bottom: 0; border-radius: 3px; }
+.drive .bar::before { content: ""; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--faint); }
+.drive .v { font: 400 11.5px var(--font-mono); }
+.srcgroup { padding: 16px 18px; display: grid; gap: 10px; }
+.srcgroup h3 { font: 600 16px var(--font-display); margin: 0; }
+.srcgroup ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 13px; }
+.srcgroup code { font: 500 12px var(--font-mono); color: var(--accent); }
+footer { color: var(--faint); font-size: 12px; }
+[hidden] { display: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .cell { transition: opacity 0.15s ease; }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Camellia sinensis · biological themes · evidence matrices</span>
+    <h1>From the tea plant <em>to the cup</em></h1>
+    <p class="lede">How shade, leafhoppers, climate, plucking and leaf age change the leaf, and what that means for bitterness, astringency, umami, aroma, colour, caffeine, yield and pests. Every cell is scored from −1 to +1 and traced back to the papers.</p>
+  </header>
+
+  <nav class="levels" role="tablist" aria-label="Report view" id="tabs">
+    <button role="tab" id="tab-relevance" data-view="relevance" aria-selected="true"><span class="num">③</span>In the cup</button>
+    <button role="tab" id="tab-compact" data-view="compact" aria-selected="false"><span class="num">②</span>Compact matrix</button>
+    <button role="tab" id="tab-detailed" data-view="detailed" aria-selected="false"><span class="num">①</span>Detailed matrix</button>
+    <span class="sep"></span>
+    <button role="tab" id="tab-compounds" data-view="compounds" aria-selected="false">Which compounds matter</button>
+    <button role="tab" id="tab-sources" data-view="sources" aria-selected="false">Sources</button>
+  </nav>
+
+  <p class="intro" id="intro"></p>
+
+  <section id="matrix-view" class="wrap" style="gap:16px">
+    <div class="controls">
+      <div class="field search">
+        <label for="q">Find a cause</label>
+        <input id="q" type="search" placeholder="e.g. shade tea, drought, bug-bitten" autocomplete="off">
+        <span class="hint" id="qhint"></span>
+      </div>
+      <div class="field">
+        <label id="ev-label">Evidence shown</label>
+        <div class="seg" role="group" aria-labelledby="ev-label" id="ev">
+          <button id="ev-all" data-ev="2" aria-pressed="true">All</button>
+          <button id="ev-noclaim" data-ev="1" aria-pressed="false">Hide review claims</button>
+          <button id="ev-measured" data-ev="0" aria-pressed="false">Measured only</button>
+        </div>
+      </div>
+      <div class="field">
+        <label>Cause groups</label>
+        <div class="chips" id="chips"></div>
+      </div>
+      <button class="reset" id="reset">Reset view</button>
+    </div>
+
+    <div class="legend">
+      <div class="scale">
+        <span class="legend-title">Effect of more of the cause</span>
+        <div class="scale-bar" aria-hidden="true"></div>
+        <div class="scale-ticks"><span>−1</span><span>−0.5</span><span>0</span><span>+0.5</span><span>+1</span></div>
+        <div class="scale-words"><span>much less</span><span>much more</span></div>
+      </div>
+      <div class="marks">
+        <span><b>—</b>size measured in the paper</span>
+        <span><b>~</b>significant, size only in a figure</span>
+        <span><b>?</b>review claim or estimated weight</span>
+        <span><b>±</b>sources disagree</span>
+        <span id="mark-star"><b>*</b>opposing effects through different compounds</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="matrix-box" id="matrix-box"><table class="matrix" id="matrix"></table></div>
+      <aside class="detail" id="detail" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="compounds-view" hidden>
+    <div class="panel"><table class="plain" id="compounds"></table></div>
+  </section>
+
+  <section id="sources-view" hidden>
+    <div class="panel" id="sources"></div>
+  </section>
+
+  <footer>Generated from <code>connections/matrix/*.csv</code> by <code>scripts/build_report.py</code>. Scores use a 0.25 grid; see the matrix documents for the scoring rules.</footer>
+</div>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+const CATEGORY_NAMES = {
+  "light": "Light", "insect": "Insects & damage", "signal": "Plant signals", "aroma": "Aroma compounds",
+  "climate": "Climate & season", "management": "Management", "plant-state": "Plant state",
+  "taste": "Taste compounds", "defence": "Defences", "phenology": "Growth", "physiology": "Physiology", "pest": "Pests"
+};
+const INTROS = {
+  relevance: "<strong>What it does to the tea.</strong> Each cause is traced through the compounds it changes to what a drinker notices or a grower cares about. Click a column header for a plain-language summary, a row name to sort causes by that outcome, or any cell for its evidence trail.",
+  compact: "<strong>Related effects merged.</strong> Nested measurements (e.g. EGCG within catechins) and causes that act on the same axis are combined. Each cell keeps its best-evidenced member.",
+  detailed: "<strong>Every link from the papers.</strong> One cause, one measured effect, one source. This is the reference layer the other two views are built from.",
+  compounds: "<strong>Which measured things actually matter.</strong> Every effect in the detailed matrix, ranked by how strongly it reaches taste, aroma, colour, caffeine, yield or pests. Weights come from taste and odour thresholds and reconstitution tests.",
+  sources: "<strong>Sources.</strong> Every paper cited in the matrices, grouped by theme. Keys match the source column of each cell."
+};
+const STOP = new Set(["tea","the","of","a","an","and","plant","plants","camellia","sinensis","content","level","in","on","to","vs"]);
+const EV_RANK = { "": 0, "~": 1, "?": 2 };
+
+const state = { view: "relevance", ev: 2, groups: new Set(), q: "", sortRow: null, sel: null };
+
+function stem(t) { return t.length > 4 ? t.replace(/(ing|ed|es|s|e)$/, "") : t; }
+function norm(text) {
+  const toks = (text.toLowerCase().match(/[a-z0-9α-ω]+/g) || []).filter(t => !STOP.has(t)).map(stem);
+  return new Set(toks);
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function fmtV(v) { return v === 0 ? "0" : (v > 0 ? "+" : "−") + String(Math.abs(v)).replace(/^0\./, "0."); }
+function evRank(m) { const plain = m.replace(/[±*]/g, ""); return EV_RANK[plain] ?? 0; }
+function cellColor(v) {
+  if (v === 0) return "var(--cell-empty)";
+  const pct = Math.round(18 + Math.abs(v) * 72);
+  return `color-mix(in oklab, ${v > 0 ? "var(--pos)" : "var(--neg)"} ${pct}%, var(--cell-empty))`;
+}
+function markerSup(c) {
+  let m = c.m.replace("±", "");
+  if (c.m.includes("±")) m += "±";
+  if (c.off) m += "*";
+  return m ? `<sup>${esc(m)}</sup>` : "";
+}
+
+const SOURCES = DATA.sources;
+const SRC_KEYS = SOURCES.map(s => s.key).sort((a, b) => b.length - a.length);
+function citesFor(text) {
+  const found = [];
+  let rest = text;
+  for (const k of SRC_KEYS) {
+    const re = new RegExp(k.replace(/[-]/g, "\\-") + "(?![\\w-])", "g");
+    if (re.test(rest)) { found.push(k); rest = rest.replace(re, " "); }
+  }
+  return found.map(k => SOURCES.find(s => s.key === k));
+}
+
+function matchCols(level) {
+  const q = state.q.trim();
+  if (!q) return { cols: level.cols, hint: "" };
+  const qn = norm(q);
+  const raw = q.toLowerCase();
+  const hit = level.cols.filter(c => {
+    if (c.label.toLowerCase().includes(raw) || c.short.toLowerCase().includes(raw)) return true;
+    return [c.label, ...c.aliases].some(a => { const an = norm(a); return qn.size && [...qn].every(t => an.has(t)); });
+  });
+  const hint = hit.length ? `“${q}” matches ${hit.map(c => c.label).join(", ")}` : `No cause matches “${q}”. Try another word, e.g. “sun”, “insect”, “altitude”.`;
+  return { cols: hit, hint };
+}
+
+function renderMatrix() {
+  const level = DATA.levels[state.view];
+  const cats = [...new Set(level.cols.map(c => c.category))];
+  document.getElementById("chips").innerHTML = cats.map(c =>
+    `<button class="chip" id="chip-${c}" data-cat="${c}" aria-pressed="${state.groups.has(c)}">${esc(CATEGORY_NAMES[c] || c)}</button>`).join("");
+
+  let { cols, hint } = matchCols(level);
+  document.getElementById("qhint").textContent = hint;
+  if (state.groups.size) cols = cols.filter(c => state.groups.has(c.category));
+  if (state.sortRow) {
+    const val = c => { const x = level.cells[`${c.id}|${state.sortRow}`]; return x ? x.v : -9; };
+    cols = [...cols].sort((a, b) => val(b) - val(a));
+  }
+  const rows = level.rows;
+  const colIds = new Set(cols.map(c => c.id));
+  const selCol = state.sel && state.sel.col;
+  const selRow = state.sel && state.sel.row;
+
+  let h = `<thead><tr><th class="corner" scope="col">${state.view === "relevance" ? "Outcome ↓ &nbsp; Cause →" : "Effect ↓ &nbsp; Cause →"}</th>`;
+  for (const c of cols) {
+    h += `<th scope="col"><button class="colhead${selCol === c.id && !selRow ? " on" : ""}" data-col="${c.id}" title="${esc(c.label)}">${esc(c.short)}</button></th>`;
+  }
+  h += "</tr></thead><tbody>";
+  let lastAud = null;
+  for (const r of rows) {
+    if (state.view === "relevance" && r.audience !== lastAud) {
+      lastAud = r.audience;
+      h += `<tr class="grp"><th scope="rowgroup" colspan="${cols.length + 1}"><span class="rowhead"><span class="s" style="text-transform:uppercase;letter-spacing:.08em">${r.audience === "drinker" ? "For the drinker" : "For the grower"}</span></span></th></tr>`;
+    }
+    h += `<tr><th scope="row"><button class="rowhead${state.sortRow === r.id ? " sorted" : ""}" data-row="${r.id}" title="Sort causes by this row"><span class="l">${esc(r.label)}</span>${r.sub ? `<span class="s">${esc(r.sub)}</span>` : ""}</button></th>`;
+    for (const c of cols) {
+      const x = level.cells[`${c.id}|${r.id}`];
+      const hot = selCol === c.id ? " hot" : "";
+      if (!x) { h += `<td class="${hot}"><span class="cell empty" aria-hidden="true"></span></td>`; continue; }
+      const faded = evRank(x.m) > state.ev ? " faded" : "";
+      const conf = x.m.includes("±") ? " conflict" : "";
+      const sel = selCol === c.id && selRow === r.id ? " sel" : "";
+      const strong = Math.abs(x.v) >= 0.75;
+      h += `<td class="${hot}"><button class="cell${faded}${conf}${sel}" data-col="${c.id}" data-row="${r.id}" style="background-color:${cellColor(x.v)};${strong ? "color:var(--on-strong)" : ""}" aria-label="${esc(c.label)} on ${esc(r.label)}: ${fmtV(x.v)}">${fmtV(x.v)}${markerSup(x)}</button></td>`;
+    }
+    h += "</tr>";
+  }
+  h += "</tbody>";
+  document.getElementById("matrix").innerHTML = h;
+  document.getElementById("mark-star").hidden = state.view !== "relevance";
+  renderDetail();
+}
+
+function meter(v) {
+  const w = Math.abs(v) * 50;
+  const left = v >= 0 ? 50 : 50 - w;
+  return `<div class="meter"><i style="left:${left}%;width:${w}%;background:${v >= 0 ? "var(--pos)" : "var(--neg)"}"></i></div>`;
+}
+function badgesFor(x) {
+  const b = [];
+  const plain = x.m.replace(/[±*]/g, "");
+  if (plain === "") b.push(`<span class="badge">Size measured</span>`);
+  if (plain === "~") b.push(`<span class="badge">Significant; size from figure</span>`);
+  if (plain === "?") b.push(`<span class="badge warn">Rests on a review claim or estimated weight</span>`);
+  if (x.m.includes("±")) b.push(`<span class="badge conf">Sources disagree</span>`);
+  if (x.off) b.push(`<span class="badge conf">Opposing effects partly cancel</span>`);
+  return b.join("");
+}
+function citeBlock(texts) {
+  const seen = new Map();
+  texts.forEach(t => citesFor(t).forEach(s => s && seen.set(s.key, s)));
+  if (!seen.size) return "";
+  return `<h3>Cited papers</h3><div class="cites">${[...seen.values()].map(s =>
+    `<div><b>${esc(s.key)}</b>: ${esc(s.cite)}${s.doi ? ` <a href="${esc(s.doi)}" target="_blank" rel="noopener">${esc(s.doi.replace("https://doi.org/", "doi:"))}</a>` : ""}</div>`).join("")}</div>`;
+}
+
+function renderDetail() {
+  const el = document.getElementById("detail");
+  const level = DATA.levels[state.view];
+  const s = state.sel;
+  if (!s) { el.innerHTML = `<h2>Pick a cell</h2><p class="muted">Click any coloured cell for its evidence, a column header for a cause summary, or a row name to sort.</p>`; return; }
+  const col = level.cols.find(c => c.id === s.col);
+  if (!col) { state.sel = null; return renderDetail(); }
+  if (!s.row) {
+    let body = "";
+    if (state.view === "relevance") {
+      const parts = level.summaries[col.id] || [];
+      body = parts.length ? `<h3>What it does</h3><ul class="summary">${parts.map(p => {
+        const c = level.cells[`${col.id}|${p.o}`];
+        const color = c && c.v !== 0 ? cellColor(c.v) : "var(--conflict)";
+        return `<li><span class="dot" style="background:${color}"></span><span>${esc(p.text)}${p.m ? ` <span class="muted">${esc(p.m)}</span>` : ""}${p.mixed ? ' <span class="muted">(mixed)</span>' : ""}</span></li>`;
+      }).join("")}</ul>` : `<p class="muted">No outcome reached from this cause.</p>`;
+    } else {
+      const eff = level.rows.map(r => ({ r, x: level.cells[`${col.id}|${r.id}`] })).filter(o => o.x);
+      body = `<h3>Effects (${eff.length})</h3><ul class="summary">${eff.map(o =>
+        `<li><span class="dot" style="background:${cellColor(o.x.v)}"></span><span><span style="font-family:var(--font-mono)">${fmtV(o.x.v)}${esc(o.x.m)}</span> ${esc(o.r.label)}</span></li>`).join("")}</ul>`;
+    }
+    el.innerHTML = `<span class="eyebrow">${esc(CATEGORY_NAMES[col.category] || col.category)} · ${esc(col.short)}</span><h2>${esc(col.label)}</h2>
+      ${col.members ? `<p class="path">Merged from: ${esc(col.members)}</p>` : ""}${body}
+      <h3>Also found by searching</h3><p class="path">${col.aliases.map(esc).join(" · ") || "—"}</p>`;
+    return;
+  }
+  const row = level.rows.find(r => r.id === s.row);
+  const x = level.cells[`${s.col}|${s.row}`];
+  if (!x || !row) { state.sel = { col: s.col }; return renderDetail(); }
+  const texts = x.notes.map(n => `${n.text} ${n.src}`);
+  el.innerHTML = `<span class="eyebrow">${state.view === "relevance" ? "Cause → outcome" : "Cause → effect"}</span>
+    <h2>${esc(col.label)} → ${esc(row.label)}</h2>
+    <div class="bigval"><span class="n" style="color:${x.v > 0 ? "var(--pos)" : x.v < 0 ? "var(--neg)" : "var(--muted)"}">${fmtV(x.v)}</span>${meter(x.v)}</div>
+    <div class="badges">${badgesFor(x)}</div>
+    ${row.sub && state.view === "relevance" ? `<p class="path"><b>More ${esc(row.label.toLowerCase())}:</b> ${esc(row.sub)}</p>` : ""}
+    <h3>${state.view === "relevance" ? "How it gets there" : state.view === "compact" ? "Detailed links combined" : "Evidence"} (${x.notes.length})</h3>
+    <ul class="notes">${x.notes.map(n => `<li>${esc(n.text)}<span class="src">${esc(n.src)}${n.tier ? ` · tier ${esc(n.tier)}` : ""}${n.chain && n.chain !== "—" ? ` · chain ${esc(n.chain)}` : ""}</span></li>`).join("")}</ul>
+    ${citeBlock(texts)}`;
+}
+
+function renderCompounds() {
+  const rows = DATA.compounds;
+  const cls = c => c.startsWith("Key") ? "key" : c.startsWith("Contrib") ? "contrib" : c.startsWith("Minor") ? "minor" : c.startsWith("Not") ? "none" : "mech";
+  const order = { key: 0, contrib: 1, minor: 2, none: 3, mech: 4 };
+  const sorted = [...rows].sort((a, b) => order[cls(a.cls)] - order[cls(b.cls)] || a.label.localeCompare(b.label));
+  document.getElementById("compounds").innerHTML = `<thead><tr><th scope="col">Measured effect</th><th scope="col">Relevance</th><th scope="col">Drives</th><th scope="col">Basis</th></tr></thead><tbody>${
+    sorted.map(r => `<tr><td><b>${esc(r.label)}</b></td><td><span class="pill ${cls(r.cls)}">${esc(r.cls)}</span></td><td><div class="drives">${
+      r.drives.length ? r.drives.map(d => { const w = Math.abs(d.w) * 50; const left = d.w >= 0 ? 50 : 50 - w;
+        return `<div class="drive"><span>${esc(d.o)}</span><span class="bar"><i style="left:${left}%;width:${w}%;background:${d.w >= 0 ? "var(--pos)" : "var(--neg)"}"></i></span><span class="v">${fmtV(d.w)}${esc(d.m)}</span></div>`; }).join("")
+      : '<span class="muted">Upstream step only</span>'}</div></td><td>${
+      r.basis.length ? r.basis.map(b => `${esc(b.text)} <span class="muted" style="font-family:var(--font-mono);font-size:11.5px">${esc(b.src)}</span>`).join("<br>") : '<span class="muted">Signal, physiology or phenology: matters only through the effects it changes.</span>'}</td></tr>`).join("")}</tbody>`;
+}
+
+function renderSources() {
+  const groups = new Map();
+  for (const s of SOURCES) { if (!groups.has(s.section)) groups.set(s.section, []); groups.get(s.section).push(s); }
+  document.getElementById("sources").innerHTML = [...groups.entries()].map(([sec, list]) =>
+    `<div class="srcgroup"><h3>${esc(sec.replace(/^\d+\.\s*/, ""))}</h3><ul>${list.map(s =>
+      `<li><code>${esc(s.key)}</code> ${esc(s.cite)}${s.doi ? ` <a href="${esc(s.doi)}" target="_blank" rel="noopener">${esc(s.doi.replace("https://doi.org/", "doi:"))}</a>` : ""}</li>`).join("")}</ul></div>`).join("");
+}
+
+function setView(v) {
+  state.view = v;
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.view === v)));
+  document.getElementById("intro").innerHTML = INTROS[v];
+  const isMatrix = ["relevance", "compact", "detailed"].includes(v);
+  document.getElementById("matrix-view").hidden = !isMatrix;
+  document.getElementById("compounds-view").hidden = v !== "compounds";
+  document.getElementById("sources-view").hidden = v !== "sources";
+  if (isMatrix) {
+    state.groups.clear(); state.sortRow = null;
+    const lvl = DATA.levels[v];
+    const def = v === "relevance" ? { col: "shade", row: "astringency" } : v === "compact" ? { col: "shade", row: "catechins" } : { col: "shade", row: "theanine" };
+    state.sel = lvl.cells[`${def.col}|${def.row}`] ? def : null;
+    renderMatrix();
+  }
+  if (v === "compounds") renderCompounds();
+  if (v === "sources") renderSources();
+}
+
+document.getElementById("tabs").addEventListener("click", e => { const b = e.target.closest("button[data-view]"); if (b) setView(b.dataset.view); });
+document.getElementById("matrix").addEventListener("click", e => {
+  const cell = e.target.closest("button.cell");
+  const colh = e.target.closest("button.colhead");
+  const rowh = e.target.closest("button.rowhead");
+  if (cell) state.sel = { col: cell.dataset.col, row: cell.dataset.row };
+  else if (colh) state.sel = { col: colh.dataset.col };
+  else if (rowh) state.sortRow = state.sortRow === rowh.dataset.row ? null : rowh.dataset.row;
+  else return;
+  renderMatrix();
+});
+document.getElementById("chips").addEventListener("click", e => {
+  const c = e.target.closest("button.chip"); if (!c) return;
+  state.groups.has(c.dataset.cat) ? state.groups.delete(c.dataset.cat) : state.groups.add(c.dataset.cat);
+  renderMatrix();
+});
+document.getElementById("ev").addEventListener("click", e => {
+  const b = e.target.closest("button[data-ev]"); if (!b) return;
+  state.ev = Number(b.dataset.ev);
+  document.querySelectorAll("#ev button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  renderMatrix();
+});
+document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; renderMatrix(); });
+document.getElementById("reset").addEventListener("click", () => {
+  state.q = ""; document.getElementById("q").value = ""; state.ev = 2;
+  document.querySelectorAll("#ev button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.ev === "2")));
+  setView(state.view);
+});
+
+setView("relevance");
+</script>

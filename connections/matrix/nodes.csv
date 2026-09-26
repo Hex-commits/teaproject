@@ -1,0 +1,63 @@
+id,short,label,category,aliases
+shade,SHADE,Shade (light reduced below ambient),light,shade|shading|shaded|shaded leaves|shade tea|shade net|shade cover|covering|low light|reduced light
+excess_light,HI-LIGHT,Light above photosynthetic optimum,light,excess light|high light|strong light|light above optimum|photoinhibitory light
+uvb,UV-B,UV-B exposure,light,uv|uv-b|ultraviolet|ultraviolet b
+flush_growth,FLUSH,New flush growing over older leaves,plant-state,flush growth|first flush growth|new shoot canopy
+leaf_age,LEAF-AGE,Leaf age (lower position on the shoot),plant-state,leaf age|leaf maturity|leaf position|older leaf|mature leaf position
+chlorophyll,CHL,Chlorophyll content,plant-state,chlorophyll|chl|albino|chlorina|leaf greenness
+photosynthesis,PHOTOSYN,Photosynthesis (net rate / capacity),plant-state,photosynthesis|net photosynthesis|photosynthetic rate|photosynthetic capacity|pn|pmax|carbon assimilation|photoinhibition
+bud_break,BUDBREAK,Bud break / active flushing (opposite of dormancy),plant-state,bud break|bud flush|sprouting|bud sprouting|flushing|dormancy|bud dormancy|banjhi|dormancy release
+leaf_thickness,THICK,Leaf thickness / toughness,plant-state,leaf thickness|thick leaves|leaf toughness|tough leaves|thicker leaves
+free_aa,FREE-AA,Free amino acids (total),taste,free amino acids|amino acids|total amino acids|total free amino acids
+polyphenols,POLYPHEN,Total polyphenols,taste,polyphenols|tea polyphenols|total phenolics
+leafhopper_short,LH-SHORT,Leafhopper feeding (≤ 4 days),insect,short-term leafhopper feeding|leafhopper density|leafhopper feeding 4 days
+leafhopper_long,LH-LONG,Leafhopper feeding (~3 weeks),insect,prolonged leafhopper feeding|sustained leafhopper feeding|leafhopper infestation 3 weeks
+visible_damage,DAMAGE,Visible leaf damage (hopperburn),insect,hopperburn|visible leaf damage|stippling|leaf damage
+wounding,WOUND,Mechanical wounding,insect,wounding|mechanical wounding|mechanical damage|needle pricking
+nerolidol,NEROL,(E)-nerolidol exposure,signal,nerolidol|e-nerolidol|trans-nerolidol
+farnesene,FARNES,α-farnesene,aroma,alpha-farnesene|a-farnesene|farnesene
+diendiol,DIENDIOL,Diendiol I,aroma,diendiol|diendiol i|2 6-dimethylocta-3 7-diene-2 6-diol
+ja,JA,Jasmonic acid,signal,jasmonic acid|ja|jasmonate
+aba,ABA,Abscisic acid,signal,abscisic acid|aba
+zeatin,ZEATIN,Zeatin (cytokinin),signal,zeatin|cytokinin|trans-zeatin
+gibberellin,GA,Gibberellin,signal,gibberellin|ga|ga3|gibberellic acid
+csdreb17,DREB17,CsDREB17 expression,signal,csdreb17|dreb17
+temperature,TEMP,Temperature (warmer; within ~12–30 °C),climate,temperature|warmer temperature|air temperature|warmth
+heat,HEAT,Heat stress (> 35 °C),climate,heat|heat stress|heatwave|high temperature above 35
+humidity,HUMID,Relative humidity (higher),climate,humidity|relative humidity|air humidity
+drought,DROUGHT,Drought / water deficit,climate,drought|water deficit|water stress|soil water deficit
+rain_after_drought,RAIN,Rain after a dry spell,climate,rain after drought|rewetting|monsoon onset
+photoperiod_short,SHORT-DAY,Short days (< ~11 h),climate,short days|short photoperiod|day length below 11 h
+altitude,ALT,Altitude (higher),climate,altitude|elevation|high altitude
+summer,SUMMER,Summer harvest (vs spring),climate,summer|summer harvest|summer tea|season summer
+nitrogen,N-FERT,Nitrogen fertilisation (more),management,nitrogen|nitrogen fertilisation|nitrogen fertilization|n fertiliser
+pruning,PRUNE,Pruning,management,pruning|pruned|skiffing
+plucking,PLUCK,Plucking (removing the shoot tip),management,plucking|harvesting the tip|tipping
+plucking_interval,PLK-INT,Plucking interval (longer),management,plucking interval|plucking round|longer plucking round
+intercropping,INTERCROP,Tree intercropping,management,intercropping|tea-forest intercropping|shade trees|agroforestry
+chl_ab_ratio,,Chlorophyll a/b ratio,physiology,chlorophyll a/b|chl a/b ratio
+leaf_temperature,,Leaf / canopy temperature,physiology,leaf temperature|canopy temperature
+old_leaf_share,,Overwintering-leaf share of canopy photosynthesis,physiology,overwintering leaf photosynthesis|maintenance foliage contribution
+theanine,,Theanine,taste,l-theanine|theanine
+total_catechins,,Total catechins,taste,catechins|total catechins|flavanols
+egcg,,EGCG,taste,egcg|epigallocatechin gallate|esterified catechins|galloylated catechins
+simple_catechins,,Non-galloylated catechins (C / EC / EGC),taste,non-esterified catechins|simple catechins|egc|epigallocatechin|epicatechin
+flavonol_glycosides,,Flavonol glycosides,taste,flavonol glycosides|quercetin glycosides|kaempferol glycosides|myricetin glycosides
+anthocyanins,,Anthocyanins,taste,anthocyanins|purple pigment
+caffeine,,Caffeine,taste,caffeine
+theobromine,,Theobromine,taste,theobromine
+terpene_volatiles,,Terpene volatiles (floral / woody),aroma,terpenes|terpene volatiles|monoterpenes|floral volatiles|linalool oxides|ocimene
+hotrienol,,Hotrienol (formed in processing),aroma,hotrienol
+glv,,Green-leaf volatiles (grassy),aroma,green leaf volatiles|glv|hexenol|hexanol|fatty acid derived volatiles
+bound_aroma,,Bound aroma precursors (glycosides),aroma,glycosidically bound volatiles|aroma glycosides|aroma precursors|primeverosides
+sa,,Salicylic acid,signal,salicylic acid|sa
+glutathione,,Glutathione,defence,glutathione|gsh
+ppo,,Polyphenol oxidase activity,defence,ppo|polyphenol oxidase
+callose,,Callose,defence,callose
+lignin,,Lignin,defence,lignin|lignification
+wax_alkanes,,Cuticular wax alkanes,defence,wax alkanes|cuticular wax|c29 alkanes
+leafhopper_pressure,,Leafhopper pressure (population / feeding / survival),pest,leafhopper population|leafhopper incidence|leafhopper survival|leafhopper feeding rate|leafhopper numbers
+anthracnose,,Anthracnose infection,pest,anthracnose|colletotrichum|fungal infection
+bud_sugars,,Soluble sugars in the bud,phenology,bud sugars|soluble sugars|sugar reserves in bud
+shoot_growth,,Shoot growth (rate / weight),phenology,shoot growth|shoot extension|shoot weight|shoot biomass|leaf appearance rate
+yield,,Yield,phenology,yield|leaf yield|harvest

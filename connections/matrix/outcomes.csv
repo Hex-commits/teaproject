@@ -1,0 +1,11 @@
+id,short,label,audience,more_means
+bitterness,BITTER,Bitterness,drinker,"Harsher; wanted only in small amounts (green tea); part of 'brisk' strength"
+astringency,ASTRINGE,Astringency (drying / puckering),drinker,"Rougher, more drying; some gives body and 'briskness', too much is a fault"
+umami,UMAMI,Umami / brothy freshness,drinker,"Fresher, more savoury-sweet, 'mellow'; prized in shaded and spring teas"
+sweetness,SWEET,Sweetness,drinker,"Rounder, softer finish"
+floral,FLORAL,Floral / honey aroma,drinker,"More perfumed (linalool, geraniol) and honeyed (hotrienol); prized in oolongs and bug-bitten tea"
+grassy,GRASSY,Grassy / fresh-green aroma,drinker,"Greener, 'clean' leafy smell; fresh in green tea, raw if excessive"
+green_colour,COLOUR,Green colour of leaf and infusion,drinker,"Brighter, deeper green dry leaf and infused leaf; valued in green tea (appearance 25 % of the grading score)"
+stimulant,KICK,Caffeine kick,drinker,"Stronger stimulant effect"
+yield,YIELD,Yield,grower,"More harvestable shoots"
+pest,PESTS,Pest & disease pressure,grower,"More crop loss (unless the goal is bug-bitten tea)"

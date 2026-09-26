@@ -1,0 +1,15 @@
+group,short,label,category,members
+amino,AMINO,Theanine & free amino acids (umami / sweet),taste,free_aa|theanine
+catechins,CATECHIN,Catechins & polyphenols incl. EGCG (astringency),taste,polyphenols|total_catechins|egcg
+other_flavonoids,,Flavonol glycosides & anthocyanins,taste,flavonol_glycosides|anthocyanins
+alkaloids,,Caffeine & theobromine (bitterness),taste,caffeine|theobromine
+floral_aroma,AROMA,"Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors)",aroma,terpene_volatiles|diendiol|hotrienol|bound_aroma
+defences,DEFENCE,"Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO)",defence,leaf_thickness|lignin|wax_alkanes|callose|ppo
+pests,,Pest & disease pressure (leafhoppers; anthracnose),pest,leafhopper_pressure|anthracnose
+growth,GROWTH,"Flushing & shoot growth (bud break, shoot growth, yield)",phenology,bud_break|shoot_growth|yield
+leafhopper_days,LH-DAYS,Leafhopper feeding & visible damage (days),insect,leafhopper_short|visible_damage
+elicitors,ELICIT,Defence elicitors (wounding; (E)-nerolidol vapour),signal,wounding|nerolidol
+growth_hormones,GROW-HORM,Growth hormones (zeatin; gibberellin),signal,zeatin|gibberellin
+season_warm,WARM-LONG,Warm temperature & long days (growing season; within ~12–30 °C),climate,temperature|photoperiod_short:-1
+water,WATER,Water supply (more; drought = less),climate,drought:-1|rain_after_drought
+shoot_removal,REMOVAL,Shoot removal (plucking; pruning),management,plucking|pruning
