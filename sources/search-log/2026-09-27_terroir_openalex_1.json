@@ -1,0 +1,978 @@
+{
+ "tea soil pH acidification quality Camellia sinensis": [
+  {
+   "title": "Synthetic nitrogen fertilizers alter the soil chemistry, production and quality of tea. A meta-analysis",
+   "doi": "10.1007/s13593-017-0485-z",
+   "year": 2018,
+   "cited_by": 97,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "The effects of chemical and organic fertilizer usage on rhizosphere soil in tea orchards",
+   "doi": "10.1371/journal.pone.0217018",
+   "year": 2019,
+   "cited_by": 376,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Roles of specialized metabolites in biological function and environmental adaptability of tea plant (Camellia sinensis) as a metabolite studying model",
+   "doi": "10.1016/j.jare.2020.11.004",
+   "year": 2020,
+   "cited_by": 112,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Aluminum, a Friend or Foe of Higher Plants in Acid Soils",
+   "doi": "10.3389/fpls.2017.01767",
+   "year": 2017,
+   "cited_by": 548,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Characteristics of NH4+ and NO3− fluxes in tea (Camellia sinensis) roots measured by scanning ion-selective electrode technique",
+   "doi": "10.1038/srep38370",
+   "year": 2016,
+   "cited_by": 82,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Quality Chemistry, Physiological Functions, and Health Benefits of Organic Acids from Tea (Camellia sinensis)",
+   "doi": "10.3390/molecules28052339",
+   "year": 2023,
+   "cited_by": 62,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Nitrogen transport and assimilation in tea plant (Camellia sinensis): a review",
+   "doi": "10.3389/fpls.2023.1249202",
+   "year": 2023,
+   "cited_by": 51,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Basin-wide variations in Amazon forest structure and function are mediated by both soils and climate",
+   "doi": "10.5194/bg-9-2203-2012",
+   "year": 2012,
+   "cited_by": 699,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Variations in chemical and physical properties of Amazon forest soils in relation to their genesis",
+   "doi": "10.5194/bg-7-1515-2010",
+   "year": 2010,
+   "cited_by": 535,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Understanding and exploring the diversity of soil microorganisms in tea (Camellia sinensis) gardens: toward sustainable tea production",
+   "doi": "10.3389/fmicb.2024.1379879",
+   "year": 2024,
+   "cited_by": 35,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea plant–legume intercropping simultaneously improves soil fertility and tea quality by changing Bacillus species composition",
+   "doi": "10.1093/hr/uhac046",
+   "year": 2022,
+   "cited_by": 85,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Magnesium mobility in soils as a challenge for soil and plant analysis, magnesium fertilization and root uptake under adverse growth conditions",
+   "doi": "10.1007/s11104-012-1567-y",
+   "year": 2012,
+   "cited_by": 559,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Does a rhizospheric microorganism enhance K+ availability in agricultural soils?",
+   "doi": "10.1016/j.micres.2013.09.003",
+   "year": 2013,
+   "cited_by": 550,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Aluminum and Fluoride Stresses Altered Organic Acid and Secondary Metabolism in Tea (Camellia sinensis) Plants: Influences on Plant Tolerance, Tea Quality and Safety",
+   "doi": "10.3390/ijms24054640",
+   "year": 2023,
+   "cited_by": 40,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Aluminium alters mineral composition and polyphenol metabolism in leaves of tea plants (Camellia sinensis)",
+   "doi": "10.1016/j.jinorgbio.2019.110956",
+   "year": 2019,
+   "cited_by": 36,
+   "oa": "green",
+   "license": "cc-by-nc-nd"
+  }
+ ],
+ "tea plantation soil microbiome quality theanine": [
+  {
+   "title": "Tea-Soybean Intercropping Improves Tea Quality and Nutrition Uptake by Inducing Changes of Rhizosphere Bacterial Communities",
+   "doi": "10.3390/microorganisms10112149",
+   "year": 2022,
+   "cited_by": 48,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Soil Sickness in Aged Tea Plantation Is Associated With a Shift in Microbial Communities as a Result of Plant Polyphenol Accumulation in the Tea Gardens",
+   "doi": "10.3389/fpls.2020.00601",
+   "year": 2020,
+   "cited_by": 99,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Exploring tea (Camellia sinensis) microbiome: Insights into the functional characteristics and their impact on tea growth promotion",
+   "doi": "10.1016/j.micres.2021.126890",
+   "year": 2021,
+   "cited_by": 96,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Tea Plantation Intercropping Legume Improves Soil Ecosystem Multifunctionality and Tea Quality by Regulating Rare Bacterial Taxa",
+   "doi": "10.3390/agronomy13041110",
+   "year": 2023,
+   "cited_by": 32,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Leguminous green manure intercropping changes the soil microbial community and increases soil nutrients and key quality components of tea leaves",
+   "doi": "10.1093/hr/uhae018",
+   "year": 2024,
+   "cited_by": 62,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The effect of intercropping leguminous green manure on theanine accumulation in the tea plant: A metagenomic analysis",
+   "doi": "10.1111/pce.14784",
+   "year": 2023,
+   "cited_by": 31,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Effects of pruning on tea tree growth, tea quality, and rhizosphere soil microbial community",
+   "doi": "10.1128/spectrum.01601-23",
+   "year": 2023,
+   "cited_by": 28,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Effect of Intercropping with Different Leguminous Green Manures on the Soil Environment and Tea Quality in Tea Plantations",
+   "doi": "10.3390/microorganisms12081721",
+   "year": 2024,
+   "cited_by": 17,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Continental scale deciphering of microbiome networks untangles the phyllosphere homeostasis in tea plant",
+   "doi": "10.1016/j.jare.2022.04.002",
+   "year": 2022,
+   "cited_by": 45,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Interplanting with leguminous plants improves theanine accumulation in tea shoots via the rhizosphere soil microecology",
+   "doi": "10.1016/j.indcrop.2025.121075",
+   "year": 2025,
+   "cited_by": 5,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Temporal metabolite responsiveness of microbiota in the tea plant phyllosphere promotes continuous suppression of fungal pathogens",
+   "doi": "10.1016/j.jare.2021.10.003",
+   "year": 2021,
+   "cited_by": 93,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Understanding and exploring the diversity of soil microorganisms in tea (Camellia sinensis) gardens: toward sustainable tea production",
+   "doi": "10.3389/fmicb.2024.1379879",
+   "year": 2024,
+   "cited_by": 35,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "L-Theanine Metabolism in Tea Plants: Biological Functions and Stress Tolerance Mechanisms",
+   "doi": "10.3390/plants14030492",
+   "year": 2025,
+   "cited_by": 19,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Spatial Distribution Patterns of Root-Associated Bacterial Communities Mediated by Root Exudates in Different Aged Ratooning Tea Monoculture Systems",
+   "doi": "10.3390/ijms18081727",
+   "year": 2017,
+   "cited_by": 101,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Impact of Tea Tree Cultivation on Soil Microbiota, Soil Organic Matter, and Nitrogen Cycling in Mountainous Plantations",
+   "doi": "10.3390/agronomy14030638",
+   "year": 2024,
+   "cited_by": 19,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea rhizosphere bacteria nitrogen theanine quality": [
+  {
+   "title": "Tea-Soybean Intercropping Improves Tea Quality and Nutrition Uptake by Inducing Changes of Rhizosphere Bacterial Communities",
+   "doi": "10.3390/microorganisms10112149",
+   "year": 2022,
+   "cited_by": 48,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea plant–legume intercropping simultaneously improves soil fertility and tea quality by changing Bacillus species composition",
+   "doi": "10.1093/hr/uhac046",
+   "year": 2022,
+   "cited_by": 85,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Exploring tea (Camellia sinensis) microbiome: Insights into the functional characteristics and their impact on tea growth promotion",
+   "doi": "10.1016/j.micres.2021.126890",
+   "year": 2021,
+   "cited_by": 96,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Recruitment and Aggregation Capacity of Tea Trees to Rhizosphere Soil Characteristic Bacteria Affects the Quality of Tea Leaves",
+   "doi": "10.3390/plants13121686",
+   "year": 2024,
+   "cited_by": 10,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Soil Sickness in Aged Tea Plantation Is Associated With a Shift in Microbial Communities as a Result of Plant Polyphenol Accumulation in the Tea Gardens",
+   "doi": "10.3389/fpls.2020.00601",
+   "year": 2020,
+   "cited_by": 99,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Isolation, Diversity, and Growth-Promoting Activities of Endophytic Bacteria From Tea Cultivars of Zijuan and Yunkang-10",
+   "doi": "10.3389/fmicb.2018.01848",
+   "year": 2018,
+   "cited_by": 96,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of pruning on tea tree growth, tea quality, and rhizosphere soil microbial community",
+   "doi": "10.1128/spectrum.01601-23",
+   "year": 2023,
+   "cited_by": 28,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Long-Term Use of Organic Fertilizer with Different Dosages on Soil Improvement, Nitrogen Transformation, Tea Yield and Quality in Acidified Tea Plantations",
+   "doi": "10.3390/plants12010122",
+   "year": 2022,
+   "cited_by": 52,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The effect of intercropping leguminous green manure on theanine accumulation in the tea plant: A metagenomic analysis",
+   "doi": "10.1111/pce.14784",
+   "year": 2023,
+   "cited_by": 31,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Influence of Organic and Inorganic Fertilizers on Tea Growth and Quality and Soil Properties of Tea Orchards’ Top Rhizosphere Soil",
+   "doi": "10.3390/plants13020207",
+   "year": 2024,
+   "cited_by": 28,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Rhizosphere microbiome regulation: Unlocking the potential for plant growth",
+   "doi": "10.1016/j.crmicr.2024.100322",
+   "year": 2024,
+   "cited_by": 90,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Roles of specialized metabolites in biological function and environmental adaptability of tea plant (Camellia sinensis) as a metabolite studying model",
+   "doi": "10.1016/j.jare.2020.11.004",
+   "year": 2020,
+   "cited_by": 112,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Distribution pattern of endophytic bacteria and fungi in tea plants",
+   "doi": "10.3389/fmicb.2022.872034",
+   "year": 2022,
+   "cited_by": 39,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Spatial Distribution Patterns of Root-Associated Bacterial Communities Mediated by Root Exudates in Different Aged Ratooning Tea Monoculture Systems",
+   "doi": "10.3390/ijms18081727",
+   "year": 2017,
+   "cited_by": 101,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Leguminous green manure intercropping changes the soil microbial community and increases soil nutrients and key quality components of tea leaves",
+   "doi": "10.1093/hr/uhae018",
+   "year": 2024,
+   "cited_by": 62,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "altitude tea quality catechins amino acids aroma": [
+  {
+   "title": "Tea and tea drinking: China’s outstanding contributions to the mankind",
+   "doi": "10.1186/s13020-022-00571-1",
+   "year": 2022,
+   "cited_by": 296,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Identification and quality evaluation of Lushan Yunwu tea from different geographical origins based on metabolomics",
+   "doi": "10.1016/j.foodres.2024.114379",
+   "year": 2024,
+   "cited_by": 51,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Environmental Factors Variably Impact Tea Secondary Metabolites in the Context of Climate Change",
+   "doi": "10.3389/fpls.2019.00939",
+   "year": 2019,
+   "cited_by": 219,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Extreme Climate Events on Tea (Camellia sinensis) Functional Quality Validate Indigenous Farmer Knowledge and Sensory Preferences in Tropical China",
+   "doi": "10.1371/journal.pone.0109126",
+   "year": 2014,
+   "cited_by": 169,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The aroma characteristics of oolong tea are jointly determined by processing mode and tea cultivars",
+   "doi": "10.1016/j.fochx.2023.100730",
+   "year": 2023,
+   "cited_by": 51,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Phytochemicals and Quality of Green and Black Teas from Different Clones of Tea Plant",
+   "doi": "10.1155/2020/8874271",
+   "year": 2020,
+   "cited_by": 76,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Enzymatic treatment in black tea manufacturing processing: Impact on bioactive compounds, quality, and bioactivities of black tea",
+   "doi": "10.1016/j.lwt.2022.113560",
+   "year": 2022,
+   "cited_by": 59,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Quality Control of Tea by Near-Infrared Reflectance (NIR) Spectroscopy and Chemometrics",
+   "doi": "10.1155/2019/8129648",
+   "year": 2019,
+   "cited_by": 87,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Long-Term Nitrogen Fertilization on the Formation of Metabolites Related to Tea Quality in Subtropical China",
+   "doi": "10.3390/metabo11030146",
+   "year": 2021,
+   "cited_by": 58,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea Quality: An Overview of the Analytical Methods and Sensory Analyses Used in the Most Recent Studies",
+   "doi": "10.3390/foods13223580",
+   "year": 2024,
+   "cited_by": 70,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Volatile Organic Compounds in Teas: Identification, Extraction, Analysis, and Application of Tea Aroma",
+   "doi": "10.3390/foods14152574",
+   "year": 2025,
+   "cited_by": 29,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Chiral analysis of theanine and catechin in characterization of green tea by cyclodextrin-modified micellar electrokinetic chromatography and high performance liquid chromatography",
+   "doi": "10.1016/j.chroma.2018.05.063",
+   "year": 2018,
+   "cited_by": 44,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Discriminating geographical origins of green tea based on amino acid, polyphenol, and caffeine content through high‐performance liquid chromatography: Taking Lu’an guapian tea as an example",
+   "doi": "10.1002/fsn3.1062",
+   "year": 2019,
+   "cited_by": 33,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Methyl Jasmonate-Induced Changes of Flavor Profiles During the Processing of Green, Oolong, and Black Tea",
+   "doi": "10.3389/fpls.2019.00781",
+   "year": 2019,
+   "cited_by": 57,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Biosynthesis and the Transcriptional Regulation of Terpenoids in Tea Plants (Camellia sinensis)",
+   "doi": "10.3390/ijms24086937",
+   "year": 2023,
+   "cited_by": 93,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea terroir geographical origin quality chemical composition": [
+  {
+   "title": "Regional microbial signatures positively correlate with differential wine phenotypes: evidence for a microbial aspect to terroir",
+   "doi": "10.1038/srep14233",
+   "year": 2015,
+   "cited_by": 323,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "An overview of the recent approaches to terroir functional modelling, footprinting and zoning",
+   "doi": "10.5194/soil-1-287-2015",
+   "year": 2015,
+   "cited_by": 121,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics integrated with machine learning to discriminate the geographic origin of Rougui Wuyi rock tea",
+   "doi": "10.1038/s41538-023-00187-1",
+   "year": 2023,
+   "cited_by": 57,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Geographies of Origin and Proximity: Approaches to Local Agro-Food Systems",
+   "doi": "10.3989/chdj.2016.002",
+   "year": 2016,
+   "cited_by": 78,
+   "oa": "diamond",
+   "license": "cc-by"
+  },
+  {
+   "title": "Acids in brewed coffees: Chemical composition and sensory threshold",
+   "doi": "10.1016/j.crfs.2023.100485",
+   "year": 2023,
+   "cited_by": 70,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The history and ethnobotany of Cape herbal teas",
+   "doi": "10.1016/j.sajb.2016.11.011",
+   "year": 2016,
+   "cited_by": 99,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Plant microbiomes as contributors to agricultural terroir",
+   "doi": "10.3389/fagro.2023.1216520",
+   "year": 2023,
+   "cited_by": 25,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Microbial Composition of SCOBY Starter Cultures Used by Commercial Kombucha Brewers in North America",
+   "doi": "10.3390/microorganisms9051060",
+   "year": 2021,
+   "cited_by": 143,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics as a marketing tool for geographical indication products: a literature review",
+   "doi": "10.1007/s00217-021-03782-2",
+   "year": 2021,
+   "cited_by": 61,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Composition of methylxanthines, polyphenols, key odorant volatiles and minerals in 22 cocoa beans obtained from different geographic origins",
+   "doi": "10.1016/j.lwt.2021.112395",
+   "year": 2021,
+   "cited_by": 36,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Does Coffee Have Terroir and How Should It Be Assessed?",
+   "doi": "10.3390/foods11131907",
+   "year": 2022,
+   "cited_by": 31,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Determination of the Elemental Composition of Coffee Using Instrumental Methods",
+   "doi": "10.1007/s12161-012-9467-6",
+   "year": 2012,
+   "cited_by": 101,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Geographically Associated Fungus-Bacterium Interactions Contribute to the Formation of Geography-Dependent Flavor during High-Complexity Spontaneous Fermentation",
+   "doi": "10.1128/spectrum.01844-22",
+   "year": 2022,
+   "cited_by": 84,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics and chemometrics: The next-generation analytical toolkit for the evaluation of food quality and authenticity",
+   "doi": "10.1016/j.tifs.2024.104481",
+   "year": 2024,
+   "cited_by": 102,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Inductively Coupled Plasma-Mass Spectrometry (ICP-MS), a Useful Tool in Authenticity of Agricultural Products’ and Foods’ Origin",
+   "doi": "10.3390/foods11223705",
+   "year": 2022,
+   "cited_by": 87,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "soil aluminium tea growth quality": [
+  {
+   "title": "Human Health Risk Assessment for Aluminium, Aluminium Oxide, and Aluminium Hydroxide",
+   "doi": "10.1080/10937400701597766",
+   "year": 2007,
+   "cited_by": 1007,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "World Reference Base for Soil Resources. International soil classification system for naming soils and creating legends for soil maps",
+   "doi": "10.29003/m4174.978-5-317-07235-3",
+   "year": 2024,
+   "cited_by": 1973,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Calcium-mediated stabilisation of soil organic carbon",
+   "doi": "10.1007/s10533-017-0410-1",
+   "year": 2017,
+   "cited_by": 1064,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Magnesium mobility in soils as a challenge for soil and plant analysis, magnesium fertilization and root uptake under adverse growth conditions",
+   "doi": "10.1007/s11104-012-1567-y",
+   "year": 2012,
+   "cited_by": 559,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Toxicity, mechanism and health effects of some heavy metals",
+   "doi": "10.2478/intox-2014-0009",
+   "year": 2014,
+   "cited_by": 6422,
+   "oa": "diamond",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Aluminum, a Friend or Foe of Higher Plants in Acid Soils",
+   "doi": "10.3389/fpls.2017.01767",
+   "year": 2017,
+   "cited_by": 548,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Aluminium toxicosis: a review of toxic actions and effects",
+   "doi": "10.2478/intox-2019-0007",
+   "year": 2019,
+   "cited_by": 396,
+   "oa": "diamond",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Various Natural and Anthropogenic Factors Responsible for Water Quality Degradation: A Review",
+   "doi": "10.3390/w13192660",
+   "year": 2021,
+   "cited_by": 1337,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Advances in plant growth-promoting bacterial inoculant technology: formulations and practical perspectives (1998–2013)",
+   "doi": "10.1007/s11104-013-1956-x",
+   "year": 2013,
+   "cited_by": 1408,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Basin-wide variations in Amazon forest structure and function are mediated by both soils and climate",
+   "doi": "10.5194/bg-9-2203-2012",
+   "year": 2012,
+   "cited_by": 699,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effect of different levels of humic acids on the nutrient content, plant growth, and soil properties under conditions of salinity",
+   "doi": "10.17221/4/2010-swr",
+   "year": 2011,
+   "cited_by": 405,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Variations in chemical and physical properties of Amazon forest soils in relation to their genesis",
+   "doi": "10.5194/bg-7-1515-2010",
+   "year": 2010,
+   "cited_by": 535,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Health Functions and Related Molecular Mechanisms of Tea Components: An Update Review",
+   "doi": "10.3390/ijms20246196",
+   "year": 2019,
+   "cited_by": 411,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Synthetic nitrogen fertilizers alter the soil chemistry, production and quality of tea. A meta-analysis",
+   "doi": "10.1007/s13593-017-0485-z",
+   "year": 2018,
+   "cited_by": 97,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Effect of Nitrogen Form and Root-zone pH on Growth and Nitrogen Uptake of Tea ( Camellia sinensis ) Plants",
+   "doi": "10.1093/aob/mcl258",
+   "year": 2007,
+   "cited_by": 227,
+   "oa": "bronze",
+   "license": null
+  }
+ ],
+ "tea garden soil nutrients catechins amino acids field survey": [
+  {
+   "title": "The tea plant CsLHT1 and CsLHT6 transporters take up amino acids, as a nitrogen source, from the soil of organic tea plantations",
+   "doi": "10.1038/s41438-021-00615-x",
+   "year": 2021,
+   "cited_by": 59,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Influence of Organic and Inorganic Fertilizers on Tea Growth and Quality and Soil Properties of Tea Orchards’ Top Rhizosphere Soil",
+   "doi": "10.3390/plants13020207",
+   "year": 2024,
+   "cited_by": 28,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Roles of specialized metabolites in biological function and environmental adaptability of tea plant (Camellia sinensis) as a metabolite studying model",
+   "doi": "10.1016/j.jare.2020.11.004",
+   "year": 2020,
+   "cited_by": 112,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Temporal variation in nutrient requirements of tea (Camellia sinensis) in China based on QUEFTS analysis",
+   "doi": "10.1038/s41598-020-57809-x",
+   "year": 2020,
+   "cited_by": 38,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Decrypting bacterial polyphenol metabolism in an anoxic wetland soil",
+   "doi": "10.1038/s41467-021-22765-1",
+   "year": 2021,
+   "cited_by": 112,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Temporal metabolite responsiveness of microbiota in the tea plant phyllosphere promotes continuous suppression of fungal pathogens",
+   "doi": "10.1016/j.jare.2021.10.003",
+   "year": 2021,
+   "cited_by": 93,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Predicting foliar biochemistry of tea (Camellia sinensis) using reflectance spectra measured at powder, leaf and canopy levels",
+   "doi": "10.1016/j.isprsjprs.2013.02.002",
+   "year": 2013,
+   "cited_by": 70,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "In-silico study of reducing human health risk of POP residues' direct (from tea) or indirect exposure (from tea garden soil): Improved rhizosphere microbial degradation, toxicity control, and mechanism analysis",
+   "doi": "10.1016/j.ecoenv.2022.113910",
+   "year": 2022,
+   "cited_by": 14,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "The effect of novel biotechnological vermicompost on tea yield, plant nutrient content, antioxidants, amino acids, and organic acids as an alternative to chemical fertilizers for sustainability",
+   "doi": "10.1186/s12870-024-05504-8",
+   "year": 2024,
+   "cited_by": 10,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Biochar, Organic Fertilizer, and Bio-Organic Fertilizer Improve Soil Fertility and Tea Quality",
+   "doi": "10.3390/agronomy14102339",
+   "year": 2024,
+   "cited_by": 13,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Soil chemical factors contributing to differences in bacterial communities among tea field soils and their relationships with tea quality",
+   "doi": "10.3389/fpls.2025.1540659",
+   "year": 2025,
+   "cited_by": 6,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Habitat management as a safe and effective approach for improving yield and quality of tea (Camellia sinensis) leaves",
+   "doi": "10.1038/s41598-018-36591-x",
+   "year": 2019,
+   "cited_by": 26,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Optimization of nutrient management improves productivity, quality and sustainability of albino tea cultivar Baiye-1",
+   "doi": "10.3389/fpls.2024.1369015",
+   "year": 2024,
+   "cited_by": 9,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effect of Streptomyces costaricanus Strain A-m1 as a Bioinoculant on Tea Garden Soil and Tea Quality",
+   "doi": "10.3390/agronomy14091901",
+   "year": 2024,
+   "cited_by": 3,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "sunlight exposure tea leaves quality field slope aspect": [
+  {
+   "title": "Ecophysiology of tea",
+   "doi": "10.1590/s1677-04202007000400005",
+   "year": 2007,
+   "cited_by": 152,
+   "oa": "diamond",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Agriculture Development, Pesticide Application and Its Impact on the Environment",
+   "doi": "10.3390/ijerph18031112",
+   "year": 2021,
+   "cited_by": 2677,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea classification and quality assessment using laser-induced fluorescence and chemometric evaluation",
+   "doi": "10.1364/ao.51.000803",
+   "year": 2012,
+   "cited_by": 39,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Machine Learning in Agriculture: A Comprehensive Updated Review",
+   "doi": "10.3390/s21113758",
+   "year": 2021,
+   "cited_by": 891,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The benefits of informed management of sunlight in production greenhouses and polytunnels",
+   "doi": "10.1002/ppp3.10258",
+   "year": 2022,
+   "cited_by": 26,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Association between Empirically Estimated Monsoon Dynamics and Other Weather Factors and Historical Tea Yields in China: Results from a Yield Response Model",
+   "doi": "10.3390/cli4020020",
+   "year": 2016,
+   "cited_by": 68,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Climate Change and Coffee Quality: Systematic Review on the Effects of Environmental and Management Variation on Secondary Metabolites and Sensory Attributes of Coffea arabica and Coffea canephora",
+   "doi": "10.3389/fpls.2021.708013",
+   "year": 2021,
+   "cited_by": 137,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Current Trends for Lavender (Lavandula angustifolia Mill.) Crops and Products with Emphasis on Essential Oil Quality",
+   "doi": "10.3390/plants12020357",
+   "year": 2023,
+   "cited_by": 125,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Inhibition of the in vitro Activities of α-Amylase and Pancreatic Lipase by Aqueous Extracts of Amaranthus viridis, Solanum macrocarpon and Telfairia occidentalis Leaves",
+   "doi": "10.3389/fnut.2021.772903",
+   "year": 2021,
+   "cited_by": 56,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "HarvestPlus Handbook for Carotenoid Analysis.",
+   "doi": "",
+   "year": 2004,
+   "cited_by": 786,
+   "oa": "green",
+   "license": "other-oa"
+  },
+  {
+   "title": "Adaptive Melanin Response of the Soil Fungus Aspergillus niger to UV Radiation Stress at “Evolution Canyon”, Mount Carmel, Israel",
+   "doi": "10.1371/journal.pone.0002993",
+   "year": 2008,
+   "cited_by": 131,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Past and Future of Plant Stress Detection: An Overview From Remote Sensing to Positron Emission Tomography",
+   "doi": "10.3389/fpls.2020.609155",
+   "year": 2021,
+   "cited_by": 188,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Functional Carbon from Nature: Biomass‐Derived Carbon Materials and the Recent Progress of Their Applications",
+   "doi": "10.1002/advs.202205557",
+   "year": 2023,
+   "cited_by": 423,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Light on Secondary Metabolite Biosynthesis in Medicinal Plants",
+   "doi": "10.3389/fpls.2021.781236",
+   "year": 2021,
+   "cited_by": 219,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ]
+}

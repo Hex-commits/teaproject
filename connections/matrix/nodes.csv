@@ -8,6 +8,7 @@ chlorophyll,CHL,Chlorophyll content,plant-state,chlorophyll|chl|albino|chlorina|
 photosynthesis,PHOTOSYN,Photosynthesis (net rate / capacity),plant-state,photosynthesis|net photosynthesis|photosynthetic rate|photosynthetic capacity|pn|pmax|carbon assimilation|photoinhibition
 bud_break,BUDBREAK,Bud break / active flushing (opposite of dormancy),plant-state,bud break|bud flush|sprouting|bud sprouting|flushing|dormancy|bud dormancy|banjhi|dormancy release
 leaf_thickness,THICK,Leaf thickness / toughness,plant-state,leaf thickness|thick leaves|leaf toughness|tough leaves|thicker leaves
+frost_injury,FROST,Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break),plant-state,frost injury|frost damage|spring frost|spring frost damage|late spring frost|freezing injury|freeze damage|freezing stress
 free_aa,FREE-AA,Free amino acids (total),taste,free amino acids|amino acids|total amino acids|total free amino acids
 polyphenols,POLYPHEN,Total polyphenols,taste,polyphenols|tea polyphenols|total phenolics
 leafhopper_short,LH-SHORT,Leafhopper feeding (≤ 4 days),insect,short-term leafhopper feeding|leafhopper density|leafhopper feeding 4 days
@@ -24,32 +25,44 @@ gibberellin,GA,Gibberellin,signal,gibberellin|ga|ga3|gibberellic acid
 csdreb17,DREB17,CsDREB17 expression,signal,csdreb17|dreb17
 temperature,TEMP,Temperature (warmer; within ~12–30 °C),climate,temperature|warmer temperature|air temperature|warmth
 heat,HEAT,Heat stress (> 35 °C),climate,heat|heat stress|heatwave|high temperature above 35
+chilling,CHILL,"Chilling / cold acclimation (about 0–10 °C, no ice)",climate,chilling|cold acclimation|chilling stress|cold stress|low temperature above zero
 humidity,HUMID,Relative humidity (higher),climate,humidity|relative humidity|air humidity
 drought,DROUGHT,Drought / water deficit,climate,drought|water deficit|water stress|soil water deficit
 rain_after_drought,RAIN,Rain after a dry spell,climate,rain after drought|rewetting|monsoon onset
+monsoon_rain,MONSOON,"Heavy / prolonged monsoon rain (season total, late retreat)",climate,monsoon rain|excess rainfall|heavy rain|prolonged monsoon|delayed monsoon retreat
 photoperiod_short,SHORT-DAY,Short days (< ~11 h),climate,short days|short photoperiod|day length below 11 h
 altitude,ALT,Altitude (higher),climate,altitude|elevation|high altitude
+sunshine,SUN-HRS,Sunshine hours (more; less cloud),climate,sunshine hours|sunshine duration|bright sunshine|sunny weather|cloud cover
+leaf_wetness,LEAF-WET,Leaf wetness duration (longer),climate,leaf wetness|surface wetness|leaf wetness duration|wet leaf surface|dew duration
 summer,SUMMER,Summer harvest (vs spring),climate,summer|summer harvest|summer tea|season summer
+soil_ph,SOIL-PH,Soil pH (higher; tea range ~3.3–6.5),soil,soil ph|soil acidity|soil acidification|acid soil|rhizosphere ph
+soil_fertility,SOIL-FERT,"Soil fertility (organic matter, available N and P)",soil,soil fertility|soil organic matter|soil nutrients|available nitrogen|available phosphorus
+plantation_age,MONOCROP,Years of continuous tea monoculture (soil sickness),soil,plantation age|continuous monoculture|monocropping|soil sickness|replant problem|consecutive cropping
 nitrogen,N-FERT,Nitrogen fertilisation (more),management,nitrogen|nitrogen fertilisation|nitrogen fertilization|n fertiliser
 pruning,PRUNE,Pruning,management,pruning|pruned|skiffing
 plucking,PLUCK,Plucking (removing the shoot tip),management,plucking|harvesting the tip|tipping
 plucking_interval,PLK-INT,Plucking interval (longer),management,plucking interval|plucking round|longer plucking round
 intercropping,INTERCROP,Tree intercropping,management,intercropping|tea-forest intercropping|shade trees|agroforestry
+legume_intercrop,LEGUME,"Legume intercropping / green manure (soybean, vetch)",management,legume intercropping|green manure|soybean intercropping|vetch intercropping
+organic_fert,ORG-FERT,Organic instead of chemical fertiliser (long-term),management,organic fertiliser|organic fertilizer|manure|organic fertilisation
+frost_protection,FROST-PROT,Frost protection (fans / wind machines),management,frost protection|frost fans|frost protective fans|wind machines
 chl_ab_ratio,,Chlorophyll a/b ratio,physiology,chlorophyll a/b|chl a/b ratio
 leaf_temperature,,Leaf / canopy temperature,physiology,leaf temperature|canopy temperature
 old_leaf_share,,Overwintering-leaf share of canopy photosynthesis,physiology,overwintering leaf photosynthesis|maintenance foliage contribution
 theanine,,Theanine,taste,l-theanine|theanine
-total_catechins,,Total catechins,taste,catechins|total catechins|flavanols
+total_catechins,CATECH,Total catechins,taste,catechins|total catechins|flavanols
 egcg,,EGCG,taste,egcg|epigallocatechin gallate|esterified catechins|galloylated catechins
 simple_catechins,,Non-galloylated catechins (C / EC / EGC),taste,non-esterified catechins|simple catechins|egc|epigallocatechin|epicatechin
 flavonol_glycosides,,Flavonol glycosides,taste,flavonol glycosides|quercetin glycosides|kaempferol glycosides|myricetin glycosides
-anthocyanins,,Anthocyanins,taste,anthocyanins|purple pigment
-caffeine,,Caffeine,taste,caffeine
+anthocyanins,ANTHO,Anthocyanins,taste,anthocyanins|purple pigment
+caffeine,CAFF,Caffeine,taste,caffeine
+leaf_sugars,,Soluble sugars in the plucked shoot,taste,shoot sugars|leaf soluble sugars|sucrose|free sugars in the shoot|shoot soluble sugar
 theobromine,,Theobromine,taste,theobromine
 terpene_volatiles,,Terpene volatiles (floral / woody),aroma,terpenes|terpene volatiles|monoterpenes|floral volatiles|linalool oxides|ocimene
 hotrienol,,Hotrienol (formed in processing),aroma,hotrienol
 glv,,Green-leaf volatiles (grassy),aroma,green leaf volatiles|glv|hexenol|hexanol|fatty acid derived volatiles
 bound_aroma,,Bound aroma precursors (glycosides),aroma,glycosidically bound volatiles|aroma glycosides|aroma precursors|primeverosides
+total_volatiles,,Total volatiles (overall aroma load),aroma,total volatiles|volatile content|aroma intensity|total aroma compounds
 sa,,Salicylic acid,signal,salicylic acid|sa
 glutathione,,Glutathione,defence,glutathione|gsh
 ppo,,Polyphenol oxidase activity,defence,ppo|polyphenol oxidase
@@ -57,7 +70,10 @@ callose,,Callose,defence,callose
 lignin,,Lignin,defence,lignin|lignification
 wax_alkanes,,Cuticular wax alkanes,defence,wax alkanes|cuticular wax|c29 alkanes
 leafhopper_pressure,,Leafhopper pressure (population / feeding / survival),pest,leafhopper population|leafhopper incidence|leafhopper survival|leafhopper feeding rate|leafhopper numbers
-anthracnose,,Anthracnose infection,pest,anthracnose|colletotrichum|fungal infection
+anthracnose,ANTHRAC,Anthracnose / brown blight infection (Colletotrichum; mature leaves),pest,anthracnose|colletotrichum|brown blight|colletotrichum camelliae|colletotrichum fructicola|tea anthracnose
+blister_blight,BLISTER,"Blister blight infection (Exobasidium vexans; young shoot, field)",pest,blister blight|exobasidium vexans|exobasidium|tea blister
+leaf_spot,LEAFSPOT,"Small leaf spot infection (Didymella segeticola; young shoot, field)",pest,small leaf spot|didymella segeticola|didymella|pinhead leaf spot
+grey_blight,GREY-BLT,Grey blight infection (Pestalotiopsis-like fungi; wounded mature leaves),pest,grey blight|gray blight|pestalotiopsis|pseudopestalotiopsis theae|neopestalotiopsis
 bud_sugars,,Soluble sugars in the bud,phenology,bud sugars|soluble sugars|sugar reserves in bud
 shoot_growth,,Shoot growth (rate / weight),phenology,shoot growth|shoot extension|shoot weight|shoot biomass|leaf appearance rate
 yield,,Yield,phenology,yield|leaf yield|harvest

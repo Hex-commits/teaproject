@@ -1,0 +1,590 @@
+{
+ "tea plant heat stress catechins theanine metabolome": [
+  {
+   "title": "Integrated transcriptomics and metabolomics analysis of catechins, caffeine and theanine biosynthesis in tea plant (Camellia sinensis) over the course of seasons",
+   "doi": "10.1186/s12870-020-02443-y",
+   "year": 2020,
+   "cited_by": 89,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea plant genomics: achievements, challenges and perspectives",
+   "doi": "10.1038/s41438-019-0225-4",
+   "year": 2020,
+   "cited_by": 236,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Polyphenols in Plants: Structure, Biosynthesis, Abiotic Stress Regulation, and Practical Applications (Review)",
+   "doi": "10.3390/ijms241813874",
+   "year": 2023,
+   "cited_by": 415,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "CsTCPs regulate shoot tip development and catechin biosynthesis in tea plant (Camellia sinensis)",
+   "doi": "10.1038/s41438-021-00538-7",
+   "year": 2021,
+   "cited_by": 82,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Fulvic acid ameliorates drought stress-induced damage in tea plants by regulating the ascorbate metabolism and flavonoids biosynthesis",
+   "doi": "10.1186/s12864-020-06815-4",
+   "year": 2020,
+   "cited_by": 138,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "L-Theanine Metabolism in Tea Plants: Biological Functions and Stress Tolerance Mechanisms",
+   "doi": "10.3390/plants14030492",
+   "year": 2025,
+   "cited_by": 19,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Comparison of Metabolome and Transcriptome of Flavonoid Biosynthesis Pathway in a Purple-Leaf Tea Germplasm Jinmingzao and a Green-Leaf Tea Germplasm Huangdan reveals Their Relationship with Genetic Mechanisms of Color Formation",
+   "doi": "10.3390/ijms21114167",
+   "year": 2020,
+   "cited_by": 64,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Transcriptome and metabolome analysis reveal candidate genes and biochemicals involved in tea geometrid defense in Camellia sinensis",
+   "doi": "10.1371/journal.pone.0201670",
+   "year": 2018,
+   "cited_by": 38,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolic Changes of Amino Acids and Flavonoids in Tea Plants in Response to Inorganic Phosphate Limitation",
+   "doi": "10.3390/ijms19113683",
+   "year": 2018,
+   "cited_by": 47,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Root-specific theanine metabolism and regulation at the single-cell level in tea plants (Camellia sinensis)",
+   "doi": "10.7554/elife.95891",
+   "year": 2024,
+   "cited_by": 20,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics for a Millenniums-Old Crop: Tea Plant (Camellia sinensis)",
+   "doi": "10.1021/acs.jafc.9b01356",
+   "year": 2019,
+   "cited_by": 48,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Effects of different withering methods on the taste of Keemun black tea",
+   "doi": "10.1016/j.lwt.2022.113791",
+   "year": 2022,
+   "cited_by": 56,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  }
+ ],
+ "tea Camellia sinensis high temperature photosynthesis leaf damage": [
+  {
+   "title": "Photosynthesis under stressful environments: An overview",
+   "doi": "10.1007/s11099-013-0021-6",
+   "year": 2013,
+   "cited_by": 2040,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Metabolic analyses reveal different mechanisms of leaf color change in two purple-leaf tea plant (Camellia sinensis L.) cultivars",
+   "doi": "10.1038/s41438-017-0010-1",
+   "year": 2018,
+   "cited_by": 134,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Transcriptomic Analysis Reveals the Molecular Mechanisms of Drought-Stress-Induced Decreases in Camellia sinensis Leaf Quality",
+   "doi": "10.3389/fpls.2016.00385",
+   "year": 2016,
+   "cited_by": 172,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Exogenous Melatonin Enhances Cold, Salt and Drought Stress Tolerance by Improving Antioxidant Defense in Tea Plant (Camellia sinensis (L.) O. Kuntze)",
+   "doi": "10.3390/molecules24091826",
+   "year": 2019,
+   "cited_by": 238,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Comparative transcriptomic analysis reveals gene expression associated with cold adaptation in the tea plant Camellia sinensis",
+   "doi": "10.1186/s12864-019-5988-3",
+   "year": 2019,
+   "cited_by": 136,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Exogenous Melatonin Alleviates Cold Stress by Promoting Antioxidant Defense and Redox Homeostasis in Camellia sinensis L.",
+   "doi": "10.3390/molecules23010165",
+   "year": 2018,
+   "cited_by": 199,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Exogenous abscisic acid significantly affects proteome in tea plant (Camellia sinensis) exposed to drought stress",
+   "doi": "10.1038/hortres.2014.29",
+   "year": 2014,
+   "cited_by": 129,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "L-Theanine: A Unique Functional Amino Acid in Tea (Camellia sinensis L.) With Multiple Health Benefits and Food Applications",
+   "doi": "10.3389/fnut.2022.853846",
+   "year": 2022,
+   "cited_by": 143,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Molecular Link between Leaf Coloration and Gene Expression of Flavonoid and Carotenoid Biosynthesis in Camellia sinensis Cultivar ‘Huangjinya’",
+   "doi": "10.3389/fpls.2017.00803",
+   "year": 2017,
+   "cited_by": 121,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Roles of specialized metabolites in biological function and environmental adaptability of tea plant (Camellia sinensis) as a metabolite studying model",
+   "doi": "10.1016/j.jare.2020.11.004",
+   "year": 2020,
+   "cited_by": 112,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Identification of drought-responsive miRNAs and physiological characterization of tea plant (Camellia sinensis L.) under drought stress",
+   "doi": "10.1186/s12870-017-1172-6",
+   "year": 2017,
+   "cited_by": 109,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Global Transcriptional Analysis Reveals the Complex Relationship between Tea Quality, Leaf Senescence and the Responses to Cold-Drought Combined Stress in Camellia sinensis",
+   "doi": "10.3389/fpls.2016.01858",
+   "year": 2016,
+   "cited_by": 93,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea yield temperature rainfall model Kenya": [
+  {
+   "title": "Land use and climate change impacts on the hydrology of the upper Mara River Basin, Kenya: results of a modeling study to support better resource management",
+   "doi": "10.5194/hess-15-2245-2011",
+   "year": 2011,
+   "cited_by": 475,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of climate variability and change on agricultural production: The case of small scale farmers in Kenya",
+   "doi": "10.1016/j.njas.2016.03.005",
+   "year": 2016,
+   "cited_by": 316,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Drivers and impacts of Eastern African rainfall variability",
+   "doi": "10.1038/s43017-023-00397-x",
+   "year": 2023,
+   "cited_by": 337,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "On the Use of Regression Models to Predict Tea Crop Yield Responses to Climate Change: A Case of Nandi East, Sub-County of Nandi County, Kenya",
+   "doi": "10.3390/cli5030054",
+   "year": 2017,
+   "cited_by": 35,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Impacts of drought and temperature stress on coffee physiology and production: a review",
+   "doi": "10.1590/s1677-04202006000100006",
+   "year": 2006,
+   "cited_by": 681,
+   "oa": "diamond",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Ecophysiology of tea",
+   "doi": "10.1590/s1677-04202007000400005",
+   "year": 2007,
+   "cited_by": 152,
+   "oa": "diamond",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Yield gaps, nutrient use efficiencies and response to fertilisers by maize across heterogeneous smallholder farms of western Kenya",
+   "doi": "10.1007/s11104-008-9676-3",
+   "year": 2008,
+   "cited_by": 202,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Coffea arabica yields decline in Tanzania due to climate change: Global implications",
+   "doi": "10.1016/j.agrformet.2015.03.005",
+   "year": 2015,
+   "cited_by": 267,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Internet of Things (IoT) and Machine Learning Model of Plant Disease Prediction–Blister Blight for Tea Plant",
+   "doi": "10.1109/access.2022.3169147",
+   "year": 2022,
+   "cited_by": 159,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Productivity, profitability and partial nutrient balance in maize-based conventional and organic farming systems in Kenya",
+   "doi": "10.1016/j.agee.2016.10.001",
+   "year": 2016,
+   "cited_by": 150,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Association between Empirically Estimated Monsoon Dynamics and Other Weather Factors and Historical Tea Yields in China: Results from a Yield Response Model",
+   "doi": "10.3390/cli4020020",
+   "year": 2016,
+   "cited_by": 68,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea shoot growth drought irrigation yield Sri Lanka": [
+  {
+   "title": "Ecophysiology of tea",
+   "doi": "10.1590/s1677-04202007000400005",
+   "year": 2007,
+   "cited_by": 152,
+   "oa": "diamond",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Assessment of Potential Land Suitability for Tea (Camellia sinensis (L.) O. Kuntze) in Sri Lanka Using a GIS-Based Multi-Criteria Approach",
+   "doi": "10.3390/agriculture9070148",
+   "year": 2019,
+   "cited_by": 67,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Extreme Climate Events on Tea (Camellia sinensis) Functional Quality Validate Indigenous Farmer Knowledge and Sensory Preferences in Tropical China",
+   "doi": "10.1371/journal.pone.0109126",
+   "year": 2014,
+   "cited_by": 169,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Maintenance of mesophyll potassium and regulation of plasma membrane H+-ATPase are associated with physiological responses of tea plants to drought and subsequent rehydration",
+   "doi": "10.1016/j.cj.2018.06.001",
+   "year": 2018,
+   "cited_by": 85,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Antioxidant gene expression analysis and evaluation of total phenol content and oxygen-scavenging system in tea accessions under normal and drought stress conditions",
+   "doi": "10.1186/s12870-021-03275-0",
+   "year": 2021,
+   "cited_by": 54,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Seed Priming with Phytohormones: An Effective Approach for the Mitigation of Abiotic Stress",
+   "doi": "10.3390/plants10010037",
+   "year": 2020,
+   "cited_by": 311,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Carbon and nutrient stocks of tea plantations differing in age, genotype and plant population density",
+   "doi": "10.1007/s11104-008-9576-6",
+   "year": 2008,
+   "cited_by": 67,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Comparative Expression Analysis of Stress-Inducible Candidate Genes in Response to Cold and Drought in Tea Plant [Camellia sinensis (L.) Kuntze]",
+   "doi": "10.3389/fgene.2020.611283",
+   "year": 2020,
+   "cited_by": 37,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The effects of soil erosion on nutrient content in smallholding tea lands in Matara district, Sri Lanka",
+   "doi": "",
+   "year": 2012,
+   "cited_by": 10,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Screening Tea Cultivars for Novel Climates: Plant Growth and Leaf Quality of Camellia sinensis Cultivars Grown in Mississippi, United States",
+   "doi": "10.3389/fpls.2020.00280",
+   "year": 2020,
+   "cited_by": 49,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Tea Industry and a Review of Its Price Modelling in Major Tea Producing Countries",
+   "doi": "10.5430/jms.v7n1p21",
+   "year": 2016,
+   "cited_by": 28,
+   "oa": "bronze",
+   "license": null
+  }
+ ],
+ "tea drought metabolomics flavonoids amino acids": [
+  {
+   "title": "Exogenous abscisic acid induces the lipid and flavonoid metabolism of tea plants under drought stress",
+   "doi": "10.1038/s41598-020-69080-1",
+   "year": 2020,
+   "cited_by": 188,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Flavonoid Biosynthesis Network in Plants",
+   "doi": "10.3390/ijms222312824",
+   "year": 2021,
+   "cited_by": 1033,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Flavonoids as Important Molecules of Plant Interactions with the Environment",
+   "doi": "10.3390/molecules191016240",
+   "year": 2014,
+   "cited_by": 1213,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Heavy Metal Tolerance in Plants: Role of Transcriptomics, Proteomics, Metabolomics, and Ionomics",
+   "doi": "10.3389/fpls.2015.01143",
+   "year": 2016,
+   "cited_by": 1334,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Drought stress triggers proteomic changes involving lignin, flavonoids and fatty acids in tea plants",
+   "doi": "10.1038/s41598-020-72596-1",
+   "year": 2020,
+   "cited_by": 149,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Fulvic acid ameliorates drought stress-induced damage in tea plants by regulating the ascorbate metabolism and flavonoids biosynthesis",
+   "doi": "10.1186/s12864-020-06815-4",
+   "year": 2020,
+   "cited_by": 138,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics analysis reveals the metabolic and functional roles of flavonoids in light-sensitive tea leaves",
+   "doi": "10.1186/s12870-017-1012-8",
+   "year": 2017,
+   "cited_by": 142,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Plant Metabolomics: An Overview of the Role of Primary and Secondary Metabolites against Different Environmental Stress Factors",
+   "doi": "10.3390/life13030706",
+   "year": 2023,
+   "cited_by": 469,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Comparative physiological, metabolomic, and transcriptomic analyses reveal mechanisms of improved abiotic stress resistance in bermudagrass [Cynodon dactylon (L). Pers.] by exogenous melatonin",
+   "doi": "10.1093/jxb/eru373",
+   "year": 2014,
+   "cited_by": 559,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Metabolomics Response for Drought Stress Tolerance in Chinese Wheat Genotypes (Triticum aestivum)",
+   "doi": "10.3390/plants9040520",
+   "year": 2020,
+   "cited_by": 118,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Impact of Drought Stress on Soil Microbial Community, Enzyme Activities and Plants",
+   "doi": "10.3390/agronomy12010189",
+   "year": 2022,
+   "cited_by": 391,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The effects of tea plants-soybean intercropping on the secondary metabolites of tea plants by metabolomics analysis",
+   "doi": "10.1186/s12870-021-03258-1",
+   "year": 2021,
+   "cited_by": 65,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea quality monsoon season catechins": [
+  {
+   "title": "Tea and tea drinking: China’s outstanding contributions to the mankind",
+   "doi": "10.1186/s13020-022-00571-1",
+   "year": 2022,
+   "cited_by": 296,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of Extreme Climate Events on Tea (Camellia sinensis) Functional Quality Validate Indigenous Farmer Knowledge and Sensory Preferences in Tropical China",
+   "doi": "10.1371/journal.pone.0109126",
+   "year": 2014,
+   "cited_by": 169,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Environmental Factors Variably Impact Tea Secondary Metabolites in the Context of Climate Change",
+   "doi": "10.3389/fpls.2019.00939",
+   "year": 2019,
+   "cited_by": 219,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "HPLC and high-throughput sequencing revealed higher tea-leaves quality, soil fertility and microbial community diversity in ancient tea plantations: compared with modern tea plantations",
+   "doi": "10.1186/s12870-022-03633-6",
+   "year": 2022,
+   "cited_by": 41,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "How climate change might affect tea",
+   "doi": "10.1038/d41586-019-00399-0",
+   "year": 2019,
+   "cited_by": 44,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Effects of water availability and pest pressures on tea ( Camellia sinensis ) growth and functional quality",
+   "doi": "10.1093/aobpla/plt054",
+   "year": 2013,
+   "cited_by": 46,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Evidence based seasonal variances in catechin and caffeine content of tea",
+   "doi": "10.1007/s42452-019-1766-8",
+   "year": 2019,
+   "cited_by": 12,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Metabolomics for a Millenniums-Old Crop: Tea Plant (Camellia sinensis)",
+   "doi": "10.1021/acs.jafc.9b01356",
+   "year": 2019,
+   "cited_by": 48,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Variation of catechin and caffeine content in exotic collection of tea [Camellia sinensis (L.) O. Kuntze] in Sri Lanka and potential implication in breeding cultivars with enhanced quality and medicinal properties",
+   "doi": "10.1016/j.focha.2022.100108",
+   "year": 2022,
+   "cited_by": 19,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Delivery of acetamiprid to tea leaves enabled by porous silica nanoparticles: efficiency, distribution and metabolism of acetamiprid in tea plants",
+   "doi": "10.1186/s12870-021-03120-4",
+   "year": 2021,
+   "cited_by": 40,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Changes in Tea Plant Secondary Metabolite Profiles as a Function of Leafhopper Density and Damage",
+   "doi": "10.3389/fpls.2020.00636",
+   "year": 2020,
+   "cited_by": 45,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ]
+}

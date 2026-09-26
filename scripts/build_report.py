@@ -74,7 +74,7 @@ def compact_level(nodes, edges, compact, mapping):
 
 def relevance_level(nodes, edges, compact, mapping, outcomes, weights):
     """Level 3: what it does to the cup and the grower."""
-    cells = rm.group_causes(rm.propagate(edges, weights), mapping)
+    cells = rm.group_causes(rm.propagate(edges, weights, nodes), mapping)
     causes = bm.ordered({c for c, _ in cells}, compact, bm.CAUSE_ORDER)
     olab = {o["id"]: o for o in outcomes}
     out, summaries = {}, {}

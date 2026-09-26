@@ -1,4 +1,4 @@
-# Handover: Biological Themes, Session 1 (2026-09-27)
+# Handover: Biological Themes, Sessions 1–2 (2026-09-27; incl. fungal disease, frost, drought and heat)
 
 For whoever picks this project up next, most likely a new Claude session on the next topic. Read this first, then `Notes.md` (the project brief) and `connections/README.md`.
 
@@ -124,3 +124,60 @@ The build fails on duplicate names, unknown ids, duplicate pairs, or values off 
 5. Add nodes (check `--resolve` first to avoid duplicates) and edges to the CSVs. Add groups and relevance weights where needed. Rebuild all levels, then republish the report.
 
 Scratch files from this session (extracted paper text, OCR) lived in a session-specific temp folder and will not carry over. Re-extract from `sources/downloads/` if needed.
+
+## 8. Session 2 (2026-09-27): Fungal disease
+
+**Theme:** "Fungal disease, e.g. blister blight" from `Notes.md` (the first unfinished biological item). **User rule for this theme: open-access sources only.** Interpreted as gold or hybrid with an open licence (checked via OpenAlex). "Bronze" (free to read, no licence) was excluded.
+
+**Output:** 13 papers in `sources/downloads/` (index section 6), notes appended to `sources/reading-notes.md`, theme file `connections/fungal-disease.md` (chains FG1–FG12), matrices rebuilt, report republished to the same link (version 2).
+
+**Structure decisions**
+- Two kinds of fungal evidence are kept apart. **Blister blight and small leaf spot**: young shoot, field, reach the cup (merged in level ② as `shoot_disease`). **Anthracnose and grey blight**: mature, wounded leaves, lab inoculation, 1–6 days, mostly a yield issue. They disagree on EGCG and flavonols, so they stay separate rows.
+- Anthracnose left the old `pests` group (that group was deleted). As a cause it lowers EGCG, and a merged row would have read "pest pressure lowers EGCG".
+- New nodes: `blister_blight`, `leaf_spot`, `grey_blight`, `sunshine`, `leaf_wetness`, `leaf_sugars` (plucked-shoot sugars, kept apart from `bud_sugars`), `total_volatiles`. The alias "fungal infection" was removed from `anthracnose` (too broad). Short codes were added to `anthracnose`, `total_catechins`, `caffeine`, `anthocyanins` and the `alkaloids` / `other_flavonoids` groups, because these are now causes (anti-fungal edges).
+- **Script change:** `relevance_matrix.py` now counts a cause in category `pest` as itself (identity path, e.g. blister blight → pest pressure +1). Without it, disease rows read "less pest pressure" through the amino-acid → leafhopper path. Only the pest row changed for older causes; this was verified against the previous CSV.
+
+**Findings worth remembering**
+- Blister blight (field): catechins −24 %, EGCG −35 %, caffeine −19 %, amino acids −25 %, theanine −22 %, sugars +77 to +132 %, total volatiles −42 %, yield −20 to −50 %. Triggered by RH > 80 %, ≥ 11 h leaf wetness, < 3.5 h sun a day, 15–25 °C; stopped by ≥ 32–35 °C.
+- **Unresolved sweetness conflict:** the han2024 panel tasted diseased tea as clearly sweeter. zhong2023 says sugars sit below taste threshold, and the level-③ derivation gives *slightly less* sweet. The weights were not tuned to match; this is documented in fungal-disease.md FG3.
+- han2024 and wan2023 are the same group, site and harvest: not independent.
+- Small leaf spot is worse for the cup than blister blight (theanine −51 %, volatiles −63 %).
+
+**Gaps:** Mur 2015, Gulati 1999, Ponmurugan 2016, Zhou 2024, Deng 2023, Wang 2016 are all closed access (list in fungal-disease.md). No open-access made-tea (processed) data on diseased leaf exists in the set.
+
+**Next unfinished biological items in `Notes.md`:** frost and cold damage; drought, heat and climate extremes.
+
+## 9. Session 2, continued: Frost and cold; Drought, heat and climate extremes
+
+Both topics are done through all three levels; the report is at **version 3**. Theme files: `connections/frost-cold.md` (FR1–FR7) and `connections/drought-heat.md` (DR1–DR7, HT1–HT3). Sources are in index sections 7 and 8, with notes in `reading-notes.md`. Open access only, as in section 8.
+
+**Tooling notes (new)**
+- **Google Scholar returned a CAPTCHA** during the drought search. The OpenAlex API (`api.openalex.org/works?filter=open_access.is_oa:true&search=...`) worked as a substitute and also gives the open-access status and licence. Logs are `search-log/*_openalex_*.json`.
+- **MDPI PDFs** are blocked on mdpi.com but download from `https://mdpi-res.com/d_attachment/<journal>/<journal>-<vol>-<id>/article_deploy/<journal>-<vol>-<id>.pdf`.
+- **ScienceDirect** blocks even open-access Elsevier papers, also for a web-fetch agent. Four such papers are listed as ✗ to fetch by hand.
+- Check the first author with Crossref *before* naming files: three frost files and one drought file were first misnamed from Scholar or OpenAlex hints and then renamed (ahmed2014b is not "kowalsick2014").
+
+**Matrix changes**
+- New nodes: `chilling` (0–10 °C, no ice), `frost_injury` (plant-state; causes: altitude, bud break, chilling ↓, frost protection ↓), `frost_protection`, `monsoon_rain` (season-long rain, separate from `rain_after_drought`).
+- Existing review-based edges were **replaced by measurements** where available: heat → theanine (now −0.75 A, li2018-ht); drought → theanine (−0.5 A). Drought → catechins, EGCG, caffeine and polyphenols are now **± (conflict)**: severe lab drought ↓ vs field or mild drought ↑. Drought → terpenes is ±.
+- `temperature` → catechins and caffeine are ± (two reviews disagree); → theanine −0.5 ?.
+
+**Findings worth remembering**
+- Spring frost: buds are damaged below 4 °C Tmin; one Zhejiang frost (2016) cost 3,700 t and 1.8 billion yuan. Frost frequency reaches 68 % at 1,600 m. **Conflict:** frost days are falling in China, but phenology-weighted risk is rising in Japanese hill gardens, because bud break advances 0.33 d per year.
+- Monsoon rain after a spring drought: leaves up to +50 %, catechins and caffeine up to −50 %, price −51 % (ahmed2014a). Heat at 35 °C for 5 days: theanine −36 %.
+- Level ③ quirk: frost_injury → "less pest pressure?" through the amino-acid → leafhopper path (kanu2025 claim). It is technically consistent but weak.
+
+**Next unfinished items in `Notes.md`:** Terroir (sun, altitude, soil pH and microbiome), then Water chemistry for brewing.
+
+## 10. Session 2, continued: Terroir
+
+Done through all three levels; the report is at **version 4**. Theme file: `connections/terroir.md` (TE1–TE7). Sources are in index section 9 (13 papers, including one wine review), with notes in `reading-notes.md`. The search used OpenAlex only.
+
+**Matrix changes**
+- New category **`soil`**, added to both `CAUSE_ORDER` and `EFFECT_ORDER` in `build_matrix.py`. New nodes: `soil_ph`, `soil_fertility`, `plantation_age` (soil category); `legume_intercrop`, `organic_fert` (management).
+- `altitude → total_catechins` is now ± (su2019 +11 % vs wu2025 claim). `uvb → flavonol_glycosides` was upgraded to ~ B (liu2018-uv), and `uvb → egcg` was added.
+- Soil microbes are **not** matrix nodes. Every microbe → cup link in the sources is correlational; see "Soil microbes" in terroir.md.
+
+**Overlap with future `Notes.md` topics:** `legume_intercrop` and `organic_fert` belong to "Farming inputs", and the ancient-garden comparison (TE7) to "Plant age, ancient trees". Reuse these nodes rather than creating duplicates when those topics come up.
+
+**Next unfinished item in `Notes.md`:** Water (brewing-water chemistry: magnesium, hardness, iron). After that come the candidate themes (cultivar, farming inputs, harvest, processing, storage, brewing, safety, effects on the drinker).

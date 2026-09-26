@@ -20,8 +20,8 @@ STOPWORDS = {"tea", "the", "of", "a", "an", "and", "plant", "plants",
              "camellia", "sinensis", "content", "level", "in", "on", "to", "vs"}
 ALLOWED_VALUES = {-1.0, -0.75, -0.5, -0.25, 0.0, 0.25, 0.5, 0.75, 1.0}
 ALLOWED_MARKERS = {"", "~", "?", "±"}
-CAUSE_ORDER = ["light", "insect", "signal", "aroma", "climate", "management", "plant-state", "taste", "defence", "physiology", "pest", "phenology"]
-EFFECT_ORDER = ["taste", "aroma", "signal", "defence", "physiology", "plant-state", "insect", "pest", "phenology", "light", "climate", "management"]
+CAUSE_ORDER = ["light", "insect", "signal", "aroma", "climate", "soil", "management", "plant-state", "taste", "defence", "physiology", "pest", "phenology"]
+EFFECT_ORDER = ["taste", "aroma", "signal", "defence", "physiology", "plant-state", "insect", "pest", "phenology", "light", "climate", "soil", "management"]
 
 
 def stem(token):

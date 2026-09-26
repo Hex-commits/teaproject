@@ -228,3 +228,138 @@ TEMPERATURE / THERMAL TIME
 # wang2022-dancong (Lingtou Dancong oolong, 110 / 380 / 730 m, Oct 2021)
 - OAV: linalool 1,917–3,188 (threshold 0.22), hotrienol 10–24 (110), geraniol 18–23 (40), (E)-nerolidol 16–62 (10).
 - Altitude 110 -> 730 m: hotrienol 1,100 -> 2,664 (×2.42); linalool 422 -> 701 (×1.66); geraniol 733 -> 911; more GPP precursor and CsLIS expression at altitude.
+
+# ---- Fungal disease sources (theme 6, 2026-09-27; open access only) ----
+# han2024 (blister blight, field, Quxian Sichuan >1000 m, Apr 2020, 1 bud+2 leaves, microwave-fixed + dried; n=3; same group/site as wan2023)
+- Exobasidium = 85.8 % of fungal reads in lesions (ITS); E. vexans by morphology (E. reticulatum ITS-identical). Enters via stomata of lower epidermis; destroys chloroplast thylakoids in spongy tissue.
+- Symptoms: translucent spots 5–15 d after infection -> 1–13 mm blisters, white spore layer underneath, then brown/purple necrosis; stems swell, bend, break. Mature leaves not susceptible.
+- Local weather: infection starts >13 °C, worsens with warmth + humidity; gone in hot dry August and when <12 °C (Dec–Jan). Cited: 15–25 °C, RH >80 %, sunshine <4 h, wetness >11 h favour; 32 °C lethal, 35 °C stops sporulation; 3.5 h sun/day x 5 d reduces (Visser 1961).
+- Sensory (7 panelists, 3 g/150 ml boiling, 5 min): diseased = strong sweetness, weak bitter/astringent/umami (Fig 4A, figure only). Contradicts older "obvious bitter" (Guo 2005, Jayaswall 2016).
+- Sugars (GC-MS, 28 sugars): total 19.26 -> 44.66 mg/g (+131.96 %); sucrose +255 % (×3.55; 49.9 % of sugars), glucose 0.44 -> 4.99 mg/g (×11.25), galactose ×6.13, fructose ×5.34, raffinose ×4.27. Pius 1998: sucrose/glucose DOWN inside lesions.
+- Catechins −23.9 %, caffeine −19.22 %, EGCG −35.36 %, ECG −57.91 %, EC −22.68 %, EGC +39.15 %. Free AA −24.67 %; theanine, Asp, Glu sig. down; Arg up; Tyr, Met, His+Phe down (all <1 mg/g).
+- Yield: 33 % Sri Lanka, 25 % Indonesia, 50 % S India uncontrolled; incidence 40–50 % (to 90 %) in SW China epidemic years; made-tea quality loss beyond 35 % threshold.
+# wan2023 (blister blight BB + small leaf spot SS (Didymella segeticola) vs healthy HT; Quxian 1100–1200 m, Apr 2020; 200 g from >40 plants ×3)
+- Infected shoots are plucked together with healthy ones -> quality hit in practice.
+- Total catechins BB −23 %, SS −6 %; EGCG+ECG share 72 % HT, 58 % BB, 57 % SS; EGCG/ECG SS 67.1/18.3 vs BB 58.1/9.04 mg/g; EGC +39 % BB, +49 % SS; EC highest SS, lowest BB.
+- Caffeine both lower than HT; BB > SS. Soluble sugar HT 28.3 mg/g; +77.3 % BB, +24.4 % SS. Sucrose 6.20 -> 22.1 (BB), 11.0 (SS).
+- Free AA −20 % BB, −43 % SS; theanine −22 % BB, −51 % SS (theanine = 74/70/63 % of AA in HT/BB/SS). Phenol:ammonia ratio highest in SS.
+- Monolignols (sinapyl alcohol, ferulic, cinnamic acid...) up in both. Chlorogenic + caffeic acid up BB, down SS.
+- Volatiles (HS-SPME GC-MS): total 79.3 HT, 46.3 BB (−42 %), 29.3 SS (−63 %); compounds 42/52/39. HT top: (Z)-3-hexenyl acetate 11.3, (Z)-3-hexenyl hexanoate 10.9, nonanal 8.53, linalool 6.96, heptanal 4.38 µg/g. SS linalool 3.82. BB styrene 5.09 (+194 %), (Z)-3-hexenyl acetate 3.22.
+- Unpublished panel: SS strong bitter; BB enhanced sweet with light fishy taste. Zhang et al. (assamica): infected leaves MORE volatiles — contrary.
+# chen2026-bb (blister blight, Duyun Guizhou 1576 m, Fuding Dabaicha 15 yr, 3rd leaf, May; stages D1 translucent / D2 blister / D3 necrotic)
+- 79 alkaloid metabolites; 30 shared DAMs; theophylline ×2.72, coumaroyl-cinnamoyl-caffeoyl spermidine ×3.82; O-acetyl-L-carnitine log2FC > 18.7 (D3); dopamine down all stages; nicotianamine down.
+- 846 DEGs; isoquinoline alkaloid pathway (TAT, PPO up to log2FC 8.8); WRKY, GRAS up. Intro: yield loss 20–50 % in severe epidemics; most severe in high-elevation gardens (Guizhou, Sichuan, Yunnan); absent north of Yangtze. Conditions this season: 20–22 °C, RH >80 %.
+- Cup relevance: none identifiable (trace alkaloids, no taste data).
+# sen2020 (review, JKSUS, CC BY-NC-ND)
+- Global loss 40 %; 50 % S India, 33 % Sri Lanka uncontrolled; ETL 35 % incidence (Kerr & de Silva 1968). Life cycle 11–28 d (Table 1: sporulation→germination 2 h–5 d; germination→entry 2–9 d; entry→spot 3–10 d; spore discharge up to 8 d). 2 million spores per blister per 24 h (Huysmans 1952).
+- Epidemiology: RH >80 % + water film; germ tube retarded <80 % (de Weille 1959); RH >83 % for 10–14 d moderate, 20–24 d serious (Huysmans 1952); RH direct, sunshine inverse (Chandramouli 1992b); 3.5 h sun/day over 5 d enough (Visser 1961); 32 °C lethal, 35 °C no sporulation.
+- Biochem: PPO, PO up; PAL down; resistant cultivars high EC & proanthocyanidins, susceptible high EGCG (Punyasiri 2001/2004); Premkumar 2008 drastic reduction in sugar, N, protein, amino acids, polyphenols. Resistant clone SA-6: more epicuticular wax, thicker cuticle, constitutive cutinase.
+- Control: shade tree lopping at monsoon onset; early pruning + hand plucking; copper oxychloride 50 % 1:400 weekly; hexaconazole/propiconazole 15-day; EBIs antisporulant. Elicitors: CaCl2 1 % −71 %, chitosan 0.01 % −66 %, chitosan nano −75 %; B. subtilis −40 %, actinomycetes −50 %. India MRL <0.1 mg/kg for most tea pesticides.
+# chaliha2021 (IntechOpen chapter, CC BY; Crossref year 2021, Scholar says 2020)
+- Susceptible cultivars: UPASI-1, -3, -9, -15, -17, TRI-2025, BSS-1. Spores 10,000/mm² of blister; nocturnal release midnight–4 am.
+- Leaf wetness 11 h optimum, max infection 13 h; ~0.1 inch rain/day; optimum 20–25 °C, max 34 °C; UV-B removal -> more blisters. Ravine sites 15 h wetness infected off-season.
+- Loss: Sri Lanka 50 % unprotected / 33 % with copper (Loos); Indonesia 20–25 % (~10 million kg, 1951–52); S India 18 million kg/yr 1948–52; NE India up to 24 %. Darjeeling June–Oct; Assam Mar–Apr.
+- Gulati 1999 (cited): infected leaf lower catechins, phenols, N, chlorophyll, amino acids, PPO; orthodox made tea lower theaflavins, caffeine, thearubigins, aroma. Also lower 2-phenylethanol.
+- Hard plucking every 2–3 months reduces; severe incidence after pruning. Table 3 inhibition: Cu oxychloride 85.4 %, hexaconazole 78.1 %, tridemorph 67.8 %, propiconazole 78.5 %, bitertanol 72.5 %, NiCl2 84 %, bio-mix 40 %, PGPR 83.9 %, O. anthropi 73.4 %, soil/endophyte bacteria 33 %, ASM+SA 40.8 %, CaCl2 80 %, chitosan 67.7 %. ~26 sprays at 7-d intervals per season.
+# li2023 (anthracnose C. camelliae TYDY-2; 2-yr seedlings, phytotron 25/20 °C, 85 % RH; wound + 10^6 spores/ml)
+- "Pink ring" of cyanidin-/delphinidin-3-O-galactoside around lesions, more common in resistant cultivars (ZC108, Zijuan) than LJ43. In ring vs rest of leaf: Cy-gal ×122, Dp-gal ×18.3. 3 -> 6 dpi: ×29.89 and ×13.68; PAs doubled.
+- Infected leaves: EGCG at 70 % of control; strictinin down; PAs, flavonol glycosides, anthocyanins up (inside and outside ring). Caffeine not induced; theobromine peak area reduced (Fig S10).
+- Cy-gal 2 mg/ml inhibits C. camelliae in vitro; overexpression of CsF3Ha, CsANSa, CsUGT78A15, CsUGT75L43, CsMYB113 -> earlier ring, smaller lesions; silencing -> bigger lesions.
+- Zijuan vs LJ43: anthocyanins ×11.47, phenolic acids ×2.65, PAs ×2.17; catechins ×0.79, flavonol glycosides ×0.55; Cy-gal ×393.6.
+- Local phosphate deficiency (leaf P ~10 % lower with ring) triggers ring; 30 % Pi reduction or NPK 15:10:15 -> smaller lesions. N or K deficiency -> bigger lesions.
+# liu2023-cc (C. camelliae CcCp1 cerato-platanin effector; LJ43 susceptible vs ZC108 resistant; spray, 24 h)
+- Anthracnose "usually occurs on mature tea leaves". JA ×10.9 in LJ43 with wild type vs ×1.8 with ΔCcCp1; EGCG sig. decreased in infected LJ43, partly restored with mutant; trans-zeatin suppressed by CcCp1.
+# lu2020 (C. camelliae LS_19 on LJ43 cuttings, wounded, 10^6 spores/ml; 12/24/72 hpi)
+- DEGs 613 / 2811 / 9825 at 12/24/72 hpi; callose at infection sites from 24 hpi; ET genes ACO ×69–117, ACS ×~20 at 72 hpi; JA and IAA up at 72 hpi (IAA ×3.82); 12-OPDA ×9.41. SA-signalling genes down (unlike field study Shi et al.).
+# lu2018 (Colletotrichum isolates, Zhejiang; 25 C. camelliae, 13 C. fructicola)
+- C. camelliae virulent (lesions 3 dpi, acervuli 72 hpi), C. fructicola hardly any lesions. Catechins 16 mg/ml -> 100 % inhibition; caffeine inhibits C. fructicola more (0.0625–0.5 mg/ml).
+- Temperature: C. camelliae optimum 25 °C, grows 15–30, arrested >35 °C; C. fructicola optimum 25–30 °C, slow at 35, arrested at 40. pH 5–8 no effect; C. camelliae slowed at pH 9–10.
+# zheng2023 (grey blight Pseudopestalotiopsis theae CYF27; 1-yr hydroponic Tieguanyin seedlings; wounded mature leaves + PDA plug; 0/1/3/6 dpi)
+- Lesion size ×4.5 from 3 to 6 dpi. 64 DAMs (|FC| > 2, VIP > 1): 45 at 1 dpi, 41 at 3, 10 at 6.
+- Persistently up: caffeine, EGCG, TF-3,3'-digallate, theacitrin C. Up at 1–3 dpi: EGC, ECG, EGCG3''Me, theaflavins, theasinensins A/D/F, theacitrins. Down: EC (sig. 1 dpi), C, prodelphinidins, procyanidins, 13 flavonol glycosides.
+- 5967 DEGs at 1 dpi; phenylpropanoid, flavonoid, lignin genes up; photosynthesis antenna & chlorophyll genes down.
+- Contrast: Wang et al. (Suchazao, other isolate) saw EC and GC up, EGCG/ECG little changed at 4 dpi.
+# jeyaraj2023 (anthracnose review, MPP)
+- 18 Colletotrichum spp. on tea in China; dominant C. gloeosporioides complex, C. camelliae, C. fructicola. C. fructicola 30–50 % yield loss + mass defoliation in Guangdong (Shi 2018). Spread by rain splash / wind; warm humid.
+- ZC108 resistant, LJ43 susceptible. Wang 2016: C, EGC, EGCG, caffeine up in resistant young tissue with C. fructicola; caffeine inhibits mycelium. Elevated CO2 lowers leaf caffeine -> more susceptible (Li 2016).
+# zhang2024 (review, Plants): E. vexans raises JA and SA; gray blight raises SA; E. vexans (citing Mur 2015) raises C, EC, EGC, EGCG, quercetin/kaempferol glycosides, lowers caffeine, apigenin & myricetin glycosides. Conflicts with han2024 for EGCG.
+# tibpromma2021 (MaxEnt niche model, 2050)
+- Suitable land var. sinensis −15 to −32 %, var. assamica −32 to −34 %. Overlap of future tea land with pathogen suitability: C. acutatum 44.3 / 31.05 %, C. camelliae 13.1 / 10.7 %, E. vexans 10.2 / 11.9 % (sinensis / assamica). Colletotrichum germination/appressoria peak 25–27.5 °C. E. vexans loss 25–43 % uncontrolled (citing Mur 2015). Claims shade trees may mitigate pests/diseases (general).
+
+# ---- Frost and cold sources (theme 7, 2026-09-27; open access only) ----
+# wang2021a (MODIS Tmin, MLRYR 2003–2018; Remote Sensing)
+- Spring tea = 87.5 % of Zhejiang tea revenue 2019. Buds affected when daily Tmin < 4 °C in spring. Canopy 2–4 °C colder than screen in radiation frost.
+- Table 1 damage levels: light 2–4 °C 1–5 d or 0–2 °C 1–3 d; moderate 2–4 °C ≥5 d or 0–2 °C 3–5 d; severe 0–2 °C ≥5 d or ≤0 °C ≥1 d.
+- 2006: cold waves mid-March (Tmin drop 12–18 °C, >60 % of stations <4 °C for 3 days), late March, mid-April. Tmin model RMSE 2.15 °C, MAE 1.66 °C.
+# wang2021b (spring frost risk maps, MLRYR 2003–2020; Remote Sensing)
+- Spring tea >70 % of economic benefit. 7 Apr 2013 Zhejiang: −2 to 0 °C in hill gardens during full picking, >1,140 t famous tea, ~720 million yuan. Plant tissue 4–8 °C colder than air.
+- Frost days −2.7 d/decade (p < 0.05); max 16.5 d (2010), min 7.5 d (2013). Area −2.45×10^4 ha/day through spring. Highest risk first 20 days of March; daily affected share >40 % (68 % in 2007; 86 % on 4 Apr 2020).
+- NW MLRYR ≥16 frost days/yr (>26 % of Mar–Apr). Altitude: median frequency lowest <100 m, 68.4 % at 1,600 m (sig.).
+# xu2021 (SVM/ANN frost hazard, Zhejiang; Agriculture) — first author Xu J.
+- Sprouting temperature 6–12 °C; growth 25–30 °C; after sprouting hardiness lost, damage below 0 °C. Grades by bud/leaf damage: ≤20 / 20–50 / 50–80 / >80 %.
+- 11 Mar 2016: >100,000 ha (> half of plantations), ~3,700 t early tea, 1.8 billion yuan. Frost grade vs meteorological yield r = −0.79 (p < 0.01).
+- Relative humidity most important variable (accuracy −0.2875 without it), wind speed next (−0.1); recommends wind machines (breaks inversion). Coastal/river areas milder; basins collect cold air. SVM accuracy 83.75 %.
+# kimura2021 (frost risk with phenology, Saitama Japan 1981–2020; J Agric Meteorol)
+- Frisk = Σ (3 °C − Tmin) × %budburst. Budburst advanced 0.18–0.33 d/yr; in hill areas (50–300 m) ΣTmin also rose (0.16 °C/yr) → frost risk significantly increased where tea is grown. Fans used below 3 °C. Pbud model RMSE 7–8.5 pp.
+# cheng2023 (cold-tolerant Shuchazao vs sensitive Yinghong 9 (assamica), tissue-culture seedlings; IJMS)
+- Acclimation 7 d 10/4 °C + 7 d 4/0 °C. Unacclimated REC ~50 % after −4 °C 12 h; Fv/Fm +68.67 % after acclimation in SCZ. CSS tolerates −12 to −16 °C; CSA damaged ~−6 °C.
+- 51 DAMs up only in SCZ (18 % amino acids); arginine ×11.92 and lysine ×5.61 vs YH9; sucrose, trehalose, raffinose and linolenic acids up in both at CA (|FC| ≥ 2). Arginine spray 1 %: putrescine ×7.63, CBF1 ×28.9.
+# wu2021 (60-year-old bushes, Mount Tai, Shandong; −14 °C on 30 Dec 2020 vs 15 °C on 30 Mar 2021; Biology)
+- 3,880 DEGs, 353 annotated DAMs; flavonoid, flavone/flavonol, phenylpropanoid pathways up (31 of 32 DAMs up: EGC, GC, luteolin, myricetin); ABA PYR/PYL-PP2C-SnRK2 up (stomatal closure). Season confounded. Tea near death at −10 °C (intro).
+# zheng2016 (cold, drought and combined, cv Yingshuang, chamber; Front Plant Sci)
+- Cold: 15/10 °C 3 d then 6/4 °C 3 d and 4/2 °C 9 d. Combined cold+drought delayed drought-induced leaf senescence. Genes: cold up DFR/LDOX/UFGT, LAR down (catechins ↓, anthocyanins ↑); GS down; TPS and CCD4 up under cold; SPS (sucrose synthesis) up. Transcript level only.
+# liu2022-env (review, Horticulturae; key spans cold, heat, drought, CO2, salt)
+- Cold: soluble sugars ↑ (starch breakdown), anthocyanins ↑, catechins & polyphenols ↓, flavonol glycosylation ↑, theanine genes ↓ but total amino acids ↑ (more in tolerant). −5 °C freezing: total amino acids 'decreased to as low as 39.5 %', TP/AA +86.3 %, polyphenols ↑ (ref 80 = li2018 Sci Hortic).
+- Heat: 30/27 °C 2 d ↑ polyphenols, catechins, caffeine, ↓ theanine; 39/32 °C: anthocyanins ↓, amino acids ↑. Drought: sugars ↑; catechins ↓, glycosylflavonoids ↑; amino acids ↑ moderate, ↓ severe; theanine ↑ mild, ↓ moderate/severe; caffeine ↑ mild, ↓ severe; GLVs & benzenoids ↑, terpenes ↓. Cold/shade pre-treatment claimed to enhance umami/sweet.
+
+# ---- Drought, heat and climate-extreme sources (theme 8, 2026-09-27; open access; Scholar CAPTCHA → OpenAlex search) ----
+# wang2016-dr (20 % PEG, 2-yr Longjingchangye, 0/2/5 d; Front Plant Sci)
+- Table 1 (mg/g): GC 3.47→3.02, EGC 24.8→19.46, C 14.18→10.21, EC 9.74→8.84, EGCG 59.84→18.94 (2 d)→36.50 (5 d), ECG 14.78→10.69, GCG 5.40→4.34, caffeine 26.36→17.85. Sum 7 catechins 132.2→93.1 (−29.6 %, derived).
+- Theanine 30.168→28.017→23.989 (−20.5 %); Glu 1.711→1.564; Pro 0.649→0.853 (+31 %). Total polyphenols and free AA ↓, total flavonoids ↑ (figures). Leaves wilted by 2 d, tip scorch by 5 d; RWC, chlorophyll ↓, MDA ↑.
+# ahmed2014a (Menghai, Yunnan, 1,787–1,810 m, Akha smallholders; spring drought 8–12 May vs monsoon onset 13–18 vs monsoon 20–25 May 2012; PLoS ONE)
+- Leaf length (n 2,250) and weight (n 225) up to +50 % with rain; EGC, EGCG, ECG, GCG, C, GA and total methylxanthines up to −50 %; total phenolics and antioxidant activity ↑. Temperature unchanged across periods.
+- Monsoon farm price −51 % on average 2002–2012; 2012 drought: spring yield −25–33 % but record price. Farmers: spring tea stronger aroma (81 %), bitter-sweet 'gaan' aftertaste; earlier harvests (94 %), fewer frosts (72 %), warmer winters (78 %). Keep canopy cover (81 %), forest buffers (72 %), seed-grown trees. Projection 2050–2079: spring rain −4–6 %, monsoon +6–8 %.
+# ahmed2014b (greenhouse, Arnold Arboretum; low 4–8 %, moderate 12–16 %, high 28–32 % soil moisture, 6 wk; JA as pest mimic; AoB Plants)
+- More water → more new leaves and height; methylxanthines higher in moderate/high vs low water; ECG lower with more water; EGCG n.s. TPC: Fig 6 caption 'higher with more water' vs Discussion 'decreased' (internal contradiction). JA → more leaves, no chemistry effect.
+# ahmed2019 (systematic review, 86 articles; Front Plant Sci)
+- Seasonality: 14/18 studies phenolics ↓ from spring to later seasons; caffeine ↓ in 3 of 4. Water stress: 7/10 ↑ phenolics; extended drought ↓ (Chakraborty 2002). Temperature: 3/4 inverse with catechins; Lee 2010 warm → lower caffeine & catechins. Cao 2007: most aroma compounds at 54 % field capacity. Changes up to 50 % in either direction.
+# gu2020 (96 h water withholding, Zhongcha 108, 3rd–4th mature leaf; TMT proteomics; Sci Rep)
+- Soluble protein, MDA, total phenols, flavonoids, lignin and PAL activity ↑ (figures); 111 proteins changed (100 down) incl. PAL, CCR, POD, CHS, F3H, FLS. Intro: drought cuts production 14–33 %, mortality +6–19 %.
+# li2018-ht (35 °C 5 d, 2-yr Longjing 43; Front Plant Sci)
+- Theanine −8.40/−19.52/−23.52/−31.54/−29.99 % at 1–5 d; −36.23 % vs control in main comparison; BR +33.33 % vs heat alone. GS activity −44.5 %, GOGAT −56.8 % at 5 d; genes GS −82.6 %, GOGAT −70.2 %, TS −19.1 %.
+# seth2021 (20 cultivars, 38 °C, 6–24 h; Hortic Res)
+- Sensitive vs tolerant: RWC 47 vs 55.7 %; electrolyte leakage 76.4 vs 55.3 %; chlorophyll −33.7 vs −11.0 %; oxidizing potential 32.5 vs 65.5 %. HSP/HSF chaperones (CsHSP90) key. Photosynthesis optimum 25–30 °C.
+# huang2024 (F1 hybrids of Wuniuzao × Fudingdabaicha, Changsha field, 1 Jun–22 Aug 2022: mean max 34.7 °C, 49 days > 35 °C; Sci Rep)
+- Sensitive FWS shrivelled/died, FWH green. FWH: flavone 46.8 mg/g FW, PPO 79.0 vs 19.9 U/g in FWS; FWS H2O2 98.5, O2− 962 nmol/g. Flavonols higher in tolerant (FLS up). No unheated control.
+# boehm2016 (China, 15 provinces, 1980–2011, fixed-effects yield model; Climate)
+- Elasticities: monsoon retreat date +1 % → yield −0.481 to −0.535 % (lag −0.604 %); monsoon daily rain +1 % → −0.184 to −0.262 % (lag −0.258 to −0.327 %); solar radiation −1 % (previous season) → −0.554 to −0.864 %.
+# sitienei2017 (Nandi East, Kenya; Climate)
+- Rising minimum temperatures (March, July), more frequent annual droughts, more extreme cold nights in March; multiple regression predicts yield classes 70 % correct.
+
+# ---- Terroir sources (theme 9, 2026-09-27; open access; OpenAlex search) ----
+# yang2022 (Mengku, Lincang, Yunnan; 5 sites × ancient (>100 yr) vs modern (≤60 yr) gardens; cv Mengku Dayecha (assamica); no fertiliser/pesticide; spring 1 bud + 2 leaves; BMC Plant Biol)
+- Table 1 modern vs ancient: FAA 2.81 vs 3.43 %; TP 29.47 vs 30.83 %; TP/AA 10.74 vs 9.08; caffeine 40.21 vs 42.78 mg/g; GA 0.09 vs 0.56; EGC 18.20 vs 30.47; EGCG 53.40 vs 44.92; GCG 5.45 vs 4.35; ester catechins 144.5 vs 124.3; total catechins ≈ 200.8 vs 198.7 (n.s.).
+- Table 2 soils: pH 4.59 vs 4.47; SOM 65.9 vs 88.7 g/kg; SOC 38.7 vs 51.3; TN 1.19 vs 1.68; AN 100.6 vs 128.9; AP 10.6 vs 18.2; AK 132.8 vs 151.5; fungi 8.22 vs 11.25 ×10^3 CFU/g. Site pH 4.18–4.77. Altitude, slope, temp, light similar within pairs.
+- Soil TN/TP/AN/AP vs leaf FAA, GA, EGC r = 0.355–0.624; vs EGCG r = −0.451, −0.471, −0.611. K negatively with phenolics.
+# zhang2025 (Shizuoka; pots of Yabukita on 5 tea soils pH 3.41/3.75/4.16/4.17/5.56; no fertiliser; harvests May, July 2022; Front Plant Sci)
+- With plants pH 3.31–6.37. Soil E (pH ~6.4) lowest new-leaf DW; soils B and D highest. FAA highest in E (2nd harvest), then B and D. Catechins 1st harvest n.s.; 2nd higher in A–C. Caffeine 1st lower in A–C; 2nd highest in A. pH, exch. Ca, Mg strongest drivers of bacteria; diversity ↑ with pH. Bacterial diversity correlated with FAA and TN (Mantel). Cites Jia 2024 (polyphenols, theanine, caffeine ↑ with soil pH 3.29–5.32), Wang 2023 (aroma ↓ with lower soil pH).
+# ye2023 (Anxi, Fujian; three adjacent Tieguanyin gardens, rhizosphere pH 3.29 / 4.74 / 5.32; Front Plant Sci)
+- SOM, CEC, MBC, MBN, respiration, bacteria, actinomycetes ↑ with pH; fungi ↓. pH 3.29 'seriously acidified, unsuitable'; 5.32 'most suitable'. Soil metabolite total ↑ with pH.
+# arafat2020 (Fujian; gardens 2, 15, 30 years; same management; Front Plant Sci)
+- Plants in 15-/30-yr soils: weak growth, chlorosis; theophylline, theanine, total polyphenols, total amino acids sig. lower (figures); sprout length, Pn, chlorophyll, 100-bud weight lower. Pruned litter adds catechins to soil; soil PPO +51.5 % (30-yr). Pseudomonas (catechin-degrading) ↑, Bacillus, Sphingomonas ↓.
+# lin2019 (Nanping, Fujian white-tea area; long-term organic vs chemical fertiliser; PLoS ONE)
+- Organic: amino acids ↑, caffeine ↓ (chemical higher), polyphenols n.s., soil pH ↑; soil Cu, Pb, Cd ↓; leaf Cd, Pb, As ↓.
+# huang2022 (Nanjing, ~20-yr monoculture garden; soybean summer + smooth vetch winter; Hortic Res)
+- Period II soybean: SOM +63.9 %, TN +43.1 %; polyphenols −11.6 %, caffeine −23.8 %, amino acids +20.7 %; CsGS up. Vetch raised soil pH; vetch + Bacillus amyloliquefaciens BM1 + Rhizobium Vic5: TN +47.6–52.4 %, highest amino acids, lowest polyphenols & caffeine.
+# peng2023 (hydroponic seedlings, Al 0/0.4/2.5 mM, F 10 mM, 10 d; IJMS)
+- Tea is Al/F hyperaccumulator; 0.4 mM Al optimal for roots; high Al/F lower catechins, theanine, caffeine in young leaves and raise leaf Al/F. China tea soils F 190–1,100 mg/kg (mean 540). Acidification severe after 20–30 years of cultivation.
+# su2019 (73 Lu'an guapian samples, 11 villages, Anhui, 18–24 Apr 2017; Food Sci Nutr)
+- Inner (higher) vs outer mountain: EGCG 9.275 vs 7.933 %; EGC 3.095 vs 2.945; ECG 1.750 vs 1.672; caffeine 3.49 vs 3.57; theanine 0.999 vs 1.045; Val, Leu, Ile, Phe lower inner (r > 0.85 with group); SVM 95.8 % correct.
+# zi2020 (wild ancient tea, Ailao Mts, 2,050–2,500 m; Sci Rep)
+- Rhizosphere bacteria: Proteobacteria 43 %, Acidobacteria 22 %, Actinobacteria 15 %; most diverse at 2,050 m; soil NH4+ key factor. No leaf chemistry.
+# liu2018-uv (field shading 50–60 % and 80–90 %, 4 h–14 d, 24-yr Shuchazao, Hefei; UV-B cabinet; BMC Plant Biol)
+- Shade: chlorophyll ↑, catechins (C, EC, GC, EGC) and flavonols ↓, more with deeper/longer shade; UVR8, HY5, COP1, RUP1/2 down with F3'H, FLS, MYB12/4. Supplemental UV-B raised flavonols and EGCG.
+# hajiboland2017 (review, Folia Hortic)
+- Grown sea level to ~2,200 m; rain ≥1,200 mm/yr (2,500–3,000 optimum); soil pH 4.5–5.6, >2 % organic matter, >50 cm deep. Yield 4–5 t/ha made tea (up to 6.5). Lower elevations out-yield higher. Shoot needs 330–370 °C-days (high) vs 500–600 (low elevation), base 12.5 °C. Pmax at 30–35 °C, zero at 42 °C. Soil pH −1.37/−1.62/−1.85 after 13/34/54 yr (Wang 2010); 4.40 kmol H+/ha/yr in 0–13 yr. P available 5.5–7. CO2 600 ppm: yields +33 % (high) / +37 % (low elevation).
+# jibola2024 (review, soil microbes of tea gardens; Front Microbiol): dominant taxa; pH strongest driver; microbes as biofertilisers, biocontrol, bioremediation. No quantified cup effects.
+# vanleeuwen2018 (wine soil terroir review, OENO One): soil acts via temperature, water supply, N supply; low N → more polyphenols, lower vigour; moderate water deficit → higher red-wine quality; 1st-wine quality index varies by soil type (best on well-drained soils).

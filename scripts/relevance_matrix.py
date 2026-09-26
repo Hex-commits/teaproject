@@ -9,6 +9,8 @@ Method:
     1. relevance.csv weights how strongly each detailed effect node drives an outcome
        (taste thresholds, odour activity, reconstitution tests).
     2. Each detailed cause → node link is multiplied by that node's outcome weight.
+       A cause in the 'pest' category (a pest or disease) also counts as itself: its own
+       weights (e.g. blister blight → pest pressure) enter as a direct path.
     3. Paths into one cause–outcome cell are merged separately by direction,
        pos = 1 − Π(1 − x) for x > 0 and neg likewise, and the cell is pos − neg,
        rounded half-away-from-zero to the 0.25 grid. Opposing paths both ≥ 0.25 are flagged '*' (offsetting).
@@ -62,13 +64,20 @@ def weakest(markers):
     return max(plain, key=WEAKNESS.get) if plain else ""
 
 
-def propagate(edges, weights):
+def self_edges(edges, nodes):
+    """Return identity links (cause → itself, +1) for causes that are pests or diseases."""
+    causes = sorted({e["cause"] for e in edges if nodes[e["cause"]]["category"] == "pest"})
+    return [{"cause": c, "effect": c, "value": "1.0", "marker": "", "tier": "D", "chain": "—",
+             "source": "definition", "basis": "The pest or disease itself"} for c in causes]
+
+
+def propagate(edges, weights, nodes):
     """Return {(cause, outcome): {'v','marker','paths','offsetting'}} for detailed causes."""
     by_node = defaultdict(list)
     for w in weights:
         by_node[w["node"]].append(w)
     paths = defaultdict(list)
-    for e in edges:
+    for e in edges + self_edges(edges, nodes):
         for w in by_node.get(e["effect"], []):
             x = float(e["value"]) * float(w["weight"])
             paths[(e["cause"], w["outcome"])].append({"x": x, "edge": e, "w": w})
@@ -151,7 +160,7 @@ def main():
         if gid != mid:
             cm.GROUP_MEMBERS.setdefault(gid, []).append((mid, sign))
 
-    detailed = propagate(edges, weights)
+    detailed = propagate(edges, weights, nodes)
     cells = group_causes(detailed, mapping)
     oid = [o["id"] for o in outcomes]
     olab = {o["id"]: o for o in outcomes}
