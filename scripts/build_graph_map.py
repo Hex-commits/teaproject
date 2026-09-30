@@ -1,0 +1,122 @@
+"""Build the evidence map: the graph drawn as nodes and links, boxed by the topics of Notes.md.
+
+Usage:
+    python3 scripts/build_graph_map.py      write connections/graph/map.html
+
+Reads connections/graph/{nodes,edges,topics}.csv, the theme table in connections/README.md and the
+citations in sources/index.md, and injects them as JSON into scripts/graph_map_template.html at the
+/*DATA*/ placeholder. The page draws the graph with Cytoscape.js and the fCoSE layout; each topic is a
+compound box, and the per-document claims are grouped into one line per node pair (or one per paper).
+"""
+import csv
+import json
+import re
+from collections import Counter
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+GRAPH = ROOT / "connections" / "graph"
+TEMPLATE = Path(__file__).resolve().parent / "graph_map_template.html"
+OUT = GRAPH / "map.html"
+CLAIM_TYPES = {"effect", "relevance", "association"}
+LINKS = {"report": "https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA",
+         "stats": "https://claude.ai/artifact/GTVVuw2df5kmQaRrvqR2x5"}
+
+
+def read(path):
+    """Read a CSV file into a list of dicts."""
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def short_label(label):
+    """Drop a trailing parenthesis from a node label."""
+    return re.sub(r"\s*\(.*\)$", "", label)
+
+
+def sign(value):
+    """Return a claim sign as an int, or 'hump'."""
+    return value if value == "hump" else int(value or 0)
+
+
+def nodes_data():
+    """Return the node list; nodes whose short label would be ambiguous keep their full label."""
+    rows = read(GRAPH / "nodes.csv")
+    short = {r["node_id"]: short_label(r["label"]) for r in rows}
+    taken = Counter(short.values())
+    return [{"id": r["node_id"], "label": r["label"],
+             "short": short[r["node_id"]] if taken[short[r["node_id"]]] == 1 else r["label"],
+             "kind": r["kind"], "topic": r["topic"], "stage": r["stage"], "variable": r["variable"],
+             "unit": r["unit_or_levels"], "polarity": r["polarity"], "vid": r["variable_id"],
+             "qual": r["qualifier"], "composite": r["composite"],
+             "aliases": [a for a in r["aliases"].split("|") if a and not a.startswith("outcome:")],
+             "note": r["note"]} for r in rows]
+
+
+def edges_data():
+    """Return (claims, structural edges) with short keys."""
+    claims, structure = [], []
+    for e in read(GRAPH / "edges.csv"):
+        if e["edge_type"] in CLAIM_TYPES:
+            claims.append({"id": e["claim_id"], "s": e["source"], "t": e["target"], "ty": e["edge_type"],
+                           "d": e["document"], "loc": e["location"], "sg": sign(e["sign"]),
+                           "mag": e["magnitude"], "dir": e["direction_text"], "con": e["contrast"],
+                           "sc": e["scope"], "ev": e["evidence_type"], "ti": e["tier"] or "D",
+                           "ch": "" if e["chain"] == "—" else e["chain"], "th": e["theme"],
+                           "b": e["basis"], "no": e["note"]})
+        else:
+            structure.append({"id": e["claim_id"], "s": e["source"], "t": e["target"], "ty": e["edge_type"],
+                              "d": e["document"], "no": e["note"], "con": e["contrast"]})
+    return claims, structure
+
+
+def topics_data(nodes):
+    """Return the topics in Notes.md order with their theme files and node counts."""
+    per_topic = Counter(n["topic"] for n in nodes)
+    return [{"id": t["topic"], "label": t["label"], "heading": t["notes_heading"],
+             "files": [f + ".md" for f in t["theme_files"].split("|") if f], "note": t["note"],
+             "shared": not t["notes_heading"], "n": per_topic[t["topic"]]}
+            for t in sorted(read(GRAPH / "topics.csv"), key=lambda t: int(t["order"]))]
+
+
+def themes_data():
+    """Return {theme file: description} from the file table in connections/README.md."""
+    text = (ROOT / "connections" / "README.md").read_text(encoding="utf-8")
+    return {m.group(1): m.group(2).strip()
+            for m in re.finditer(r"^\| \[([a-z-]+\.md)\]\([^)]*\) \| (.+?) \|$", text, re.M)}
+
+
+def docs_data():
+    """Return {key: {cite, doi, ok}} from the citations and status tables in sources/index.md."""
+    text = (ROOT / "sources" / "index.md").read_text(encoding="utf-8")
+    status = {m.group(1): m.group(2) == "✓" for m in re.finditer(r"^\| ([a-z0-9-]+) \| (✓|✗) \|", text, re.M)}
+    out = {}
+    for m in re.finditer(r"^- \*\*([a-z0-9-]+)\*\*\s*[:—–-]\s*(.+)$", text, re.M):
+        cite = m.group(2).strip()
+        doi = re.search(r"https?://doi\.org/\S+", cite)
+        out[m.group(1)] = {"cite": cite, "doi": doi.group(0).rstrip(".") if doi else "",
+                           "ok": status.get(m.group(1), True)}
+    return out
+
+
+def main():
+    """Collect the data and write the page."""
+    nodes = nodes_data()
+    claims, structure = edges_data()
+    docs = docs_data()
+    papers = {c["d"] for c in claims if c["d"] in docs}
+    pairs = {(c["s"], c["t"], c["ty"] == "association") for c in claims}
+    data = {"built": date.today().isoformat(), "links": LINKS, "topics": topics_data(nodes),
+            "themes": themes_data(), "nodes": nodes, "claims": claims, "structure": structure,
+            "docs": {k: v for k, v in docs.items() if k in papers},
+            "counts": {"nodes": len(nodes), "claims": len(claims), "pairs": len(pairs), "papers": len(papers)}}
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    html = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/", payload, 1)
+    OUT.write_text(html, encoding="utf-8")
+    print(f"OK: {len(nodes)} nodes, {len(claims)} claims in {len(pairs)} links, {len(structure)} structural "
+          f"edges, {len(papers)} papers -> {OUT} ({len(html) // 1024} KB)")
+
+
+if __name__ == "__main__":
+    main()

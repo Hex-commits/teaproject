@@ -1,0 +1,15 @@
+topic,label,notes_heading,order,theme_files,note
+biology,Biology,Biological,1,bug-bitten|shade|leaf-structure|flush-order|fungal-disease|frost-cold|drought-heat,"Insects, fungal disease, light, weather extremes and the plant's own response: growth, signals and defences"
+terroir,Terroir,"Terroir, could also take sources from wine here.",2,terroir,"Soil, altitude, UV-B and the age of the garden"
+water,Brewing water,"Water, the influence of which water we are using to get tea.",3,water,"Hardness, alkalinity, minerals and iron of the water the tea is brewed with"
+cultivar,Cultivar & genetics,Cultivar and genetics,4,cultivar,"Assam vs China type, albino and purple cultivars, caffeine-free relatives"
+farming,Farming inputs,Farming inputs,5,,"Fertiliser and soil-building inputs. No theme file yet: its nodes come from the terroir and bug-bitten themes"
+harvest,Harvest decisions,Harvest decisions,6,harvest,"Season, plucking standard, stems, hand vs machine, plucking interval, pruning and tree age"
+processing,Processing,"Processing, likely the biggest influence on the cup",7,processing,"Withering, oxidation, fermentation temperature and drying"
+storage,"Storage, ageing & microbes","Storage, ageing and microbes",8,storage,"Pile fermentation, golden-flower fungus, ageing of pu-erh and white tea, green tea on the shelf"
+brewing,Brewing,"Brewing, beyond water chemistry",9,,Not researched yet
+safety,Safety,Safety of what's in the cup,10,,Not researched yet
+drinker,Effects on the drinker,Effects on the drinker,11,drinker,"Alertness, calm and iron absorption"
+chemistry,Leaf & infusion chemistry,,12,,"Shared layer: compounds measured in the leaf, the made tea or the infusion. Every topic acts on these"
+cup,In the cup,,13,,"Shared layer: taste, aroma and look, as a drinker notices them"
+grower,For the grower,,14,,Shared layer: yield and pest pressure

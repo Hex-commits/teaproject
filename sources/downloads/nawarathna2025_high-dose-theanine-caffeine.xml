@@ -1,0 +1,608 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Br J Nutr</journal-id><journal-id journal-id-type="iso-abbrev">Br J Nutr</journal-id><journal-id journal-id-type="pmc-domain-id">937</journal-id><journal-id journal-id-type="pmc-domain">cambridgeopen</journal-id><journal-id journal-id-type="nlm-id">0372547</journal-id><journal-id journal-id-type="publisher-id">BJN</journal-id><journal-title-group><journal-title>The British Journal of Nutrition</journal-title></journal-title-group><issn pub-type="ppub">0007-1145</issn><issn pub-type="epub">1475-2662</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Cambridge Open Access</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12491391</article-id><article-id pub-id-type="pmcid-ver">PMC12491391.1</article-id><article-id pub-id-type="pmcaid">12491391</article-id><article-id pub-id-type="pmcaiid">12491391</article-id><article-id pub-id-type="pmid">40789769</article-id><article-id pub-id-type="doi">10.1017/S0007114525104169</article-id><article-id pub-id-type="pii">S0007114525104169</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group><subj-group subj-group-type="section"><subject>Human and Clinical Nutrition</subject></subj-group></article-categories><title-group><article-title>High-dose L-theanine–caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes"><contrib-id authenticated="true" contrib-id-type="orcid">https://orcid.org/0000-0003-4666-5414</contrib-id><name name-style="western"><surname>Nawarathna</surname><given-names initials="GS">Gayani S.</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="a2" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="cor1" ref-type="corresp"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ariyasinghe</surname><given-names initials="DI">Dewasmika I.</given-names></name><xref rid="a3" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="a4" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Dassanayake</surname><given-names initials="TL">Tharaka L.</given-names></name><xref rid="a1" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="a4" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="a5" ref-type="aff">
+<sup>5</sup>
+</xref></contrib></contrib-group><aff id="a1">
+<label>
+1
+</label>Department of Physiology, Faculty of Medicine, <institution>University of Peradeniya</institution>, <city>Peradeniya</city>, <country>Sri Lanka</country>
+</aff><aff id="a2">
+<label>
+2
+</label>Department of Basic Sciences, Faculty of Dental Sciences, <institution>University of Peradeniya</institution>, <city>Peradeniya</city>, <country>Sri Lanka</country>
+</aff><aff id="a3">
+<label>
+3
+</label>Department of Psychiatry, Faculty of Medicine, <institution>University of Peradeniya</institution>, <city>Peradeniya</city>, <country>Sri Lanka</country>
+</aff><aff id="a4">
+<label>
+4
+</label>
+<institution>Teaching Hospital Peradeniya</institution>, <city>Peradeniya</city>, <country>Sri Lanka</country>
+</aff><aff id="a5">
+<label>
+5
+</label>School of Psychological Sciences, <institution>The University of Newcastle</institution>, <city>Newcastle</city>, <country>Australia</country>
+</aff><author-notes><corresp id="cor1"><bold>Corresponding author:</bold> Gayani S. Nawarathna; Email: <email>gayaninawa@dental.pdn.ac.lk</email></corresp></author-notes><pub-date date-type="pub" publication-format="print" iso-8601-date="2025-08-14"><day>14</day><month>8</month><year>2025</year></pub-date><pub-date date-type="pub" publication-format="electronic" iso-8601-date="2025-08-12"><day>12</day><month>8</month><year>2025</year></pub-date><volume>134</volume><issue seq="5">3</issue><issue-id pub-id-type="pmc-issue-id">498226</issue-id><fpage>195</fpage><lpage>204</lpage><history><date date-type="received"><day>22</day><month>1</month><year>2025</year></date><date date-type="rev-recd"><day>11</day><month>7</month><year>2025</year></date><date date-type="accepted"><day>01</day><month>8</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>10</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>04</day><month>10</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-24 15:54:32.520"><day>24</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2025</copyright-statement><copyright-year>2025</copyright-year><copyright-holder>The Author(s)</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an Open Access article, distributed under the terms of the Creative Commons Attribution licence (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</uri>), which permits unrestricted re-use, distribution and reproduction, provided the original article is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="S0007114525104169a.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:title="pdf" xlink:href="S0007114525104169a.pdf"/><abstract><p>L-theanine, an amino acid found in tea, and caffeine, found in tea and coffee, are claimed to enhance attention. We conducted a double-blind, placebo-controlled, counterbalanced, two-way crossover trial to determine the acute effects of a high-dose L-theanine–caffeine combination on neurobehavioural (reaction time) and neurophysiological (P3b cognitive event-related potential (ERP)) measures of selective attention in acutely sleep-deprived healthy adults. Thirty-seven overnight sleep-deprived healthy adults (aged 22–30 years, twenty-one men) completed a computerised traffic-scene-related visual stimulus discrimination task before and 50 min after ingesting 200 mg L-theanine–160 mg caffeine combination or a placebo. The task involved selectively responding to imminent accident scenes (20 % probability) while ignoring randomly intermixed, more frequent safe scenes (80 % probability). A 32-channel electroencephalogram was recorded concurrently to derive ERP. The L-theanine–caffeine combination significantly improved the hit rate (<italic toggle="yes">P</italic> = 0·02) and target-distractor discriminability <italic toggle="yes">(P</italic> = 0·047), compared with the placebo. Although both L-theanine–caffeine combination (△ = 52·08 ms, <italic toggle="yes">P</italic> &lt; 0·0001) and placebo (△ = 13·97 ms, <italic toggle="yes">P</italic> = 0·024) improved reaction time to accident scenes, the pre-post-dose reaction time improvement of the L-theanine–caffeine combination was significantly greater than that of placebo (△ = 38·1 ms, <italic toggle="yes">P</italic> = 0·003). Compared with the placebo, the L-theanine–caffeine combination significantly increased the amplitudes and reduced the latencies of P3b ERP component. Our findings suggest that L-theanine–caffeine combination improves the accuracy and speed of deploying selective attention to traffic scenarios in sleep-deprived individuals. This improvement is brought about by greater and faster neural resource allocation in the attentional networks of the brain.</p></abstract><kwd-group><title>Keywords:</title><kwd>Caffeine</kwd><kwd>L-Theanine</kwd><kwd>Driving</kwd><kwd>Selective attention</kwd><kwd>Electroencephalogram</kwd><kwd>Sleep deprivation</kwd><kwd>Reaction time</kwd><kwd>Event-related potentials</kwd></kwd-group><kwd-group kwd-group-type="abbreviations"><title>Abbreviations:</title><compound-kwd><compound-kwd-part content-type="abbrev">EEG</compound-kwd-part><compound-kwd-part content-type="expansion">electroencephalogram</compound-kwd-part></compound-kwd><compound-kwd><compound-kwd-part content-type="abbrev">ERP</compound-kwd-part><compound-kwd-part content-type="expansion">event-related potential</compound-kwd-part></compound-kwd></kwd-group><counts><fig-count count="5"/><table-count count="6"/><ref-count count="49"/><page-count count="10"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>In recent years, there has been growing interest in the use of food supplements to support cognitive performance. L-Theanine, also called γ-glutamylethylamide or γ-ethylamino-L-glutamic acid, is a non-protein-forming amino acid found specifically in the tea leaves (<italic toggle="yes">Camellia sinensis</italic>). Caffeine (1,3,7-trimethylxanthine) is present in coffee, tea and cocoa. A cup of tea contains 4–22 mg of L-theanine and 25–50 mg of caffeine, depending on the variety and brewing time<sup>(<xref rid="ref1" ref-type="bibr">1</xref>,<xref rid="ref2" ref-type="bibr">2</xref>)</sup>. Purified forms of L-theanine and caffeine are now available as nootropic supplements in the market.</p><p>The pharmacology of L-theanine and caffeine has been extensively studied. Ingested L-theanine is absorbed into the bloodstream through the small intestine via a sodium-coupled active transporter<sup>(<xref rid="ref3" ref-type="bibr">3</xref>,<xref rid="ref4" ref-type="bibr">4</xref>)</sup>. The peak plasma concentration of L-theanine occurs around 45–50 min after ingestion. It crosses the blood–brain barrier using a leucine-preferring transport system<sup>(<xref rid="ref5" ref-type="bibr">5</xref>)</sup>.</p><p>L-Theanine is structurally similar to glutamic acid, the precursor of the neurotransmitter glutamate. Animal studies indicate that L-theanine is a low-affinity glutamate receptor partial agonist<sup>(<xref rid="ref6" ref-type="bibr">6</xref>)</sup>. It also enhances the release and concentration of dopamine<sup>(<xref rid="ref7" ref-type="bibr">7</xref>,<xref rid="ref8" ref-type="bibr">8</xref>)</sup> and serotonin<sup>(<xref rid="ref9" ref-type="bibr">9</xref>)</sup>, which play crucial roles in various cognitive processes. High doses of L-theanine have been demonstrated to be safe in humans. No significant adverse effects were reported with doses of up to 450–900 mg in patients with generalised anxiety disorder<sup>(<xref rid="ref10" ref-type="bibr">10</xref>)</sup>. Similarly, children with attention-deficit hyperactivity disorder who were administered 400 mg of L-theanine daily for 6 weeks reported no significant adverse effects<sup>(<xref rid="ref11" ref-type="bibr">11</xref>)</sup>.</p><p>Caffeine is rapidly absorbed into the bloodstream through the intestine, with complete absorption within 45 min after ingestion<sup>(<xref rid="ref12" ref-type="bibr">12</xref>)</sup>. Peak plasma caffeine concentration is observed in 1-hour post-ingestion<sup>(<xref rid="ref13" ref-type="bibr">13</xref>)</sup>. Caffeine readily crosses the blood–brain barrier<sup>(<xref rid="ref14" ref-type="bibr">14</xref>)</sup>. Caffeine is an adenosine receptor antagonist. It increases the dopaminergic and cholinergic transmission in the brain. It is recognised as a central nervous system stimulant that enhances alertness, vigilance and attention<sup>(<xref rid="ref13" ref-type="bibr">13</xref>,<xref rid="ref15" ref-type="bibr">15</xref>)</sup>. Caffeine is considered safe in moderate amounts in healthy adults, with no significant adverse effects. However, high doses (400 mg per day equivalent to about 5·7 mg/kg body weight for a 70 kg adult) can lead to adverse effects<sup>(<xref rid="ref16" ref-type="bibr">16</xref>)</sup>, characterised by nervousness, irritability, insomnia, sensory disturbances, diuresis, arrhythmia, tachycardia, hyperventilation and gastrointestinal disturbances<sup>(<xref rid="ref17" ref-type="bibr">17</xref>)</sup>. Both L-theanine and caffeine are completely cleared from the plasma within 24 h<sup>(<xref rid="ref17" ref-type="bibr">17</xref>,<xref rid="ref18" ref-type="bibr">18</xref>)</sup>.</p><p>The present study focuses on the effects of L-theanine–caffeine combination on selective attention. Selective attention is the process of allocating attention among relevant inputs, thoughts and actions while simultaneously ignoring irrelevant or distracting stimuli<sup>(<xref rid="ref19" ref-type="bibr">19</xref>,<xref rid="ref20" ref-type="bibr">20</xref>)</sup>. Selective attention is applied in daily activities and plays a critical role in time-constrained activities like driving: For instance, a driver who approaches a traffic intersection must focus on traffic lights while ignoring distractions like pedestrians standing on pavements and roadside billboards.</p><p>Purified L-theanine and caffeine have been administered in various doses to evaluate their effects on cognitive functions. Caffeine is widely recognised for its ability to enhance selective attention in a dose-dependent manner<sup>(<xref rid="ref13" ref-type="bibr">13</xref>,<xref rid="ref21" ref-type="bibr">21</xref>)</sup>. High-dose L-theanine improves neurobehavioural measures (reaction times and task accuracy) of selective attention<sup>(<xref rid="ref22" ref-type="bibr">22</xref>–<xref rid="ref26" ref-type="bibr">26</xref>)</sup>. For instance, Higashyama <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref23" ref-type="bibr">23</xref>)</sup> reported that 200 mg of L-theanine enhanced auditory reaction time in participants with higher anxiety propensity. Similarly, Kahathuduwa <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref24" ref-type="bibr">24</xref>,<xref rid="ref27" ref-type="bibr">27</xref>)</sup> showed that the same dose of L-theanine improves recognition visual reaction time in healthy volunteers. High-dose L-theanine seems to enhance attentional processing in a dose-dependent manner<sup>(<xref rid="ref25" ref-type="bibr">25</xref>,<xref rid="ref26" ref-type="bibr">26</xref>)</sup>, yet the amount of L-theanine in a single cup of tea seems to be insufficient to significantly enhance attention<sup>(<xref rid="ref24" ref-type="bibr">24</xref>)</sup>. Previous research also shows that the degree of attentional improvement caused by the L-theanine–caffeine combination is greater than the degree of improvement caused by either compound alone, suggesting a synergistic effect<sup>(<xref rid="ref24" ref-type="bibr">24</xref>,<xref rid="ref27" ref-type="bibr">27</xref>–<xref rid="ref30" ref-type="bibr">30</xref>)</sup>.</p><p>Neural mechanisms underlying the attentional effects of L-theanine and caffeine have been investigated with electroencephalography (EEG), cognitive event-related potentials (ERP) and functional MRI. In a high-density EEG-mapping study, Gomez-Ramirez <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref31" ref-type="bibr">31</xref>)</sup> observed that a 250 mg dose of L-theanine induced a phasic increase in alpha power in brain regions associated with visual processing during task anticipation while suppressing background <italic toggle="yes">α</italic> activity. This was indicative of enhanced target–distractor discrimination. ERP are EEG signals evoked by a stimulus or neural process and can be extracted through filtering out background EEG activity and averaging the number of EEG epochs time locked to the event of interest. The P3b component, a late ERP marker of attentive processing, is widely used in cognitive psychophysiology. P3b is a positive deflection that peaks around 300 ms post-stimulus, with a prominent centro-parietal scalp distribution<sup>(<xref rid="ref32" ref-type="bibr">32</xref>–<xref rid="ref34" ref-type="bibr">34</xref>)</sup>. In a classic oddball paradigm, P3b appears in response to infrequent targets (i.e. oddball), but not for frequent standard stimuli. The key indices measured in P3b are its amplitude and latency: Amplitude refers to the difference between the mean pre-stimulus baseline voltage and the highest positive peak of the P3b ERP waveform. It is an index of the extent of neural resources allocated for attentional processing. P3b latency is the time elapsed from the onset of the stimulus to the point of the P3b peak. It is an index of the speed of attentional deployment and context updating. L-Theanine, caffeine and L-theanine–caffeine combination are known to elicit a larger P3b amplitude than placebo<sup>(<xref rid="ref24" ref-type="bibr">24</xref>)</sup>. Additionally, high-dose L-theanine (400 mg) has been reported to significantly reduce P3b latency<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>. Functional MRI studies further elucidate the role of L-theanine and caffeine in enhancing selective attention. Kahathuduwa <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref27" ref-type="bibr">27</xref>)</sup> observed that L-theanine reduces blood oxygenated Hb level-dependent (BOLD) responses to distractor stimuli in brain regions governing visual attention, and both L-theanine and caffeine significantly decrease functional MRI responses in the right precuneus, a key region within the default mode network associated with mind wandering. This evidence suggests that the L-theanine–caffeine combination enhances attentional focus by suppressing mind wandering and deviation of attention to distracters<sup>(<xref rid="ref27" ref-type="bibr">27</xref>)</sup>.</p><p>The research studies discussed above on the acute attentional effects of L-theanine–caffeine combination have primarily concentrated on healthy volunteers tested under optimal conditions, using abstract task paradigms. In everyday life, however, people consume L-theanine and caffeine often when they feel tired or sleep deprived and when they have to attend to demanding everyday activities like driving. Our recent work shows that high-dose L-theanine improves accuracy and reaction time in a traffic-related attention task in sleep-deprived healthy adults<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>. Given that the L-theanine–caffeine combination has greater attentional effects than L-theanine alone, we hypothesised that the L-theanine–caffeine combination may enhance attention more effectively in individuals experiencing sleep deprivation. To test this hypothesis, we investigated whether an orally administered combination of 200 mg of L-theanine and 160 mg of caffeine could enhance neurobehavioural measures (reaction time and response accuracy) and neurophysiological measures of selective attention in a traffic-scene-related visual recognition reaction task in sleep-deprived healthy young adults. To this end, we conducted a double-blind, placebo-controlled, counterbalanced, crossover trial, comparing the effect of the L-theanine–caffeine combination with that of a placebo. The primary neurophysiological outcome measure of interest in this study was the P3b ERP component, which is found to be sensitive to attentional deficits of sleep deprivation<sup>(<xref rid="ref36" ref-type="bibr">36</xref>,<xref rid="ref37" ref-type="bibr">37</xref>)</sup> and attentional enhancement by L-theanine and caffeine<sup>(<xref rid="ref24" ref-type="bibr">24</xref>,<xref rid="ref26" ref-type="bibr">26</xref>)</sup>.</p><sec sec-type="materials" id="s1"><title>Materials and methods</title><sec sec-type="other" id="s1-1"><title>Participants</title><p>A sample of thirty-six participants was required to observe an effect size (Cohen’s d) of 0·5<sup>(<xref rid="ref38" ref-type="bibr">38</xref>)</sup>, with an <italic toggle="yes">α</italic> error of 0·05 and a power of 80 %. A sample size of 40 was decided upon, assuming a 10 % attrition rate. We screened a total of forty-one healthy young adults to assess their eligibility for the study, excluded one respondent who was colour blind and recruited forty young adults (age: 22–30, twenty-one males). All had normal or corrected-to-normal vision and normal hearing. None of the participants had significant neurological/psychiatric illnesses. None were on medications that have neurological effects, used alcohol regularly or used tobacco products or recreational psychoactive drugs. All participants consumed less than four cups of tea or coffee per day. The study received approval from the Research Ethics Committee of the Faculty of Medicine, University of Peradeniya and was conducted in accordance with the World Medical Association Declaration of Helsinki<sup>(<xref rid="ref39" ref-type="bibr">39</xref>)</sup>. Informed written consent was obtained from all participants who met the eligibility criteria. Each participant was compensated with 3000 Sri Lankan rupees (10 USD) for their participation. The trial protocol has been registered in the Sri Lanka Clinical Trial Registry (registration number: SLCTR/2023/006, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://slctr.lk/trials/slctr-2023-006">https://slctr.lk/trials/slctr-2023–006</uri>).</p></sec><sec sec-type="other" id="s1-2"><title>Study design and treatment</title><p>This study was a double-blind, placebo-controlled, counterbalanced, two-way crossover trial. The study was conducted in the Clinical Neurophysiology and Cognitive Neuroscience (CLINCON) laboratory at the Department of Physiology, Faculty of Medicine, University of Peradeniya. We compared a high-dose L-theanine–caffeine combination (200 mg L-theanine + 160 mg caffeine) with a placebo (360 mg of starch) on their effects on reaction time measures and concurrently recorded ERP in a traffic-scene-based recognition visual reaction task. The rationale for selecting 200 mg of L-theanine and 160 mg of caffeine was based on previous experimental evidence and safety guidelines<sup>(<xref rid="ref10" ref-type="bibr">10</xref>,<xref rid="ref16" ref-type="bibr">16</xref>,<xref rid="ref24" ref-type="bibr">24</xref>,<xref rid="ref35" ref-type="bibr">35</xref>,<xref rid="ref40" ref-type="bibr">40</xref>)</sup>. These selected doses are also consistent with the amounts found in many commercial nootropic supplements and functional beverages, thus increasing the ecological validity of the study. To minimise order effects, we counterbalanced the treatment sequence by assigning half of the participants to receive the active treatment first, followed by the placebo, while the other half received the treatments in the reverse order. L-Theanine and caffeine were obtained as a commercial preparation in 100 % purified powdered form (Green Labs Nutrition) and stored in airtight packaging prior to preparation. The specific doses of L-theanine (200 mg), caffeine (160 mg) and starch (360 mg) were measured with a digital microscale having a sensitivity of 1 mg. Each measured L-theanine–caffeine combination and placebo was incorporated into transparent gelatine capsules. The participants were asked to swallow the capsule with 100 ml of water. The two treatments were indistinguishable from one another, and we did not reveal the administered dose to the participants. One investigator (GN) conducted all the tests and processed EEG/ERP data. The capsules were dispensed by a third person, so the investigator was also blind to the treatment conditions.</p></sec><sec sec-type="other" id="s1-3"><title>Tests and measurements</title><p>We administered a traffic-scene-based visual oddball task originally developed by Martin <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref41" ref-type="bibr">41</xref>)</sup> in which the participant had to respond to imminent accident scenes while ignoring safe scenes (<xref rid="f1" ref-type="fig">Figure 1</xref>). The task and its validity in psychopharmacology have been described in detail by the original authors<sup>(<xref rid="ref41" ref-type="bibr">41</xref>,<xref rid="ref42" ref-type="bibr">42</xref>)</sup> and, more recently, by Karunaratne and Dassanayake<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>. Visual stimuli were presented on a standard 14·5” PC screen with a resolution of 1024 by 768 pixels, and the responses were recorded using the Presentation® (Neurobehavioural Systems, Inc.) software on a Windows<sup>TM</sup>-based personal computer. The participants performed the task in a seated position, fixating their eyes at the centre of the screen placed at a distance of 60 cm. Each visual stimulus, a 384-by-256-pixel traffic scene as a car driver would see through the windscreen, was presented in the centre of the screen for 200 ms. The stimuli were presented with an inter-stimulus interval of 1613 ms. There was a 20 % probability for a given stimulus to be an imminent accident scene (i.e. target stimulus) and an 80 % probability for it to be a safe (non-accident) traffic scene (i.e. standard stimulus). The participants were holding the press pad and pressed the response button as fast as they could with the thumb of their dominant hand for the targets while ignoring the standard stimuli. A total of 450 stimuli (90 targets and 360 standards) were presented throughout the task in two blocks, each block consisting of forty-five targets and 180 standards randomly intermixed within the task block to prevent participants from predicting their sequence. Each task block was run for about 7 min, and the whole task took about 15 min.</p><p>
+<fig position="float" id="f1" orientation="portrait"><label>Figure 1.</label><caption><p>Traffic task stimuli and paradigm: (a). A sample of a safe traffic scene; (b). a sample of an imminent accident scene; (c). a sample sequence of the task paradigm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_fig1.jpg"/></fig>
+</p><p>Concurrent EEG was recorded during the task to derive ERP and study the underlying neurophysiological processes. A BioSemi Active Two EEG/ERP acquisition system with ActiView software (BioSemi) was used to acquire EEG data. Continuous EEG data were acquired from a thirty-two-channel electrode cap configured to international 10–20 scalp electrode placement standards<sup>(<xref rid="ref43" ref-type="bibr">43</xref>)</sup>, with the placement of two pairs of additional horizontal and vertical electrodes for electro-oculography, and two electrodes over left and right mastoids (M1 and M2) for re-referencing. During the acquisition of data, the EEG signals were digitised at a rate of 1024 Hz. Electrode offset at each site was maintained within ±40 mV. The high-pass filter was set at 0·1 Hz and the low-pass filter at 30 Hz. EEG data were recorded using common average referencing in the BioSemi Active Two system. A detailed description of this electrode referencing system can be found on the product website (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.biosemi.com/faq/cms&amp;drl.htm">https://www.biosemi.com/faq/cms&amp;drl.htm</uri>).</p><p>After acquiring the continuous EEG data, subsequent stages of EEG data processing were done offline using an automated script in EEG Display version 6.4.11 (Functional Neuroimaging Laboratory, University of Newcastle): Bipolar horizontal (HEOG) and vertical EOG (VEOG) channels were generated using the eye electrode recordings. Active EEG site recordings were re-referenced to the average of the left and right mastoids. Continuous EEG recordings were subjected to blink artifact reduction, creating a blink model using the VEOG recordings and epoched (–100 to 1000 ms) time-locked to stimulus (i.e. target or standard) onset. All epochs with voltage deviations beyond ± 40 μV were rejected, and the rest were baseline-corrected and averaged separately for standard and target trials. Automatic peak detection was performed on averaged ERP waveforms to measure amplitudes and latencies. In each averaged ERP recording, we concentrated on the attentive component (P3b) of ERP. The P3b component was extracted by isolating the maximum positive peak in a latency window of 280–600 ms.</p></sec><sec sec-type="other" id="s1-4"><title>Testing protocol</title><p>The testing protocol has been adapted from one that we used recently to study the attentional effects of L-theanine on sleep-deprived individuals<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>. The test preparation timeline commenced 8 d before testing (<xref rid="f2" ref-type="fig">Figure 2</xref>). Participants were instructed to get at least 6 h of sleep per night for the first 7 d before the experiment. Participants abstained from alcohol for at least 48 h and tea, coffee or other caffeinated beverages for 24 h before testing. On the day before testing, the participants continued their daily activities as usual and had a 2-hour siesta after lunch. After this, the participants stayed awake for 17 h until the testing session on the following day. The research team maintained frequent contact with the participants to ensure that they were strictly following the above instructions. Testing was performed in the mornings, starting at 08.00.</p><p>
+<fig position="float" id="f2" orientation="portrait"><label>Figure 2.</label><caption><p>Test preparation timeline.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_fig2.jpg"/></fig>
+</p><p>The daily testing protocol is outlined in <xref rid="f3" ref-type="fig">Figure 3</xref>. Upon arrival at the laboratory on each testing day, participants were assessed for compliance with the preparation guidelines, and they were queried about their subjective feeling of sleepiness. Then the participants were allowed to relax for 10 min. Participants were then introduced to the traffic task, in which they were instructed on the importance of both speed and accuracy of responses. Initially, participants underwent pre-dose testing, which involved performing the traffic task while EEG recordings were taken. This consisted of a 2-minute practice session followed by the actual task, which lasted approximately 15 min. Subsequently, they consumed the treatment prepared for the session and remained seated for 50 min, watching a non-stimulating wildlife documentary. Following this, participants did the post-dose testing, which was the same as the pre-dose test. The interval between two testing days ranged from 3 to 7 days. On the second testing day, participants followed the same protocol, but with alternative treatment.</p><p>
+<fig position="float" id="f3" orientation="portrait"><label>Figure 3.</label><caption><p>Testing and treatment protocol for a given day of testing.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_fig3.jpg"/></fig>
+</p></sec><sec sec-type="other" id="s1-5"><title>Data analysis</title><p>The data of all participants (across two counterbalanced arms) were pooled together for data analysis. The neurobehavioural outcome measures were hits (correct responses to targets, i.e. imminent accident scenes), misses (missed responses to targets), false alarms (active responses made for safe scenes) and mean hit reaction time (time from onset of the target stimulus to the response). Additionally, A′ (A prime) – a non-parametric measure of target-distractor discriminative sensitivity – was calculated based on the probability of hits and false alarms<sup>(<xref rid="ref44" ref-type="bibr">44</xref>)</sup>. In this paradigm, A’ reflects an individual’s ability to accurately distinguish between imminent accident scenes from safe scenes. Higher A’ values indicate better discrimination performance. The neurophysiological outcome measures were the peak amplitudes and latencies of the P3b ERP component in predetermined centro-parietal CZ, CP1, CP2, PZ, P3 and P4 scalp sites, where the P3b ERP is expected to be most prominent<sup>(<xref rid="ref34" ref-type="bibr">34</xref>)</sup>.</p><p>The accuracy measures (viz. probability of hits, probability of false alarms and A′) had highly skewed distributions and were analysed using the Wilcoxon signed rank test. The hit reaction time and P3b EPR latencies and amplitudes were normally distributed, and their variances across treatment and time conditions were similar, conforming to the normality and homoscedasticity assumptions. Consequently, treatment (L-theanine and placebo) × time (pre-dose and post-dose) two-way, within-subject ANOVA tests were conducted to analyse the treatment and time effects on hit reaction time, P3b ERP amplitude and P3b latency. Subsequent pairwise pre- <italic toggle="yes">v</italic>. post-dose comparisons of group means (i.e. change from baseline) of hit reaction times and latencies and amplitudes of P3b ERP for each treatment were performed, using paired <italic toggle="yes">t</italic> tests. The level of significance was set at a <italic toggle="yes">P</italic> value of 0·05. Given the active treatment <italic toggle="yes">v</italic>. placebo comparison and the P3b scalp sites were determined <italic toggle="yes">a priori</italic> based on the study hypothesis, we did not adjust the <italic toggle="yes">P</italic> values for multiple comparisons. All the statistical analyses were done using Statistical Package for the Social Sciences (SPSS™) version 21.0. (IBM Corp.).</p></sec></sec><sec sec-type="results" id="s2"><title>Results</title><sec sec-type="other" id="s2-1"><title>Participant characteristics</title><p>Out of the forty eligible participants, three were excluded after allocation (<xref rid="f4" ref-type="fig">Figure 4</xref>): One was excluded since the participant did not adhere to the test preparation protocol. The second participant blinked too often during the test sessions, and the EEG data were contaminated with too many eye-blink artefacts. The third participant’s data were excluded from the analysis due to contamination of the EEG recording with excessive drift artefacts. The data of the remaining thirty-seven overnight-sleep-deprived healthy young adults (mean age = 25·86, <sc>sd</sc> = 2·21, 21 males) were analysed. Thirty-four participants were right handed and three were left handed on self-report.</p><p>
+<fig position="float" id="f4" orientation="portrait"><label>Figure 4.</label><caption><p>CONSORT diagram of participant recruitment and testing.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_fig4.jpg"/></fig>
+</p></sec><sec sec-type="other" id="s2-2"><title>Neurobehavioural data</title><p>The main neurobehavioural outcome measures were pre- and post-dose hits, false alarms, target-distractor discrimination sensitivity (A’) and hit reaction time. <xref rid="tbl1" ref-type="table">Table 1</xref> summarises the results of the accuracy data. A significant improvement in the probability of hits (<italic toggle="yes">P</italic> = 0·005) and A′ (<italic toggle="yes">P</italic> = 0·008) was observed with the L-theanine–caffeine combination. No significant changes in either the probability of hits (<italic toggle="yes">P</italic> = 0·881) or A′ (<italic toggle="yes">P</italic> = 0·762) were observed with the placebo. There was a significant improvement in the probability of hits (<italic toggle="yes">P =</italic> 0·02<italic toggle="yes">)</italic> and A’ (<italic toggle="yes">P</italic> = 0·047) by the L-theanine–caffeine combination compared with the placebo. Neither the L-theanine–caffeine combination nor the placebo significantly changed the false alarm rate (<italic toggle="yes">P</italic> &gt; 0·05).</p><p>
+<table-wrap position="float" id="tbl1" orientation="portrait"><label>Table 1.</label><caption><p>Pre- and post-dose comparison of hits and discrimination sensitivity (A′) between L-theanine–caffeine combination and placebo</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Treatment</th><th align="center" colspan="2" rowspan="1">Pre-dose</th><th align="center" colspan="2" rowspan="1">Post-dose</th><th align="center" rowspan="2" colspan="1">Significance (<italic toggle="yes">P)</italic>
+<sup>
+<xref rid="t1fn1" ref-type="table-fn">*</xref>
+</sup>
+</th></tr><tr><th align="center" colspan="1" rowspan="1">Median</th><th align="center" colspan="1" rowspan="1">IQR</th><th align="center" colspan="1" rowspan="1">Median</th><th align="center" colspan="1" rowspan="1">IQR</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">Hits</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">  T + C</td><td colspan="1" rowspan="1">88·0</td><td colspan="1" rowspan="1">84·0–90·0</td><td colspan="1" rowspan="1">90·0</td><td colspan="1" rowspan="1">89·0–90·0</td><td colspan="1" rowspan="1">0·005</td></tr><tr><td colspan="1" rowspan="1">  Placebo</td><td colspan="1" rowspan="1">89·0</td><td colspan="1" rowspan="1">86·5–90·0</td><td colspan="1" rowspan="1">89·0</td><td colspan="1" rowspan="1">86·5–90·0</td><td colspan="1" rowspan="1">0·881</td></tr><tr><td colspan="1" rowspan="1">A′</td><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/><td colspan="1" rowspan="1"/></tr><tr><td colspan="1" rowspan="1">  T + C</td><td colspan="1" rowspan="1">0·991</td><td colspan="1" rowspan="1">0·978–0·996</td><td colspan="1" rowspan="1">0·996</td><td colspan="1" rowspan="1">0·988–0·999</td><td colspan="1" rowspan="1">0·008</td></tr><tr><td colspan="1" rowspan="1">  Placebo</td><td colspan="1" rowspan="1">0·992</td><td colspan="1" rowspan="1">0·984–0·997</td><td colspan="1" rowspan="1">0·994</td><td colspan="1" rowspan="1">0·982–0·997</td><td colspan="1" rowspan="1">0·762</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab1.jpg"/></alternatives><table-wrap-foot><p>IQR, interquartile range; T + C, L-theanine–caffeine combination.</p><fn id="t1fn1" fn-type="other"><label>*</label><p>
+<italic toggle="yes">P</italic> for within-group comparison reported based on Wilcoxon Signed Rank test.</p></fn></table-wrap-foot></table-wrap>
+</p><p>There was a significant treatment × time interaction of hit reaction time (<italic toggle="yes">F</italic>
+<sub>(1,36)</sub> = 9·84, <italic toggle="yes">P</italic> = 0·003), indicating that the degree of improvement of reaction time was different between treatments. Pre-dose <italic toggle="yes">v</italic>. post-dose comparison of the individual treatments showed significant improvements in the hit reaction time by both L-theanine–caffeine combination (△ = 52·08 ms, <italic toggle="yes">t</italic> = 4·802, <italic toggle="yes">P</italic> &lt; 0·0001) and placebo (△ = 13·97 ms, <italic toggle="yes">t</italic> = 2·365, <italic toggle="yes">P</italic> = 0·024) (<xref rid="tbl2" ref-type="table">Table 2</xref>). However, the mean hit reaction time improvement of the L-theanine–caffeine combination was significantly greater than that of placebo (△ = 38·1 ms, 95 % CI: 13·48, 62·73, <italic toggle="yes">P</italic> = 0·003).</p><p>
+<table-wrap position="float" id="tbl2" orientation="portrait"><label>Table 2.</label><caption><p>Comparison of the hit reaction time between the L-theanine–caffeine combination and the placebo</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Treatment</th><th colspan="2" rowspan="1">Pre-dose</th><th colspan="2" rowspan="1">Post-dose</th><th colspan="3" rowspan="1">Mean RT improvement</th></tr><tr><th colspan="1" rowspan="1">Mean hit RT (ms)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean hit RT (ms)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Time (ms)</th><th colspan="1" rowspan="1">CI (95 %)</th><th colspan="1" rowspan="1">Significance (<italic toggle="yes">P</italic>)<sup>
+<xref rid="t2fn1" ref-type="table-fn">*</xref>
+</sup>
+</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">485·92</td><td colspan="1" rowspan="1">75·29</td><td colspan="1" rowspan="1">433·83</td><td colspan="1" rowspan="1">40·41</td><td colspan="1" rowspan="1">52·08</td><td colspan="1" rowspan="1">30·08, 74·08</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">478·82</td><td colspan="1" rowspan="1">91·74</td><td colspan="1" rowspan="1">464·84</td><td colspan="1" rowspan="1">91·55</td><td colspan="1" rowspan="1">13·97</td><td colspan="1" rowspan="1">1·99, 25·96</td><td colspan="1" rowspan="1">0·024</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab2.jpg"/></alternatives><table-wrap-foot><p>RT, reaction time; ms, millisecond; CI, confidence interval; T + C, L-theanine–caffeine combination.</p><fn id="t2fn1" fn-type="other"><label>*</label><p>
+<italic toggle="yes">P</italic> for within-group comparison reported based on a paired sample <italic toggle="yes">t</italic> test.</p></fn></table-wrap-foot></table-wrap>
+</p></sec><sec sec-type="other" id="s2-3"><title>Visual event-related potentials</title><p>
+<xref rid="f5" ref-type="fig">Figure 5</xref> shows the grand average visual ERP waveforms recorded at centro-parietal electrodes (CZ, CP1, CP2, PZ, P3 and P4 scalp sites) derived from target stimuli after L-theanine–caffeine combination and placebo treatments.</p><p>
+<fig position="float" id="f5" orientation="portrait"><label>Figure 5.</label><caption><p>Grand average ERP waveforms.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_fig5.jpg"/></fig>
+</p><p>For the ERP data, the treatment × time ANOVA results are presented in <xref rid="tbl3" ref-type="table">Tables 3</xref> and <xref rid="tbl4" ref-type="table">4</xref>, and the pre- <italic toggle="yes">v</italic>. post-dose paired <italic toggle="yes">t</italic> test results are presented in <xref rid="tbl5" ref-type="table">Tables 5</xref> and <xref rid="tbl6" ref-type="table">6</xref>. There was a significant treatment × time interaction for the P3b ERP latency at all centro-parietal electrodes of interest (<xref rid="tbl3" ref-type="table">Table 3</xref>): L-theanine–caffeine combination significantly reduced P3b latencies in all scalp sites of interest, whereas the placebo did not change the P3b latencies in any site of interest (<xref rid="tbl5" ref-type="table">Table 5</xref>). The improvement of P3b latencies by L-theanine–caffeine combination was around 30 ms and was significantly greater than that of the placebo at each scalp site of interest (CZ: △ = −29·16, 95 % CI (–43·74, −14·58), <italic toggle="yes">P</italic> &lt; 0·001; CP1: △ = −28·74, 95 % CI (–43·39, −14·08), <italic toggle="yes">P</italic> &lt; 0·001; CP2: △ = −27·58, 95 % CI (–43·90, −11·25), <italic toggle="yes">P</italic> = 0·002; PZ: △ = −30·22, 95 % CI (–48·14, −12·29), <italic toggle="yes">P</italic> = 0·002; P3: △ = −28·29, 95 % CI (–46·03, −10·55), <italic toggle="yes">P</italic> = 0·003; P4: △ = −34·78, 95 % CI (–54·03, −15·53), <italic toggle="yes">P</italic> = 0·001).</p><p>
+<table-wrap position="float" id="tbl3" orientation="portrait"><label>Table 3.</label><caption><p>Summary results of two-way ANOVA on treatment (L-theanine–caffeine combination and placebo) and time (pre-dose and post-dose) effects on latency of visual P3b ERP in centro-parietal scalp positions</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Scalp site</th><th colspan="4" rowspan="1">Time</th><th colspan="4" rowspan="1">Treatment × Time interaction</th></tr><tr><th colspan="1" rowspan="1">
+<italic toggle="yes">F</italic>
+</th><th colspan="1" rowspan="1">df</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>
+</th><th colspan="1" rowspan="1">Effect size</th><th colspan="1" rowspan="1">
+<italic toggle="yes">F</italic>
+</th><th colspan="1" rowspan="1">df</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>
+</th><th colspan="1" rowspan="1">Effect size</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">CZ</td><td colspan="1" rowspan="1">20·814</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">&lt; 0·001</td><td colspan="1" rowspan="1">0·366</td><td colspan="1" rowspan="1">16·458</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·0002</td><td colspan="1" rowspan="1">0·314</td></tr><tr><td colspan="1" rowspan="1">CP1</td><td colspan="1" rowspan="1">18·272</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">&lt; 0·001</td><td colspan="1" rowspan="1">0·337</td><td colspan="1" rowspan="1">15·826</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·0003</td><td colspan="1" rowspan="1">0·305</td></tr><tr><td colspan="1" rowspan="1">CP2</td><td colspan="1" rowspan="1">18·534</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">&lt; 0·001</td><td colspan="1" rowspan="1">0·34</td><td colspan="1" rowspan="1">11·740</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·002</td><td colspan="1" rowspan="1">0·246</td></tr><tr><td colspan="1" rowspan="1">PZ</td><td colspan="1" rowspan="1">9·223</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·004</td><td colspan="1" rowspan="1">0·204</td><td colspan="1" rowspan="1">11·692</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·002</td><td colspan="1" rowspan="1">0·245</td></tr><tr><td colspan="1" rowspan="1">P3</td><td colspan="1" rowspan="1">16·749</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">&lt; 0·001</td><td colspan="1" rowspan="1">0·318</td><td colspan="1" rowspan="1">10·466</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·003</td><td colspan="1" rowspan="1">0·225</td></tr><tr><td colspan="1" rowspan="1">P4</td><td colspan="1" rowspan="1">9·513</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·004</td><td colspan="1" rowspan="1">0·209</td><td colspan="1" rowspan="1">13·432</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·001</td><td colspan="1" rowspan="1">0·272</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab3.jpg"/></alternatives><table-wrap-foot><p>df, degree of freedom.</p><p>
+<italic toggle="yes">P</italic> for within-group comparison reported based on a paired sample <italic toggle="yes">t</italic> test.</p></table-wrap-foot></table-wrap>
+</p><p>
+<table-wrap position="float" id="tbl4" orientation="portrait"><label>Table 4.</label><caption><p>Summary results of two-way ANOVA on treatment (L-theanine–caffeine combination and placebo) and time (pre-dose and post-dose) effects on amplitudes of visual P3b ERP in centro-parietal scalp positions</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Scalp site</th><th colspan="4" rowspan="1">Time</th><th colspan="4" rowspan="1">Treatment × Time interaction</th></tr><tr><th colspan="1" rowspan="1">
+<italic toggle="yes">F</italic>
+</th><th colspan="1" rowspan="1">df</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>
+</th><th colspan="1" rowspan="1">Effect size</th><th colspan="1" rowspan="1">
+<italic toggle="yes">F</italic>
+</th><th colspan="1" rowspan="1">df</th><th colspan="1" rowspan="1">
+<italic toggle="yes">P</italic>
+</th><th colspan="1" rowspan="1">Effect size</th></tr></thead><tbody><tr><td colspan="1" rowspan="1">CZ</td><td colspan="1" rowspan="1">1·690</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·202</td><td colspan="1" rowspan="1">0·045</td><td colspan="1" rowspan="1">8·402</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·006</td><td colspan="1" rowspan="1">0·189</td></tr><tr><td colspan="1" rowspan="1">CP1</td><td colspan="1" rowspan="1">5·358</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·026</td><td colspan="1" rowspan="1">0·13</td><td colspan="1" rowspan="1">7·298</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·01</td><td colspan="1" rowspan="1">0·169</td></tr><tr><td colspan="1" rowspan="1">CP2</td><td colspan="1" rowspan="1">4·060</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·051</td><td colspan="1" rowspan="1">0·101</td><td colspan="1" rowspan="1">4·937</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·033</td><td colspan="1" rowspan="1">0·121</td></tr><tr><td colspan="1" rowspan="1">PZ</td><td colspan="1" rowspan="1">2·808</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·102</td><td colspan="1" rowspan="1">0·072</td><td colspan="1" rowspan="1">1·671</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·204</td><td colspan="1" rowspan="1">0·044</td></tr><tr><td colspan="1" rowspan="1">P3</td><td colspan="1" rowspan="1">7·152</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·011</td><td colspan="1" rowspan="1">0·166</td><td colspan="1" rowspan="1">8·127</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·007</td><td colspan="1" rowspan="1">0·184</td></tr><tr><td colspan="1" rowspan="1">P4</td><td colspan="1" rowspan="1">9·990</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·003</td><td colspan="1" rowspan="1">0·217</td><td colspan="1" rowspan="1">2·562</td><td colspan="1" rowspan="1">1,36</td><td colspan="1" rowspan="1">0·118</td><td colspan="1" rowspan="1">0·066</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab4.jpg"/></alternatives><table-wrap-foot><p>df, degree of freedom.</p><p>
+<italic toggle="yes">P</italic> for within-group comparison was reported based on a paired sample <italic toggle="yes">t</italic> test.</p></table-wrap-foot></table-wrap>
+</p><p>
+<table-wrap position="float" id="tbl5" orientation="portrait"><label>Table 5.</label><caption><p>Summary of P3b latency paired <italic toggle="yes">t</italic> test data for L-theanine–caffeine and placebo</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Scalp site</th><th rowspan="2" colspan="1">Treatment</th><th colspan="2" rowspan="1">Pre-dose</th><th colspan="2" rowspan="1">Post-dose</th><th colspan="3" rowspan="1">Mean latency difference</th></tr><tr><th colspan="1" rowspan="1">Mean latency (ms)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean latency (ms)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Latency (ms)</th><th colspan="1" rowspan="1">CI (95 %)</th><th colspan="1" rowspan="1">Significance (<italic toggle="yes">P</italic>)<sup>
+<xref rid="t5fn1" ref-type="table-fn">*</xref>
+</sup>
+</th></tr></thead><tbody><tr><td rowspan="2" colspan="1">CZ</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">492·29</td><td colspan="1" rowspan="1">52·15</td><td colspan="1" rowspan="1">459·24</td><td colspan="1" rowspan="1">45·09</td><td colspan="1" rowspan="1">–33·04</td><td colspan="1" rowspan="1">–45·73, −20·35</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">486·9</td><td colspan="1" rowspan="1">52·82</td><td colspan="1" rowspan="1">483·02</td><td colspan="1" rowspan="1">48·99</td><td colspan="1" rowspan="1">–3·88</td><td colspan="1" rowspan="1">–12·82, 5·06</td><td colspan="1" rowspan="1">0·385</td></tr><tr><td rowspan="2" colspan="1">CP1</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">480·97</td><td colspan="1" rowspan="1">50·56</td><td colspan="1" rowspan="1">448·24</td><td colspan="1" rowspan="1">40·27</td><td colspan="1" rowspan="1">–32·72</td><td colspan="1" rowspan="1">–45·43, 20·02</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">476·37</td><td colspan="1" rowspan="1">48·86</td><td colspan="1" rowspan="1">472·39</td><td colspan="1" rowspan="1">50·27</td><td colspan="1" rowspan="1">–3·98</td><td colspan="1" rowspan="1">–13·86, 5·89</td><td colspan="1" rowspan="1">0·419</td></tr><tr><td rowspan="2" colspan="1">CP2</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">476·72</td><td colspan="1" rowspan="1">50·19</td><td colspan="1" rowspan="1">442·98</td><td colspan="1" rowspan="1">41·01</td><td colspan="1" rowspan="1">–33·73</td><td colspan="1" rowspan="1">–46·96, −20·49</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">476·16</td><td colspan="1" rowspan="1">48·64</td><td colspan="1" rowspan="1">470·01</td><td colspan="1" rowspan="1">47·62</td><td colspan="1" rowspan="1">–6·14</td><td colspan="1" rowspan="1">–17·75, 5·45</td><td colspan="1" rowspan="1">0·29</td></tr><tr><td rowspan="2" colspan="1">PZ</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">468·09</td><td colspan="1" rowspan="1">50·43</td><td colspan="1" rowspan="1">438·08</td><td colspan="1" rowspan="1">41·61</td><td colspan="1" rowspan="1">–30</td><td colspan="1" rowspan="1">–42·40, −17·61</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">459·19</td><td colspan="1" rowspan="1">44·57</td><td colspan="1" rowspan="1">459·4</td><td colspan="1" rowspan="1">43·6</td><td colspan="1" rowspan="1">0·21</td><td colspan="1" rowspan="1">–14·10, 14·52</td><td colspan="1" rowspan="1">0·976</td></tr><tr><td rowspan="2" colspan="1">P3</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">462·09</td><td colspan="1" rowspan="1">54·52</td><td colspan="1" rowspan="1">426·7</td><td colspan="1" rowspan="1">40·82</td><td colspan="1" rowspan="1">–35·39</td><td colspan="1" rowspan="1">–50·00, −20·78</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">455·47</td><td colspan="1" rowspan="1">53·09</td><td colspan="1" rowspan="1">448·37</td><td colspan="1" rowspan="1">47·7</td><td colspan="1" rowspan="1">–7·09</td><td colspan="1" rowspan="1">–19·97, 5·77</td><td colspan="1" rowspan="1">0·271</td></tr><tr><td rowspan="2" colspan="1">P4</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">461·99</td><td colspan="1" rowspan="1">46·44</td><td colspan="1" rowspan="1">431·27</td><td colspan="1" rowspan="1">43·28</td><td colspan="1" rowspan="1">–30·72</td><td colspan="1" rowspan="1">–18·25, −4·99</td><td colspan="1" rowspan="1">&lt; 0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">447·39</td><td colspan="1" rowspan="1">51·95</td><td colspan="1" rowspan="1">451·46</td><td colspan="1" rowspan="1">52·14</td><td colspan="1" rowspan="1">4·06</td><td colspan="1" rowspan="1">–9·48, 17·61</td><td colspan="1" rowspan="1">0·547</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab5.jpg"/></alternatives><table-wrap-foot><p>ms, milliseconds; SD, standard deviation; CI, confidence interval; T + C, L-theanine–caffeine combination.</p><fn id="t5fn1" fn-type="other"><label>*</label><p>
+<italic toggle="yes">P</italic> for within-group comparison reported based on a paired sample <italic toggle="yes">t</italic> test.</p></fn></table-wrap-foot></table-wrap>
+</p><p>
+<table-wrap position="float" id="tbl6" orientation="portrait"><label>Table 6.</label><caption><p>Summary of P3b amplitude paired <italic toggle="yes">t</italic> test data for L-theanine–caffeine and placebo</p></caption><alternatives><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1">Scalp site</th><th rowspan="2" colspan="1">Treatment</th><th colspan="2" rowspan="1">Pre-dose</th><th colspan="2" rowspan="1">Post-dose</th><th colspan="3" rowspan="1">Mean amplitude improvement</th></tr><tr><th colspan="1" rowspan="1">Mean amplitude (µv)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Mean amplitude (µv)</th><th colspan="1" rowspan="1">
+<sc>sd</sc>
+</th><th colspan="1" rowspan="1">Amplitude (µv)</th><th colspan="1" rowspan="1">CI (95 %)</th><th colspan="1" rowspan="1">Significance (<italic toggle="yes">P</italic>)<sup>
+<xref rid="t6fn1" ref-type="table-fn">*</xref>
+</sup>
+</th></tr></thead><tbody><tr><td rowspan="2" colspan="1">CZ</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">9·88</td><td colspan="1" rowspan="1">5·62</td><td colspan="1" rowspan="1">11·56</td><td colspan="1" rowspan="1">5·81</td><td colspan="1" rowspan="1">1·67</td><td colspan="1" rowspan="1">0·35, 3·00</td><td colspan="1" rowspan="1">0·014</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">11·7</td><td colspan="1" rowspan="1">5·44</td><td colspan="1" rowspan="1">11·46</td><td colspan="1" rowspan="1">5·16</td><td colspan="1" rowspan="1">–0·24</td><td colspan="1" rowspan="1">–1·53, 1·05</td><td colspan="1" rowspan="1">0·707</td></tr><tr><td rowspan="2" colspan="1">CP1</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">12·25</td><td colspan="1" rowspan="1">5·65</td><td colspan="1" rowspan="1">14·04</td><td colspan="1" rowspan="1">5·97</td><td colspan="1" rowspan="1">1·78</td><td colspan="1" rowspan="1">0·69, 2·88</td><td colspan="1" rowspan="1">0·002</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">13·63</td><td colspan="1" rowspan="1">5·84</td><td colspan="1" rowspan="1">13·93</td><td colspan="1" rowspan="1">6·01</td><td colspan="1" rowspan="1">0·29</td><td colspan="1" rowspan="1">–0·75, 1·34</td><td colspan="1" rowspan="1">0·569</td></tr><tr><td rowspan="2" colspan="1">CP2</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">11·9</td><td colspan="1" rowspan="1">5·35</td><td colspan="1" rowspan="1">13·56</td><td colspan="1" rowspan="1">5·42</td><td colspan="1" rowspan="1">1·65</td><td colspan="1" rowspan="1">0·39, 2·91</td><td colspan="1" rowspan="1">0·011</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">13·36</td><td colspan="1" rowspan="1">5·28</td><td colspan="1" rowspan="1">13·53</td><td colspan="1" rowspan="1">5·39</td><td colspan="1" rowspan="1">0·16</td><td colspan="1" rowspan="1">–0·84, 1·18</td><td colspan="1" rowspan="1">0·741</td></tr><tr><td rowspan="2" colspan="1">PZ</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">14·25</td><td colspan="1" rowspan="1">6·32</td><td colspan="1" rowspan="1">15·47</td><td colspan="1" rowspan="1">6·18</td><td colspan="1" rowspan="1">1·21</td><td colspan="1" rowspan="1">0·04, 2·38</td><td colspan="1" rowspan="1">0·041</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">15·5</td><td colspan="1" rowspan="1">6·13</td><td colspan="1" rowspan="1">15·8</td><td colspan="1" rowspan="1">6·65</td><td colspan="1" rowspan="1">0·29</td><td colspan="1" rowspan="1">–0·86, 1·46</td><td colspan="1" rowspan="1">0·609</td></tr><tr><td rowspan="2" colspan="1">P3</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">11·74</td><td colspan="1" rowspan="1">5·1</td><td colspan="1" rowspan="1">13·56</td><td colspan="1" rowspan="1">5·64</td><td colspan="1" rowspan="1">1·81</td><td colspan="1" rowspan="1">0·76, 2·86</td><td colspan="1" rowspan="1">0·001</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">12·63</td><td colspan="1" rowspan="1">5·36</td><td colspan="1" rowspan="1">12·92</td><td colspan="1" rowspan="1">5·72</td><td colspan="1" rowspan="1">0·29</td><td colspan="1" rowspan="1">–0·58, 1·16</td><td colspan="1" rowspan="1">0·503</td></tr><tr><td rowspan="2" colspan="1">P4</td><td colspan="1" rowspan="1">T + C</td><td colspan="1" rowspan="1">11·13</td><td colspan="1" rowspan="1">5·01</td><td colspan="1" rowspan="1">13·07</td><td colspan="1" rowspan="1">5·46</td><td colspan="1" rowspan="1">1·93</td><td colspan="1" rowspan="1">0·63, 3·23</td><td colspan="1" rowspan="1">0·005</td></tr><tr><td colspan="1" rowspan="1">Placebo</td><td colspan="1" rowspan="1">12·31</td><td colspan="1" rowspan="1">5·32</td><td colspan="1" rowspan="1">13·04</td><td colspan="1" rowspan="1">5·03</td><td colspan="1" rowspan="1">0·73</td><td colspan="1" rowspan="1">–0·24, 1·70</td><td colspan="1" rowspan="1">0·136</td></tr></tbody></table><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="S0007114525104169_tab6.jpg"/></alternatives><table-wrap-foot><p>µv, microvolt; SD, standard deviation; CI, confidence interval; T + C, L-theanine–caffeine combination.</p><fn id="t6fn1" fn-type="other"><label>*</label><p>
+<italic toggle="yes">P</italic> for within-group comparison reported based on a paired sample <italic toggle="yes">t</italic> test.</p></fn></table-wrap-foot></table-wrap>
+</p><p>The treatment × time interactions were significant for the P3b amplitude in CZ, CP1, CP2 and P3 scalp sites (<xref rid="tbl4" ref-type="table">Table 4</xref>). Compared with the placebo, the L-theanine–caffeine combination significantly improved the P3b ERP amplitudes (<xref rid="tbl6" ref-type="table">Table 6</xref>) in those sites (CZ: △ = 1·92, 95 % CI (0·57, 3·26), <italic toggle="yes">P</italic> = 0·006; CP1: △ = 1·49, 95 % CI (0·37, 2·61), <italic toggle="yes">P =</italic> 0·01; CP2: △ = 1·49, 95 % CI (0·13, 2·85), <italic toggle="yes">P</italic> = 0·033; P3: △ = 1·52, 95 % CI (0·43, 2·60), <italic toggle="yes">P</italic> = 0·007).</p><p>It is noteworthy that, unlike classic waveforms generated by auditory oddball paradigms, we have observed in previous experiments<sup>(<xref rid="ref26" ref-type="bibr">26</xref>)</sup>, early pre-attentive components (N1) were not consistently visible in these visual ERP recordings.</p></sec></sec><sec sec-type="discussion" id="s3"><title>Discussion</title><p>In this placebo-controlled crossover trial, we examined the acute effects of a high-dose L-theanine–caffeine combination on the accuracy and speed of selective attention deployment and the underlying neurophysiological processes. Previous studies have investigated the effects of the L-theanine–caffeine combination on attention in healthy adults tested under optimal conditions, yet there is limited evidence of how they affect sleep-deprived individuals – a condition in which beverages with L-theanine and caffeine are often consumed.</p><p>Previous studies show that L-theanine–caffeine combination can effectively enhance accuracy in attentional tasks<sup>(<xref rid="ref22" ref-type="bibr">22</xref>,<xref rid="ref28" ref-type="bibr">28</xref>–<xref rid="ref30" ref-type="bibr">30</xref>)</sup>. In line with these findings, we observed that the combination of L-theanine and caffeine significantly enhanced the traffic task accuracy, improving the number of responses to imminent accident scenes and the ability to discriminate accident scenes from safe scenes.</p><p>Our recent work showed that L-theanine (200 mg) alone improves the discriminability of imminent accident scenes from safe scenes, along with a modest improvement in reaction time (∼20 ms) in acutely sleep-deprived young adults<sup>(<xref rid="ref35" ref-type="bibr">35</xref>)</sup>. The improvements in reaction time are similar in healthy adults who underwent a visual colour discrimination task after the same dose of L-theanine (200 mg) and a comparable dose of caffeine (160 mg) alone. However, the current study demonstrates that L-theanine–caffeine combination shows a more prominent improvement in reaction time – around 40 ms. This is in the range of recognition visual reaction time improvement by L-theanine–caffeine combination we observed in a visual colour discrimination task in healthy volunteers previously<sup>(<xref rid="ref24" ref-type="bibr">24</xref>)</sup>. These findings in combination suggest the presence of a synergistic effect in L-theanine–caffeine combination improving attention.</p><p>The functional neuroimaging and ERP findings suggest possible neural mechanisms underpinning the above attentional improvement. Kahathuduwa <italic toggle="yes">et al.</italic>
+<sup>(<xref rid="ref27" ref-type="bibr">27</xref>)</sup> report that in healthy adults tested under optimal conditions in a visual selective attention task, L-theanine decreases functional MRI responses in visual information processing regions to distractor stimuli, whereas both L-theanine and caffeine decrease functional MRI responses to targets in brain areas that constitute default mode network that are involved in mind wandering<sup>(<xref rid="ref27" ref-type="bibr">27</xref>)</sup>. Both of these are rather indirect mechanisms that enhance attention, without directly enhancing the target processing. In ERP, the P3b component is widely regarded as an index of attentional resource allocation elicited by task-relevant stimuli in oddball paradigms. Neurophysiological evidence suggests that P3b is generated when temporo-parietal networks, particularly the posterior parietal cortex, engage in evaluating the contextual significance of incoming stimuli for memory storage<sup>(<xref rid="ref34" ref-type="bibr">34</xref>,<xref rid="ref45" ref-type="bibr">45</xref>)</sup>. This process reflects top–down attentional control mechanisms that are thought to involve interactions between the parietal cortex and medial temporal lobe structures. The P3b is also sensitive to task demands and stimulus evaluation speed, and its latency is often used as a marker of stimulus classification efficiency<sup>(<xref rid="ref34" ref-type="bibr">34</xref>)</sup>. In this context, our behavioural and concurrently recorded P3b ERP data show the improvement of selective attention in sleep-deprived conditions is brought about through more direct mechanisms: viz. through faster neural resource allocation (by about 30 ms, as indexed by improvement of P3b latency) and allocation of more neural resources (as indexed by larger P3b amplitude) for target processing. Further studies are necessary to elucidate how these direct and indirect attentional mechanisms are deployed depending on the task difficulty and the conditions under which the participants are tested.</p><p>Our findings have limitations in their generalisability. Though we used a traffic-related reaction task, the cognitive architecture of real–life driving is more complex and involves multiple operational-, tactical- and strategic-level processes<sup>(<xref rid="ref46" ref-type="bibr">46</xref>)</sup>. To this end, our experimental design can be extended in the future to determine the effects of L-theanine–caffeine combination on standardised on-the-road driving tests<sup>(<xref rid="ref47" ref-type="bibr">47</xref>,<xref rid="ref48" ref-type="bibr">48</xref>)</sup> and performance in driving simulators<sup>(<xref rid="ref49" ref-type="bibr">49</xref>)</sup>, which previous researchers have used to determine the effects of different psychopharmacological agents. It should also be noted that chronic sleep deprivation may lead to more profound deficits in attention, and habitual use of L-theanine and caffeine may result in diminished attentional benefits over time due to the development of tolerance. Therefore, present findings cannot be directly extrapolated to those who have chronic sleep deprivation and/or habitually use high-dose L-theanine and caffeine.</p><p>In conclusion, our findings demonstrate that a high dose of the L-theanine–caffeine combination significantly enhances the accuracy and speed of selective visual attention in acutely sleep-deprived individuals performing traffic-related reaction tasks. This seems to occur through faster neural processing and increased neural resource allocation in the attentional circuits of the brain. Translating these findings to real-life driving scenarios, a high-dose L-theanine–caffeine combination may help acutely sleep-deprived drivers to execute quicker and more accurate responses to potential accident situations.</p></sec></body><back><ack><title>Acknowledgments</title><p>We thank Professor Vajira Weerasinghe, Dr. Chanaka Kahathuduwa, Dr Tissa Amarakoon and Dr. Umangi Karunaratne for their support. We also thank Prof. Frances Martin and Mr. Tony Kemp, the developers of the traffic task paradigm, for providing it for the current study. Additionally, we thank Mrs. Subhagya Kulathunga and Mr. Prasanna Liyanage for their support during the testing sessions.</p><p>This work was supported by the University of Peradeniya Research Grant (URG/2023/13/D) and Ekhagastiftelsen Foundation grant (2023-142).</p><p>G. S. N.: Conceptualisation, investigation, data analysis, funding acquisition, methodology, project administration, visualisation, writing – original draft and editing. D. I. A.: Conceptualisation, investigation, methodology, project administration, resources, supervision, writing – review and editing. T. L. D.: Conceptualisation, investigation, methodology, data analysis, project administration, funding acquisition, resources, supervision, writing – review and editing.</p><p>The author(s) declare no conflicts of interest.</p></ack><ref-list id="reflist1" content-type="normal"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="journal" id="r1">
+<string-name name-style="western">
+<surname>Einöther</surname>
+<given-names>SJ</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Martens</surname>
+<given-names>VE</given-names>
+</string-name> (<year>2013</year>) <article-title>Acute effects of tea consumption on attention and mood</article-title>. <source>Am J Clin Nutr</source>
+<volume>98</volume>, <fpage>1700s</fpage>–<lpage>1708s</lpage>.<pub-id pub-id-type="pmid">24172303</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3945/ajcn.113.058248</pub-id></mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="journal" id="r2">
+<string-name name-style="western">
+<surname>Chin</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merves</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldberger</surname>
+<given-names>BA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2008</year>) <article-title>Caffeine content of brewed teas</article-title>. <source>J Anal Toxicol</source>
+<volume>32</volume>, <fpage>702</fpage>–<lpage>704</lpage>.<pub-id pub-id-type="pmid">19007524</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jat/32.8.702</pub-id></mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal" id="r3">
+<string-name name-style="western">
+<surname>Eschenauer</surname>
+<given-names>G</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Sweet</surname>
+<given-names>BV</given-names>
+</string-name> (<year>2006</year>) <article-title>Pharmacology and therapeutic uses of theanine</article-title>. <source>Am J Health Syst Pharm</source>
+<volume>63</volume>, <fpage>28</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2146/ajhp050148</pub-id><pub-id pub-id-type="pmid">16373462</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="journal" id="r4">
+<string-name name-style="western">
+<surname>Türközü</surname>
+<given-names>D</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Şanlier</surname>
+<given-names>N</given-names>
+</string-name> (<year>2017</year>) <article-title>L-theanine, unique amino acid of tea, and its metabolism, health effects, and safety</article-title>. <source>Crit Rev Food Sci Nutr</source>
+<volume>57</volume>, <fpage>1681</fpage>–<lpage>1687</lpage>.<pub-id pub-id-type="pmid">26192072</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408398.2015.1016141</pub-id></mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal" id="r5">
+<string-name name-style="western">
+<surname>Nathan</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gray</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2006</year>) <article-title>The neuropharmacology of L-theanine(N-ethyl-L-glutamine): a possible neuroprotective and cognitive enhancing agent</article-title>. <source>J Herb Pharmacother</source>
+<volume>6</volume>, <fpage>21</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">17182482</pub-id></mixed-citation></ref><ref id="ref6"><label>6.</label><mixed-citation publication-type="journal" id="r6">
+<string-name name-style="western">
+<surname>Kakuda</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yanase</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Utsunomiya</surname>
+<given-names>K</given-names>
+</string-name>, <etal>et al.</etal> (<year>2000</year>) <article-title>Protective effect of <italic toggle="yes">γ</italic>-glutamylethylamide (theanine) on ischemic delayed neuronal death in gerbils</article-title>. <source>Neurosci Lett</source>
+<volume>289</volume>, <fpage>189</fpage>–<lpage>192</lpage>.<pub-id pub-id-type="pmid">10961661</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0304-3940(00)01286-6</pub-id></mixed-citation></ref><ref id="ref7"><label>7.</label><mixed-citation publication-type="journal" id="r7">
+<string-name name-style="western">
+<surname>Yokogoshi</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kobayashi</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mochizuki</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>1998</year>) <article-title>Effect of theanine, r-glutamylethylamide, on brain monoamines and striatal dopamine release in conscious rats</article-title>. <source>Neurochem Res</source>
+<volume>23</volume>, <fpage>667</fpage>–<lpage>673</lpage>.<pub-id pub-id-type="pmid">9566605</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/a:1022490806093</pub-id></mixed-citation></ref><ref id="ref8"><label>8.</label><mixed-citation publication-type="journal" id="r8">
+<string-name name-style="western">
+<surname>Yamada</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Terashima</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wada</surname>
+<given-names>K</given-names>
+</string-name>, <etal>et al.</etal> (<year>2007</year>) <article-title>Theanine, r-glutamylethylamide, increases neurotransmission concentrations and neurotrophin mRNA levels in the brain during lactation</article-title>. <source>Life Sci</source>
+<volume>81</volume>, <fpage>1247</fpage>–<lpage>1255</lpage>.<pub-id pub-id-type="pmid">17904164</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.lfs.2007.08.023</pub-id></mixed-citation></ref><ref id="ref9"><label>9.</label><mixed-citation publication-type="journal" id="r9">
+<string-name name-style="western">
+<surname>Canli</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Omura</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haas</surname>
+<given-names>BW</given-names>
+</string-name>, <etal>et al.</etal> (<year>2005</year>) Beyond affect: a role for genetic variation of the serotonin transporter in neural activation during a cognitive attention task. <italic toggle="yes">Proc Natl Acad Sci</italic>
+<volume>102</volume>, <fpage>12224</fpage>–<lpage>12229</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0503880102</pub-id><pub-id pub-id-type="pmcid">PMC1189322</pub-id><pub-id pub-id-type="pmid">16093315</pub-id></mixed-citation></ref><ref id="ref10"><label>10.</label><mixed-citation publication-type="journal" id="r10">
+<string-name name-style="western">
+<surname>Sarris</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byrne</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cribb</surname>
+<given-names>L</given-names>
+</string-name>, <etal>et al.</etal> (<year>2019</year>) <article-title>L-theanine in the adjunctive treatment of generalized anxiety disorder: a double-blind, randomised, placebo-controlled trial</article-title>. <source>J Psychiatric Res</source>
+<volume>110</volume>, <fpage>31</fpage>–<lpage>37</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpsychires.2018.12.014</pub-id><pub-id pub-id-type="pmid">30580081</pub-id></mixed-citation></ref><ref id="ref11"><label>11.</label><mixed-citation publication-type="journal" id="r11">
+<string-name name-style="western">
+<surname>Lyon</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kapoor</surname>
+<given-names>MP</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Juneja</surname>
+<given-names>LR</given-names>
+</string-name> (<year>2011</year>) <article-title>The effects of L-theanine (Suntheanine®) on objective sleep quality in boys with attention deficit hyperactivity disorder (ADHD): a randomized, double-blind, placebo-controlled clinical trial</article-title>. <source>Altern Med Rev</source>
+<volume>16</volume>, <fpage>348</fpage>–<lpage>354</lpage>.<pub-id pub-id-type="pmid">22214254</pub-id>
+</mixed-citation></ref><ref id="ref12"><label>12.</label><mixed-citation publication-type="journal" id="r12">
+<string-name name-style="western">
+<surname>Carrillo</surname>
+<given-names>JA</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Benitez</surname>
+<given-names>J</given-names>
+</string-name> (<year>2000</year>) <article-title>Clinically significant pharmacokinetic interactions between dietary caffeine and medications</article-title>. <source>Clin Pharmacokinet</source>
+<volume>39</volume>, <fpage>127</fpage>–<lpage>153</lpage>.<pub-id pub-id-type="pmid">10976659</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2165/00003088-200039020-00004</pub-id></mixed-citation></ref><ref id="ref13"><label>13.</label><mixed-citation publication-type="journal" id="r13">
+<string-name name-style="western">
+<surname>McLellan</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caldwell</surname>
+<given-names>JA</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Lieberman</surname>
+<given-names>HR</given-names>
+</string-name> (<year>2016</year>) <article-title>A review of caffeine’s effects on cognitive, physical and occupational performance</article-title>. <source>Neurosci Biobehav Rev</source>
+<volume>71</volume>, <fpage>294</fpage>–<lpage>312</lpage>.<pub-id pub-id-type="pmid">27612937</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neubiorev.2016.09.001</pub-id></mixed-citation></ref><ref id="ref14"><label>14.</label><mixed-citation publication-type="journal" id="r14">
+<string-name name-style="western">
+<surname>Bryan</surname>
+<given-names>J</given-names>
+</string-name> (<year>2008</year>) <article-title>Psychological effects of dietary components of tea: caffeine and L-theanine</article-title>. <source>Nutr Rev</source>
+<volume>66</volume>, <fpage>82</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="pmid">18254874</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1753-4887.2007.00011.x</pub-id></mixed-citation></ref><ref id="ref15"><label>15.</label><mixed-citation publication-type="journal" id="r15">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>AP</given-names>
+</string-name> (<year>2013</year>) <article-title>Caffeine, extraversion and working memory</article-title>. <source>J Psychopharmacol</source>
+<volume>27</volume>, <fpage>71</fpage>–<lpage>76</lpage>.<pub-id pub-id-type="pmid">23015541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0269881112460111</pub-id></mixed-citation></ref><ref id="ref16"><label>16.</label><mixed-citation publication-type="journal" id="r16">
+<collab>EFSA Panel on Dietetic Products N &amp; Allergies</collab> (<year>2015</year>) <article-title>Scientific Opinion on the safety of caffeine</article-title>. <source>EFSA J</source>
+<volume>13</volume>, <fpage>4102</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2903/j.efsa.2015.4148</pub-id><pub-id pub-id-type="pmcid">PMC13151561</pub-id><pub-id pub-id-type="pmid">42109818</pub-id></mixed-citation></ref><ref id="ref17"><label>17.</label><mixed-citation publication-type="journal" id="r17">
+<string-name name-style="western">
+<surname>Nawrot</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eastwood</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal> (<year>2003</year>) <article-title>Effects of caffeine on human health</article-title>. <source>Food Addit Contam</source>
+<volume>20</volume>, <fpage>1</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">12519715</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/0265203021000007840</pub-id></mixed-citation></ref><ref id="ref18"><label>18.</label><mixed-citation publication-type="journal" id="r18">
+<string-name name-style="western">
+<surname>Unno</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kakuda</surname>
+<given-names>T</given-names>
+</string-name>, <etal>et al.</etal> (<year>1999</year>) <article-title>Metabolism of theanine, <italic toggle="yes">γ</italic>-glutamylethylamide, in rats</article-title>. <source>J Agric Food Chem</source>
+<volume>47</volume>, <fpage>1593</fpage>–<lpage>1596</lpage>.<pub-id pub-id-type="pmid">10564022</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf981113t</pub-id></mixed-citation></ref><ref id="ref19"><label>19.</label><mixed-citation publication-type="other" id="r19">
+<string-name name-style="western">
+<surname>Gazzaniga</surname>
+<given-names>M</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Ivry</surname>
+<given-names>RB</given-names>
+</string-name> (<year>2013</year>) <italic toggle="yes">Cognitive Neuroscience: The Biology of the Mind</italic>, 4th International Student Edition. New York, NY: W.W. Norton, Incorporated.</mixed-citation></ref><ref id="ref20"><label>20.</label><mixed-citation publication-type="book" id="r20">
+<string-name name-style="western">
+<surname>Lezak</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howieson</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bigler</surname>
+<given-names>ED</given-names>
+</string-name>, <etal>et al.</etal> (<year>2012</year>) <source>Neuropsychological Assessment</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref><ref id="ref21"><label>21.</label><mixed-citation publication-type="journal" id="r21">
+<string-name name-style="western">
+<surname>Einother</surname>
+<given-names>SJ</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Giesbrecht</surname>
+<given-names>T</given-names>
+</string-name> (<year>2013</year>) <article-title>Caffeine as an attention enhancer: reviewing existing assumptions</article-title>. <source>Psychopharmacol</source>
+<volume>225</volume>, <fpage>251</fpage>–<lpage>274</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00213-012-2917-4</pub-id><pub-id pub-id-type="pmid">23241646</pub-id></mixed-citation></ref><ref id="ref22"><label>22.</label><mixed-citation publication-type="journal" id="r22">
+<string-name name-style="western">
+<surname>Haskell</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>DO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Milne</surname>
+<given-names>AL</given-names>
+</string-name>, <etal>et al.</etal> (<year>2008</year>) <article-title>The effects of L-theanine, caffeine and their combination on cognition and mood</article-title>. <source>Biol Psychol</source>
+<volume>77</volume>, <fpage>113</fpage>–<lpage>122</lpage>.<pub-id pub-id-type="pmid">18006208</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.biopsycho.2007.09.008</pub-id></mixed-citation></ref><ref id="ref23"><label>23.</label><mixed-citation publication-type="journal" id="r23">
+<string-name name-style="western">
+<surname>Higashiyama</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Htay</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ozeki</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>2011</year>) <article-title>Effects of l-theanine on attention and reaction time response</article-title>. <source>J Funct Foods</source>
+<volume>3</volume>, <fpage>171</fpage>–<lpage>178</lpage>.</mixed-citation></ref><ref id="ref24"><label>24.</label><mixed-citation publication-type="journal" id="r24">
+<string-name name-style="western">
+<surname>Kahathuduwa</surname>
+<given-names>CN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dassanayake</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amarakoon</surname>
+<given-names>AMT</given-names>
+</string-name>, <etal>et al.</etal> (<year>2017</year>) <article-title>Acute effects of theanine, caffeine and theanine-caffeine combination on attention</article-title>. <source>Nutr Neurosci</source>
+<volume>20</volume>, <fpage>369</fpage>–<lpage>377</lpage>.<pub-id pub-id-type="pmid">26869148</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1028415X.2016.1144845</pub-id></mixed-citation></ref><ref id="ref25"><label>25.</label><mixed-citation publication-type="journal" id="r25">
+<string-name name-style="western">
+<surname>Kahathuduwa</surname>
+<given-names>CN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weerasinghe</surname>
+<given-names>VS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dassanayake</surname>
+<given-names>TL</given-names>
+</string-name>, <etal>et al.</etal> (<year>2016</year>) <article-title>High doses of theanine improve visual stimulus discrimination in a dose-dependent manner</article-title>. <source>FASEB J</source>
+<volume>30</volume>, 1284–3.</mixed-citation></ref><ref id="ref26"><label>26.</label><mixed-citation publication-type="journal" id="r26">
+<string-name name-style="western">
+<surname>Dassanayake</surname>
+<given-names>TL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kahathuduwa</surname>
+<given-names>CN</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Weerasinghe</surname>
+<given-names>VS</given-names>
+</string-name> (<year>2022</year>) <article-title>L-theanine improves neurophysiological measures of attention in a dose-dependent manner: a double-blind, placebo-controlled, crossover study</article-title>. <source>Nutr Neurosci</source>
+<volume>25</volume>, <fpage>698</fpage>–<lpage>708</lpage>.<pub-id pub-id-type="pmid">32777998</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1028415X.2020.1804098</pub-id></mixed-citation></ref><ref id="ref27"><label>27.</label><mixed-citation publication-type="journal" id="r27">
+<string-name name-style="western">
+<surname>Kahathuduwa</surname>
+<given-names>CN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dhanasekara</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chin</surname>
+<given-names>SH</given-names>
+</string-name>, <etal>et al.</etal> (<year>2018</year>) <article-title>l-Theanine and caffeine improve target-specific attention to visual stimuli by decreasing mind wandering: a human functional magnetic resonance imaging study</article-title>. <source>Nutr Res</source>
+<volume>49</volume>, <fpage>67</fpage>–<lpage>78</lpage>.<pub-id pub-id-type="pmid">29420994</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nutres.2017.11.002</pub-id></mixed-citation></ref><ref id="ref28"><label>28.</label><mixed-citation publication-type="journal" id="r28">
+<string-name name-style="western">
+<surname>Kelly</surname>
+<given-names>SP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomez-Ramirez</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montesi</surname>
+<given-names>JL</given-names>
+</string-name>, <etal>et al.</etal> (<year>2008</year>) <article-title>L-theanine and caffeine in combination affect human cognition as evidenced by oscillatory <italic toggle="yes">α</italic>-band activity and attention task performance</article-title>. <source>J Nutr</source>
+<volume>138</volume>, <fpage>1572S</fpage>–<lpage>1577S</lpage>.<pub-id pub-id-type="pmid">18641209</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jn/138.8.1572S</pub-id></mixed-citation></ref><ref id="ref29"><label>29.</label><mixed-citation publication-type="journal" id="r29">
+<string-name name-style="western">
+<surname>Einother</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martens</surname>
+<given-names>VE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rycroft</surname>
+<given-names>JA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2010</year>) <article-title>L-theanine and caffeine improve task switching but not intersensory attention or subjective alertness</article-title>. <source>Appetite</source>
+<volume>54</volume>, <fpage>406</fpage>–<lpage>409</lpage>.<pub-id pub-id-type="pmid">20079786</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.appet.2010.01.003</pub-id></mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal" id="r30">
+<string-name name-style="western">
+<surname>Giesbrecht</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rycroft</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rowson</surname>
+<given-names>MJ</given-names>
+</string-name>, <etal>et al.</etal> (<year>2010</year>) <article-title>The combination of L-theanine and caffeine improves cognitive performance and increases subjective alertness</article-title>. <source>Nutr Neurosci</source>
+<volume>13</volume>, <fpage>283</fpage>–<lpage>290</lpage>.<pub-id pub-id-type="pmid">21040626</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1179/147683010X12611460764840</pub-id></mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal" id="r31">
+<string-name name-style="western">
+<surname>Gomez-Ramirez</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higgins</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rycroft</surname>
+<given-names>JA</given-names>
+</string-name>, <etal>et al.</etal> (<year>2007</year>) <article-title>The deployment of intersensory selective attention: a high-density electrical mapping study of the effects of theanine</article-title>. <source>Clin Neuropharmacol</source>
+<volume>30</volume>, <fpage>25</fpage>–<lpage>38</lpage>.<pub-id pub-id-type="pmid">17272967</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.WNF.0000240940.13876.17</pub-id></mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal" id="r32">
+<string-name name-style="western">
+<surname>Sutton</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braren</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zubin</surname>
+<given-names>J</given-names>
+</string-name>, <etal>et al.</etal> (<year>1965</year>) <article-title>Evoked-potential correlates of stimulus uncertainty</article-title>. <source>Science</source>
+<volume>150</volume>, <fpage>1187</fpage>–<lpage>1188</lpage>.<pub-id pub-id-type="pmid">5852977</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.150.3700.1187</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="journal" id="r33">
+<string-name name-style="western">
+<surname>Kutas</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>G</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Donchin</surname>
+<given-names>E</given-names>
+</string-name> (<year>1977</year>) <article-title>Augmenting mental chronometry: the P300 as a measure of stimulus evaluation time</article-title>. <source>Science</source>
+<volume>197</volume>, <fpage>792</fpage>–<lpage>795</lpage>.<pub-id pub-id-type="pmid">887923</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.887923</pub-id></mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="journal" id="r34">
+<string-name name-style="western">
+<surname>Polich</surname>
+<given-names>J</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Criado</surname>
+<given-names>JR</given-names>
+</string-name> (<year>2006</year>) <article-title>Neuropsychology and neuropharmacology of P3a and P3b</article-title>. <source>Int J Psychophysiol</source>
+<volume>60</volume>, <fpage>172</fpage>–<lpage>185</lpage>.<pub-id pub-id-type="pmid">16510201</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijpsycho.2005.12.012</pub-id></mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="journal" id="r35">
+<string-name name-style="western">
+<surname>Karunaratne</surname>
+<given-names>UW</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Dassanayake</surname>
+<given-names>TL</given-names>
+</string-name> (<year>2025</year>) <article-title>Effect of L-theanine on selective attention in a traffic-related reaction task in sleep-deprived young adults: a double-blind placebo-controlled, crossover study</article-title>. <source>Nutr Neurosci</source>
+<volume>28</volume>, <fpage>471</fpage>–<lpage>480</lpage>.<pub-id pub-id-type="pmid">39052627</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1028415X.2024.2383080</pub-id></mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal" id="r36">
+<string-name name-style="western">
+<surname>Poh</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chong</surname>
+<given-names>PLH</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Chee</surname>
+<given-names>MWL</given-names>
+</string-name> (<year>2016</year>) <article-title>Sleepless night, restless mind: effects of sleep deprivation on mind wandering</article-title>. <source>J Exp Psychol Gen</source>
+<volume>145</volume>, <fpage>1312</fpage>–<lpage>1318</lpage>.<pub-id pub-id-type="pmid">27359128</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1037/xge0000207</pub-id></mixed-citation></ref><ref id="ref37"><label>37.</label><mixed-citation publication-type="journal" id="r37">
+<string-name name-style="western">
+<surname>Peng</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dai</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ba</surname>
+<given-names>Y</given-names>
+</string-name>, <etal>et al.</etal> (<year>2020</year>) <article-title>Effect of sleep deprivation on the working memory-related N2-P3 components of the event-related potential waveform</article-title>. <source>Front Neurosci</source>
+<volume>14</volume>, <fpage>469</fpage>.<pub-id pub-id-type="pmid">32508572</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnins.2020.00469</pub-id><pub-id pub-id-type="pmcid">PMC7248549</pub-id></mixed-citation></ref><ref id="ref38"><label>38.</label><mixed-citation publication-type="journal" id="r38">
+<string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>J</given-names>
+</string-name> (<year>1992</year>) <article-title>A power primer</article-title>. <source>Psychol Bull</source>
+<volume>112</volume>, <fpage>155</fpage>–<lpage>159</lpage>.<pub-id pub-id-type="pmid">19565683</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1037//0033-2909.112.1.155</pub-id></mixed-citation></ref><ref id="ref39"><label>39.</label><mixed-citation publication-type="journal" id="r39">
+<collab>World Medical Association</collab> (<year>2013</year>) <article-title>World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects</article-title>. <source>JAMA</source>
+<volume>310</volume>, <fpage>2191</fpage>–<lpage>2194</lpage>.<pub-id pub-id-type="pmid">24141714</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.2013.281053</pub-id></mixed-citation></ref><ref id="ref40"><label>40.</label><mixed-citation publication-type="journal" id="r40">
+<string-name name-style="western">
+<surname>Hindmarch</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quinlan</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>KL</given-names>
+</string-name>, <etal>et al.</etal> (<year>1998</year>) <article-title>The effects of black tea and other beverages on aspects of cognition and psychomotor performance</article-title>. <source>Psychopharmacol</source>
+<volume>139</volume>, <fpage>230</fpage>–<lpage>238</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s002130050709</pub-id><pub-id pub-id-type="pmid">9784078</pub-id></mixed-citation></ref><ref id="ref41"><label>41.</label><mixed-citation publication-type="journal" id="r41">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siddle</surname>
+<given-names>DAT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gourley</surname>
+<given-names>M</given-names>
+</string-name>, <etal>et al.</etal> (<year>1992</year>) <article-title>P300 and traffic scenes: the effect of temazepam</article-title>. <source>Biol Psychol</source>
+<volume>33</volume>, <fpage>225</fpage>–<lpage>240</lpage>.<pub-id pub-id-type="pmid">1525297</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0301-0511(92)90034-r</pub-id></mixed-citation></ref><ref id="ref42"><label>42.</label><mixed-citation publication-type="journal" id="r42">
+<string-name name-style="western">
+<surname>Martin</surname>
+<given-names>FH</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Siddle</surname>
+<given-names>DA</given-names>
+</string-name> (<year>2003</year>) <article-title>The interactive effects of alcohol and temazepam on P300 and reaction time</article-title>. <source>Brain Cogn</source>
+<volume>53</volume>, <fpage>58</fpage>–<lpage>65</lpage>.<pub-id pub-id-type="pmid">14572503</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0278-2626(03)00203-3</pub-id></mixed-citation></ref><ref id="ref43"><label>43.</label><mixed-citation publication-type="journal" id="r43">
+<string-name name-style="western">
+<surname>Klem</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lüders</surname>
+<given-names>HO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jasper</surname>
+<given-names>HH</given-names>
+</string-name>, <etal>et al.</etal> (<year>1999</year>) <article-title>The ten-twenty electrode system of the International Federation. The International Federation of Clinical Neurophysiology</article-title>. <source>Electroencephalogr Clin Neurophysiol Suppl</source>
+<volume>52</volume>, <fpage>3</fpage>–<lpage>6</lpage>.<pub-id pub-id-type="pmid">10590970</pub-id>
+</mixed-citation></ref><ref id="ref44"><label>44.</label><mixed-citation publication-type="journal" id="r44">
+<string-name name-style="western">
+<surname>Stanislaw</surname>
+<given-names>H</given-names>
+</string-name> &amp; <string-name name-style="western">
+<surname>Todorov</surname>
+<given-names>N</given-names>
+</string-name> (<year>1999</year>) <article-title>Calculation of signal detection theory measures</article-title>. <source>Behav Res Methods Instrum Comput</source>
+<volume>31</volume>, <fpage>137</fpage>–<lpage>149</lpage>.<pub-id pub-id-type="pmid">10495845</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3758/bf03207704</pub-id></mixed-citation></ref><ref id="ref45"><label>45.</label><mixed-citation publication-type="journal" id="r45">
+<string-name name-style="western">
+<surname>Polich</surname>
+<given-names>J</given-names>
+</string-name> (<year>2007</year>) <article-title>Updating P300: an integrative theory of P3a and P3b</article-title>. <source>Clin Neurophysiol</source>
+<volume>118</volume>, <fpage>2128</fpage>–<lpage>2148</lpage>.<pub-id pub-id-type="pmid">17573239</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.clinph.2007.04.019</pub-id><pub-id pub-id-type="pmcid">PMC2715154</pub-id></mixed-citation></ref><ref id="ref46"><label>46.</label><mixed-citation publication-type="journal" id="r46">
+<string-name name-style="western">
+<surname>Michon</surname>
+<given-names>JA</given-names>
+</string-name> (<year>1989</year>) <article-title>Explanatory pitfalls and rule-based driver models</article-title>. <source>Accid Anal Prev</source>
+<volume>21</volume>, <fpage>341</fpage>–<lpage>353</lpage>.<pub-id pub-id-type="pmid">2669785</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0001-4575(89)90025-0</pub-id></mixed-citation></ref><ref id="ref47"><label>47.</label><mixed-citation publication-type="journal" id="r47">
+<string-name name-style="western">
+<surname>Vermeeren</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Hanlon</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Declerck</surname>
+<given-names>AC</given-names>
+</string-name>, <etal>et al.</etal> (<year>1995</year>) Acute effects of zolpidem and flunitrazepam on sleep, memory and driving performance, compared to those of partial sleep deprivation and placebo. <source>Acta Therapeutica</source>
+<volume>21</volume>, <fpage>47</fpage>–<lpage>64</lpage>.</mixed-citation></ref><ref id="ref48"><label>48.</label><mixed-citation publication-type="journal" id="r48">
+<string-name name-style="western">
+<surname>Jongen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vermeeren</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Sluiszen</surname>
+<given-names>NN</given-names>
+</string-name>, <etal>et al.</etal> (<year>2017</year>) A pooled analysis of on-the-road highway driving studies in actual traffic measuring standard deviation of lateral position (i.e. ‘weaving’) while driving at a blood alcohol concentration of 0·5 g/l. <source>Psychopharmacology</source>
+<volume>234</volume>, <fpage>837</fpage>–<lpage>844</lpage>.<pub-id pub-id-type="pmid">28070617</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00213-016-4519-z</pub-id><pub-id pub-id-type="pmcid">PMC5306436</pub-id></mixed-citation></ref><ref id="ref49"><label>49.</label><mixed-citation publication-type="journal" id="r49">
+<string-name name-style="western">
+<surname>Silber</surname>
+<given-names>BY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papafotiou</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Croft</surname>
+<given-names>RJ</given-names>
+</string-name>, <etal>et al.</etal> (<year>2005</year>) <article-title>The effects of dexamphetamine on simulated driving performance</article-title>. <source>Psychopharmacol</source>
+<volume>179</volume>, <fpage>536</fpage>–<lpage>543</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00213-004-2061-x</pub-id><pub-id pub-id-type="pmid">15614573</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -181,3 +181,165 @@ Done through all three levels; the report is at **version 4**. Theme file: `conn
 **Overlap with future `Notes.md` topics:** `legume_intercrop` and `organic_fert` belong to "Farming inputs", and the ancient-garden comparison (TE7) to "Plant age, ancient trees". Reuse these nodes rather than creating duplicates when those topics come up.
 
 **Next unfinished item in `Notes.md`:** Water (brewing-water chemistry: magnesium, hardness, iron). After that come the candidate themes (cultivar, farming inputs, harvest, processing, storage, brewing, safety, effects on the drinker).
+
+## 11. Session 2, continued: Brewing water
+
+Done through all three levels; the report is at **version 5** (lede now mentions brewing water and clarity). Theme file: `connections/water.md` (WA1–WA6). Sources are in index section 10 (6 papers; dlugaszek2024 ✗ Springer-blocked), with notes in `reading-notes.md`. Search logs: `search-log/2026-09-28_water_openalex_1/2.json`.
+
+**Matrix changes**
+- New categories **`brewing`** (cause) and **`infusion`** (effect), added to both order lists in `build_matrix.py`. New nodes: `water_alkalinity` (ALK-W), `water_minerals` (HARD-W), `water_iron` (IRON-W), `infusion_browning`, `infusion_turbidity`. Edges are chains WA1–WA5.
+- New outcome **`clarity`** (CLARITY) in `outcomes.csv`. Relevance weights: `infusion_browning → green_colour −1.0 D`, `infusion_turbidity → clarity −1.0 D`.
+- `relevance_matrix.py` now gives pest-category causes an identity edge (`self_edges`), and `propagate` takes `nodes`.
+
+**Verdicts on the brief's examples**
+- "High Mg → sweeter": only partly supported. Mineral-rich tap water made green tea taste sweeter because it extracted about half the EGCG, so the tea was less bitter (franks2019). No open-access study isolates Mg, and Yin 2014 (cited) reports the opposite for Ca.
+- "Hard water + iron → darker": the darkening is well supported and driven by alkalinity (cabrera2021, ma2024 r = −0.91 to −0.98). There are no open-access data on iron and colour; the only iron data is an aroma hump at 0.1 mg/L Fe³⁺.
+
+**New helpers in `scripts/`** (the scratchpad copies were lost between sessions):
+- `oa_check.py`: reads "key DOI-or-title" lines on stdin and prints OA status, licence, PMCID and year.
+- `jats_text.py`: converts JATS XML to text, including tables in `floats-group`.
+
+**Next unfinished item in `Notes.md`:** the candidate themes, starting with **Cultivar and genetics**, then farming inputs, harvest, processing, storage, brewing (temperature/time; reuse the `brewing` category), safety (dissolved As and metals from bai2023 fit here) and effects on the drinker.
+
+## 12. Session 2, continued: Cultivar and genetics
+
+Done through all three levels; the report is at **version 6** (the intro now starts with "How cultivar, shade, …"). Theme file: `connections/cultivar.md` (CV1–CV5). Sources are in index section 11 (14 new papers; the Enshi cultivar study was already `li2022` in section 5 and is reused), with notes in `reading-notes.md`. Search logs: `search-log/2026-09-29_cultivar_openalex_1/2.json`.
+
+**Matrix changes**
+- New category **`genotype`**, in both order lists in `build_matrix.py`. New cause nodes: `var_assamica` (ASSAMICA), `albino_cultivar` (ALBINO), `purple_cultivar` (PURPLE), `theobromine_type` (NO-CAF). Edges are chains CV1–CV4.
+- The aliases `albino|chlorina` moved from `chlorophyll` to `albino_cultivar`.
+- `chlorophyll → theanine` and `chlorophyll → free_aa` were upgraded from `? C` to tier A (huang2023: r < −0.8).
+- `relevance.csv`: `theobromine → bitterness` is now `0 ± C` (zeng2022: caffeine-free wild tea was the most bitter).
+- CV5 (cultivar spread under one process) has no matrix node, because it has no direction; it lives in the theme file only.
+
+**Verdicts on the brief's examples**
+- "var. sinensis vs var. assamica": the Assam type has +47 % catechins and 2.5–9× the flavonol glycosides. It does **not** differ in caffeine or theanine (136 and 339 accessions). The EGCG result conflicts between sources.
+- "Albino/yellow → more theanine, fewer catechins": supported (theanine ×2.8, catechins −37 %, EGCG −47 %; li2019).
+
+**Tooling**
+- New `scripts/oa_search.py`: OpenAlex OA search that retries on HTTP 429 and writes the search-log JSON. Input is "key<TAB>query" lines on stdin.
+- `jats_text.py` skips tables inside some XML; dump `table-wrap` elements directly when a paper's tables are missing.
+- Python's `csv.writer` writes CRLF by default. Pass `lineterminator="\n"` or convert afterwards, or the whole CSV shows as changed in git.
+- Check the index for an existing DOI before adding a paper (this is how the `li2022` duplicate was caught).
+
+**Next unfinished item in `Notes.md`:** Farming inputs (nitrogen fertilisation → theanine and umami; organic vs conventional). Reuse `nitrogen`, `organic_fert` and `legume_intercrop`.
+
+## 13. Session 3: Harvest decisions
+
+Done through all three levels; the report is at **version 7** (the lede now names harvest season, plucking standard, machine harvesting and tree age). Theme file: `connections/harvest.md` (HV1–HV10). Sources are in index section 12 (26 papers; 5 open-access papers blocked, marked ✗). Notes are in `reading-notes.md`, and the search logs are `search-log/2026-09-29_harvest_1/2.json`. **Google Scholar worked again** (no CAPTCHA); OpenAlex was used only for OA status and returned many HTTP 503s (retry with waits).
+
+**Matrix changes**
+- New category **`harvest`** (in both order lists in `build_matrix.py`; the report template's `CATEGORY_NAMES` now also labels harvest, genotype, soil, brewing and infusion). `summer` moved from `climate` to `harvest`.
+- New nodes: `autumn` (AUTUMN), `late_spring` (LATE-SPR), `coarse_plucking` (COARSE), `stem_inclusion` (STEMS), `machine_harvest` (MACHINE), all harvest category; `tree_age` (TREE-AGE, plant-state). `tree_age` is not `plantation_age` (soil sickness from monoculture).
+- The four old `summer` edges were replaced by measured ones: theanine is now **−0.75 A** (was ±), catechins +0.5 A, EGCG +0.75 A, and caffeine is now **±** (was +0.5).
+- Pruning gained measured edges from pruned vs unpruned bushes (li2022-unprune): amino acids −0.75 A, EGCG +0.5 A.
+- The key `zhou2024` was already taken (leaf-spot paper), so the mechanisation paper is **`zhou2024-mech`**.
+
+**Verdicts on the brief**
+- Theanine season conflict: **spring vs summer settled** (summer ×0.55–0.56, two HPLC studies); **spring vs autumn still open** (China lower, Mississippi higher).
+- Machine vs hand: a non-selective cutter caused ≥ 50 % metabolite losses and 66 % low-grade tea (vs 9 %), but hand-held shears lost only 1–3 %. Selectivity is what matters.
+- Ancient trees: panels agree on a sweeter, mellower cup (small margins; fragrance fainter). The chemistry is inconsistent apart from lower EGCG. Unpruned bushes alone gave +53 % amino acids.
+
+**Known quirks**
+- Level ③ gives coarse plucking as *less* bitter (via caffeine), but the panels said more bitter. This is documented in harvest.md HV6 and not tuned.
+- In this project "autumn" can mean August (huang2025) or October (yin2022); see harvest.md HV2.
+
+**Parallel sessions:** another session (processing theme) ran at the same time. By agreement it takes index section 13, HANDOVER section 14 and report version 8. Re-read the CSVs before writing, and append rather than rewrite shared files.
+
+**Next unfinished item in `Notes.md`:** Farming inputs (nitrogen, organic vs conventional; reuse `nitrogen`, `organic_fert`, `legume_intercrop`). Processing is under way in the other session.
+
+## 14. Session 3 (parallel): Processing
+
+Done through all three levels; the report is at **version 8** (the lede adds "how withering, oxidation and drying shape it"). Theme file: `connections/processing.md` (PR1–PR7). Sources are in index section 13 (12 papers; lee2019 ✗, Springer blocked), with notes in `reading-notes.md`. Scope agreed with the Storage session: this theme covers enzymatic processing only (withering, fixing, rolling, oxidation, drying); pile fermentation and ageing are theirs.
+
+**Matrix changes**
+- New category **`processing`**, in both order lists and in the template's `CATEGORY_NAMES`. Cause nodes: `withering` (WITHER), `sun_withering` (SUN-WITHER), `oxidation` (OXID), `ferment_temp` (FERM-TEMP), `drying` (DRYING). New taste nodes: `theaflavins`, `thearubigins`, `theabrownins`. Chains PR1–PR5; fixing (PR6) has no node because it is a trade-off with no single direction.
+- `relevance.csv`: theaflavins → clarity +0.75 A (brightness, zhu2022-fe R² > 0.7); theaflavins → astringency +0.5 ? C; thearubigins → clarity −0.5 ~ B; theabrownins → clarity −0.75 A. The `clarity` outcome ("clarity and brightness") now covers black-tea brightness as well as haze.
+- `scripts/relevance_matrix.py`: `POST_HARVEST = {"processing", "brewing", "storage"}`. Causes in these categories skip grower outcomes (yield, pest). Without it, drying → free amino acids → leafhopper attraction produced a nonsense "pest pressure" cell.
+
+**Verdicts on the brief's examples**
+- "Withering degree and temperature → aroma, amino acids": amino acids +17–32 % (Phe ×39); linalool ∩, +61 % at 10 h; best at 66–70 % moisture or 8–10 h. Theanine falls in black tea (−23 %). Consumers did not notice the difference (ntezimana2021). No open-access paper isolated withering *temperature*; only degree, time and light.
+- "Oxidation time and temperature → theaflavins/thearubigins, colour, briskness": polyphenols −46 % with more oxygen, redness +37 %; theaflavins ∩ (peak ~3.5 h); 20 → 30 °C cuts theaflavins 58 %. Briskness is only a cited claim.
+
+**Tooling**
+- The OpenAlex daily quota ran out (HTTP 429 with Retry-After ~67,700 s). `scripts/oa_search.py` now gives up if asked to wait more than 300 s. The new `scripts/epmc_search.py` searches the Europe PMC open-access subset (same "key<TAB>query" input; prints licences). Use `TITLE:` field queries, because full-text matches are noisy.
+- Europe PMC also throttles (503s, empty bodies). NCBI efetch (`db=pmc`) and Crossref were reliable for full texts and metadata.
+- The Artifact publish is refused when another session has published since. Diff against the saved copy, Read part of it, then republish.
+
+**Next unfinished items in `Notes.md`:** Farming inputs (unless the parallel session takes it); Brewing beyond water; Safety; Effects on the drinker. Storage is in progress in the parallel session (index 14, HANDOVER 15, report v9).
+
+## 15. Session 3: Storage, ageing and microbes
+
+Done through all three levels; the report is at **version 9** (the lede adds "how pile fermentation and years of storage transform it"). Theme file: `connections/storage.md` (ST1–ST8). Sources are in index section 14 (24 papers; 9 open-access papers blocked, ✗). Notes are in `reading-notes.md`. Search logs: `search-log/2026-09-29_storage_1.json` (Scholar) and `_storage_epmc_1.json` (Europe PMC). OpenAlex's daily quota was used up, so licences were checked through Europe PMC (`isOpenAccess`, `license`) and Crossref (`license` URLs).
+
+**Matrix changes**
+- New category **`storage`** (both order lists in `build_matrix.py`; it was already in `POST_HARVEST` in `relevance_matrix.py`). New causes: `pile_fermentation` (PILE-FERM), `fungal_flowering` (FLOWERING), `aging_raw` (AGE-RAW), `aging_ripe` (AGE-RIPE), `shelf_time` (SHELF), `storage_temp` (STORE-T).
+- New effect `aged_aroma` (aroma) and new drinker **outcome `aged_note`** ("Aged / woody / stale aroma") with `aged_aroma → aged_note 1.0 D`. Also `theabrownins → astringency −0.25 ? C`.
+- Reuses the processing session's `theaflavins`, `thearubigins`, `theabrownins` nodes.
+- Raw and ripe ageing are separate causes because they differ (ripe tea has already lost its catechins; raw tea still browns).
+- Do not add "ageing" as an alias: it normalises to "age" and collides with `tree_age`.
+
+**Verdicts on the brief**
+- Pile fermentation is the biggest chemical change in the project (EGCG ×0.02, theabrownins ×5), and caffeine survives it.
+- Ageing follows a hump (raw pu-erh dips at 3–5 yr and peaks at 9; ripe pu-erh balances at ~15; Kejia green tea is best at 10 of 20 yr).
+
+**Known quirks**
+- Level ③ cannot reproduce the sweetness that panels report after fermentation or ageing (the sugar edge is ±). Documented in storage.md ST2 and README link 20, as for FG3 and WA6.
+- Green tea `shelf_time` shows only "less bitter/astringent" at level ③; its real losses (colour, fresh aroma) lack open-access numbers.
+
+## 16. Session 3 (parallel): Effects on the drinker
+
+(Section 15 is reserved for the Storage theme, which the parallel session is writing.)
+
+Built through all three levels. **No separate report version:** Storage's **version 9** was built with these CSVs already in place, and a rebuild after it was byte-identical, so version 9 carries this theme. Theme file: `connections/drinker.md` (DRINK1–DRINK6). Sources are in index section 15 (10 papers; the classic isotope trials are paywalled or bronze and are used only via delimont2017), with notes in `reading-notes.md`. Search: Europe PMC (`search-log/2026-09-29_drinker_epmc_1/2.json`).
+
+**Matrix changes (no new category or nodes)**
+- `outcomes.csv`: `stimulant` is relabelled **"Alertness and attention (caffeine kick)"** (short ALERT). New drinker outcomes: **`calm`** (CALM, "Calm / stress relief") and **`iron_absorption`** (IRON, "Iron absorbed from a meal").
+- `relevance.csv`:
+  - caffeine → stimulant is upgraded to A (payne2025, dodd2015); theanine → stimulant 0 ± A (helps alone, cancels caffeine at tea doses).
+  - theanine → calm +0.25 ? B; caffeine and EGCG → calm −0.25 ? C (the CE/TA claim).
+  - polyphenols → iron −1.0 A (black tea −61 to −72 %); total_catechins → iron −0.5 ± A (green tea n.s.); thearubigins → iron −1.0 ~ D, so oxidation shows as offsetting for iron instead of falsely "iron-friendly".
+- CSV quoting: the committed `relevance.csv` and `outcomes.csv` quote the basis / more_means column. Rewriting a whole file with `csv.writer` changes the quoting of every row. Restore unchanged rows from `git show HEAD:` or append only.
+
+**Verdicts on the brief's examples**
+- "Caffeine + L-theanine → alertness, mood": small-to-moderate attention gain (SMD 0.20–0.71, hour 2), mostly caffeine. At 1–2-cup doses, theanine cancelled caffeine's gains in one RCT. Trial theanine doses (100–200 mg) equal 7–20 ordinary cups, but one 60 mL gyokuro (~170 mg).
+- "Tea polyphenols → less non-haem iron": strong for single meals (black tea −61 to −72 %; green tea −26 % n.s.). Weak for iron status (ferritin −10 to −15 % at ≥ 3 cups/day; deficiency OR n.s.).
+
+**Next unfinished items in `Notes.md`:** Farming inputs; Brewing beyond water (temperature, steep time, milk); Safety of what's in the cup.
+
+**Findings export (2026-09-29):** `scripts/export_findings.py` writes `connections/findings.csv`, one row per table row across all theme files plus README's conflicts (897 rows: 123 summary, 696 link, 78 conflict). Columns: theme, file, chain_id, section, row_type, finding, direction, magnitude, conditions, source, tier, cup_meaning, side_a, side_b, reason, other. Re-run it after adding or editing a theme.
+
+**Evidence graph (2026-09-29):** `connections/graph/`, see its README. `scripts/build_graph.py` builds the canonical vocabulary (122 nodes: variable, unit/levels, polarity, stage, groups), a label map from each document's wording to nodes (with contrast and scope qualifiers), and one edge per claim per document: 567 claims over 409 pairs from 125 documents, with 34 contradicting pairs kept as parallel edges. It also writes `tea.graphml`. `scripts/query_graph.py` loads it into networkx from the project's `.venv/` (added to `.gitignore`). The hand-edited inputs are `graph/vocabulary_curation.csv` (add a row for every new node, or the build flags it) and `graph/claim_overrides.csv` (set the sign for each document on a new ± edge). Re-run `export_findings.py` and then `build_graph.py` after any theme or matrix change.
+
+**Graph audit and restructure (2026-09-29, report version 10):** see `connections/graph/README.md` and `audit.md`.
+- **Source fixes.** Document keys corrected in the cultivar theme and matrix (li2019 → li2019-xx, wang2014 → wang2014-ch, li2016 → li2016-ab). 9 sourced edges added to the matrix (PPO chain B5, machine harvest HV7, intercropping microclimate S12, summer → heat HV1). `ppo` has short code PPO.
+- **Graph layer.** 9 canonical variables group the level / range / scope nodes (e.g. temperature / heat / chilling → air_temperature). There are part_of / precursor_of / implies edges; chlorophyll's cross-cultivar edges are typed `association` and left out of causal paths. Bundled outcomes are split (leaf vs liquor colour, clarity vs brightness, floral vs honey); outcome:yield is merged into yield, and outcome:pest is an aggregate. Wrong roles fixed: tree_age and nerolidol are drivers, visible_damage is a state.
+- **Results (before → now).** One connected graph (was 120 + an island of 2). Mean outcomes reachable per driver 9.6 → 12.4 (3.9 → 6.5 on tier A/B claims). Drivers with no strong-evidence outcome 12 → 8 (humidity, leaf wetness, nitrogen, photoperiod, plucking, plucking interval, frost protection, water iron). There are 20 feedback loops (leafhopper ↔ leaf chemistry, fungus ↔ antifungal compounds). About half of driver → outcome pairs have paths that disagree in sign.
+- **When adding nodes.** Give each a row in `graph/vocabulary_curation.csv`, plus `variable_id` if it's a level or range of an existing variable. Then run `export_findings.py`, `build_graph.py` and `.venv/bin/python scripts/audit_graph.py`.
+
+**Cycle validation (2026-09-29):** `connections/graph/cycles.md`. 30 cycles once zero-sign ("no effect") pairs are left out. Only anthracnose ↔ anthocyanins is shown in both directions (li2023, same pathogen, gene manipulation in tea leaves). Leafhopper ↔ amino acids / callose and bud break ↔ frost are plausible, with one side measured or established physiology. The catechin / caffeine / theobromine ↔ anthracnose loops rest on in-vitro links and li2023 contradicts them in the leaf. 16 insect–fungal compositions are not real loops. Graph changes:
+- zero-sign pairs are excluded from paths and metrics, and second-hand "citing X" keys are no longer counted as documents;
+- claims carry `evidence_type` and `scope`, and a review claim is at most tier C;
+- new matrix edge: leafhopper infestation (12 h) → callose (chen2020), and a new structural link leafhopper numbers → short-term feeding;
+- `audit.md` grades each cycle by its weakest link.
+
+**Graph statistics page (2026-09-29):** https://claude.ai/artifact/GTVVuw2df5kmQaRrvqR2x5, built by `.venv/bin/python scripts/build_graph_stats.py` from the graph CSVs (template `scripts/graph_stats_template.html`, output `connections/graph/stats.html`). After rebuilding the graph, rerun it and republish the same file path, or pass the URL from a new session.
+
+## Report redesign: cup-first (2026-09-29, report version 12)
+
+The Leaf to Cup report (https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA) now opens on what reaches the drinker. The matrices moved to an "Evidence" appendix.
+- **Your cup** (default view): pick an outcome grouped as Taste / Aroma / Look / In your body / For the grower. The page lists the levers that raise it and the levers that lower it, strongest first, each with a confidence label (measured, figure only, claim, disputed, opposing routes) and an expandable trail: lever → compound (value, tier, paper) × compound → outcome weight. Alongside, "What carries it" lists the compound weights. The URL hash deep-links to an outcome, e.g. `#bitterness`.
+- **By lever**: the whole cup profile of one lever. Only real levers appear, in 8 groups (Cultivar & plant, Place soil & weather, Growing practice, Pests & disease, Harvest, Processing, Storage & ageing, Brewing). Hormones, signals, defences and physiology stay in the matrices. The URL hash deep-links to a lever, e.g. `#shade`.
+- **Outcomes split at the source.** outcomes.csv has a new `group` column and the atomic outcomes leaf_colour, liquor_colour, clarity, brightness, floral and honey (replacing green_colour and the combined clarity and floral outcomes). Now 17 outcomes. The graph's retarget rules and extra outcome nodes for these were removed.
+- **Where things live.** `scripts/build_report.py` builds the new views in `cup_level()`, using the same one-hop scoring as level ③ but per lever. Lever groups are in `LEVER_GROUPS` / `lever_group()`; new cause categories must be mapped there or they stay out of the cup views.
+- **The lede is no longer a topic list.** Don't `sed` new topics into it; new outcomes and levers appear automatically.
+
+## Evidence map and topics (2026-09-30)
+
+The evidence graph is drawn as an explorable network: https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh (version 1). Build it with `python3 scripts/build_graph_map.py` (template `scripts/graph_map_template.html`, output `connections/graph/map.html`), then republish the same file path, or pass the URL from a new session.
+- **What it shows.** Cytoscape.js with the fCoSE layout. Each topic is a box; nodes are coloured and shaped by kind; lines are coloured by direction (raises, lowers, papers disagree, no effect), thicker with more papers, and dashed or dotted when the best evidence is a review or an inference. A switch shows one line per paper, so contradictions appear as parallel lines. Clicking a node lists its links and traces causes up or effects down (1–3 steps or all), grouped by topic. Clicking a line lists every paper's claim with magnitude, conditions, notes file, chain and citation. Filters cover topics, evidence tier, structure links, associations, variables and contested links only. The URL hash deep-links to a node (`#outcome.umami`) or a topic (`#topic.biology`).
+- **Topics are part of the vocabulary.** `connections/graph/topics.csv` lists the `Notes.md` categories in order (biology, terroir, water, cultivar, farming inputs, harvest, processing, storage, brewing, safety, drinker), plus the shared layers chemistry, cup and grower, with each topic's theme files. Every node has a `topic` in `vocabulary_curation.csv` or `variables.csv`. `nodes.csv` and the GraphML carry it. Each claim in `edges.csv` carries `theme`, the file of its chain.
+- **How nodes were assigned.** A node goes to the topic whose theme files supply most of its claims. Where `Notes.md` names an item under a topic, that wins: altitude and UV-B → terroir; nitrogen, organic fertiliser and legume green manure → farming inputs; plucking, plucking interval, pruning and tree age → harvest. Compounds go to chemistry, sensory outcomes to cup, body outcomes to drinker, and yield and pest pressure to grower. Brewing and Safety have no nodes yet.
+- **When adding a theme.** List the new theme file under its topic in `topics.csv`, and give every new node a `topic`. `build_graph.py` stops otherwise, and suggests a topic from the node's claims.
+- **Chain ids renamed.** drinker.md used DR1–DR6, the same ids as drought-heat.md. It now uses DRINK1–DRINK6 (also in README cross-link 18 and section 16 above). `export_findings.py` accepts longer prefixes and stops if two theme files share a chain id. Graph nodes and edges were unchanged by the rename.
+- **Audit output is now stable.** Cycles are listed rotated to their smallest node and sorted, so reruns give identical files. The Before column only appears when the audit is given the pre-restructure snapshot (`audit_graph.py BEFORE_DIR`). That snapshot lives in a session scratchpad, not in the repo.

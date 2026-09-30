@@ -57,10 +57,13 @@ Evidence tiers (A–D) are defined in `connections/README.md`.
 | ALT | Altitude (higher) | climate |
 | SUN-HRS | Sunshine hours (more; less cloud) | climate |
 | LEAF-WET | Leaf wetness duration (longer) | climate |
-| SUMMER | Summer harvest (vs spring) | climate |
 | SOIL-PH | Soil pH (higher; tea range ~3.3–6.5) | soil |
 | SOIL-FERT | Soil fertility (organic matter, available N and P) | soil |
 | MONOCROP | Years of continuous tea monoculture (soil sickness) | soil |
+| ASSAMICA | Assam-type genotype (var. assamica, large leaf; vs China type / var. sinensis) | genotype |
+| ALBINO | Albino / yellow-leaf cultivar (chlorophyll-deficient shoots; vs green leaves) | genotype |
+| PURPLE | Purple-leaf cultivar (anthocyanin-rich shoots) | genotype |
+| NO-CAF | Theobromine-type genotype (caffeine-free relatives: cocoa tea, wild Camellia) | genotype |
 | N-FERT | Nitrogen fertilisation (more) | management |
 | PRUNE | Pruning | management |
 | PLUCK | Plucking (removing the shoot tip) | management |
@@ -69,6 +72,26 @@ Evidence tiers (A–D) are defined in `connections/README.md`.
 | LEGUME | Legume intercropping / green manure (soybean, vetch) | management |
 | ORG-FERT | Organic instead of chemical fertiliser (long-term) | management |
 | FROST-PROT | Frost protection (fans / wind machines) | management |
+| SUMMER | Summer harvest (vs spring) | harvest |
+| AUTUMN | Autumn harvest (vs spring) | harvest |
+| LATE-SPR | Later pick within the spring flush (weeks after the first pluck) | harvest |
+| COARSE | Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2) | harvest |
+| STEMS | Stems (internodes) kept in the plucked leaf | harvest |
+| MACHINE | Machine harvesting (non-selective cutter) instead of hand plucking | harvest |
+| WITHER | Withering degree / time (more moisture loss) | processing |
+| SUN-WITHER | Sun or light withering (vs indoor) | processing |
+| OXID | Oxidation extent in black-tea fermentation (longer, more oxygen) | processing |
+| FERM-TEMP | Fermentation temperature (higher, ~20–35 °C) | processing |
+| DRYING | Drying / firing (black tea) | processing |
+| PILE-FERM | Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days) | storage |
+| FLOWERING | Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum) | storage |
+| AGE-RAW | Years of storage: raw pu-erh, white and other unfermented teas | storage |
+| AGE-RIPE | Years of storage: ripe pu-erh and dark teas (already fermented) | storage |
+| SHELF | Months on the shelf (green tea, sealed) | storage |
+| STORE-T | Warmer storage (green tea; room / 40 °C vs refrigerated / frozen) | storage |
+| ALK-W | Brewing-water alkalinity / pH (bicarbonate) | brewing |
+| HARD-W | Brewing-water hardness and minerals (Ca, Mg, dissolved solids) | brewing |
+| IRON-W | Iron in brewing water | brewing |
 | FLUSH | New flush growing over older leaves | plant-state |
 | LEAF-AGE | Leaf age (lower position on the shoot) | plant-state |
 | CHL | Chlorophyll content | plant-state |
@@ -76,11 +99,13 @@ Evidence tiers (A–D) are defined in `connections/README.md`.
 | BUDBREAK | Bud break / active flushing (opposite of dormancy) | plant-state |
 | THICK | Leaf thickness / toughness | plant-state |
 | FROST | Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break) | plant-state |
+| TREE-AGE | Tree age (old or ancient trees vs young bushes) | plant-state |
 | FREE-AA | Free amino acids (total) | taste |
 | POLYPHEN | Total polyphenols | taste |
 | CATECH | Total catechins | taste |
 | ANTHO | Anthocyanins | taste |
 | CAFF | Caffeine | taste |
+| PPO | Polyphenol oxidase activity | defence |
 | ANTHRAC | Anthracnose / brown blight infection (Colletotrichum; mature leaves) | pest |
 | BLISTER | Blister blight infection (Exobasidium vexans; young shoot, field) | pest |
 | LEAFSPOT | Small leaf spot infection (Didymella segeticola; young shoot, field) | pest |
@@ -92,51 +117,62 @@ Rows are effects, columns are causes. Blank = no link found in the sources read.
 
 <div style="overflow-x:auto">
 
-| Effect ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-SHORT | LH-LONG | DAMAGE | WOUND | NEROL | JA | ABA | ZEATIN | GA | DREB17 | FARNES | DIENDIOL | TEMP | HEAT | CHILL | HUMID | DROUGHT | RAIN | MONSOON | SHORT-DAY | ALT | SUN-HRS | LEAF-WET | SUMMER | SOIL-PH | SOIL-FERT | MONOCROP | N-FERT | PRUNE | PLUCK | PLK-INT | INTERCROP | LEGUME | ORG-FERT | FROST-PROT | FLUSH | LEAF-AGE | CHL | PHOTOSYN | BUDBREAK | THICK | FROST | FREE-AA | POLYPHEN | CATECH | ANTHO | CAFF | ANTHRAC | BLISTER | LEAFSPOT | GREY-BLT |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Free amino acids (total)** | +0.5~ |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  | -0.5~ |  |  |  | +0.5? |  |  |  | +0.5~ | +0.5 | -0.5~ |  |  |  |  | +1 | +0.5 | +0.5~ |  |  |  | -0.75? |  |  |  | -0.75? |  |  |  |  |  |  | -0.5 | -0.75 |  |
-| **Total polyphenols** | -0.5~ |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | +0.5~ |  |  |  |  |  | +0.5~ |  |  | -0.5~ | -0.5? |  |  |  |  | -0.25 |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |
-| **Theanine** | +0.5~ |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  | -0.5? | -0.75 | 0± |  | -0.5 |  |  |  | 0 |  |  | 0± |  |  | -0.5~ | +0.5? |  |  |  |  |  |  |  |  | -0.5~ | -0.75? |  |  |  |  |  |  |  |  |  |  | -0.5 | -1 |  |
-| **Total catechins** | -0.5~ | -0.25 | +0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  | 0± |  | -0.5? |  | 0± | -0.75 |  |  | 0± |  |  | +0.5? | 0± |  |  |  | +0.5? |  |  | +1 |  |  |  |  | -0.5? | +0.5? |  |  |  |  |  |  |  |  |  |  | -0.5 | -0.25 |  |
-| **EGCG** | -0.5~ | -0.25 | +0.5~ |  | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  | +0.25 |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  | -0.5~ |  | +1 |  |  |  |  |  |  |  |  | -0.75 | -0.75 | -0.5~ | +1 |
-| **Non-galloylated catechins (C / EC / EGC)** |  | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | +0.5 | +0.75 |  |
-| **Flavonol glycosides** | -0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  | -1 |
-| **Anthocyanins** |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |
-| **Caffeine** | +0.5~ |  |  |  | 0 |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  | 0± | 0± |  |  | -0.5? |  |  | +0.5~ | 0± |  |  |  | +0.5? |  |  |  | -0.5 | -0.5~ |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  | 0± | -0.5 | -0.5~ | +1 |
-| **Soluble sugars in the plucked shoot** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 | +0.5 |  |
-| **Theobromine** |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |
-| **α-farnesene** |  |  |  | +1 |  |  | +0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Diendiol I** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Terpene volatiles (floral / woody)** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  | 0± |  |  |  | +0.75 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |
-| **Hotrienol (formed in processing)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Green-leaf volatiles (grassy)** |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |
-| **Bound aroma precursors (glycosides)** | +0.5~ |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Total volatiles (overall aroma load)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 | -1 |  |
-| **Jasmonic acid** |  |  |  |  | 0 |  | +0.5~ | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 | +0.5? |  |  |
-| **CsDREB17 expression** |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Salicylic acid** |  |  |  |  | +0.5~ |  | 0 | 0 |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  | +0.5? |
-| **Glutathione** |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Polyphenol oxidase activity** |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Callose** |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |
-| **Lignin** |  |  |  |  |  |  |  | +0.5 |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Cuticular wax alkanes** |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Chlorophyll a/b ratio** | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Leaf / canopy temperature** | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Overwintering-leaf share of canopy photosynthesis** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Chlorophyll content** | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Photosynthesis (net rate / capacity)** | +0.5~ | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | -1 |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Bud break / active flushing (opposite of dormancy)** |  |  |  |  |  |  |  |  |  | 0± | +0.5~ | +0.5? | -0.5 |  |  | +0.5~ |  |  |  | -0.5? | +0.5? |  | -0.5~ |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |
-| **Leaf thickness / toughness** |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  | -0.75 |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |
-| **Visible leaf damage (hopperburn)** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Leafhopper pressure (population / feeding / survival)** | -0.5? |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | +1 | -1 |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | +0.5? | -0.5? |  |  | -0.5? |  |  |  |  |  |  |  |  | -0.5? |  | +0.5? | -0.5? |  |  |  |  |  |  |  |
-| **Anthracnose / brown blight infection (Colletotrichum; mature leaves)** |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | +0.5~ | -1~ |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5~ | -0.5~ |  |  |  |  |
-| **Blister blight infection (Exobasidium vexans; young shoot, field)** |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  | +1 |  |  |  |  | +0.5? | -1 | +1 |  |  |  |  |  | +0.5? | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Soluble sugars in the bud** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |
-| **Shoot growth (rate / weight)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  | -1 | +0.75 |  | -0.5~ | -0.5? |  |  |  | 0± |  | -0.5~ |  |  |  | +1 |  |  |  |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |
-| **Yield** |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  | -0.25 |  | -0.5? | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  | -0.75 | -0.75 |  |  |
-| **Soil pH (higher; tea range ~3.3–6.5)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Soil fertility (organic matter, available N and P)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Effect ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-SHORT | LH-LONG | DAMAGE | WOUND | NEROL | JA | ABA | ZEATIN | GA | DREB17 | FARNES | DIENDIOL | TEMP | HEAT | CHILL | HUMID | DROUGHT | RAIN | MONSOON | SHORT-DAY | ALT | SUN-HRS | LEAF-WET | SOIL-PH | SOIL-FERT | MONOCROP | ASSAMICA | ALBINO | PURPLE | NO-CAF | N-FERT | PRUNE | PLUCK | PLK-INT | INTERCROP | LEGUME | ORG-FERT | FROST-PROT | SUMMER | AUTUMN | LATE-SPR | COARSE | STEMS | MACHINE | WITHER | SUN-WITHER | OXID | FERM-TEMP | DRYING | PILE-FERM | FLOWERING | AGE-RAW | AGE-RIPE | SHELF | STORE-T | ALK-W | HARD-W | IRON-W | FLUSH | LEAF-AGE | CHL | PHOTOSYN | BUDBREAK | THICK | FROST | TREE-AGE | FREE-AA | POLYPHEN | CATECH | ANTHO | CAFF | PPO | ANTHRAC | BLISTER | LEAFSPOT | GREY-BLT |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Free amino acids (total)** | +0.5~ |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  | -0.5~ |  |  |  | +0.5? |  |  | +0.5~ | +0.5 | -0.5~ | -0.5 | +0.75 |  |  |  | -0.75 |  |  | +1 | +0.5 | +0.5~ |  | -0.5 | -0.5 | -0.5 | -0.25 | +0.75 |  | +0.5 |  | 0 |  | -0.75 | -1 | -0.75 | -0.75 | -0.5 |  |  |  |  |  |  |  | -0.75 |  |  |  | -0.75? | 0± |  |  |  |  |  |  |  | -0.5 | -0.75 |  |
+| **Total polyphenols** | -0.5~ |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | +0.5~ |  |  |  |  |  |  |  | -0.5~ |  | -0.75 |  |  | -0.5? |  |  |  |  | -0.25 |  |  | +0.5~ | +0.5 |  | -0.25 |  |  |  |  | -0.75 | -0.5 |  | -1 | -0.25 | -0.5~ | -0.75 |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |
+| **Theanine** | +0.5~ |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  | -0.5? | -0.75 | 0± |  | -0.5 |  |  |  | 0 |  |  |  |  | -0.5~ | 0 | +1 |  |  | +0.5? | -0.5~ |  |  |  |  |  |  | -0.75 | 0± | -0.5~ |  | +1 | -0.5~ | -0.25± |  |  |  | -0.75 |  | -0.75 |  |  |  |  |  |  |  |  | -0.5~ | -0.75 |  |  |  |  | 0± |  |  |  |  |  |  |  | -0.5 | -1 |  |
+| **Total catechins** | -0.5~ | -0.25 | +0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  | 0± |  | -0.5? |  | 0± | -0.75 |  |  | 0± |  |  | 0± |  |  | +0.75 | -0.75 |  |  |  | +0.5? |  |  | +1 |  |  |  | +0.5 |  |  |  |  | -1 | -0.25 |  | -1~ | -0.75 |  | -1 |  |  |  | -1 | -0.25~ | -1 | -1 |  |  | -0.5? | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 | -0.25 |  |
+| **EGCG** | -0.5~ | -0.25 | +0.5~ |  | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  | +0.25 |  |  |  | -0.5 |  | +0.5± | -0.75 |  |  |  | +0.5 |  |  |  |  |  |  | +0.75 |  | +0.75 |  |  |  |  |  |  |  |  | -1 | -0.75 | -0.5~ | -0.75 |  |  | -1 | -1 |  |  | -0.5~ |  | +1 |  |  |  | -0.5 |  |  |  |  |  | -0.5? | -0.75 | -0.75 | -0.5~ | +1 |
+| **Non-galloylated catechins (C / EC / EGC)** |  | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 |  | +0.5± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 | +0.75 |  |
+| **Flavonol glycosides** | -0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.75± | +0.75~ |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  | -0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  | -1 |
+| **Anthocyanins** |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |
+| **Caffeine** | +0.5~ |  |  |  | 0 |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  | 0± | 0± |  |  | -0.5? |  |  | 0± |  |  | 0 | -0.5± |  | -1 |  | +0.5? |  | -0.25 |  | -0.5 | -0.5~ |  | 0± | +0.5 | +0.25 | -0.75 | 0± |  |  |  |  |  |  | 0± | 0 | 0 | -0.25 |  |  | 0± |  |  |  | -0.5~ |  |  |  |  |  | 0± |  |  |  |  |  |  | 0± | -0.5 | -0.5~ | +1 |
+| **Soluble sugars in the plucked shoot** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 | +0.5 |  |
+| **Theobromine** |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ | -1 |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |
+| **Theaflavins (orange, 'bright' black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | -1 |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
+| **Thearubigins (red-brown black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | -0.5 |  | 0± |  | +0.5~ | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
+| **Theabrownins (dark brown polymers)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | 0± |  | +1 |  | +0.5~ | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **α-farnesene** |  |  |  | +1 |  |  | +0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Diendiol I** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Terpene volatiles (floral / woody)** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  | 0± |  |  |  | +0.75 |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5 |  | -0.5 |  |  | +0.5± | +0.25 |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |
+| **Hotrienol (formed in processing)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Green-leaf volatiles (grassy)** |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |
+| **Bound aroma precursors (glycosides)** | +0.5~ |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Total volatiles (overall aroma load)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | 0± | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 | -1 |  |
+| **Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +1 | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Browning / darkening of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +0.75~ |  |  |  | +1 | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Haze, tea cream and surface film (scum)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Jasmonic acid** |  |  |  |  | 0 |  | +0.5~ | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 | +0.5? |  |  |
+| **CsDREB17 expression** |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Salicylic acid** |  |  |  |  | +0.5~ |  | 0 | 0 |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  | +0.5? |
+| **Glutathione** |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Polyphenol oxidase activity** |  |  |  |  |  | +0.5? |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Callose** |  |  |  | +0.5~ |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |
+| **Lignin** |  |  |  |  |  |  |  | +0.5 |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Cuticular wax alkanes** |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Chlorophyll a/b ratio** | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Leaf / canopy temperature** | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Overwintering-leaf share of canopy photosynthesis** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Chlorophyll content** | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  | -1 |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Photosynthesis (net rate / capacity)** | +0.5~ | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | -1 |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Bud break / active flushing (opposite of dormancy)** |  |  |  |  |  |  |  |  |  | 0± | +0.5~ | +0.5? | -0.5 |  |  | +0.5~ |  |  |  | -0.5? | +0.5? |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |
+| **Leaf thickness / toughness** |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  | -0.75 |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Visible leaf damage (hopperburn)** |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Leafhopper pressure (population / feeding / survival)** | -0.5? |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | +1 | -1 |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? | -0.5? |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  | +0.5? | -0.5? |  |  |  |  |  |  |  |  |
+| **Anthracnose / brown blight infection (Colletotrichum; mature leaves)** |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | +0.5~ | -1~ |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5~ | -0.5~ |  |  |  |  |  |
+| **Blister blight infection (Exobasidium vexans; young shoot, field)** |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  | +1 |  |  |  |  | +0.5? | -1 | +1 |  |  |  |  |  |  |  |  | +0.5? | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soluble sugars in the bud** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Shoot growth (rate / weight)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  | -1 | +0.75 |  | -0.5~ | -0.5? |  |  | 0± |  | -0.5~ |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Yield** |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  | -0.25 |  | -0.5? | +0.5 |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | -0.75 | -0.75 |  |  |
+| **Temperature (warmer; within ~12–30 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Heat stress (> 35 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Relative humidity (higher)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soil pH (higher; tea range ~3.3–6.5)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soil fertility (organic matter, available N and P)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Stems (internodes) kept in the plucked leaf** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 </div>
 
@@ -190,6 +226,7 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | LH-SHORT → α-farnesene | +1 | A | B1 | scott2020 Table 1 | +7.2 ln units at 0.31 insects/leaf |
 | LH-SHORT → Diendiol I | +1 | A | B2 | scott2020 Table 1 | Slope 3.67 ln units per insect/leaf (~39×) |
 | LH-SHORT → Terpene volatiles (floral / woody) | +1 | A | B1 | scott2020 Table 1 | Step jumps of +7.1 to +7.2 ln units (~1,000×, derived) above 0.25–0.7 insects/leaf |
+| LH-SHORT → Callose | +0.5~ | B | B11 | chen2020 Fig 8c | Leafhopper infestation (15 adults per plant |
 | LH-SHORT → Visible leaf damage (hopperburn) | +1 | A | B4 | scott2020 Fig 1 | Threshold switch: < 3 % leaf area until 0.6 insects/leaf, up to 11.6 % |
 | LH-LONG → Free amino acids (total) | -1 | A | B6 | zhao2020 Results | −59 % (log2 −1.29) |
 | LH-LONG → Theanine | -0.5~ | A | B6 | zhao2020 Results | Declined; share of the −59 % not reported separately. kanu2025 claim of an increase rejected (no data) |
@@ -207,6 +244,7 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | DAMAGE → EGCG | -0.5~ | A | B5 | scott2020 Fig 5 | Sig. linear decline |
 | DAMAGE → Theobromine | -0.5~ | A | B5 | scott2020 Fig 5 | Sig. linear decline |
 | DAMAGE → Green-leaf volatiles (grassy) | +0.25 | A | B4 | scott2020 Table 2 | Explains 7.7 % of volatile variation (r ≈ 0.28), p = 0.076 |
+| DAMAGE → Polyphenol oxidase activity | +0.5? | C | B5 | scott2020 citing Liao 2019 | Damage raises polyphenol oxidase activity, which oxidises catechins to theaflavins and thearubigins (claimed) |
 | WOUND → α-farnesene | +0.5~ | B | B10 | wang2019 Fig 1C | Sig. (p ≤ 0.01) |
 | WOUND → Jasmonic acid | +0.5~ | B | B10 | wang2019 Fig 5B | Sig.; size only in figure |
 | WOUND → Salicylic acid | 0 | B | B7 | zhao2020 Fig 3 | Needle-pricking did not raise SA |
@@ -289,10 +327,6 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | SUN-HRS → Blister blight infection (Exobasidium vexans; young shoot, field) | -1 | C | FG6 | sen2020 §6 & han2024 citing Visser 1961 | 3.5 h of sunshine per day over 5 days is enough to keep the disease at a satisfactory level (absolute threshold, judged strong) |
 | SUN-HRS → Yield | +0.5 | A | DR7 | boehm2016 Abstract | −1 % solar radiation in the previous season → −0.55 to −0.86 % yield (elasticity, judged moderate) |
 | LEAF-WET → Blister blight infection (Exobasidium vexans; young shoot, field) | +1 | C | FG6 | chaliha2021 §1.3; han2024 citing Visser 1961 & Baby 2002 | 11 h of leaf wetness is critical, maximum infection at 13 h (absolute threshold, judged strong) |
-| SUMMER → Total polyphenols | +0.5~ | A | F10 | zhang2020 Fig 2D | Highest in summer for most cultivars |
-| SUMMER → Theanine | 0± | A | F10 | zhang2020 Table 5 vs wu2025 | Summer lower in 3 cultivars, higher in 2, n.s. in 4; review says spring peak |
-| SUMMER → Total catechins | +0.5? | C | F10 | wu2025 §3.2.5 | Review claim ('summer bitterness') |
-| SUMMER → Caffeine | +0.5~ | A | F10 | zhang2020 Fig 2C | Summer > spring > fall in all 9 cultivars |
 | SOIL-PH → Free amino acids (total) | +0.5~ | B | TE1 | zhang2025 Fig 4F | Pot trial, 5 Shizuoka tea soils pH 3.4–5.6: free amino acids highest in the pH 5.6 soil; cited Jia 2024: theanine rises with soil pH 3.3 → 5.3 |
 | SOIL-PH → Total catechins | 0± | B | TE1 | zhang2025 Fig 4D & Discussion | 2nd harvest: catechins higher in the acid soils (pH 3.4–4.2); 1st harvest n.s. Cited Jia 2024: polyphenols rise with soil pH |
 | SOIL-PH → Caffeine | 0± | B | TE1 | zhang2025 Fig 4E | 1st harvest: lower in acid soils; 2nd harvest: highest in the most acid soil |
@@ -307,22 +341,51 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | MONOCROP → Theanine | -0.5~ | A | TE4 | arafat2020 Fig 2B | Sig. lower in old-garden soils |
 | MONOCROP → Shoot growth (rate / weight) | -0.5~ | A | TE4 | arafat2020 Fig 1, Fig 3A, Table S1 | Weak growth, chlorosis; shorter sprouts, lower 100-bud weight; Pn and chlorophyll lower |
 | MONOCROP → Soil pH (higher; tea range ~3.3–6.5) | -1 | C | TE4 | hajiboland2017 citing Wang 2010 | Soil pH −1.37, −1.62, −1.85 units after 13, 34, 54 years of tea vs unused land; 4.4 kmol H+/ha/yr in years 0–13 (absolute, judged strong) |
+| ASSAMICA → Free amino acids (total) | -0.5 | A | CV1 | huang2023 Table 1 | Arg 1.21 vs 1.70, Gln 1.80 vs 3.29 mg/g lower in var. assamica; sum of five main amino acids −16 % (derived) |
+| ASSAMICA → Theanine | 0 | A | CV1 | huang2023 Table 1 | var. sinensis 13.90 vs var. assamica 12.33 mg/g, n.s. (339 accessions, two years) |
+| ASSAMICA → Total catechins | +0.75 | A | CV1 | sabhapondit2012 Table 1 | Same garden (Tocklai, Assam): Assam type 231 vs China type 157 mg/g (+47 %), Cambod 202; yu2020 also higher C, EC, ECG in var. assamica |
+| ASSAMICA → EGCG | +0.5± | A | CV1 | sabhapondit2012 Table 1 vs yu2020 §Metabolite signatures | Assam type ~127 vs China type ~84 mg/g (+51 %, derived) in one garden; yu2020 (136 Chinese accessions): EGCG 'stable among groups' |
+| ASSAMICA → Non-galloylated catechins (C / EC / EGC) | +0.5± | A | CV1 | yu2020 Table 3 vs sabhapondit2012 Table 1 | var. assamica: catechin ×6, EC ×2, GC ×2.3 (yu2020); EGC higher in var. sinensis (yu2020) but ×1.9 higher in Assam type (sabhapondit2012) |
+| ASSAMICA → Flavonol glycosides | +0.75± | A | CV1 | yu2020 Table 3 vs sabhapondit2012 §1 | Rutin ×4–8, quercetin 3-O-glucoside ×2.5–6, kaempferol rutinoside ×2.5–9 in var. assamica (yu2020); older work cited in sabhapondit2012 says these glycosides are absent from Assam type |
+| ASSAMICA → Caffeine | 0 | A | CV1 | yu2020 Fig 4f | No significant difference among the five genetic groups; caffeine is fixed by domestication |
+| ASSAMICA → Theobromine | +0.5~ | B | CV1 | yu2020 Fig 4c | Enriched in the var. assamica group (heatmap), similar in group 2 |
+| ALBINO → Free amino acids (total) | +0.75 | A | CV2 | li2019-xx Table 1 | 67.43 vs 38.74 mg/g (×1.74); polyphenol : amino-acid ratio 2.41 vs 7.31 |
+| ALBINO → Total polyphenols | -0.75 | A | CV2 | li2019-xx Table 1 | 162.16 vs 283.04 mg/g (−43 %) |
+| ALBINO → Theanine | +1 | A | CV2 | li2019-xx Table 1 | Xiaoxueya albino leaf 23.38 vs green leaf 8.40 mg/g (×2.8); higher also in Zhonghuang 2, Yu-Jin-Xiang, Anji Baicha (figures). Albino 3rd vs green 2nd leaf of the same shoot |
+| ALBINO → Total catechins | -0.75 | A | CV2 | li2019-xx Table 1 | 94.71 vs 151.34 mg/g (−37 %); lower also in Yu-Jin-Xiang and Zhonghuang 2 (figures) |
+| ALBINO → EGCG | -0.75 | A | CV2 | li2019-xx Table 1 | 47.13 vs 89.55 mg/g (−47 %); ECG 8.44 vs 19.79; non-galloylated catechins no clear trend |
+| ALBINO → Flavonol glycosides | +0.75~ | B | CV2 | liu2017 Fig 2 | Quercetin 'tremendously higher' in pale Yu-Jin-Xiang leaves than in green Shu-Cha-Zao; flux diverted from catechins to flavonols |
+| ALBINO → Caffeine | -0.5± | A | CV2 | li2019-xx Table 1 vs liu2017 Fig 2 | Xiaoxueya 24.34 vs 34.29 mg/g (−29 %); Yu-Jin-Xiang: caffeine unchanged vs green cultivar |
+| ALBINO → Theobromine | -1 | A | CV2 | li2019-xx Table 1 | 0.61 vs 1.80 mg/g (×0.34) |
+| ALBINO → Chlorophyll content | -1 | A | CV2 | wang2014-ch §Results, Fig 1C | Yellow cultivar Zhonghuang 2: chlorophyll a ~14 %, b ~20 % of green Longjing 43; li2019-xx, liu2017, li2016-ab the same direction |
+| PURPLE → Anthocyanins | +1 | A | CV3 | hu2020 Table 3 | Purple hybrid B-2: 1,315 µg/g FW total anthocyanins (12 compounds), highest of five lines; the purple colour is anthocyanin |
+| NO-CAF → Caffeine | -1 | A | CV4 | ying2023 Fig 1a; zeng2022 Table 3 | 26 of 32 C. ptilophylla plants had no caffeine; C. gymnogyna 0 %, C. sinensis var. pubilimba 0.15 % mean, vs 2–5 % in ordinary tea |
+| NO-CAF → Theobromine | +1 | A | CV4 | ying2023 Fig 1a; zeng2022 Table 3 | Theobromine 27–61 mg/g in caffeine-free C. ptilophylla vs 2.4–4.3 mg/g in C. sinensis (cited); > 90 % of purine alkaloids in wild relatives |
 | N-FERT → Total polyphenols | -0.5? | C | — | wu2025 §3.1.1 | Review claim (N deficiency raises polyphenols) |
 | N-FERT → Theanine | +0.5? | C | — | wu2025 §4.2 | Review claim |
 | N-FERT → Chlorophyll content | +0.5? | C | — | decosta2007 citing Krishnapillai 1986 | Claim (N with K) |
 | N-FERT → Leafhopper pressure (population / feeding / survival) | +0.5? | C | B12 | kanu2025 §5.4 | Review claim |
+| PRUNE → Free amino acids (total) | -0.75 | A | HV10 | li2022-unprune §3.2 | Pruned 7.22 vs unpruned 11.05 mg/g (×0.65, log2 −0.61); same plantations, 11 years apart in management |
+| PRUNE → Theanine | -0.5~ | A | HV10 | li2022-unprune Fig 3A | Theanine significantly higher in unpruned trees; size in figure |
 | PRUNE → Total catechins | +0.5? | C | F12 | wu2025 §4.3 | Review claim |
+| PRUNE → EGCG | +0.5 | A | HV10 | li2022-unprune §3.2 | Pruned 21.6–24.5 vs unpruned 17.7–19.6 mg/g (≈ +23 %, derived) |
+| PRUNE → Flavonol glycosides | +0.5~ | B | HV10 | li2022-unprune Fig 6B | 27 flavonoids incl. kaempferol and flavone glycosides > 2-fold higher in pruned bushes (relative MS) |
 | PRUNE → Caffeine | +0.5? | C | F12 | wu2025 §4.3 | Review claim |
 | PRUNE → Leafhopper pressure (population / feeding / survival) | -0.5? | C | B12 | kanu2025 §5.4 | Review claim |
 | PRUNE → Blister blight infection (Exobasidium vexans; young shoot, field) | +0.5? | C | FG7 | chaliha2021 §1.3 | Review: severe incidence after pruning, from the flush of tender shoots |
+| PRUNE → Yield | +0.5? | C | HV10 | li2022-unprune Introduction | Claim: yield falls once bushes are left to grow into trees, while price rises |
 | PLUCK → Bud break / active flushing (opposite of dormancy) | +0.5? | C | F1 | decosta2007 | Removes apical dominance |
 | PLUCK → Blister blight infection (Exobasidium vexans; young shoot, field) | -0.5? | C | FG7 | sen2020 §7.1; chaliha2021 §1.4.1 | Review: hard plucking removes the tender tissue the fungus needs |
+| PLK-INT → Caffeine | -0.25 | C | HV8 | aaqil2023 Table 2 | 5 → 11 day rounds: 4.4 → 3.81 % (−13 %); tasters 'very good' → 'fair' |
+| PLK-INT → Leaf thickness / toughness | +0.75 | C | HV8 | aaqil2023 Table 2 | Crude fibre 6.7 → 10.15 % (log2 0.60) |
 | PLK-INT → Shoot growth (rate / weight) | +1 | C | F1 | decosta2007 citing Tanton 1979 | 7 → 14 d doubles shoot biomass (log2 1.0) |
 | INTERCROP → Free amino acids (total) | +1 | C | S12 | wu2025 §5 (ref 124) | +50–212 % |
 | INTERCROP → Total catechins | +1 | C | S12 | wu2025 §5 (ref 124) | +92–242 %; soil N/P/K +41–230 % confounds |
 | INTERCROP → Leaf / canopy temperature | -0.5 | C | S12 | wu2025 §5 (ref 124) | Canopy −5.5 °C (absolute change, judged moderate) |
 | INTERCROP → Leafhopper pressure (population / feeding / survival) | -0.5? | C | B12 | wu2025 §4.1 | Review claim (more natural enemies) |
 | INTERCROP → Blister blight infection (Exobasidium vexans; young shoot, field) | +0.5? | C | FG7 | sen2020 §7.1; chaliha2021 §1.3 | Review: shade trees are lopped at monsoon onset to let sun in and cut incidence. tibpromma2021 claims shade trees mitigate pests and diseases in general |
+| INTERCROP → Temperature (warmer; within ~12–30 °C) | -0.5? | C | S12 | wu2025 §5 citing ref. 124 | Tea–forest intercropping (medium density): canopy −5.5 °C |
+| INTERCROP → Relative humidity (higher) | +0.25? | C | S12 | wu2025 §5 citing ref. 124 | Canopy humidity +6.6 % |
 | LEGUME → Free amino acids (total) | +0.5 | A | TE5 | huang2022 Fig 2f | Soybean intercrop (period II): +20.7 % (log2 0.27); highest with vetch + Bacillus BM1 inoculation |
 | LEGUME → Total polyphenols | -0.25 | A | TE5 | huang2022 Fig 2d | −11.6 % (log2 −0.18) |
 | LEGUME → Caffeine | -0.5 | A | TE5 | huang2022 Fig 2e | −23.8 % (log2 −0.39) |
@@ -331,6 +394,107 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | ORG-FERT → Caffeine | -0.5~ | A | TE5 | lin2019 Fig 1 | Chemical fertiliser gave sig. more caffeine; polyphenols n.s. |
 | ORG-FERT → Soil pH (higher; tea range ~3.3–6.5) | +0.5~ | A | TE5 | lin2019 Table 2 | Soil pH sig. higher under organic fertiliser; soil Cd, Pb, Cu and leaf Cd, Pb, As lower |
 | FROST-PROT → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break) | -0.5? | C | FR6 | xu2021 Discussion; kimura2021 §2.2 | Wind breaks the night-time inversion of radiation frost; fans are run below 3 °C |
+| SUMMER → Free amino acids (total) | -0.5 | A | HV1 | zhu2023 Table 2; liu2023-yh9 Table S2; ye2022 Table 1 | Fresh leaf ×0.69 (zhu2023); −9 % in 42 paired commercial black teas (liu2023-yh9); ns to −8 % (ye2022) |
+| SUMMER → Total polyphenols | +0.5~ | A | HV1 | zhang2020 Fig 2D; liu2023-yh9 Table S2 | Highest in summer for most Mississippi cultivars; +11 % in 42 paired black teas (higher in 26 of 42) |
+| SUMMER → Theanine | -0.75 | A | HV1 | gong2020 Fig 6b; zhu2023 Tables 1–2; zhang2020 Table 5 | Spring → summer ×0.56 (gong2020, Xinyang, HPLC) and ×0.55 (zhu2023, derived: theanine share × total amino acids). Exception: Mississippi, 9 cultivars mixed (zhang2020) |
+| SUMMER → Total catechins | +0.5 | A | HV1 | gong2020 Fig 4b; zhu2023 Table 2; liu2023-yh9 Table S3 | ×1.34 (gong2020), ×1.54 (zhu2023), ×1.28 in 42 paired black teas (liu2023-yh9) |
+| SUMMER → EGCG | +0.75 | A | HV1 | gong2020 Fig 4b | 98 → 140 mg/g, ×1.42 (log2 0.51) |
+| SUMMER → Caffeine | 0± | A | HV1 | zhang2020 Fig 2C; ye2022 Table 1 vs gong2020 Fig 5b; liu2023-yh9 Table S3 | Up in all 9 Mississippi cultivars (zhang2020) and +13 to +33 % in Guangdong black tea (ye2022); no change in Xinyang (gong2020); −10 % in 42 paired commercial black teas (liu2023-yh9) |
+| SUMMER → Terpene volatiles (floral / woody) | -0.5~ | B | HV4 | wang2022-hl Table 2 | Geraniol not detected in summer (0.43 % in spring), phenethyl alcohol 6.9 → 1.3 %, β-ionone lowest; relative peak areas only. Summer aroma scored lowest |
+| SUMMER → Heat stress (> 35 °C) | +0.75 | B | HV1 | zhu2023 | August canopy 39–40 °C from 10:00 to 14:00 (Hefei), inside the heat-stress range (> 35 °C); see harvest.md cross-link 1 |
+| AUTUMN → Free amino acids (total) | -0.5 | A | HV2 | yin2022 Table 1; huang2025 Table 2 | −7 % (Xinyang Maojian green tea, 4 dates per season); −16 % and −33 % (Sichuan white buds; 'autumn' = August) |
+| AUTUMN → Total polyphenols | +0.5 | A | HV2 | huang2025 Table 2 | +28 % and +31 % (two cultivars) |
+| AUTUMN → Theanine | 0± | A | HV2 | gong2020 Fig 6b vs zhang2020 Table 5 | 114 → 12 mg/g (×0.10) in Xinyang, where September shoots were coarse (gong2020); but fall was the theanine peak in 7 of 9 cultivars in Mississippi (zhang2020) |
+| AUTUMN → Caffeine | +0.5 | A | HV2 | huang2025 Table 2; yin2022 Table 1 | +35 % and +32 % (white buds, August); +4 % (green tea, Sep–Oct) |
+| AUTUMN → Soluble sugars in the plucked shoot | -0.5 | A | HV2 | huang2025 Table 2 | Soluble sugar −28 % and −19 % (log2 −0.48, −0.30) |
+| AUTUMN → Terpene volatiles (floral / woody) | -0.5 | A | HV4 | yin2022 Table 2; huang2025 Table 3 | Geraniol −57 % (yin2022) and halved (huang2025); (Z)-jasmone ×0.13–0.24; linalool unchanged in both |
+| AUTUMN → Hotrienol (formed in processing) | 0± | B | HV4 | zheng2025 Fig 1C vs wang2022-hl Table 2 | Higher in spring Tieguanyin (zheng2025) but ×11 in autumn Laoshan green tea (relative %, wang2022-hl) |
+| AUTUMN → Total volatiles (overall aroma load) | 0± | B | HV4 | huang2025 Fig 3 vs zheng2025 §2.4; wang2022-hl | −25 to −31 % in autumn white tea (huang2025) but higher in autumn Tieguanyin (266 products, zheng2025) and more alcohols in autumn Laoshan green tea (wang2022-hl) |
+| LATE-SPR → Free amino acids (total) | -0.5 | A | HV3 | yin2022 §3.1 | 24 Mar → 20 Apr: 2.01 → 1.66 % (−17 %, log2 −0.28) |
+| LATE-SPR → Theanine | -0.5~ | B | HV3 | li2019-th Fig 5B | Bud theanine peaks around 23 March and falls by 13 April in most of 13 cultivars; late-sprouting cultivars still rising; size in figure |
+| LATE-SPR → EGCG | +0.75 | A | HV3 | yin2022 §3.1 | 4.53 → 6.79 % (+50 %, log2 0.58) |
+| LATE-SPR → Caffeine | +0.25 | A | HV3 | yin2022 §3.1 | 3.32 → 3.74 % (+13 %) |
+| COARSE → Free amino acids (total) | -0.25 | A | HV6 | liu2026-tender Fig 2D; hu2026 Fig 1C | Bud + 2 vs bud + 1 leaf: −11 % (liu2026-tender); −6 %, ns (hu2026) |
+| COARSE → Total polyphenols | -0.25 | A | HV6 | hu2026 Fig 1A; liu2026-tender Fig 2E | Bud + 2 vs bud + 1 leaf: −13 % (hu2026), −19 % (liu2026-tender) |
+| COARSE → Caffeine | -0.75 | C | HV6 | aaqil2023 Table 2; hu2026 Fig 1I; wu2023-kucha Table 2 | Bud + 2 → bud + 4 leaves: 2.11 → 1.29 % (×0.61, review table of Kenyan data). Primary: 1 → 2 leaves −16 % (hu2026); bud → 4th leaf −25 % (wu2023-kucha) |
+| COARSE → Terpene volatiles (floral / woody) | -0.5 | C | HV6 | aaqil2023 Table 2 | Floral Group II volatiles (linalool, geraniol) 6.94 → 5.06 (−27 %) from bud + 2 to bud + 4 leaves |
+| COARSE → Green-leaf volatiles (grassy) | +0.25 | C | HV6 | aaqil2023 Table 2 | Grassy Group I volatiles 4.63 → 5.23 (+13 %); flavour index 1.50 → 0.97 |
+| COARSE → Leaf thickness / toughness | +0.75 | C | HV6 | aaqil2023 Table 2 | Crude fibre 10.2 → 14.9 % (log2 0.54) |
+| STEMS → Free amino acids (total) | +0.75 | A | HV6 | paiva2020 Table 5 | With stem 43.8 vs 22.4 mg/g (×1.95, log2 0.96) |
+| STEMS → Theanine | +1 | A | HV6 | paiva2020 Table 5; wu2023-kucha Table 2 | Stem 17.0 vs leaves 2.3–2.7 mg/g; bud + 2 leaves + stem 10.6 vs 2.7 mg/g without (×3.9) (paiva2020). Stem 28.1 vs leaves 11–14 mg/g (wu2023-kucha) |
+| STEMS → Caffeine | 0± | A | HV6 | paiva2020 Table 2 vs wu2023-kucha Table 2 | Stem 51.5 mg/g, the highest part (paiva2020, Azores) vs 21.2 mg/g, the lowest part (wu2023-kucha) |
+| MACHINE → Theanine | -0.5~ | B | HV7 | zhou2024-mech Fig 4A | Among the top-10 sensory markers, lower in low-grade products; size not given |
+| MACHINE → Total catechins | -1 | B | HV7 | zhou2024-mech §2.1; aaqil2023 Table 1 | Catechins among metabolites ≥ 50 % lower in 53 machine- vs 132 hand-picked Tieguanyin (relative MS; same site, same 5 days). Hand-held shears only −1 to −3 % (aaqil2023, citing Ravichandran 1998) |
+| MACHINE → Flavonol glycosides | -0.75 | B | HV7 | zhou2024-mech Fig 4B | Quercetin, kaempferol and myricetin glycosides and rutin ≥ 1.5-fold lower; the top markers of the sensory decline |
+| MACHINE → Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2) | +0.5? | C | HV7 | liu2026-pick | Reciprocating cutters take broken shoots and old leaves with the tip (review) |
+| MACHINE → Stems (internodes) kept in the plucked leaf | +0.5? | C | HV7 | liu2026-pick | Cutters take stems with the leaf (review) |
+| WITHER → Free amino acids (total) | +0.5 | A | PR1 | chen2020-wi Table 1; shan2023 Table 1 | Black tea: sum of free amino acids 10.9 → 14.4 mg/g after withering (+32 %, derived); Phe ×39, Leu ×34, Ile ×27 from protein breakdown. Green tea: 3.19 → 3.72 % at 70 % moisture (+17 %) |
+| WITHER → Theanine | -0.25± | A | PR1 | chen2020-wi Table 1 vs shan2023 Table 2 | Black tea: 6.87 → 5.28 mg/g (−23 %) during withering; green tea (Longjing, 0.5 → 11.5 h): ×1.16 |
+| WITHER → Total catechins | -0.25 | A | PR1 | ntezimana2021 Table S2 (text) | 13.47 → 11.69 mg/g from 4 to 12 h withering (−13 %); green tea: no clear change (shan2023) |
+| WITHER → Terpene volatiles (floral / woody) | +0.5± | A | PR1 | ntezimana2021 Table 3; wu2023-sw Table 1 | ∩: linalool 2.20 → 3.55 µg/g at 10 h (+61 %), then 2.53 at 12 h; sun-withered black tea best at 66–69 % moisture. Quality scores also ∩ (81.3 → 86.9 → 84.6) |
+| SUN-WITHER → Terpene volatiles (floral / woody) | +0.25 | A | PR2 | wu2022-wt Table 1 | White tea, sun vs indoor withering: linalool 9.5 → 11.1, geraniol 30.0 → 35.3 (+17–18 %); flavour-dilution factor ×4; panel: more floral |
+| OXID → Free amino acids (total) | 0 | A | PR3 | jiang2025 §3.3; chen2020-wi Table 1 | Oxygen treatment: 3.03 vs 2.97 %, n.s.; normal fermentation −13 % (13.4 → 11.7 mg/g, derived) |
+| OXID → Total polyphenols | -0.75 | A | PR3 | jiang2025 §3.3 | Extra oxygen 0 → 3 h during fermentation: tea polyphenols 12.52 → 6.72 % (−46 %) |
+| OXID → Total catechins | -1~ | B | PR3 | chen2023-ox; jiang2025 | Catechins oxidise with first-order kinetics, k 0.15–0.49 (GCG, GC, EGC fastest); oxygen-limited (k vs O2 R² > 0.95) |
+| OXID → Flavonol glycosides | -0.25 | A | PR3 | chen2023-ox §3 | Flavonol glycosides mostly oxidise far slower (rutin k 0.04, quercetin-3-glucoside 0.02 vs catechins 0.15–0.49), so they carry through into black tea |
+| OXID → Theaflavins (orange, 'bright' black-tea pigment) | 0± | B | PR3 | zhu2022-fe Fig 4a; jiang2025 Fig 5 | ∩: theaflavins peak after ~3.5 h (25 °C) and then fall as they convert to thearubigins and theabrownins; extra oxygen raised them |
+| OXID → Thearubigins (red-brown black-tea pigment) | +0.75~ | B | PR3 | jiang2025 Fig 5; zhu2022-fe Fig 4b | Most pronounced increase with oxygen; keep rising through fermentation at 25–30 °C |
+| OXID → Theabrownins (dark brown polymers) | +0.75~ | B | PR3 | zhu2022-fe Fig 4c; jiang2025 Fig 5 | Rise through fermentation, fastest at 35 °C |
+| FERM-TEMP → Total polyphenols | -0.5 | A | PR4 | li2024-ft Table 1 | 9.24 → 7.30 % (−21 %) |
+| FERM-TEMP → Total catechins | -0.75 | A | PR4 | li2024-ft Table 1 | 2.19 → 1.44 % (−34 %) |
+| FERM-TEMP → Theaflavins (orange, 'bright' black-tea pigment) | -1 | A | PR4 | li2024-ft Table 1 | 20 → 30 °C: 0.31 → 0.13 % (−58 %); also lower at 35 °C late in fermentation (zhu2022-fe) |
+| FERM-TEMP → Thearubigins (red-brown black-tea pigment) | -0.5 | A | PR4 | li2024-ft Table 1 | 7.14 → 5.30 % (−26 %) |
+| FERM-TEMP → Theabrownins (dark brown polymers) | 0± | A | PR4 | li2024-ft Table 1 vs zhu2022-fe Fig 4c | 7.36 vs 7.36 %, unchanged 20–30 °C (li2024-ft); rise faster at 35 °C (zhu2022-fe) |
+| DRYING → Free amino acids (total) | -0.75 | A | PR5 | chen2020-wi Table 1 | 11.7 → 6.8 mg/g (−42 %, derived); amino acids consumed by Maillard / Strecker reactions |
+| DRYING → Theanine | -0.75 | A | PR5 | chen2020-wi Table 1 | 4.62 → 2.56 mg/g (−45 %) in the drying step; fresh leaf → dry tea −63 % |
+| PILE-FERM → Free amino acids (total) | -1 | A | ST1 | ma2017-ss Table 1; chen2026-rp | 2.52 → 0.62 % (×0.25); decreased in all four lines of chen2026-rp |
+| PILE-FERM → Total polyphenols | -1 | A | ST1 | ma2017-ss Table 1; wang2023-pe Fig 2 | 37.9 → 10.6 % in 35 days (×0.28, ma2017-ss); 21.6 → 10.6 % in 36 days (×0.49, wang2023-pe) |
+| PILE-FERM → Total catechins | -1 | A | ST1 | ma2017-ss Table 1; chen2026-rp Table S1 | All catechins to trace levels; EGC and EC rise briefly (day 7) from hydrolysis of galloylated catechins, then fall |
+| PILE-FERM → EGCG | -1 | A | ST1 | ma2017-ss Table 1 | 59.7 → 1.0 mg/g (×0.02); ECG 39.6 → 0.6 mg/g; decreased in all four lines of chen2026-rp |
+| PILE-FERM → Caffeine | 0± | A | ST1 | ma2017-ss Table 1 vs wang2023-pe Fig 2; chen2026-rp | No change (28.5 → 30.5 mg/g, ma2017-ss) vs significant decrease (wang2023-pe); variable between lines (chen2026-rp) |
+| PILE-FERM → Soluble sugars in the plucked shoot | 0± | A | ST1 | wang2023-pe Fig 2 vs chen2026-rp | 3.5 → 7.6 % (×2.2; fungal cellulases and pectinases, wang2023-pe) vs consumed by microbes in all four lines (chen2026-rp) |
+| PILE-FERM → Theaflavins (orange, 'bright' black-tea pigment) | 0± | A | ST1 | ma2017-ss Table 1; wang2023-pe vs chen2026-rp | 0.35 → 0.22 % (ma2017-ss) and decreased (wang2023-pe) vs increased (chen2026-rp) |
+| PILE-FERM → Thearubigins (red-brown black-tea pigment) | 0± | A | ST1 | ma2017-ss Table 1; wang2023-pe vs chen2026-rp | 7.0 → 2.7 % (×0.38, ma2017-ss) and decreased (wang2023-pe) vs increased in all four lines (chen2026-rp) |
+| PILE-FERM → Theabrownins (dark brown polymers) | +1 | A | ST1 | ma2017-ss Table 1; wang2023-pe Fig 2 | 3.2 → 15.1 % (×4.7, ma2017-ss); 2.1 → 12.3 % (×5.8, wang2023-pe) |
+| PILE-FERM → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) | +1 | B | ST2 | yang2025-pf Fig 1A; wang2023-pe Fig 1A | Clean fragrance → musty (10–30 days) → sweet, aged, mellow (50–60 days); fresh → 'stale' aroma (panels) |
+| PILE-FERM → Browning / darkening of the infusion | +1 | A | ST2 | yang2025-pf Fig 1B–D; wang2023-pe Fig 1C | Liquor L* 92.7 → 53.4, a* 0.6 → 39.5 over 60 days: yellow-green → red-brown |
+| FLOWERING → Free amino acids (total) | -0.75 | A | ST3 | ma2026-fu Fig 1h | −38 %; all 19 amino acids lower |
+| FLOWERING → Total polyphenols | -0.25 | A | ST3 | ma2026-fu Fig 1 | −13 % |
+| FLOWERING → Theanine | -0.75 | A | ST3 | ma2026-fu Fig 1i | 0.49 → 0.26 % (−47 %) |
+| FLOWERING → EGCG | -0.75 | A | ST3 | ma2026-fu Fig 1g | 2.54 → 1.34 % (−47 %), 10 paired factory samples; all 8 catechins down |
+| FLOWERING → Caffeine | 0 | A | ST3 | ma2026-fu Fig 1 | No significant change |
+| AGE-RAW → Free amino acids (total) | -0.75 | A | ST4 | zhou2025-wt Table 3; ma2025-aa Table S2 | White tea 6 yr vs new: 4.54 vs 7.24 % (−37 %); raw pu-erh: significant fall (P < 0.01) |
+| AGE-RAW → Total polyphenols | -0.5~ | B | ST4 | ma2025-aa Table S2; xu2025-raw Fig S1; zhou2025-wt Table 3 | Steady fall over 1–10+ years (raw pu-erh); −12 % in 6-yr white tea |
+| AGE-RAW → EGCG | -0.5~ | B | ST4 | ma2025-aa Table S2; xu2025-raw Fig S1 | Galloylated catechins fall; CG and GCG rise (epimerisation) |
+| AGE-RAW → Caffeine | 0 | A | ST4 | ma2025-aa Table S2; zhou2025-wt Table 3 | Unchanged (raw pu-erh, P > 0.05; white tea 4.96 vs 5.01 %) |
+| AGE-RAW → Thearubigins (red-brown black-tea pigment) | +0.5~ | B | ST4 | xu2025-raw Fig S1 | Rise with storage years |
+| AGE-RAW → Theabrownins (dark brown polymers) | +0.5~ | B | ST4 | xu2025-raw Fig S1 | Theaflavins, thearubigins and theabrownins rise steadily over 10 years |
+| AGE-RAW → Terpene volatiles (floral / woody) | -0.75 | A | ST6 | zhou2025-wt Table 1; xu2025-raw Table S4; ma2025-aa Fig 1B | Linalool 676 → 255 µg/kg (−62 %, 6-yr white tea); linalool OAV 41,900 → 26,100–29,100 (raw pu-erh); floral QDA down (P < 0.01) |
+| AGE-RAW → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) | +1 | A | ST6 | ma2025-aa Fig 1B & 5F; wang2022-cw Fig 2C; xu2025-raw Table 2 | Woody, herbal, smoky QDA up (P < 0.01); 18 compounds recombined into the aged note; compressed white tea stale after 3 yr |
+| AGE-RAW → Browning / darkening of the infusion | +0.75~ | B | ST4 | xu2025-raw Table 2; ma2025-aa | Liquor yellow-green → yellow → orange after 7+ years |
+| AGE-RIPE → Free amino acids (total) | -0.5 | A | ST5 | bo2026-9y Table 2; zheng2026-ra Table S2 | 0.55 → 0.40 % (−27 %); 1980s samples 1.39 % vs 1.69 % at 10–15 yr; umami 5.0 → 2.5 |
+| AGE-RIPE → Total polyphenols | -0.75 | A | ST5 | bo2026-9y Table 2; zheng2026-ra | 7.71 → 4.41 % over 1 → 9 yr (×0.57); hump peaking at 10–15 yr in zheng2026-ra |
+| AGE-RIPE → EGCG | -0.75 | A | ST5 | bo2026-9y Table 2 | 0.43 → 0.27 mg/g (log2 −0.67); ECG 0.52 → 0.33 |
+| AGE-RIPE → Caffeine | -0.25 | A | ST5 | zheng2026-ra; bo2026-9y Table 2 | 4.15 → 3.29 % from 2 yr to the 1980s (−21 %); ≈ stable over 1–9 yr (bo2026-9y) |
+| AGE-RIPE → Thearubigins (red-brown black-tea pigment) | +1 | A | ST5 | bo2026-9y Table 2 | 2.17 → 6.10 % (×2.8) |
+| AGE-RIPE → Theabrownins (dark brown polymers) | 0 | A | ST5 | bo2026-9y Table 2 | Stable at ~14 % over 9 years |
+| AGE-RIPE → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) | +0.5 | B | ST6 | bo2026-9y Table 3; li2026-rs Table 1 | 1,2,3-trimethoxybenzene ROAV 11.6 → 15.8; cedrol (woody) rises; stale aroma 'purifies' |
+| SHELF → Total catechins | -1 | B | ST7 | li2024-hs §3 | 187 → 74–85 mg/g within 360 days in sealed foil (×0.40–0.45), most in the first 90 days; caffeine unchanged |
+| STORE-T → Total catechins | -0.25~ | B | ST7 | li2024-hs §3; zhao2024-gt Fig 2 | 25 °C vs 4 °C after a year: 74 vs 85 mg/g (−13 %); EC, ECG, GCG lower at 40 °C, EGCG not (zhao2024-gt) |
+| STORE-T → Chlorophyll content | -0.5~ | B | ST7 | zhao2024-gt Abstract & §3.1 | Only tea kept at −20 °C retained its emerald colour after 12 months |
+| ALK-W → Total catechins | -1 | A | WA1 | cabrera2021 Fig 3 & 5 | Very hard (pH 8.3, 338 ppm CaCO3) vs very soft water: 164.6 → 67.5 mg/cup (×2.4 lower, log2 −1.29); bicarbonate alone reproduces the EGC/EGCG loss, Ca/Mg salts alone do not |
+| ALK-W → EGCG | -1 | A | WA1 | cabrera2021 Fig 3 & 5b; ma2024 Table S2–S3 | EGCG ×3.2 lower in very hard water; ~2 mg EGCG and 3 mg EGC lost per hour per cup by autoxidation; oolong EGCG vs boiled-water pH r = −0.951 |
+| ALK-W → Non-galloylated catechins (C / EC / EGC) | -1 | A | WA1 | cabrera2021 Fig 3 | EGC ×3.1 lower (EC ×1.4); GC and C unchanged |
+| ALK-W → Caffeine | 0± | A | WA1 | cabrera2021 Fig 3 & 5a | One brand ×1.4 lower in very hard water; two brands unchanged; bicarbonate alone slightly raised caffeine extraction |
+| ALK-W → Total volatiles (overall aroma load) | 0± | B | WA4 | bai2023 Fig 6C | ∩: aroma lowest at pH 4.5 (121.9 mg/L), rising to a maximum at pH 6.5, lower again at 7.5 |
+| ALK-W → Browning / darkening of the infusion | +1 | A | WA2 | cabrera2021 Fig 2 & 4; ma2024 Fig 2D | Green tea turns yellow-green → dark brown once tea pH > 6.3 and hardness > 42 ppm; oolong lightness L* vs water pH r = −0.911 |
+| HARD-W → Total catechins | -1 | A | WA1 | ma2024 Table 1 | Light-scented Tieguanyin: 288 → 100 mg/L (×2.9 lower) with high-mineral water (300 µS/cm, pH > 7.5) |
+| HARD-W → EGCG | -1 | A | WA1 | franks2019 Fig 2; ma2024 Table 1 | Tap water (Ca 53.6, Mg 9.5 mg/L) ~half the EGCG of bottled or deionised water (log2 ≈ −1); high-mineral water: oolong EGCG 131 → 27 mg/L (−79 %); EGCG vs conductivity r = −0.997 |
+| HARD-W → Total volatiles (overall aroma load) | 0± | A | WA4 | bai2023 Fig 5–6; ma2024 Fig 4B; sanchez2020 | ∩: Ca up to 30 mg/L raised aroma 192.7 → 297.5 mg/L (+54 %), above it fell; very mineral water lowest (32 vs 87 mg/L); moderate waters best, pure water −32 %; hardness had the smallest effect of all brewing factors (sanchez2020) |
+| HARD-W → Browning / darkening of the infusion | +0.75 | A | WA2 | franks2019 Fig 1; ma2024 Fig 2D; bai2023 Fig 4B | Tap water: lower L* (darker) in green and black tea; oolong L* vs conductivity r = −0.978 |
+| HARD-W → Haze, tea cream and surface film (scum) | +1 | A | WA3 | franks2019 Fig 1B; giacomin2023; ma2024 §3.3.2 | Tap-water green tea ~145 NTU more turbid (black ~80 NTU); Ca > 40 mg/L precipitates with oxalate; hard water gives brittle surface films |
+| IRON-W → Green-leaf volatiles (grassy) | -0.5? | C | WA5 | bai2023 & ma2024 citing Gao 2021 | Fe2+ causes loss of green, grassy volatiles (claim) |
+| IRON-W → Total volatiles (overall aroma load) | 0± | B | WA5 | bai2023 Fig 6A | ∩: Fe3+ 0.1 mg/L gave the most aroma; 0.2–0.4 mg/L progressively less; more kinds of volatiles with Fe |
 | FLUSH → Overwintering-leaf share of canopy photosynthesis | -1 | A | F8 | okano1996 Table 1 & Fig 5 | 100 % → ~10 % of canopy CO2 fixation; overwintering-leaf Pmax −44 % |
 | LEAF-AGE → Theanine | -0.5~ | B | F9 | wang2022 Fig 1g; wu2025 §3.2.5 | 1st > 3rd leaf (figure); review: declines linearly |
 | LEAF-AGE → Total catechins | -0.5? | C | F9 | wu2025 §3.2.5 | Review claim |
@@ -341,8 +505,8 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | LEAF-AGE → Green-leaf volatiles (grassy) | +0.5? | C | F9 | wu2025 §3.2.5 | Review claim (fatty-acid-derived volatiles) |
 | LEAF-AGE → Lignin | +0.5~ | B | T3 | wang2022 Fig 6 | Lignin-building peroxidase 3rd > 1st leaf |
 | LEAF-AGE → Photosynthesis (net rate / capacity) | +0.5~ | A | F8 | okano1996 Fig 3; decosta2007 | Rises from near zero in the unfolding leaf to mature level at plucking |
-| CHL → Free amino acids (total) | -0.75? | C | S9 | fan2024 §3.1 | Across cultivars only (albino/yellow vs green); 'much higher' in low-chlorophyll leaves |
-| CHL → Theanine | -0.75? | C | S9 | fan2024 §3.1 | Across cultivars only; not within a plant under shade |
+| CHL → Free amino acids (total) | -0.75 | A | S9 | fan2024 §3.1; huang2023 Fig 2B | Across cultivars only; albino set: Arg, Asp, Glu, theanine vs total chlorophyll r < −0.8 (huang2023) |
+| CHL → Theanine | -0.75 | A | S9 | fan2024 §3.1; huang2023 Fig 2B | Across cultivars only; albino set: theanine, Arg, Asp, Glu vs chlorophyll r < −0.8 (huang2023) |
 | CHL → Total catechins | +0.5? | C | S9 | fan2024 §3.2 | Across cultivars only |
 | PHOTOSYN → EGCG | +1 | B | S5 | xiang2025 Fig 3 | Surface model R² = 0.912 (r ≈ 0.95) |
 | BUDBREAK → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break) | +0.5? | C | FR1 | xu2021 Introduction; kimura2021 §1 | Buds lose cold hardiness after sprouting; frost risk index is weighted by % budburst |
@@ -353,11 +517,18 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | FROST → Total polyphenols | +0.5? | C | FR2 | liu2022-env §3.3 citing li2018 | −5 °C freezing raised total polyphenols |
 | FROST → Bud break / active flushing (opposite of dormancy) | -0.5? | C | FR3 | xu2021 Introduction | Frost stops bud germination, kills buds and delays the spring picking |
 | FROST → Yield | -0.75 | A | FR3 | xu2021 Table 3 | County frost grade vs meteorological spring-tea yield r = −0.79 (Zhejiang) |
+| TREE-AGE → Free amino acids (total) | 0± | A | HV9 | yang2022 Table 1 vs yue2022 Fig 1; zhang2026 | +22 % in ancient vs modern gardens (yang2022); −24 % in one cultivar and no change in another at 40 vs 7 yr (yue2022); hump peaking at 10 yr (zhang2026) |
+| TREE-AGE → Theanine | 0± | B | HV9 | long2024; wei2026 vs shi2025; yue2022 | Highest in 1,000-yr-tree black tea (long2024), higher in forest tea (wei2026, relative); lower in 80- and 800-yr wild trees (shi2025); −40 % / +9 % in two cultivars (yue2022) |
+| TREE-AGE → EGCG | -0.5 | A | HV9 | yang2022 Table 2; chen2024-age | Ancient (> 100 yr) vs modern garden −16 % (yang2022); lower in 60- vs 5-yr bushes (chen2024-age, relative). Opposite in wild C. tachangensis (shi2025) |
+| TREE-AGE → Caffeine | 0± | A | HV9 | long2024 Table 1 vs yang2022 Table 1 | −19 % in 1,000-yr vs decades-old tree black tea (long2024) vs +6 % in ancient gardens (yang2022) |
 | FREE-AA → Leafhopper pressure (population / feeding / survival) | +0.5? | C | T2 | kanu2025 §6 | Review claim |
 | POLYPHEN → Leafhopper pressure (population / feeding / survival) | -0.5? | C | T2 | kanu2025 §6 | Review claim |
 | CATECH → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | -0.5~ | B | FG11 | lu2018 Fig 3A | In vitro: catechins inhibit mycelial growth dose-dependently (100 % at 16 mg/ml); not tested in the leaf |
 | ANTHO → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | -0.5~ | A | FG11 | li2023 Fig 3c-e & Fig 5d/e | Pink-ring leaves carry less mycelium; overexpressing ANS/UGT/MYB113 shrinks lesions; anthocyanin-rich Zijuan more resistant; sizes in figures |
 | CAFF → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | -0.5~ | B | FG11 | lu2018 Fig 3B | In vitro: caffeine inhibits mycelial growth from 0.06 mg/ml; not tested in the leaf |
+| PPO → EGCG | -0.5? | C | B5 | scott2020 (chain B5) | PPO oxidises EGCG and the other catechins; seen as EGCG ↓ with damage (scott2020 Fig 5) |
+| PPO → Theaflavins (orange, 'bright' black-tea pigment) | +0.5? | C | B5 | scott2020 citing Liao 2019 | PPO turns catechins into theaflavins (claimed; the black-tea mechanism, processing.md PR3) |
+| PPO → Thearubigins (red-brown black-tea pigment) | +0.5? | C | B5 | scott2020 citing Liao 2019 | Oxidation products polymerise to brown thearubigins (claimed) |
 | ANTHRAC → EGCG | -0.75 | A | FG9 | li2023 Results; liu2023-cc Fig 6 | EGCG at 70 % of control in infected leaves (log2 −0.51); liu2023-cc: sig. lower in LJ43. wang2016 (via jeyaraj2023) found a rise in resistant young tissue with C. fructicola |
 | ANTHRAC → Flavonol glycosides | +0.5~ | B | FG9 | li2023 Fig 3b | Higher inside and outside the pink ring than in uninfected leaves; size only in figure |
 | ANTHRAC → Anthocyanins | +1 | A | FG9 | li2023 Fig 5a & Fig 3b | Cyanidin-3-O-galactoside ×29.9 from 3 to 6 dpi; ×122 in the pink ring vs the rest of the leaf |
@@ -393,4 +564,4 @@ Every cause and effect is one canonical node in `nodes.csv` with a list of alias
 | GREY-BLT → Salicylic acid | +0.5? | C | FG10 | zhang2024 §2 | Review: SA and SA glucose ester induced |
 
 ---
-54 causes × 43 effects, 227 filled cells. Generated by `scripts/build_matrix.py` from `nodes.csv` and `edges.csv`; edit those, not this file.
+79 causes × 54 effects, 362 filled cells. Generated by `scripts/build_matrix.py` from `nodes.csv` and `edges.csv`; edit those, not this file.

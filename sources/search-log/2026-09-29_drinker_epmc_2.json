@@ -1,0 +1,550 @@
+{
+ "iron-isotope": [
+  {
+   "doi": "10.3389/fnut.2026.1905459",
+   "pmcid": "PMC13495777",
+   "title": "Probiotics and iron bioavailability: mechanisms, clinical evidence, and translational applications-a comprehensive review of the probiotic strain &lt;i&gt;Lactiplantibacillus plantarum&lt;/i&gt; 299v (LP299V\u00ae).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/ijms27125503",
+   "pmcid": "PMC13299729",
+   "title": "Food Matrix Effects on Plant-Derived Bioactive Compounds and Micronutrients: Implications for Functional Food Development.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1002/mnfr.70575",
+   "pmcid": "PMC13487353",
+   "title": "Effect of Epigallocatechin Gallate Supplementation on Inflammation, Iron Status, and Metabolomic Profiles in Women With Obesity: A Pilot Randomized Controlled Trial.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Molecular nutrition & food research"
+  },
+  {
+   "doi": "10.1002/mnfr.70483",
+   "pmcid": "PMC13109683",
+   "title": "Micronutrients in Future Diets: Considerations for Dietary Iron and the Food Matrix Effects on Bioavailability.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Molecular nutrition & food research"
+  },
+  {
+   "doi": "10.3390/nu18162681",
+   "pmcid": "PMC13517051",
+   "title": "Effects of the Mediterranean Diet, Ketogenic Diet, and Intermittent Fasting on Iron Metabolism and Iron Deficiency Risk in Adults with Obesity: A Systematic Literature Review.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1038/s41467-025-64998-4",
+   "pmcid": "PMC12615833",
+   "title": "Iron absorption and loss, and efficacy of iron supplementation with and without prebiotics in children with virally suppressed HIV: three prospective studies in South Africa.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Nature communications"
+  },
+  {
+   "doi": "10.3390/ijms27167203",
+   "pmcid": "PMC13513488",
+   "title": "Tea Bioactive Compounds in Obesity Prevention and Management: Processing-Dependent Composition, Molecular Mechanisms, Human Evidence, and Translational Challenges.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1778997",
+   "pmcid": "PMC13183556",
+   "title": "Effects of sourdough- or regular-bread fermentation, and phytate reduction on iron bioavailability, absorption, and iron status in humans: a systematic review of intervention studies.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1038/s43016-025-01260-6",
+   "pmcid": "PMC12717008",
+   "title": "Oat protein nanofibril-iron hybrids offer a stable, high-absorption iron delivery platform for iron fortification.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Nature food"
+  },
+  {
+   "doi": "10.2147/jbm.s612806",
+   "pmcid": "PMC13404363",
+   "title": "An Updated Review on Iron Deficiency Anemia: From Epidemiology to Diagnosis, Etiology, Prevention and Treatment.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Journal of blood medicine"
+  },
+  {
+   "doi": "10.3390/jcm15103691",
+   "pmcid": "PMC13208006",
+   "title": "Iron Deficiency and Oral Treatments: Limitations, Pharmacokinetics, and the Role of Iron Protein Succinylate in Clinical Practice.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of clinical medicine"
+  },
+  {
+   "doi": "10.3390/nu16223834",
+   "pmcid": "PMC11597703",
+   "title": "A Systematic Review of Isotopically Measured Iron Absorption in Infants and Children Under 2 Years.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/nu18172856",
+   "pmcid": "PMC13567268",
+   "title": "Dietary Polyphenols in Type 2 Diabetes: A Metabolite-Centric Review of Human Evidence.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/biology15171520",
+   "pmcid": "PMC13565482",
+   "title": "Physiological Adaptation to Plant-Based Diets: A Homeostatic Framework for Sustained Dietary Change.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Biology"
+  },
+  {
+   "doi": "10.3390/nu18081219",
+   "pmcid": "PMC13118478",
+   "title": "Influence of Diet on Bioaccessibility of Iron from Dietary Supplements and Medicinal Products-Results of In Vitro Digestion Model and Analytical Determinations.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nutrients"
+  }
+ ],
+ "iron-timing": [
+  {
+   "doi": "10.3390/foods14244337",
+   "pmcid": "PMC12733163",
+   "title": "One-Step Synthesis of Tea Polyphenol-Iron Nanoparticles for Enhanced Antioxidant and Antibacterial Properties.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules31091463",
+   "pmcid": "PMC13164616",
+   "title": "TEA-NaOAC Synergistic System for Hydrothermal Synthesis of Fe&lt;sub&gt;3&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt; with Tunable Morphologies from a Single Iron Source.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.4103/jfmpc.jfmpc_766_25",
+   "pmcid": "PMC12517606",
+   "title": "Community awareness of association between black tea consumption and iron deficiency anemia.",
+   "year": "2025",
+   "lic": "cc by-nc-sa",
+   "cites": 0,
+   "venue": "Journal of family medicine and primary care"
+  },
+  {
+   "doi": "10.1038/s41598-025-34828-0",
+   "pmcid": "PMC12886848",
+   "title": "In vitro release kinetics and in vivo plasma exposure of green tea polyphenols and caffeine from iron oxide chitosan nanoparticles.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e36666",
+   "pmcid": "PMC11387339",
+   "title": "Severe iron-deficiency anemia after short-term moderate consumption of green tea in woman: A rare case report.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1021/acsomega.5c03914",
+   "pmcid": "PMC12290623",
+   "title": "Role of Solvents in Iron Nanoparticle Synthesis: Analyzing Water and 1\u2011Methyl-2-Pyrrolidone with Green Tea Extract as a Reducing Agent.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "ACS omega"
+  },
+  {
+   "doi": "10.3390/nano15191460",
+   "pmcid": "PMC12525840",
+   "title": "Green Synthesis of Biochar-Supported Nanoscale Zero-Valent Iron Using Tea Polyphenol for Efficient Cadmium Immobilization in Soil.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nanomaterials (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1017/jns.2023.107",
+   "pmcid": "PMC10753450",
+   "title": "Effects of green tea polyphenols on inflammation and iron status.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Journal of nutritional science"
+  },
+  {
+   "doi": "10.3390/antiox13091059",
+   "pmcid": "PMC11429485",
+   "title": "Valorizing Tea Waste: Green Synthesis of Iron Nanoparticles for Efficient Dye Removal from Water.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/antiox14070874",
+   "pmcid": "PMC12292158",
+   "title": "Green Tea Extract Containing Epigallocatechin-3-Gallate Facilitates Bone Formation and Mineralization by Alleviating Iron-Overload-Induced Oxidative Stress in Human Osteoblast-like (MG-63) Cells.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fphys.2022.1053060",
+   "pmcid": "PMC9816339",
+   "title": "Effects of green tea extract treatment on erythropoiesis and iron parameters in iron-overloaded \u03b2-thalassemic mice.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Frontiers in physiology"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1249702",
+   "pmcid": "PMC10449390",
+   "title": "Association between green tea and coffee consumption and body iron storage in Japanese men and women: a cross-sectional study from the J-MICC Study Saga.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1021/acsomega.2c01846",
+   "pmcid": "PMC9301943",
+   "title": "Synthesis of Stabilized Iron Nanoparticles from Acid Mine Drainage and Rooibos Tea for Application as a Fenton-like Catalyst.",
+   "year": "2022",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "ACS omega"
+  },
+  {
+   "doi": "10.3390/ma15010332",
+   "pmcid": "PMC8746258",
+   "title": "Green Production of Zero-Valent Iron (ZVI) Using Tea-Leaf Extracts for Fenton Degradation of Mixed Rhodamine B and Methyl Orange Dyes.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Materials (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.12688/f1000research.25553.1",
+   "pmcid": "PMC7520712",
+   "title": "Green tea influence on iron overload in thalassemia intermedia patients: a randomized controlled trial.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "F1000Research"
+  }
+ ],
+ "iron-review": [
+  {
+   "doi": "10.3390/foods14244337",
+   "pmcid": "PMC12733163",
+   "title": "One-Step Synthesis of Tea Polyphenol-Iron Nanoparticles for Enhanced Antioxidant and Antibacterial Properties.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-025-34828-0",
+   "pmcid": "PMC12886848",
+   "title": "In vitro release kinetics and in vivo plasma exposure of green tea polyphenols and caffeine from iron oxide chitosan nanoparticles.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/antiox15080990",
+   "pmcid": "PMC13509167",
+   "title": "Green Tea Extract Attenuates Oxidative Stress and Prolongs Red Blood Cell Survival in Iron-Overloaded \u03b2-Thalassemic Mice.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.4103/jfmpc.jfmpc_766_25",
+   "pmcid": "PMC12517606",
+   "title": "Community awareness of association between black tea consumption and iron deficiency anemia.",
+   "year": "2025",
+   "lic": "cc by-nc-sa",
+   "cites": 0,
+   "venue": "Journal of family medicine and primary care"
+  },
+  {
+   "doi": "10.3390/molecules31091463",
+   "pmcid": "PMC13164616",
+   "title": "TEA-NaOAC Synergistic System for Hydrothermal Synthesis of Fe&lt;sub&gt;3&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt; with Tunable Morphologies from a Single Iron Source.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/nano15191460",
+   "pmcid": "PMC12525840",
+   "title": "Green Synthesis of Biochar-Supported Nanoscale Zero-Valent Iron Using Tea Polyphenol for Efficient Cadmium Immobilization in Soil.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nanomaterials (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1002/adhm.202505910",
+   "pmcid": "PMC13356545",
+   "title": "Photothermal-Activated Antibacterial Amyloid-Polyphenol-Iron Hydrogels for Synergistic Wound Healing.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Advanced healthcare materials"
+  },
+  {
+   "doi": "10.1038/s41538-025-00601-w",
+   "pmcid": "PMC12627706",
+   "title": "Administration of green tea polyphenols mitigates iron-overload-induced bone loss in a \u03b2-thalassemia mouse model.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.1021/acsomega.5c03914",
+   "pmcid": "PMC12290623",
+   "title": "Role of Solvents in Iron Nanoparticle Synthesis: Analyzing Water and 1\u2011Methyl-2-Pyrrolidone with Green Tea Extract as a Reducing Agent.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "ACS omega"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103876",
+   "pmcid": "PMC13122782",
+   "title": "Iron-aluminum co-regulation of elemental partitioning and organic matrix remodeling shapes leaf chemical composition and quality traits in tea.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/bioengineering11111091",
+   "pmcid": "PMC11591243",
+   "title": "Synthesis and Characterization of Iron Nanoparticles from a Bioflocculant Produced by <i>Pichia kudriavzevii</i> Isolated from Kombucha Tea SCOBY.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Bioengineering (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.mtbio.2025.101598",
+   "pmcid": "PMC11894331",
+   "title": "A metal-polyphenol network-based iron supplement with improved stability and reduced gastrointestinal toxicity for iron deficiency anemia therapy.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Materials today. Bio"
+  },
+  {
+   "doi": "10.1007/s10856-026-07011-8",
+   "pmcid": "PMC12923393",
+   "title": "Multifunctional drug delivery of nanofibrous iron-polyphenolic nanochelates improved photothermal therapy against colorectal cancer via ferroptosis.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Journal of materials science. Materials in medicine"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e36666",
+   "pmcid": "PMC11387339",
+   "title": "Severe iron-deficiency anemia after short-term moderate consumption of green tea in woman: A rare case report.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.3390/antiox14070874",
+   "pmcid": "PMC12292158",
+   "title": "Green Tea Extract Containing Epigallocatechin-3-Gallate Facilitates Bone Formation and Mineralization by Alleviating Iron-Overload-Induced Oxidative Stress in Human Osteoblast-like (MG-63) Cells.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  }
+ ],
+ "thea-meta": [
+  {
+   "doi": "10.3390/jcm14217710",
+   "pmcid": "PMC12609247",
+   "title": "Promising, but Not Completely Conclusive-The Effect of l-Theanine on Cognitive Performance Based on the Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Clinical Trials.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Journal of clinical medicine"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1922819",
+   "pmcid": "PMC13587617",
+   "title": "Effects of L-theanine on cognition, mood and sleep: evidence from human trials.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.4062/biomolther.2025.160",
+   "pmcid": "PMC13324641",
+   "title": "Combined Administration of Cannabidiol and L-Theanine Improves Sleep-Related Outcomes in Caffeine-Induced Sleep Disturbances Mouse Model.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Biomolecules & therapeutics"
+  },
+  {
+   "doi": "10.1186/s12888-024-06285-y",
+   "pmcid": "PMC11616108",
+   "title": "The effects of L-theanine supplementation on the outcomes of patients with mental disorders: a systematic review.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 12,
+   "venue": "BMC psychiatry"
+  },
+  {
+   "doi": "10.38212/2224-6614.3565",
+   "pmcid": "PMC12795334",
+   "title": "Effects of chamomile and -theanine beverage on menstrual pain, menstrual symptoms, mood, and sleep quality in young women experiencing primary dysmenorrhea: A randomized, double-blind, placebo-controlled study.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Journal of food and drug analysis"
+  },
+  {
+   "doi": "10.3390/nu17213496",
+   "pmcid": "PMC12610250",
+   "title": "The Emerging Role of Citrulline and Theanine in Health and Disease: A Comprehensive Review.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1751673",
+   "pmcid": "PMC12884062",
+   "title": "Acute effects of combined and isolated caffeine and theanine supplementation on physical and cognitive performance in competitive athletes: a randomized, double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.nutres.2024.12.008",
+   "pmcid": "PMC12892352",
+   "title": "l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Nutrition research (New York, N.Y.)"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2564238",
+   "pmcid": "PMC12456047",
+   "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 3,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.7759/cureus.20828",
+   "pmcid": "PMC8794723",
+   "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Cureus"
+  },
+  {
+   "doi": "10.25259/ijpc_89_2023",
+   "pmcid": "PMC11152521",
+   "title": "Comparison Between Efficacy of Oral Melatonin and Oral L-theanine in Improving Sleep in Cancer Patients Suffering From Insomnia: A Randomised Double-blinded Placebo-controlled Study.",
+   "year": "2024",
+   "lic": "cc by-nc-sa",
+   "cites": 5,
+   "venue": "Indian journal of palliative care"
+  },
+  {
+   "doi": "10.1080/15502783.2023.2267536",
+   "pmcid": "PMC10566444",
+   "title": "Effect of single or combined caffeine and L-Theanine supplementation on shooting and cognitive performance in elite curling athletes: a double-blind, placebo-controlled study.",
+   "year": "2023",
+   "lic": "cc by-nc",
+   "cites": 14,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.3390/nu14112319",
+   "pmcid": "PMC9182838",
+   "title": "Perioperative Administration of Cystine and Theanine Suppresses Inflammation and Facilitates Early Rehabilitation and Recovery after Esophagectomy: A Randomized, Double-Blind, Controlled Clinical Trial.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1038/s41598-020-70037-7",
+   "pmcid": "PMC7403383",
+   "title": "Effects of L-theanine-caffeine combination on sustained attention and inhibitory control among children with ADHD: a proof-of-concept neuroimaging RCT.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 28,
+   "venue": "Scientific reports"
+  }
+ ]
+}

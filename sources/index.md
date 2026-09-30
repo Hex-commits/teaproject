@@ -281,7 +281,288 @@ Sourced 2026-09-27, open access only, via OpenAlex search (logs: `search-log/202
 
 ---
 
+## 10. Brewing water (hardness, alkalinity, minerals, iron)
+
+Sourced 2026-09-28, open access only, via OpenAlex search (logs: `search-log/2026-09-28_water_openalex_*.json`). The MDPI, Food Chem X and Soft Matter papers came as JATS XML from Europe PMC; sanchez2020 is the accepted manuscript from the Helmholtz Munich repository (the publisher copy was blocked).
+
+| Key | Status | File |
+|---|---|---|
+| cabrera2021 | ✓ | `cabrera2021_water-hardness-catechins-caffeine.xml` |
+| franks2019 | ✓ | `franks2019_water-composition-flavour-extraction.xml` |
+| bai2023 | ✓ | `bai2023_brewing-water-mineral-dissolution.xml` |
+| ma2024 | ✓ | `ma2024_brewing-water-light-strong-scented.xml` |
+| sanchez2020 | ✓ | `sanchez2020_aroma-extraction-kinetics-hardness.pdf` (repository copy) |
+| giacomin2023 | ✓ | `giacomin2023_tea-film-tap-water.xml` |
+| dlugaszek2024 | ✗ | Open access, but Springer blocked the download |
+
+- **cabrera2021**: Cabrera, M., Taher, F., Llantada, A., Do, Q., Sapp, T., & Sommerhalter, M. (2021). Effect of Water Hardness on Catechin and Caffeine Content in Green Tea Infusions. *Molecules*, *26*(12), 3485. https://doi.org/10.3390/molecules26123485
+- **franks2019**: Franks, M., Lawrence, P., Abbaspourrad, A., & Dando, R. (2019). The Influence of Water Composition on Flavor and Nutrient Extraction in Green and Black Tea. *Nutrients*, *11*(1), 80. https://doi.org/10.3390/nu11010080
+- **bai2023**: Bai, F., Chen, G., Niu, H., Zhu, H., Huang, Y., Zhao, M., Hou, R., Peng, C., Li, H., Wan, X., & Cai, H. (2023). The types of brewing water affect tea infusion flavor by changing the tea mineral dissolution. *Food Chemistry: X*, *18*, 100681. https://doi.org/10.1016/j.fochx.2023.100681
+- **ma2024**: Ma, Y. Y., Wang, J. Q., Gao, Y., Cao, Q. Q., Wang, F., Chen, J. X., Feng, Z. H., Yin, J. F., & Xu, Y. Q. (2024). Effect of the type of brewing water on the sensory and physicochemical properties of light-scented and strong-scented Tieguanyin oolong teas. *Food Chemistry: X*, *21*, 101099. https://doi.org/10.1016/j.fochx.2023.101099
+- **sanchez2020**: Sánchez‐López, J. A., Yener, S., Smrke, S., Märk, T. D., Bonn, G., Zimmermann, R., Biasioli, F., & Yeretzian, C. (2020). Extraction kinetics of tea aroma compounds as a function brewing temperature, leaf size and water hardness. *Flavour and Fragrance Journal*, *35*(4), 365-375. https://doi.org/10.1002/ffj.3571
+- **giacomin2023**: Giacomin, C. E., Chen, R. Y., Hack, E., & Fischer, P. (2023). Tea film formation in artificial tap water. *Soft Matter*, *19*(31), 5967-5977. https://doi.org/10.1039/d3sm00169e
+- **dlugaszek2024**: Długaszek, M., & Mierczyk, J. (2024). Elemental composition of green tea infusions depending on the method of their brewing. *European Food Research and Technology*, *250*(1), 301-309. https://doi.org/10.1007/s00217-023-04387-7
+
+---
+
+## 11. Cultivar and genetics (Assam vs China type, albino, purple, caffeine-free)
+
+Sourced 2026-09-29, open access only, via OpenAlex search (logs: `search-log/2026-09-29_cultivar_openalex_*.json`). PMC papers came as JATS XML; hu2020 (Sciendo) and ying2023 (Maximum Academic Press) as publisher PDFs. The Enshi cultivar study was already indexed as **li2022** (section 5) and is reused. Not used: jsfa.10158 (anthocyanins and shoot quality; green OA without a licence) and fujimura2011 (nutraceutical focus).
+
+| Key | Status | File |
+|---|---|---|
+| yu2020 | ✓ | `yu2020_metabolite-signatures-populations.xml` |
+| sabhapondit2012 | ✓ | `sabhapondit2012_catechin-northeast-india.xml` |
+| huang2023 | ✓ | `huang2023_free-amino-acids-accessions.xml` |
+| li2019-xx | ✓ | `li2019-xx_albino-xiaoxueya-composition.xml` |
+| wang2014-ch | ✓ | `wang2014-ch_chlorina-yellow-cultivar.xml` |
+| liu2017 | ✓ | `liu2017_albino-yujinxiang-catechins.xml` |
+| li2016-ab | ✓ | `li2016-ab_anji-baicha-colour-stages.xml` |
+| yang2022-al | ✓ | `yang2022-al_albino-green-tea-constituents.xml` |
+| feng2024 | ✓ | `feng2024_luan-guapian-varieties.xml` |
+| yue2023 | ✓ | `yue2023_wuyi-16-varieties-aroma.xml` |
+| he2023 | ✓ | `he2023_oolong-aroma-cultivar-processing.xml` |
+| hu2020 | ✓ | `hu2020_purple-hybrid-anthocyanins-processing.pdf` |
+| zeng2022 | ✓ | `zeng2022_three-camellia-purine-alkaloids.xml` |
+| ying2023 | ✓ | `ying2023_ptilophylla-theobromine-catechins.pdf` |
+
+- **yu2020**: Yu, X., Xiao, J., Chen, S., Yu, Y., Ma, J., Lin, Y., Li, R., Lin, J., Fu, Z., Zhou, Q., Chao, Q., Chen, L., Yang, Z., & Liu, R. (2020). Metabolite signatures of diverse Camellia sinensis tea populations. *Nature Communications*, *11*(1), 5586. https://doi.org/10.1038/s41467-020-19441-1
+- **sabhapondit2012**: Sabhapondit, S., Karak, T., Bhuyan, L. P., Goswami, B. C., & Hazarika, M. (2012). Diversity of Catechin in Northeast Indian Tea Cultivars. *The Scientific World Journal*, *2012*, 1-8. https://doi.org/10.1100/2012/485193
+- **huang2023**: Huang, R., Wang, Z., Wen, W., Yao, M., Liu, H., Li, F., Zhang, S., Ni, D., & Chen, L. (2023). Comprehensive dissection of variation and accumulation of free amino acids in tea accessions. *Horticulture Research*, *11*(1), uhad263. https://doi.org/10.1093/hr/uhad263
+- **li2019-xx**: Li, N.-N., Lu, J.-L., Li, Q.-S., Zheng, X.-Q., Wang, X.-C., Wang, L., Wang, Y.-C., Ding, C.-Q., Liang, Y.-R., & Yang, Y.-J. (2019). Dissection of Chemical Composition and Associated Gene Expression in the Pigment-Deficient Tea Cultivar ‘Xiaoxueya’ Reveals an Albino Phenotype and Metabolite Formation. *Frontiers in Plant Science*, *10*, 1543. https://doi.org/10.3389/fpls.2019.01543
+- **wang2014-ch**: Wang, L., Yue, C., Cao, H., Zhou, Y., Zeng, J., Yang, Y., & Wang, X. (2014). Biochemical and transcriptome analyses of a novel chlorophyll-deficient chlorina tea plant cultivar. *BMC Plant Biology*, *14*(1), 352. https://doi.org/10.1186/s12870-014-0352-x
+- **liu2017**: Liu, G.-F., Han, Z.-X., Feng, L., Gao, L.-P., Gao, M.-J., Gruber, M. Y., Zhang, Z.-L., Xia, T., Wan, X.-C., & Wei, S. (2017). Metabolic Flux Redirection and Transcriptomic Reprogramming in the Albino Tea Cultivar ‘Yu-Jin-Xiang’ with an Emphasis on Catechin Production. *Scientific Reports*, *7*(1), 45062. https://doi.org/10.1038/srep45062
+- **li2016-ab**: Li, C.-F., Xu, Y.-X., Ma, J.-Q., Jin, J.-Q., Huang, D.-J., Yao, M.-Z., Ma, C.-L., & Chen, L. (2016). Biochemical and transcriptomic analyses reveal different metabolite biosynthesis profiles among three color and developmental stages in ‘Anji Baicha’ (Camellia sinensis). *BMC Plant Biology*, *16*(1), 195. https://doi.org/10.1186/s12870-016-0885-2
+- **yang2022-al**: Yang, J., Zhou, H., Liu, Y., Wang, H., Xu, Y., Huang, J., & Lei, P. (2022). Chemical constituents of green teas processed from albino tea cultivars with white and yellow shoots. *Food Chemistry: Molecular Sciences*, *5*, 100143. https://doi.org/10.1016/j.fochms.2022.100143
+- **feng2024**: Feng, W., Zhou, H., Xiong, Z., Sheng, C., Xia, D., Zhang, J., Li, T., Wei, Y., Deng, W.-W., & Ning, J. (2024). Exploring the effect of different tea varieties on the quality of Lu’an Guapian tea based on metabolomics and molecular sensory science. *Food Chemistry: X*, *23*, 101534. https://doi.org/10.1016/j.fochx.2024.101534
+- **yue2023**: Yue, C., Cao, H., Zhang, S., Hao, Z., Wu, Z., Luo, L., & Zeng, L. (2023). Aroma characteristics of Wuyi rock tea prepared from 16 different tea plant varieties. *Food Chemistry: X*, *17*, 100586. https://doi.org/10.1016/j.fochx.2023.100586
+- **he2023**: He, C., Zhou, J., Li, Y., Zhang, D., Ntezimana, B., Zhu, J., Wang, X., Xu, W., Wen, X., Chen, Y., Yu, Z., Wang, Y., & Ni, D. (2023). The aroma characteristics of oolong tea are jointly determined by processing mode and tea cultivars. *Food Chemistry: X*, *18*, 100730. https://doi.org/10.1016/j.fochx.2023.100730
+- **hu2020**: Hu, J.-G., Zhang, L.-J., Sheng, Y.-Y., Wang, K.-R., Shi, Y.-L., Liang, Y.-R., & Zheng, X.-Q. (2020). Screening tea hybrid with abundant anthocyanins and investigating the effect of tea processing on foliar anthocyanins in tea. *Folia Horticulturae*, *32*(2), 279-290. https://doi.org/10.2478/fhort-2020-0025
+- **zeng2022**: Zeng, W., Zeng, Z., Teng, J., Rothenberg, D. O., Zhou, M., Lai, R., Lai, X., Zhao, W., Li, D., Yan, C., & Huang, Y. (2022). Comparative Analysis of Purine Alkaloids and Main Quality Components of the Three Camellia Species in China. *Foods*, *11*(5), 627. https://doi.org/10.3390/foods11050627
+- **ying2023**: Ying, C., Chen, J., Chen, J., Zheng, P., Zhou, C., Sun, B., & Liu, S. (2023). Differential accumulation mechanisms of purine alkaloids and catechins in Camellia ptilophylla, a natural theobromine-rich tea. *Beverage Plant Research*, *3*, 15. https://doi.org/10.48130/bpr-2023-0015
+
+---
+
+## 12. Harvest decisions (season, plucking standard, hand vs machine, tree age)
+Sourced 2026-09-29, open access only (gold, hybrid or diamond with an open licence, checked via OpenAlex). Search: Google Scholar, which was reachable again (logs: `search-log/2026-09-29_harvest_1/2.json`). Most papers came as JATS XML from Europe PMC; zhu2023 and liu2026-pick from Maximum Academic Press, yin2022 and zhang2026 from mdpi-res.com, li2023-age from Frontiers.
+| Key | Status | File |
+|---|---|---|
+| gong2020 | ✓ | `gong2020_seasons-catechin-caffeine-theanine-omics.xml` |
+| li2019-th | ✓ | `li2019-th_seasonal-theanine-roots-buds.xml` |
+| zhu2023 | ✓ | `zhu2023_spring-autumn-shading-amino-acids.pdf` |
+| ye2022 | ✓ | `ye2022_harvest-season-black-tea-sensory.xml` |
+| liu2023-yh9 | ✓ | `liu2023-yh9_yinghong9-black-tea-seasons.xml` |
+| zheng2025 | ✓ | `zheng2025_harvest-season-oolong-aroma.xml` |
+| wang2022-hl | ✓ | `wang2022-hl_season-volatiles-high-latitude-green.xml` |
+| yin2022 | ✓ | `yin2022_xinyang-maojian-spring-autumn-odorants.pdf` |
+| huang2025 | ✓ | `huang2025_harvest-season-white-tea-cultivars.xml` |
+| tian2026 | ✓ | `tian2026_spring-green-summer-black-autumn-dark.xml` |
+| karka2026 | ✓ | `karka2026_harvest-season-physical-chemical-aroma.xml` |
+| zhou2024-mech | ✓ | `zhou2024-mech_mechanized-harvest-oolong.xml` |
+| aaqil2023 | ✓ | `aaqil2023_harvesting-processing-black-tea-review.xml` |
+| liu2026-pick | ✓ | `liu2026-pick_picking-techniques-review.pdf` |
+| paiva2020 | ✓ | `paiva2020_azorean-plant-parts-catechins-theanine.xml` |
+| wu2023-kucha | ✓ | `wu2023-kucha_kucha-tissues-metabolites.xml` |
+| liu2026-tender | ✓ | `liu2026-tender_leaf-tenderness-green-tea.xml` |
+| hu2026 | ✓ | `hu2026_dayezhong-tenderness-black-tea.xml` |
+| li2022-unprune | ✓ | `li2022-unprune_unpruning-amino-acids.xml` |
+| long2024 | ✓ | `long2024_plant-age-congou-black-tea.xml` |
+| chen2024-age | ✓ | `chen2024-age_tree-age-black-tea-metabolites.xml` |
+| yue2022 | ✓ | `yue2022_plant-age-spring-shoots.xml` |
+| li2023-age | ✓ | `li2023-age_plant-age-shoot-metabolites.pdf` |
+| shi2025 | ✓ | `shi2025_tree-age-tachangensis.xml` |
+| wei2026 | ✓ | `wei2026_forest-vs-terrace-tea.xml` |
+| zhang2026 | ✓ | `zhang2026_stand-age-wuyi-rougui.pdf` |
+| wang2026-dc | ✗ | Open access (CC BY), but Wiley blocked the download |
+| ma2026 | ✗ | Open access (CC BY-NC-ND), but ScienceDirect blocked the download |
+| wang2025 | ✗ | Open access (CC BY-NC), but ScienceDirect blocked the download |
+| qiao2026 | ✗ | Open access (CC BY), but ScienceDirect blocked the download |
+| fang2017 | ✗ | Green OA only (licensed accepted manuscript); no downloadable copy found |
+
+- **gong2020**: Gong, A. D., Lian, S. B., Wu, N. N., Zhou, Y. J., Zhao, S. Q., Zhang, L. M., Cheng, L., & Yuan, H. Y. (2020). Integrated transcriptomics and metabolomics analysis of catechins, caffeine and theanine biosynthesis in tea plant (Camellia sinensis) over the course of seasons. *BMC Plant Biology*, *20*(1), 294. https://doi.org/10.1186/s12870-020-02443-y
+- **li2019-th**: Li, F., Dong, C., Yang, T., Ma, J., Zhang, S., Wei, C., Wan, X., & Zhang, Z. (2019). Seasonal Theanine Accumulation and Related Gene Expression in the Roots and Leaf Buds of Tea Plants (Camellia Sinensis L.). *Frontiers in Plant Science*, *10*, 1397. https://doi.org/10.3389/fpls.2019.01397
+- **zhu2023**: Zhu, W., Liu, X., Cheng, X., Li, Y., & Liu, L. (2023). Shading effects revisited: Comparisons of spring and autumn shading treatments reveal a seasonal-dependent regulation on amino acids in tea leaves. *Beverage Plant Research*, *3*(1), 1-9. https://doi.org/10.48130/bpr-2023-0005
+- **ye2022**: Ye, F., Guo, X., Li, B., Chen, H., & Qiao, X. (2022). Characterization of Effects of Different Tea Harvesting Seasons on Quality Components, Color and Sensory Quality of “Yinghong 9” and “Huangyu” Large-Leaf-Variety Black Tea. *Molecules*, *27*(24), 8720. https://doi.org/10.3390/molecules27248720
+- **liu2023-yh9**: Liu, C., Li, J., Li, H., Xue, J., Wang, M., Jian, G., Zhu, C., & Zeng, L. (2023). Differences in the quality of black tea (Camellia sinensis var. Yinghong No. 9) in different seasons and the underlying factors. *Food Chemistry: X*, *20*, 100998. https://doi.org/10.1016/j.fochx.2023.100998
+- **zheng2025**: Zheng, C., Gao, S., Wang, X., Yang, Z., Zhou, J., & Liu, Y. (2025). The Impact of Harvest Season on Oolong Tea Aroma Profile and Quality. *Plants*, *14*(15), 2378. https://doi.org/10.3390/plants14152378
+- **wang2022-hl**: Wang, J., Li, X., Wu, Y., Qu, F., Liu, L., Wang, B., Wang, P., & Zhang, X. (2022). HS−SPME/GC−MS Reveals the Season Effects on Volatile Compounds of Green Tea in High−Latitude Region. *Foods*, *11*(19), 3016. https://doi.org/10.3390/foods11193016
+- **yin2022**: Yin, P., Kong, Y. S., Liu, P. P., Jiang, C. L., Sun, M. F., Guo, G. Y., & Liu, Z. H. (2022). Temporal Variation of the Non-Volatile Compounds and Key Odorants in Xinyang Maojian Green Teas during the Spring and Autumn Seasons. *Agronomy*, *12*(5), 1085. https://doi.org/10.3390/agronomy12051085
+- **huang2025**: Huang, F., Wu, H., Luo, F., Wang, Y., Ye, Y., Gong, Y., & Ye, X. (2025). Effect of Harvest Seasons on Biochemical Components and Volatile Compounds in White Teas from Two Cultivars. *Foods*, *14*(10), 1795. https://doi.org/10.3390/foods14101795
+- **tian2026**: Tian, L., Yao, Y., Zhang, Y., Zhang, X., & Zhao, J. (2026). Seasonal and processing differences in nonvolatile compounds and volatile aroma of teas from Zhaoyuan, China: insight into “spring green, summer black, autumn dark” quality pattern. *Food Chemistry: X*, *35*, 103740. https://doi.org/10.1016/j.fochx.2026.103740
+- **karka2026**: Karka, H. U., & Kesen, S. (2026). Effects of different harvesting seasons on the physical, chemical, and aromatic properties of tea leaves. *Food Chemistry: X*, *37*, 104145. https://doi.org/10.1016/j.fochx.2026.104145
+- **zhou2024-mech**: Zhou, J., Gao, S., Du, Z., Xu, T., Zheng, C., & Liu, Y. (2024). The Impact of Harvesting Mechanization on Oolong Tea Quality. *Plants*, *13*(4), 552. https://doi.org/10.3390/plants13040552
+- **aaqil2023**: Aaqil, M., Peng, C., Kamal, A., Nawaz, T., Zhang, F., & Gong, J. (2023). Tea Harvesting and Processing Techniques and Its Effect on Phytochemical Profile and Final Quality of Black Tea: A Review. *Foods*, *12*(24), 4467. https://doi.org/10.3390/foods12244467
+- **liu2026-pick**: Liu, H., Yao, Y., Jiang, H., Zhou, X., Gan, N., Lv, L., Li, Z., Zhang, L., Dong, C., Li, X., & Li, Y. (2026). Research progress on picking/harvesting techniques, and equipment of tea shoots. *Beverage Plant Research*, *6*(1). https://doi.org/10.48130/bpr-0026-0004
+- **paiva2020**: Paiva, L., Lima, E., Motta, M., Marcone, M., & Baptista, J. (2020). Variability of antioxidant properties, catechins, caffeine, L-theanine and other amino acids in different plant parts of Azorean Camellia sinensis. *Current Research in Food Science*, *3*, 227-234. https://doi.org/10.1016/j.crfs.2020.07.004
+- **wu2023-kucha**: Wu, W., Shi, J., Jin, J., Liu, Z., Yuan, Y., Chen, Z., Zhang, S., Dai, W., & Lin, Z. (2023). Comprehensive metabolic analyses provide new insights into primary and secondary metabolites in different tissues of Jianghua Kucha tea (Camellia sinensis var. assamica cv. Jianghua). *Frontiers in Nutrition*, *10*, 1181135. https://doi.org/10.3389/fnut.2023.1181135
+- **liu2026-tender**: Liu, C., Wang, C., Wei, M., Ning, M., Xu, Z., Chen, S., Cui, J., Song, C., & Tang, Q. (2026). Influence of leaf tenderness on the aroma and taste characteristics of green tea from Camellia sinensis cv. Chuancha No. 2: integrated sensory and chemical profiling. *Food Chemistry: X*, *35*, 103754. https://doi.org/10.1016/j.fochx.2026.103754
+- **hu2026**: Hu, Y., Ren, F., Chen, W., Chen, W., Zhong, Q., Zhang, M., Pei, J., Lyu, Y., Chen, H., Wen, W., Xu, L., & He, R. (2026). Metabolomics-Based Analysis of Dayezhong Fresh Tea Leaves: Effects of Cultivar and Tenderness on Black Tea Quality. *Foods*, *15*(14), 2465. https://doi.org/10.3390/foods15142465
+- **li2022-unprune**: Li, R., Liu, K., Liang, Z., Luo, H., Wang, T., An, J., Wang, Q., Li, X., Guan, Y., Xiao, Y., Lv, C., & Zhao, M. (2022). Unpruning improvement the quality of tea through increasing the levels of amino acids and reducing contents of flavonoids and caffeine. *Frontiers in Nutrition*, *9*, 1017693. https://doi.org/10.3389/fnut.2022.1017693
+- **long2024**: Long, P., Su, S., Han, Z., Granato, D., Hu, W., Ke, J., & Zhang, L. (2024). The effects of tea plant age on the color, taste, and chemical characteristics of Yunnan Congou black tea by multi-spectral omics insight. *Food Chemistry: X*, *21*, 101190. https://doi.org/10.1016/j.fochx.2024.101190
+- **chen2024-age**: Chen, R., Sun, L., Zhang, S., Li, Q., Wen, S., Lai, X., Li, Q., Cao, J., & Sun, S. (2024). Mechanisms and quality variations of non-volatile and volatile metabolites in black tea from various ages of tea trees: Insights from metabolomics analysis. *Food Chemistry: X*, *22*, 101470. https://doi.org/10.1016/j.fochx.2024.101470
+- **yue2022**: Yue, C., Peng, H., Li, W., Tong, Z., Wang, Z., & Yang, P. (2022). Untargeted Metabolomics and Transcriptomics Reveal the Mechanism of Metabolite Differences in Spring Tender Shoots of Tea Plants of Different Ages. *Foods*, *11*(15), 2303. https://doi.org/10.3390/foods11152303
+- **li2023-age**: Li, M. Y., Zhang, Y. Z., Zhang, Z. Y., Zhang, Y. H., Ren, Q. Q., & Jin, S. (2023). Differences in transcriptomic and metabolomic analyses of metabolites of shoots on tea plants of different ages and relevant regulatory network. *Frontiers in Plant Science*, *13*, 910895. https://doi.org/10.3389/fpls.2022.910895
+- **shi2025**: Shi, Z., Cai, Y., Tian, Y., Zhang, Y., Shao, J., Liu, J., & Zhang, Q. (2025). Determining the influence of tree age on tea quality-related metabolites in Camellia tachangensis var. remotiserrata by integrating metabolomic and transcriptomic analyses. *Frontiers in Plant Science*, *16*, 1701011. https://doi.org/10.3389/fpls.2025.1701011
+- **wei2026**: Wei, D., Wu, H., Yang, M., Sarathchandra, C., & Geng, Y. (2026). Comparative transcriptomic and metabolomic profiling of forest tea and terrace tea in Sandu, Guizhou, China. *Food Chemistry: Molecular Sciences*, *13*, 100429. https://doi.org/10.1016/j.fochms.2026.100429
+- **zhang2026**: Zhang, M., Wang, Y., Li, Q., Wang, Q., Ma, S., Jia, X., Zhang, Q., & Ye, J. (2026). Influence of Tea Stand Age on Leaf Biochemical Components, Mineral Elements, and Rhizosphere Soil Properties in Wuyi Rougui (Camellia sinensis (L.) Kuntze). *Horticulturae*, *12*(2), 217. https://doi.org/10.3390/horticulturae12020217
+- **wang2026-dc**: Wang, Y., Meng, P., & Tian, L. (2026). The Fragrance of Time and Terroir: How Tree Age and Cultivar Shape the Aroma Profile of Phoenix Dancong Tea. *Journal of Food Quality*, *2026*(1), 8131886. https://doi.org/10.1155/jfq/8131886
+- **ma2026**: Ma, L., Liu, Y., Cao, D., Yan, X., Li, Y., & Jin, X. (2026). Quality evaluation and prediction model construction of machine-picking fresh tea leaves in tea cultivars based on shoot traits. *Industrial Crops and Products*, *240*, 122682. https://doi.org/10.1016/j.indcrop.2026.122682
+- **wang2025**: Wang, F., Yang, X., Li, W., Ning, P., & Huang, X. (2025). Metabolomics and transcriptomics reveal the accumulation of key metabolites and flavor formation in the fresh leaves of wild and cultivated tea plants. *Industrial Crops and Products*, *235*, 121780. https://doi.org/10.1016/j.indcrop.2025.121780
+- **qiao2026**: Qiao, D., Yang, C., Mi, X., Liang, S., Guo, Y., Chen, J., & Chen, Z. (2026). Comprehensive evaluation of tea processing quality characteristics in ‘Qiancha 1′ tea plant cultivar: chemical profiling across tea types from multi-grade raw materials. *Applied Food Research*, *6*(1), 101723. https://doi.org/10.1016/j.afres.2026.101723
+- **fang2017**: Fang, R., Redfern, S. P., Kirkup, D., Porter, E. A., Kite, G. C., Terry, L. A., Berry, M. J., & Simmonds, M. S. (2017). Variation of theanine, phenolic, and methylxanthine compounds in 21 cultivars of Camellia sinensis harvested in different seasons. *Food Chemistry*, *220*, 517-526. https://doi.org/10.1016/j.foodchem.2016.09.047
+
+---
+
+## 13. Processing (withering, fixing, oxidation, drying)
+
+Sourced 2026-09-29, open access only. The OpenAlex daily quota was used up (Retry-After ~19 h), so the searches used Europe PMC's open-access subset (`scripts/epmc_search.py`; logs: `search-log/2026-09-29_processing_epmc_*.json`. A first OpenAlex run was stopped at the quota limit, so no log was written). All retrieved papers came as JATS XML via NCBI efetch. Pile fermentation and ageing belong to section 14 (Storage). Not used: a Keemun withering-method study (https://doi.org/10.1016/j.lwt.2022.113791; gold OA but not in PMC) and several 2026 papers with no citations yet.
+
+| Key | Status | File |
+|---|---|---|
+| chen2020-wi | ✓ | `chen2020-wi_withering-protein-amino-acids.xml` |
+| shan2023 | ✓ | `shan2023_withering-degree-nonvolatiles.xml` |
+| ntezimana2021 | ✓ | `ntezimana2021_withering-time-sensory.xml` |
+| wu2023-sw | ✓ | `wu2023-sw_sun-withering-degree-black-tea.xml` |
+| wu2022-wt | ✓ | `wu2022-wt_white-tea-withering-aroma.xml` |
+| zhu2022-fe | ✓ | `zhu2022-fe_fermentation-temp-time-colour.xml` |
+| li2024-ft | ✓ | `li2024-ft_fermentation-temperature-nonvolatiles.xml` |
+| chen2023-ox | ✓ | `chen2023-ox_polyphenol-oxidation-fermentation.xml` |
+| jiang2025 | ✓ | `jiang2025_oxygen-fermentation-taste-colour.xml` |
+| li2023-six | ✓ | `li2023-six_taste-formation-six-tea-types.xml` |
+| xue2023 | ✓ | `xue2023_fixation-methods-green-tea.xml` |
+| li2024-dr | ✓ | `li2024-dr_green-tea-drying-technologies.xml` |
+| lee2019 | ✗ | — (hybrid OA, CC BY; Springer blocked the download) |
+
+- **chen2020-wi**: Chen, Y., Zeng, L., Liao, Y., Li, J., Zhou, B., Yang, Z., & Tang, J. (2020). Enzymatic Reaction-Related Protein Degradation and Proteinaceous Amino Acid Metabolism during the Black Tea (Camellia sinensis) Manufacturing Process. *Foods*, *9*(1), 66. https://doi.org/10.3390/foods9010066
+- **shan2023**: Shan, X., Yu, Q., Chen, L., Zhang, S., Zhu, J., Jiang, Y., Yuan, H., Zhou, Q., Li, J., Wang, Y., Deng, Y., & Li, J. (2023). Analyzing the influence of withering degree on the dynamic changes in non-volatile metabolites and sensory quality of Longjing green tea by non-targeted metabolomics. *Frontiers in Nutrition*, *10*, 1104926. https://doi.org/10.3389/fnut.2023.1104926
+- **ntezimana2021**: Ntezimana, B., Li, Y., He, C., Yu, X., Zhou, J., Chen, Y., Yu, Z., & Ni, D. (2021). Different Withering Times Affect Sensory Qualities, Chemical Components, and Nutritional Characteristics of Black Tea. *Foods*, *10*(11), 2627. https://doi.org/10.3390/foods10112627
+- **wu2023-sw**: Wu, Z., Jiao, Y., Jiang, X., Li, C., Sun, W., Chen, Y., Yu, Z., & Ni, D. (2023). Effects of Sun Withering Degree on Black Tea Quality Revealed via Non-Targeted Metabolomics. *Foods*, *12*(12), 2430. https://doi.org/10.3390/foods12122430
+- **wu2022-wt**: Wu, H., Chen, Y., Feng, W., Shen, S., Wei, Y., Jia, H., Wang, Y., Deng, W., & Ning, J. (2022). Effects of Three Different Withering Treatments on the Aroma of White Tea. *Foods*, *11*(16), 2502. https://doi.org/10.3390/foods11162502
+- **zhu2022-fe**: Zhu, J., Wang, J., Yuan, H., Ouyang, W., Li, J., Hua, J., & Jiang, Y. (2022). Effects of Fermentation Temperature and Time on the Color Attributes and Tea Pigments of Yunnan Congou Black Tea. *Foods*, *11*(13), 1845. https://doi.org/10.3390/foods11131845
+- **li2024-ft**: Li, G., Zhang, J., Cui, H., Gao, Y., Niu, D., & Yin, J. (2024). Effect of fermentation temperature on the non-volatile components and in vitro hypoglycemic activity of Jinxuan black tea. *Frontiers in Nutrition*, *11*, 1498605. https://doi.org/10.3389/fnut.2024.1498605
+- **chen2023-ox**: Chen, L., Wang, H., Ye, Y., Wang, Y., & Xu, P. (2023). Structural insight into polyphenol oxidation during black tea fermentation. *Food Chemistry: X*, *17*, 100615. https://doi.org/10.1016/j.fochx.2023.100615
+- **jiang2025**: Jiang, X., Lei, X., Li, C., Wang, L., Wang, X., & Jiang, H. (2025). Increased Oxygen Treatment in the Fermentation Process Improves the Taste and Liquor Color Qualities of Black Tea. *Foods*, *14*(15), 2736. https://doi.org/10.3390/foods14152736
+- **li2023-six**: Li, Y., Yu, S., Yang, S., Ni, D., Jiang, X., Zhang, D., Zhou, J., Li, C., & Yu, Z. (2023). Study on taste quality formation and leaf conducting tissue changes in six types of tea during their manufacturing processes. *Food Chemistry: X*, *18*, 100731. https://doi.org/10.1016/j.fochx.2023.100731
+- **xue2023**: Xue, J., Liu, P., Feng, L., Zheng, L., Gui, A., Wang, X., Wang, S., Ye, F., Teng, J., Gao, S., & Zheng, P. (2023). Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis. *Food Chemistry: X*, *20*, 100943. https://doi.org/10.1016/j.fochx.2023.100943
+- **li2024-dr**: Li, N., Yao, Z., Ning, J., Sun, L., Lin, Q., Zhu, X., Li, C., Zheng, X., & Jin, J. (2024). Comparison of different drying technologies for green tea: Changes in color, non-volatile and volatile compounds. *Food Chemistry: X*, *24*, 101935. https://doi.org/10.1016/j.fochx.2024.101935
+- **lee2019**: Lee, M.-K., Kim, H.-W., Lee, S.-H., Kim, Y. J., Asamenew, G., Choi, J., Lee, J.-W., Jung, H.-A., Yoo, S. M., & Kim, J.-B. (2019). Characterization of catechins, theaflavins, and flavonols by leaf processing step in green and black teas (Camellia sinensis) using UPLC-DAD-QToF/MS. *European Food Research and Technology*, *245*(5), 997-1010. https://doi.org/10.1007/s00217-018-3201-6
+
+---
+
+## 14. Storage, ageing and microbes (pile fermentation, Fu brick fungi, aged pu-erh and white tea, green tea storage)
+Sourced 2026-09-29, open access only (licence checked via Europe PMC and Crossref; OpenAlex's daily quota was used up). Search: Google Scholar (`search-log/2026-09-29_storage_1.json`) and Europe PMC (`search-log/2026-09-29_storage_epmc_1.json`). Most papers came as JATS XML from Europe PMC; ma2017-ss and zhao2024-gt as MDPI PDFs.
+| Key | Status | File |
+|---|---|---|
+| bo2026-9y | ✓ | `bo2026-9y_ripened-puerh-nine-years.xml` |
+| chen2026-rp | ✓ | `chen2026-rp_ripened-puerh-microbial-succession.xml` |
+| hu2022-mf | ✓ | `hu2022-mf_microorganisms-tea-fermentation-review.xml` |
+| li2024-hs | ✓ | `li2024-hs_green-tea-storage-hyperspectral.xml` |
+| li2026-rs | ✓ | `li2026-rs_ripe-puerh-storage-time-microbes.xml` |
+| liang2025-fu | ✓ | `liang2025-fu_fu-brick-vs-loose-pressing.xml` |
+| luo2026-100 | ✓ | `luo2026-100_century-old-puerh.xml` |
+| ma2017-ss | ✓ | `ma2017-ss_puerh-solid-state-fermentation-dynamics.pdf` |
+| ma2025-aa | ✓ | `ma2025-aa_raw-puerh-aged-aroma.xml` |
+| ma2026-fu | ✓ | `ma2026-fu_fu-brick-flowering-metabolites.xml` |
+| mao2026-np | ✓ | `mao2026-np_nixing-pottery-storage.xml` |
+| wang2022-cw | ✓ | `wang2022-cw_compressed-white-tea-storage-aroma.xml` |
+| wang2023-pe | ✓ | `wang2023-pe_ancient-plant-puerh-fermentation.xml` |
+| wu2026-kj | ✓ | `wu2026-kj_kejia-green-tea-storage.xml` |
+| xia2026-qa | ✓ | `xia2026-qa_qianliang-aroma-storage-years.xml` |
+| xia2026-qn | ✓ | `xia2026-qn_qianliang-nonvolatile-storage.xml` |
+| xu2025-raw | ✓ | `xu2025-raw_raw-puerh-ageing-cycles.xml` |
+| yang2025-pf | ✓ | `yang2025-pf_pile-fermentation-duration-dark-tea.xml` |
+| ye2026-lp | ✓ | `ye2026-lp_liupao-long-term-storage.xml` |
+| zhang2025-uv | ✓ | `zhang2025-uv_uvc-rapid-aging-raw-puerh.xml` |
+| zhao2024-gt | ✓ | `zhao2024-gt_green-tea-storage-temperature.pdf` |
+| zheng2024-an | ✓ | `zheng2024-an_aspergillus-niger-puerh-fermentation.xml` |
+| zheng2026-ra | ✓ | `zheng2026-ra_ripened-puerh-long-term-aging.xml` |
+| zhou2025-wt | ✓ | `zhou2025-wt_yunnan-white-tea-aging.xml` |
+| fan2024-pk | ✗ | Open access (CC BY-NC-ND), but Wiley blocked the download |
+| li2023-pile | ✗ | CC licence in Crossref (LWT); ScienceDirect blocks downloads, not retried |
+| wang2024-oa | ✗ | same (LWT) |
+| wu2023-fu | ✗ | same (LWT) |
+| chen2024-fu | ✗ | same (LWT) |
+| li2022-pe | ✗ | same (LWT) |
+| wang2025-zh | ✗ | same (J Agric Food Res) |
+| ocieczek2023 | ✗ | same (LWT) |
+| tian2024-ct | ✗ | same (LWT) |
+
+- **bo2026-9y**: Bo, N., Wang, T., Chen, Q., Guan, Y., Yang, D., Yang, F., Gao, H., Tao, X., Liang, P., Cai, B., Pan, G., Zhou, Y., & Zhao, M. (2026). Metabolomic and Sensory Insights into the Aging Mechanism of Ripened Pu-Erh Tea over Nine Years. *Molecules*, *31*(11), 1937. https://doi.org/10.3390/molecules31111937
+- **chen2026-rp**: Chen, X., Wu, T., Wang, X., Deng, X., He, J., Li, Y., Peng, K., Zhao, C., Cai, C., Zhang, Y., Wang, B., & Che, R. (2026). Microbial Succession, Functional Dynamics, and Their Relationship with Quality Formation During Ripened Pu-Erh Tea Fermentation. *Foods*, *15*(17), 3162. https://doi.org/10.3390/foods15173162
+- **hu2022-mf**: Hu, T., Shi, S., & Ma, Q. (2022). Modulation effects of microorganisms on tea in fermentation. *Frontiers in Nutrition*, *9*, 931790. https://doi.org/10.3389/fnut.2022.931790
+- **li2024-hs**: Li, F., Shen, J., Yang, Q., Wei, Y., Zuo, Y., Wang, Y., Ning, J., & Li, L. (2024). Monitoring quality changes in green tea during storage: A hyperspectral imaging method. *Food Chemistry: X*, *23*, 101538. https://doi.org/10.1016/j.fochx.2024.101538
+- **li2026-rs**: Li, L., Zhao, Y., Li, Y., Ran, L., Chen, J., Wang, K., Liu, Z., Li, S., Huang, J., & Zhu, M. (2026). Effects of storage time on the quality and microbial community of ripe Pu-erh tea. *Food Chemistry: X*, *33*, 103389. https://doi.org/10.1016/j.fochx.2025.103389
+- **liang2025-fu**: Liang, Y., Zou, J., Wu, F., Zhu, X., Hu, X., Zhao, H., & Cao, W. (2025). Effect of Pressing Process on Metabolomics Profiling and Sensory Properties: A Comparative Study of Fu Brick Tea Versus Fu Loose Tea from Identical Raw Dark Tea. *Foods*, *14*(17), 3053. https://doi.org/10.3390/foods14173053
+- **luo2026-100**: Luo, H., Fu, J., Shen, Y., Chen, Y., Zhou, S., Zhao, S., Gong, C., Tai, J., Wang, Y., Peng, W., Yan, L., Fang, C., & Yang, R. (2026). Metabolic and Microbial Community Profiles of Century-Old Pu-Erh Tea: An Integrative Metabolomic and Microbiomic Analysis. *Foods*, *15*(5), 916. https://doi.org/10.3390/foods15050916
+- **ma2017-ss**: Ma, Y., Duan, S., Zhang, D., Su, X., Zhang, D., Lv, C., & Zhao, M. (2017). Microbial Succession and the Dynamics of Chemical Compounds during the Solid-State Fermentation of Pu-erh Tea. *Applied Sciences*, *7*(2), 166. https://doi.org/10.3390/app7020166
+- **ma2025-aa**: Ma, B., Ma, C., Zhou, B., Liu, S., Zhuang, J., Feng, Z., Yin, J., & Li, X. (2025). Revealing the formation of aged aroma in raw Pu-erh tea during the storage through comprehensive two-dimensional gas chromatography coupled to time-of-flight mass spectrometry and molecular docking. *Current Research in Food Science*, *10*, 101038. https://doi.org/10.1016/j.crfs.2025.101038
+- **ma2026-fu**: Ma, W., Yao, H., Zhao, L., & Lv, H. (2026). Effects of the flowering process on the metabolite profiles and bioactivities of Shaanxi Fu brick tea. *Food Chemistry: X*, *35*, 103741. https://doi.org/10.1016/j.fochx.2026.103741
+- **mao2026-np**: Mao, J., Wu, Y., Chen, X., & Huang, Z. (2026). Effects of Nixing Pottery Storage on Microbial Community Characteristics, Quality, and Volatile Components of Liupao Tea. *Microorganisms*, *14*(9), 2050. https://doi.org/10.3390/microorganisms14092050
+- **wang2022-cw**: Wang, Z., Wang, Z., Dai, H., Wu, S., Song, B., Lin, F., Huang, Y., Lin, X., & Sun, W. (2022). Identification of characteristic aroma and bacteria related to aroma evolution during long-term storage of compressed white tea. *Frontiers in Nutrition*, *9*, 1092048. https://doi.org/10.3389/fnut.2022.1092048
+- **wang2023-pe**: Wang, T., Li, R. y., Liu, K. y., Chen, Q. y., Bo, N. g., Wang, Q., Xiao, Y. q., Sha, G., Chen, S. q., Lei, X., Lu, Y., Ma, Y., & Zhao, M. (2023). Changes in sensory characteristics, chemical composition and microbial succession during fermentation of ancient plants Pu-erh tea. *Food Chemistry: X*, *20*, 101003. https://doi.org/10.1016/j.fochx.2023.101003
+- **wu2026-kj**: Wu, P., Ni, H., Zhang, S., Chen, R., Hao, M., Sun, L., Lai, X., Zhang, Z., Sun, S., & Li, Q. (2026). Study on bitterness reduction and aroma enrichment of Kejia green tea based on storage duration through UPLC-MS/GC–MS technology. *Food Chemistry: X*, *35*, 103867. https://doi.org/10.1016/j.fochx.2026.103867
+- **xia2026-qa**: Xia, M., Lin, Z., Chen, G., San, J., Fan, X., Wang, L., Huang, J., Liu, Z., & Wang, C. (2026). Aroma evolution of Anhua Qianliang tea across different storage years: Machine learning-assisted discrimination of storage stages and screening of marker volatile compounds. *Food Chemistry: X*, *37*, 104151. https://doi.org/10.1016/j.fochx.2026.104151
+- **xia2026-qn**: Xia, M., Lin, Z., Huang, M., Zhou, J., Chen, G., Huang, J., Liu, Z., & Wang, C. (2026). Non-Volatile Metabolic Reprogramming and Sensory Evolution of Anhua Qianliang Tea During Long-Term Storage. *Foods*, *15*(13), 2376. https://doi.org/10.3390/foods15132376
+- **xu2025-raw**: Xu, J., Deng, X., Wu, Y., Zhou, M., Du, C., Wang, Q., Xia, Y., He, J., Yuan, W., Wu, W., Li, H., Wang, Y., Li, T., & Wang, B. (2025). Characteristic Changes and Potential Markers of Flavour in Raw Pu-Erh Tea with Different Ageing Cycles Analysed by HPLC, HS-SPME-GC-MS, and OAV. *Foods*, *14*(5), 829. https://doi.org/10.3390/foods14050829
+- **yang2025-pf**: Yang, W., Chen, R., Sun, L., Li, Q., Lai, X., Zhang, Z., Lai, Z., Hao, M., Li, Q., Lin, S., Ni, H., & Sun, S. (2025). Effects of Pile-Fermentation Duration on the Taste Quality of Single-Cultivar Large-Leaf Dark Tea: Insights from Metabolomics and Microbiomics. *Foods*, *14*(4), 670. https://doi.org/10.3390/foods14040670
+- **ye2026-lp**: Ye, H., Jiang, X., Tang, J., & Li, J. (2026). Sensory and Metabolomic Analysis Reveal the Quality Evolution of Liupao Tea During Long-Term Aging. *Foods*, *15*(11), 1851. https://doi.org/10.3390/foods15111851
+- **zhang2025-uv**: Zhang, X., Feng, X., Pan, Y., Wuzeng, H., Wang, X., Yan, A., Xiang, L., Lin, Y., Chen, P., Chu, Q., & Liu, L. (2025). An Efficient and Safe Rapid Aging Technology for Tea: UV-C Irradiation Enhances the Taste and Aroma of Fresh Pu’er Raw Tea Toward a Naturally Aged Profile. *Plants*, *14*(12), 1851. https://doi.org/10.3390/plants14121851
+- **zhao2024-gt**: Zhao, X., Yu, P., Zhong, N., Huang, H., & Zheng, H. (2024). Impact of Storage Temperature on Green Tea Quality: Insights from Sensory Analysis and Chemical Composition. *Beverages*, *10*(2), 35. https://doi.org/10.3390/beverages10020035
+- **zheng2024-an**: Zheng, J., Yu, L., Aaqil, M., Wang, Q., Peng, W., Zhuang, L., Gong, W., Zheng, T., Zhao, M., Wang, C., Jiang, X., Yan, L., & Yang, R. (2024). Enhanced Fermentation of Pu-Erh Tea with Aspergillus niger: Quality and Microbial Community Analysis. *Molecules*, *29*(23), 5647. https://doi.org/10.3390/molecules29235647
+- **zheng2026-ra**: Zheng, X., Bai, S., Chen, D., Wen, S., Wang, L., An, H., Liang, H., Yao, H., Chen, Y., Chen, H., Zhang, J., Xue, Y., Huang, J., & Liu, Z. (2026). Decoding long-term aging of ripened Pu-erh tea: sensory equilibrium, metabolic pathways, and chemical markers. *Food Chemistry: X*, *35*, 103755. https://doi.org/10.1016/j.fochx.2026.103755
+- **zhou2025-wt**: Zhou, C., Chen, Y., Chen, M., Xu, M., Zhao, D., Huang, L., & Chen, W. (2025). Flavor changes of Yunnan large-leaf cultivar white tea during different aging periods. *Food Chemistry: X*, *29*, 102846. https://doi.org/10.1016/j.fochx.2025.102846
+- **fan2024-pk**: Fan, F., Wang, Z., Chen, X., Yu, Q., Yang, X., Su, X., Zhang, X., Wang, J., Xu, Y., Chen, P., Chu, Q., Guo, H., & Gong, S. (2024). Impact of oxygen scavenger, temperature, and packaging materials on freshness quality of packaged green teas during storage. *Food Frontiers*, *5*(5), 2275-2289. https://doi.org/10.1002/fft2.423
+- **li2023-pile**: Li, T., Wei, Y., Feng, W., Lu, M., Ke, H., Li, Y., Shao, A., Dai, Q., & Ning, J. (2023). Exploring the mysterious effect of piling fermentation on Pu-erh tea quality formation: Microbial action and moist-heat action. *LWT*, *185*, 115132. https://doi.org/10.1016/j.lwt.2023.115132
+- **wang2024-oa**: Wang, T., An, J., Bo, N., Li, R., Chen, Q., Sha, G., Liang, Z., Guan, Y., Zhao, L., Wang, W., Yang, C., Ma, Y., & Zhao, M. (2024). Changes and metabolic mechanisms of organic acids in the fermentation of pu-erh tea. *LWT*, *203*, 116304. https://doi.org/10.1016/j.lwt.2024.116304
+- **wu2023-fu**: Wu, H., Zhao, H., Ding, J., Wang, Y., Hou, J., & Yang, L. (2023). Metabolites and microbial characteristics of Fu brick tea after natural fermentation. *LWT*, *181*, 114775. https://doi.org/10.1016/j.lwt.2023.114775
+- **chen2024-fu**: Chen, W., Chen, J., Pan, H., Ding, L., Ni, Z., Wang, Y., & Zhou, J. (2024). Dynamical changes of volatile metabolites and identification of core fungi associated with aroma formation in Fu Brick tea during the fungal fermentation. *LWT*, *202*, 116298. https://doi.org/10.1016/j.lwt.2024.116298
+- **li2022-pe**: Li, J., Wu, J., Xu, N., Yu, Y., Brake, J., Xu, R., & Wu, X. (2022). Dynamic evolution and correlation between microorganisms and metabolites during manufacturing process and storage of Pu-erh tea. *LWT*, *158*, 113128. https://doi.org/10.1016/j.lwt.2022.113128
+- **wang2025-zh**: Wang, P. F., Qin, H. Y., Jiang, Y. L., Pan, J. X., Liu, Q., Zhu, Y. J., & Lv, Y. J. (2025). Optimization of storage conditions for Zhenghe white tea: Effects of temperature and humidity on sensory and physiochemical qualities over one-year storage. *Journal of Agriculture and Food Research*, *24*, 102448. https://doi.org/10.1016/j.jafr.2025.102448
+- **ocieczek2023**: Ocieczek, A., Pukszta, T., Żyłka, K., & Kirieieva, N. (2023). The influence of storage conditions on the stability of selected health-promoting properties of tea. *LWT*, *184*, 115029. https://doi.org/10.1016/j.lwt.2023.115029
+- **tian2024-ct**: Tian, D., Ma, C., Zhou, X., Yang, L., Chen, N., Wang, Q., Tang, X., Zhang, L., Zhan, M., Li, Y., Deng, X., Wu, X., & Zhou, H. (2024). Reveal the influence mechanism of different storage containers on the flavor of ripe Pu-erh tea based molecular sensory science. *LWT*, *214*, 117073. https://doi.org/10.1016/j.lwt.2024.117073
+
+---
+
+## 15. Effects on the drinker (alertness, calm, iron absorption)
+
+Sourced 2026-09-29, open access only, via Europe PMC's open-access subset (`scripts/epmc_search.py`; logs: `search-log/2026-09-29_drinker_epmc_1/2.json`). Full texts via NCBI efetch. The classic tea–iron isotope trials are not open access; their results are used only through delimont2017's tables.
+
+| Key | Status | File |
+|---|---|---|
+| payne2025 | ✓ | `payne2025_tea-theanine-caffeine-meta-analysis.xml` (systematic review + meta-analysis) |
+| dodd2015 | ✓ | `dodd2015_caffeine-theanine-rct.xml` |
+| nawarathna2025 | ✓ | `nawarathna2025_high-dose-theanine-caffeine.xml` |
+| sohail2021 | ✓ | `sohail2021_caffeine-theanine-review.xml` (review) |
+| dashwood2025 | ✓ | `dashwood2025_theanine-hype-review.xml` (review) |
+| unno2025 | ✓ | `unno2025_green-tea-stress-molar-ratio.xml` |
+| csupor2016 | ✓ | `csupor2016_theanine-caffeine-in-infusions.xml` |
+| delimont2017 | ✓ | `delimont2017_tannins-iron-review.xml` (review) |
+| nanri2023 | ✓ | `nanri2023_green-tea-iron-storage-japan.xml` |
+| jorgenson2023 | ✓ | `jorgenson2023_green-tea-polyphenols-iron.xml` (rat study) |
+| ahmadfuzi2017 | ✗ | — (bronze: free on publisher site, no open licence; https://doi.org/10.3945/ajcn.117.161364) |
+| hurrell1999 | ✗ | — (not open access; https://doi.org/10.1017/s0007114599000537) |
+| lee2023-ida | ✗ | — (PMC full text truncated to the introduction; https://doi.org/10.4082/kjfm.44.2e) |
+
+- **payne2025**: Payne, E. R., Aceves-Martins, M., Dubost, J., Greyling, A., & de Roos, B. (2025). Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. *Nutrition Reviews*, *83*(10), 1873-1891. https://doi.org/10.1093/nutrit/nuaf054
+- **dodd2015**: Dodd, F. L., Kennedy, D. O., Riby, L. M., & Haskell-Ramsay, C. F. (2015). A double-blind, placebo-controlled study evaluating the effects of caffeine and L-theanine both alone and in combination on cerebral blood flow, cognition and mood. *Psychopharmacology*, *232*(14), 2563-2576. https://doi.org/10.1007/s00213-015-3895-0
+- **nawarathna2025**: Nawarathna, G. S., Ariyasinghe, D. I., & Dassanayake, T. L. (2025). High-dose L-theanine–caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study. *British Journal of Nutrition*, *134*(3), 195-204. https://doi.org/10.1017/s0007114525104169
+- **sohail2021**: Anas Sohail, A., Ortiz, F., Varghese, T., Fabara, S. P., Batth, A. S., Sandesara, D. P., Sabir, A., Khurana, M., Datta, S., & Patel, U. K. (2021). The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review. *Cureus*. https://doi.org/10.7759/cureus.20828
+- **dashwood2025**: Dashwood, R., & Visioli, F. (2025). l-theanine: From tea leaf to trending supplement – does the science match the hype for brain health and relaxation?. *Nutrition Research*, *134*, 39-48. https://doi.org/10.1016/j.nutres.2024.12.008
+- **unno2025**: Unno, K., Ikka, T., Yamashita, H., Kameoka, Y., & Nakamura, Y. (2025). Stress-Relieving Effects of Japanese Green Tea: Evaluation Using the Molar Ratio of Caffeine and Epigallocatechin Gallate to Theanine and Arginine as an Indicator. *Foods*, *14*(1), 103. https://doi.org/10.3390/foods14010103
+- **csupor2016**: Csupor, D., Boros, K., & Jedlinszki, N. (2016). Theanine and Caffeine content of infusions prepared from commercial tea samples. *Pharmacognosy Magazine*, *12*(45), 75. https://doi.org/10.4103/0973-1296.176061
+- **delimont2017**: Delimont, N. M., Haub, M. D., & Lindshield, B. L. (2017). The Impact of Tannin Consumption on Iron Bioavailability and Status: A Narrative Review. *Current Developments in Nutrition*, *1*(2), 1-12. https://doi.org/10.3945/cdn.116.000042
+- **nanri2023**: Nanri, H., Hara, M., Nishida, Y., Shimanoe, C., Iwasaka, C., Higaki, Y., & Tanaka, K. (2023). Association between green tea and coffee consumption and body iron storage in Japanese men and women: a cross-sectional study from the J-MICC Study Saga. *Frontiers in Nutrition*, *10*, 1249702. https://doi.org/10.3389/fnut.2023.1249702
+- **jorgenson2023**: Jorgenson, M. C., Aguree, S., Schalinske, K. L., & Reddy, M. B. (2023). Effects of green tea polyphenols on inflammation and iron status. *Journal of Nutritional Science*, *12*, e119. https://doi.org/10.1017/jns.2023.107
+
+---
+
 ## Gaps to fill in a later pass
 - Thick leaves is the thinnest theme: there are few tea-specific anatomy papers. Consider searching "tea leaf mass per area" and "sclerophylly Camellia".
 - Theobromine has no taste-threshold data in any retrieved source; scharbert2005 would settle it.
 - Flush order has no retrieved paper yet on the order of **leaf position within a single flush** (bud → 1st → 2nd leaf → banjhi). li2016 and song2012 cover this but are paywalled. Tanton (1981) "The banjhi (dormancy) cycle in tea" is the classic reference (paywalled, Cambridge).
+- Brewing water: no open-access study isolates **magnesium** (taste) or **iron** (colour). dlugaszek2024 (Springer-blocked) would add element transfer data.
+- Cultivar: no open-access sensory study of **purple tea**; no study comparing Assam vs China type **in the cup** under one process.
+- Harvest: no open-access study compares hand plucking with a **modern** selective harvester on the same leaf and process; ma2026 (ScienceDirect-blocked) may. Spring vs autumn theanine needs a multi-site, same-cultivar study outside China.
+- Processing: no open-access taste threshold for **theaflavins** ("briskness"); scharbert2005 and lee2019 would help.
+- Drinker: no open-access trial of **tea itself** (rather than theanine/caffeine capsules) on attention at normal cup doses; no open-access isotope study of tea and iron (all classic ones are paywalled or bronze).
+- Storage: no open-access study follows one cake of pu-erh over many years (all compare vintages); green-tea staling aroma under different packaging has no retrievable open-access data (fan2024-pk was blocked).

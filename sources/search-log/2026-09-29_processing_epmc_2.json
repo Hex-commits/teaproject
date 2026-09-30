@@ -1,0 +1,395 @@
+{
+ "tf-taste-title": [
+  {
+   "doi": "10.3390/molecules30030452",
+   "pmcid": "PMC11820008",
+   "title": "Theaflavins Are Improved by the Oxidation of Catechins in Tannase Treatment During Black Tea Fermentation.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ijms27156771",
+   "pmcid": "PMC13467374",
+   "title": "Medicinal Value of &lt;i&gt;Camellia sinensis&lt;/i&gt; Bioactive Components: Focus on Theaflavins and Tea Polysaccharides.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1016/j.fochx.2022.100203",
+   "pmcid": "PMC9039937",
+   "title": "Optimization of a tannase-assisted process for obtaining teas rich in theaflavins from <i>Camelia sinensis</i> leaves.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/bioengineering10091068",
+   "pmcid": "PMC10526027",
+   "title": "Milk Casein Inhibits Effect of Black Tea Galloylated Theaflavins to Inactivate SARS-CoV-2 In Vitro.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Bioengineering (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fimmu.2026.1807168",
+   "pmcid": "PMC13286788",
+   "title": "Theaflavins counteract free fatty acid-driven oxidative-inflammatory injury in endothelial cells through Nrf2-NF-\u03baB axis.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in immunology"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1690747",
+   "pmcid": "PMC12916381",
+   "title": "1-Deoxynojirimycin with theaflavins ameliorates high-fat diet-induced insulin resistance in mice by modulating the gut microbiota.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fvets.2025.1566580",
+   "pmcid": "PMC12218247",
+   "title": "Theaflavins enhances laying hen production performance and egg antioxidant capacity via improving antioxidant status and regulating lipid metabolism.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in veterinary science"
+  },
+  {
+   "doi": "10.3390/foods14040604",
+   "pmcid": "PMC11854890",
+   "title": "Discovery and Characterization of a Distinctive Theaflavin-3-Gallate Isomer from <i>Camellia ptilophylla</i> with Potent Anticancer Properties Against Human Colorectal Carcinoma Cells.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ani15060845",
+   "pmcid": "PMC11939771",
+   "title": "Theaflavin Reduces Oxidative Stress and Apoptosis in Oxidized Protein-Induced Granulosa Cells and Improves Production Performance in Laying Hens.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Animals : an open access journal from MDPI"
+  },
+  {
+   "doi": "10.1101/2021.09.27.461930",
+   "pmcid": null,
+   "title": "Milk casein prevents inactivation effect of black tea galloylated theaflavins on SARS-CoV-2  <i>in vitro</i>",
+   "year": "2021",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": null
+  },
+  {
+   "doi": "10.21037/tcr-2025-aw-2466",
+   "pmcid": "PMC12776237",
+   "title": "Targeting CLIC6 with theaflavin enhances radiotherapy sensitivity in ER&lt;sup&gt;+&lt;/sup&gt;/HER2&lt;sup&gt;-&lt;/sup&gt; breast cancer.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Translational cancer research"
+  },
+  {
+   "doi": "10.1038/s41598-021-99186-z",
+   "pmcid": "PMC8492614",
+   "title": "Theaflavins as a novel cross-linker quickly stabilize demineralized dentin collagen against degradation.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/ijms25179498",
+   "pmcid": "PMC11394907",
+   "title": "The Inhibiting Effect of GB-2, (+)-Catechin, Theaflavin, and Theaflavin 3-Gallate on Interaction between ACE2 and SARS-CoV-2 EG.5.1 and HV.1 Variants.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/foods13111763",
+   "pmcid": "PMC11171799",
+   "title": "Improvement of Theaflavins on Glucose and Lipid Metabolism in Diabetes Mellitus.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 13,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/antiox11061066",
+   "pmcid": "PMC9220188",
+   "title": "Investigation of the Azorean <i>Camellia sinensis</i> Processing Conditions to Maximize the Theaflavin 3,3'-di-<i>O</i>-Gallate Content as a Potential Antiviral Compound.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  }
+ ],
+ "fixation-title": [
+  {
+   "doi": "10.3389/fnut.2026.1886403",
+   "pmcid": "PMC13447350",
+   "title": "Impacts of fixation processing workflows on the volatile and non-volatile metabolomic profiles of Gougunao green tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102867",
+   "pmcid": "PMC12356019",
+   "title": "Volatile metabolomics reveals mechanisms of aroma enhancement in green tea via combination drying.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.crfs.2025.101295",
+   "pmcid": "PMC12856598",
+   "title": "Drying-method dictates green-tea flavor: Key odorants, OAV-based markers and precursor fate mapped by GC-MS/O and targeted metabolomics.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101935",
+   "pmcid": "PMC11564038",
+   "title": "Comparison of different drying technologies for green tea: Changes in color, non-volatile and volatile compounds.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods14071275",
+   "pmcid": "PMC11988717",
+   "title": "Effect of Drying Methods on Aroma Profiling of Large-Leaf Green Tea (&lt;i&gt;Camellia sinensis&lt;/i&gt; var. Assamica) Determined by HS-SPME-GC-MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.crfs.2025.101037",
+   "pmcid": "PMC11981776",
+   "title": "Non-volatile and volatile metabolite analyses and objective quantitative technique reveal the effect of fixation methods on the flavor quality and metabolites of green tea.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 9,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100767",
+   "pmcid": "PMC10534119",
+   "title": "Comparison of volatile and nonvolatile metabolites in green tea under hot-air drying and four heat-conduction drying patterns using widely targeted metabolomics.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 16,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100844",
+   "pmcid": "PMC10534162",
+   "title": "Effects of electromagnetic roller-hot-air-steam triple-coupled fixation on reducing the bitterness and astringency and improving the flavor quality of green tea.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1002/fsn3.2597",
+   "pmcid": "PMC8645703",
+   "title": "Optimization of spray-drying process to manufacture green tea powder and its characters.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.3390/foods11182928",
+   "pmcid": "PMC9498461",
+   "title": "A Rapid Prediction Method of Moisture Content for Green Tea Fixation Based on WOA-Elman.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100943",
+   "pmcid": "PMC10740047",
+   "title": "Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2022.100354",
+   "pmcid": "PMC9184872",
+   "title": "Analysis of non-volatile and volatile metabolites reveals the influence of second-drying heat transfer methods on green tea quality.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 27,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2022.877132",
+   "pmcid": "PMC9047777",
+   "title": "Assessment of Variations in Round Green Tea Volatile Metabolites During Manufacturing and Effect of Second-Drying Temperature <i>via</i> Nontargeted Metabolomic Analysis.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Frontiers in nutrition"
+  }
+ ],
+ "wither-title": [
+  {
+   "doi": "10.3390/foods15111903",
+   "pmcid": "PMC13256084",
+   "title": "Study on Aroma Formation During the Withering Period of Ningchow Black Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods15162896",
+   "pmcid": "PMC13512699",
+   "title": "Integrative Multi-Omics Elucidates the Molecular Mechanisms Underlying Sweet-Mellow Taste Formation During Withering of Niangniang Tea (Large-Leaf Yellow Tea).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods15112027",
+   "pmcid": "PMC13256369",
+   "title": "Decoding the Modulation of Temperature During Withering on the Flavor Quality and Appearance of Taiping Kuihong Black Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41538-026-00902-8",
+   "pmcid": "PMC13500812",
+   "title": "Optimizing dehydration ratio and rate during the withering process enhances aroma quality of oolong tea.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/foods15122120",
+   "pmcid": "PMC13298860",
+   "title": "Impact of Warm-Air Withering Methods on Aroma Quality of White Teas from Four Tea Cultivars.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-026-40349-1",
+   "pmcid": "PMC13057250",
+   "title": "Shaking and withering intensity from oolong tea processing alters the chemical and sensory quality of tobacco.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1038/s41598-026-57739-0",
+   "pmcid": "PMC13521896",
+   "title": "Deep learning model for real time moisture content detection and prediction in white tea withering using near infrared spectroscopy.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/foods15050836",
+   "pmcid": "PMC12984552",
+   "title": "Taste Modulation of White Tea by Red/Blue-LED-Assisted Withering Revealed via Non-Volatile Metabolomics.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods14132232",
+   "pmcid": "PMC12249116",
+   "title": "Effects of Monochromatic and Composite Light Withering on Black Tea Aroma.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.104107",
+   "pmcid": "PMC13315889",
+   "title": "Red-blue monochromatic and composite light withering modulates flavor and aroma profiles of white tea: A combined GC-IMS, &lt;i&gt;E&lt;/i&gt;-nose, HPLC and sensory analysis.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1038/s41598-024-84868-1",
+   "pmcid": "PMC11735991",
+   "title": "The intelligent selenium-enriched tea withering control system.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103844",
+   "pmcid": "PMC13092608",
+   "title": "Mechanistic insights into aroma differences of Taiping Kuihong black tea processed by different withering methods based on sensory directed analysis, metabolomics, and key enzyme activity assays.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102833",
+   "pmcid": "PMC12318330",
+   "title": "Floral aroma improvement via solar withering and shaking in summer green tea: Sensory and analytical insights.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods14091442",
+   "pmcid": "PMC12071799",
+   "title": "Evaluation of Withering Quality of Black Tea Based on Multi-Information Fusion Strategy.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ]
+}

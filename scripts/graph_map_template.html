@@ -1,0 +1,1120 @@
+<title>Tea Evidence Map</title>
+<meta name="description" content="The tea evidence graph as an explorable map: every variable, link and paper, boxed by the topics of the notes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root {
+  --bg: #f1f4ef;
+  --surface: #fbfcf9;
+  --surface-2: #e8ede5;
+  --canvas: #fbfcf9;
+  --box: #edf1e9;
+  --box-shared: #e6ebf3;
+  --box-line: #c7d0c4;
+  --ink: #17221b;
+  --muted: #56655a;
+  --faint: #8a988d;
+  --line: #d3dbd0;
+  --accent: #284a78;
+  --accent-soft: #dfe6f2;
+  --pos: #357547;
+  --neg: #ad6225;
+  --conflict: #7456a3;
+  --zero: #8a988d;
+  --k-driver: #284a78;
+  --k-state: #3e7c83;
+  --k-constituent: #8d5a24;
+  --k-outcome: #8a3b5c;
+  --k-variable: #7b857d;
+  --focus: #284a78;
+  --tip-bg: #17221b;
+  --tip-ink: #f1f4ef;
+  --font-display: "Spectral", "Iowan Old Style", Georgia, serif;
+  --font-ui: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1411;
+    --surface: #161d18;
+    --surface-2: #1d2620;
+    --canvas: #121814;
+    --box: #19211b;
+    --box-shared: #1a2130;
+    --box-line: #334036;
+    --ink: #e2e9e1;
+    --muted: #a0aea3;
+    --faint: #6f7d72;
+    --line: #2a342d;
+    --accent: #93b2e2;
+    --accent-soft: #1f2a3b;
+    --pos: #62ad76;
+    --neg: #d8914c;
+    --conflict: #a98ad8;
+    --zero: #7d8b80;
+    --k-driver: #93b2e2;
+    --k-state: #74b6bd;
+    --k-constituent: #d69c5d;
+    --k-outcome: #d98aab;
+    --k-variable: #98a39b;
+    --focus: #93b2e2;
+    --tip-bg: #e2e9e1;
+    --tip-ink: #0f1411;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1411;
+  --surface: #161d18;
+  --surface-2: #1d2620;
+  --canvas: #121814;
+  --box: #19211b;
+  --box-shared: #1a2130;
+  --box-line: #334036;
+  --ink: #e2e9e1;
+  --muted: #a0aea3;
+  --faint: #6f7d72;
+  --line: #2a342d;
+  --accent: #93b2e2;
+  --accent-soft: #1f2a3b;
+  --pos: #62ad76;
+  --neg: #d8914c;
+  --conflict: #a98ad8;
+  --zero: #7d8b80;
+  --k-driver: #93b2e2;
+  --k-state: #74b6bd;
+  --k-constituent: #d69c5d;
+  --k-outcome: #d98aab;
+  --k-variable: #98a39b;
+  --focus: #93b2e2;
+  --tip-bg: #e2e9e1;
+  --tip-ink: #0f1411;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.5 var(--font-ui);
+  padding-inline: clamp(16px, 2.6vw, 36px);
+  padding-block: 22px 48px;
+}
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: var(--accent); }
+.wrap { max-width: 1560px; margin-inline: auto; display: grid; gap: 14px; }
+.mono, .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+header.top { display: grid; gap: 6px; }
+.eyebrow { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 clamp(26px, 3.4vw, 38px)/1.1 var(--font-display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 em { font-style: italic; font-weight: 500; color: var(--pos); }
+.lede { margin: 0; max-width: 92ch; color: var(--muted); font-size: 14.5px; }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.search { position: relative; flex: 1 1 220px; max-width: 340px; }
+.search input { width: 100%; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 10px; }
+.sugg { position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 30; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 28px rgb(0 0 0 / 0.14); padding: 4px; display: grid; max-height: 340px; overflow: auto; }
+.sugg button { border: 0; background: none; text-align: left; padding: 6px 8px; border-radius: 6px; cursor: pointer; display: grid; gap: 1px; }
+.sugg button:hover, .sugg button:focus-visible { background: var(--surface-2); outline-offset: -2px; }
+.sugg small { color: var(--muted); font-size: 12px; }
+.sugg .none { margin: 6px 8px; color: var(--muted); font-size: 13px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: none; padding: 6px 11px; cursor: pointer; color: var(--muted); font-weight: 500; font-size: 13px; }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); }
+label.field { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; }
+select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 6px 8px; font-size: 13px; }
+.checks { display: flex; flex-wrap: wrap; gap: 6px 14px; }
+label.check { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; cursor: pointer; }
+label.check input { accent-color: var(--accent); margin: 0; }
+
+.topics { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.topics .lab { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px; cursor: pointer; font-size: 12.5px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+.chip .ct { font: 500 11px/1 var(--font-mono); color: var(--faint); }
+button.chip:hover { color: var(--ink); }
+.topics .chip[aria-pressed="true"] { border-color: var(--box-line); background: var(--box); color: var(--ink); }
+.topics .chip.shared[aria-pressed="true"] { background: var(--box-shared); border-style: dashed; }
+.topics .chip[aria-pressed="false"] { text-decoration: line-through; color: var(--faint); }
+.topics .chip.ghost { cursor: default; border-style: dotted; color: var(--faint); background: none; }
+
+.key { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--muted); align-items: center; }
+.key span { display: inline-flex; gap: 6px; align-items: center; }
+.key svg { width: 14px; height: 14px; flex: none; }
+.key .ln { width: 22px; height: 0; border-top: 2.5px solid var(--c, var(--zero)); display: inline-block; }
+.key .ln.dash { border-top-style: dashed; }
+.key .ln.dot { border-top-style: dotted; }
+.key .sep { width: 1px; height: 14px; background: var(--line); }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 390px); gap: 14px; align-items: start; }
+.canvas { position: relative; height: clamp(500px, 76vh, 960px); background: var(--canvas); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+#cy { position: absolute; inset: 0; }
+.tools { position: absolute; top: 10px; right: 10px; display: grid; gap: 4px; z-index: 5; }
+.tools button { width: 34px; height: 34px; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; cursor: pointer; font: 500 16px/1 var(--font-ui); color: var(--ink); display: grid; place-items: center; padding: 0; }
+.tools button:hover { background: var(--surface-2); }
+.tools svg { width: 16px; height: 16px; }
+.status { position: absolute; left: 12px; bottom: 10px; font-size: 12px; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 3px 8px; z-index: 5; }
+.tip { position: absolute; left: 0; top: 0; z-index: 6; pointer-events: none; max-width: 300px; background: var(--tip-bg); color: var(--tip-ink); font-size: 12.5px; line-height: 1.35; padding: 6px 9px; border-radius: 6px; box-shadow: 0 4px 14px rgb(0 0 0 / 0.18); }
+.tip small { display: block; opacity: 0.75; }
+.fail { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--muted); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; align-content: start; max-height: clamp(500px, 76vh, 960px); overflow: auto; min-width: 0; }
+@media (max-width: 1000px) {
+  .stage { grid-template-columns: minmax(0, 1fr); }
+  .canvas { height: clamp(420px, 66vh, 720px); }
+  .panel { max-height: none; }
+}
+.back { justify-self: start; border: 0; background: none; padding: 0; color: var(--muted); cursor: pointer; font-size: 12.5px; }
+.back:hover { color: var(--ink); }
+.p-head { display: grid; gap: 4px; }
+.panel h2 { font: 600 20px/1.25 var(--font-display); margin: 0; text-wrap: balance; }
+.panel h3 { font: 600 11.5px/1.3 var(--font-ui); margin: 4px 0 0; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); display: flex; gap: 6px; align-items: baseline; }
+.panel h3 .ct { font: 500 11px/1 var(--font-mono); color: var(--faint); letter-spacing: 0; }
+.sub { margin: 0; color: var(--muted); font-size: 13px; }
+.p-text { margin: 0; font-size: 13.5px; }
+.p-note { margin: 0; color: var(--muted); font-size: 12.5px; }
+.badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge { font: 500 10.5px/1 var(--font-ui); letter-spacing: 0.07em; text-transform: uppercase; border: 1px solid var(--line); border-radius: 4px; padding: 4px 6px; background: var(--surface); color: var(--muted); display: inline-flex; gap: 5px; align-items: center; }
+button.badge { cursor: pointer; }
+button.badge:hover { color: var(--ink); border-color: var(--box-line); }
+.badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.lnk { border: 0; background: none; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); text-underline-offset: 3px; }
+.kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 3px 12px; font-size: 13px; margin: 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.statline { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.statline b { color: var(--ink); font-family: var(--font-mono); font-weight: 500; }
+.rows { display: grid; gap: 2px; }
+.row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: center; border: 0; background: none; text-align: left; padding: 5px 6px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.row:hover { background: var(--surface-2); }
+.row .who { overflow-wrap: anywhere; }
+.row .who small { display: block; color: var(--faint); font-size: 11.5px; }
+.row .meta { color: var(--muted); font-size: 12px; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; }
+.sg { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 4px; font: 600 13px/1 var(--font-mono); border: 1px solid var(--line); background: var(--surface); flex: none; }
+.sg.pos { color: var(--pos); }
+.sg.neg { color: var(--neg); }
+.sg.mixed { color: var(--conflict); }
+.sg.zero { color: var(--zero); }
+.sg.struct { color: var(--muted); font-weight: 500; }
+.tier { font: 600 10.5px/1 var(--font-mono); padding: 3px 5px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); }
+.tier.t-A { color: var(--ink); border-color: var(--muted); }
+.trace { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.trace .seg button { padding: 5px 9px; }
+.trace-res { display: grid; gap: 8px; background: var(--surface-2); border-radius: 8px; padding: 10px; }
+.trace-res p { margin: 0; font-size: 13px; }
+.grp { display: grid; gap: 4px; }
+.grp > b { font-size: 11.5px; color: var(--muted); font-weight: 500; letter-spacing: 0.04em; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.chips .chip { font-size: 12px; padding: 3px 9px; color: var(--ink); }
+.chips .chip small { color: var(--faint); font: 500 10.5px/1 var(--font-mono); }
+.claims { display: grid; gap: 10px; }
+.claim { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 6px; background: var(--surface); }
+.claim.focus { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.c-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; }
+.c-top .doc { font: 500 13px/1 var(--font-mono); }
+.c-top .ev { color: var(--muted); }
+.mag { margin: 0; font-size: 13.5px; }
+.basis { margin: 0; font-size: 12.5px; color: var(--muted); }
+.cite { margin: 0; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.claim .kv { font-size: 12.5px; }
+.faint { color: var(--faint); }
+.tallies { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
+.tally { display: inline-flex; gap: 6px; align-items: center; }
+.verdict { margin: 0; font-size: 14px; }
+.btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 5px 10px; cursor: pointer; font-size: 12.5px; }
+.btn:hover { background: var(--surface-2); }
+.files { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 12.5px; }
+.files li { display: grid; gap: 1px; }
+.files li span:last-child { color: var(--muted); }
+table.topic-table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.topic-table th, .topic-table td { padding: 5px 4px; border-bottom: 1px solid var(--line); text-align: left; font-weight: 400; }
+.topic-table thead th { font-weight: 500; color: var(--muted); font-size: 12px; }
+.topic-table .r { text-align: right; }
+.topic-table td.num { text-align: right; }
+.topic-table tr.empty th, .topic-table tr.empty td { color: var(--faint); }
+.tag { font: 500 10px/1 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--faint); margin-left: 6px; }
+details.aka summary { cursor: pointer; color: var(--muted); font-size: 12.5px; }
+details.aka p { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); }
+footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Camellia sinensis · evidence map</span>
+    <h1>How the evidence <em>connects</em></h1>
+    <p class="lede" id="lede">Every variable and claim in the evidence graph, boxed by the topics of the notes.</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="search">
+      <label for="q" class="sr">Find a node</label>
+      <input id="q" type="search" placeholder="Find a node: shade, theanine, umami…" autocomplete="off" spellcheck="false">
+      <div class="sugg" id="sugg" hidden></div>
+    </div>
+    <div class="seg" role="group" aria-label="Lines">
+      <button type="button" data-mode="pair" aria-pressed="true">One line per link</button>
+      <button type="button" data-mode="paper" aria-pressed="false">One line per paper</button>
+    </div>
+    <label class="field" for="tier">Evidence
+      <select id="tier">
+        <option value="D">All tiers (A–D)</option>
+        <option value="C">Without inference (A–C)</option>
+        <option value="B">Primary studies (A–B)</option>
+        <option value="A">Numbers reported (A)</option>
+      </select>
+    </label>
+    <div class="checks">
+      <label class="check"><input type="checkbox" id="f-struct" checked> Structure links</label>
+      <label class="check"><input type="checkbox" id="f-assoc" checked> Associations</label>
+      <label class="check"><input type="checkbox" id="f-var" checked> Variables</label>
+      <label class="check"><input type="checkbox" id="f-contested"> Only where papers disagree</label>
+    </div>
+  </div>
+
+  <div class="topics" id="topics" role="group" aria-label="Topics"></div>
+
+  <div class="key" aria-label="Key">
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" style="fill: var(--k-driver)"/></svg>Driver</span>
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="3" style="fill: var(--k-state)"/></svg>Plant state</span>
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1 14.2,4.5 14.2,11.5 8,15 1.8,11.5 1.8,4.5" style="fill: var(--k-constituent)"/></svg>Compound</span>
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1 15,8 8,15 1,8" style="fill: var(--k-outcome)"/></svg>Outcome</span>
+    <span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" style="fill: none; stroke: var(--k-variable); stroke-width: 2; stroke-dasharray: 2.6 2"/></svg>Variable</span>
+    <i class="sep" aria-hidden="true"></i>
+    <span><i class="ln" style="--c: var(--pos)"></i>Raises</span>
+    <span><i class="ln" style="--c: var(--neg)"></i>Lowers</span>
+    <span><i class="ln" style="--c: var(--conflict)"></i>Papers disagree or peak midway</span>
+    <span><i class="ln" style="--c: var(--zero)"></i>No effect</span>
+    <i class="sep" aria-hidden="true"></i>
+    <span><i class="ln dash" style="--c: var(--muted)"></i>Best evidence a review</span>
+    <span><i class="ln dot" style="--c: var(--muted)"></i>Inference only</span>
+    <span>Thicker line: more papers</span>
+  </div>
+
+  <div class="stage">
+    <div class="canvas" id="canvas">
+      <div id="cy" role="img" aria-label="Network of tea variables grouped into topic boxes; use the search box or the panel to explore it with the keyboard"></div>
+      <div class="tools">
+        <button type="button" id="z-in" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" id="z-out" title="Zoom out" aria-label="Zoom out">−</button>
+        <button type="button" id="z-fit" title="Show everything" aria-label="Show everything"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <button type="button" id="z-lay" title="Arrange again" aria-label="Arrange again"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+      <div class="status" id="status" hidden></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.34.3/cytoscape.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/layout-base@2.0.1/layout-base.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cose-base@2.2.0/cose-base.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cytoscape-fcose@2.2.0/cytoscape-fcose.js"></script>
+<script>
+const D = /*DATA*/;
+
+const NODE = new Map(D.nodes.map(n => [n.id, n]));
+const TOPIC = new Map(D.topics.map(t => [t.id, t]));
+const CLAIM = new Map(D.claims.map(c => [c.id, c]));
+const STRUCT_BY_ID = new Map(D.structure.map(e => ["s:" + e.id, e]));
+const TIER = {A: 0, B: 1, C: 2, D: 3};
+const TIER_TEXT = {A: "numbers reported", B: "size only in a figure", C: "review or cited claim", D: "inference"};
+const KIND_TEXT = {driver: "Driver", state: "Plant state", constituent: "Compound", outcome: "Outcome", aggregate: "Outcome (sum of several)", variable: "Variable"};
+const KIND_PLURAL = {driver: "Drivers", state: "Plant states", constituent: "Compounds", outcome: "Outcomes", aggregate: "Summed outcomes", variable: "Variables"};
+const SHAPE = {driver: "ellipse", state: "round-rectangle", constituent: "hexagon", outcome: "diamond", aggregate: "octagon", variable: "ellipse"};
+const VERDICT = {
+  up: {glyph: "↑", short: "raises", say: "raises", cls: "pos"},
+  down: {glyph: "↓", short: "lowers", say: "lowers", cls: "neg"},
+  mixed: {glyph: "±", short: "papers disagree", say: "", cls: "mixed"},
+  hump: {glyph: "∩", short: "peaks midway", say: "has a ∩-shaped effect on", cls: "mixed"},
+  none: {glyph: "0", short: "no effect", say: "has no clear effect on", cls: "zero"},
+  assoc: {glyph: "~", short: "varies with it", say: "", cls: "zero"},
+};
+const STRUCT = {part_of: "is part of", precursor_of: "turns into", implies: "implies", instance_of: "is a range of"};
+const COLUMNS = [["biology", "terroir", "farming"], ["cultivar", "harvest", "processing", "storage", "water"], ["chemistry"], ["cup", "drinker", "grower"]];
+const OUTCOME_LAYERS = new Set(["chemistry", "cup", "drinker", "grower"]);
+const TRY = ["shade", "leafhopper_long", "oxidation", "water_minerals", "outcome:umami", "outcome:iron_absorption"];
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const FONT = '"IBM Plex Sans", "Segoe UI", system-ui, sans-serif';
+
+const PAIRS = new Map();
+const PAIR_OF = new Map();
+for (const c of D.claims) {
+  const id = `p:${c.s}|${c.t}|${c.ty === "association" ? "a" : "c"}`;
+  if (!PAIRS.has(id)) PAIRS.set(id, {id, s: c.s, t: c.t, assoc: c.ty === "association", claims: []});
+  PAIRS.get(id).claims.push(c);
+  PAIR_OF.set(c.id, PAIRS.get(id));
+}
+
+const NEIGHBOURS = new Map(D.nodes.map(n => [n.id, new Set()]));
+for (const p of PAIRS.values()) { NEIGHBOURS.get(p.s)?.add(p.t); NEIGHBOURS.get(p.t)?.add(p.s); }
+for (const e of D.structure) { NEIGHBOURS.get(e.s)?.add(e.t); NEIGHBOURS.get(e.t)?.add(e.s); }
+const degree = id => NEIGHBOURS.get(id)?.size ?? 0;
+
+const TOPIC_STATS = new Map(D.topics.map(t => [t.id, {links: 0, papers: new Set()}]));
+for (const p of PAIRS.values()) {
+  for (const tid of new Set([NODE.get(p.s)?.topic, NODE.get(p.t)?.topic])) {
+    const st = TOPIC_STATS.get(tid);
+    if (!st) continue;
+    st.links++;
+    p.claims.forEach(c => st.papers.add(c.d));
+  }
+}
+
+const state = {mode: "pair", tier: "D", structure: true, assoc: true, variables: true, contested: false,
+  hidden: new Set(), sel: null, trace: null, depth: 2, traceResult: null};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
+const shortOf = id => NODE.get(id)?.short ?? id;
+const topicOf = id => TOPIC.get(NODE.get(id)?.topic);
+
+/** Format an APA citation from the sources index: italics and a live DOI link. */
+function citeHTML(text) {
+  return esc(text)
+    .replace(/\*([^*]+)\*/g, "<i>$1</i>")
+    .replace(/https?:\/\/doi\.org\/[^\s<]+/g, u => `<a href="${u.replace(/\.$/, "")}" target="_blank" rel="noopener">${u}</a>`);
+}
+
+/** Direction of one claim: up, down, none, hump or assoc. */
+function claimVerdict(c) {
+  if (c.ty === "association") return "assoc";
+  return {"1": "up", "-1": "down", "0": "none", "hump": "hump"}[String(c.sg)] || "none";
+}
+
+/** Whether a claim passes the evidence and association filters. */
+function claimShown(c) {
+  return (TIER[c.ti] ?? 3) <= TIER[state.tier] && (state.assoc || c.ty !== "association");
+}
+
+/** Summarise the visible claims of a node pair: verdict, number of papers and best tier, or null. */
+function summarise(p) {
+  const claims = p.claims.filter(claimShown);
+  if (!claims.length) return null;
+  const verdicts = new Set(claims.map(claimVerdict));
+  const verdict = p.assoc ? "assoc" : verdicts.size > 1 ? "mixed" : [...verdicts][0];
+  const best = claims.reduce((b, c) => (TIER[c.ti] ?? 3) < TIER[b] ? c.ti : b, "D");
+  return {claims, verdict, best, n: new Set(claims.map(c => c.d)).size};
+}
+
+/** Deterministic pseudo-random numbers for the starting positions. */
+function mulberry32(a) {
+  return () => {
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** Starting positions: each topic's nodes scattered around an anchor, topics in columns from field to cup. */
+function seedPositions() {
+  const rnd = mulberry32(7);
+  const anchor = new Map();
+  COLUMNS.forEach((col, i) => {
+    const sizes = col.map(id => Math.sqrt(TOPIC.get(id)?.n || 1) * 70);
+    const total = sizes.reduce((a, b) => a + b, 0) + (col.length - 1) * 90;
+    let y = -total / 2;
+    col.forEach((id, j) => { anchor.set(id, {x: i * 620, y: y + sizes[j] / 2}); y += sizes[j] + 90; });
+  });
+  const pos = new Map();
+  for (const n of D.nodes) {
+    const a = anchor.get(n.topic) || {x: 0, y: 0};
+    const r = Math.sqrt(TOPIC.get(n.topic)?.n || 1) * 28;
+    const ang = rnd() * Math.PI * 2, rad = Math.sqrt(rnd()) * r;
+    pos.set(n.id, {x: a.x + Math.cos(ang) * rad, y: a.y + Math.sin(ang) * rad});
+  }
+  return pos;
+}
+
+/** All graph elements: topic boxes, nodes, one edge per pair, one per claim, and the structural edges. */
+function elements() {
+  const pos = seedPositions();
+  const els = [];
+  for (const t of D.topics) {
+    if (t.n) els.push({group: "nodes", data: {id: "topic:" + t.id, label: t.label, topic: t.id}, classes: "topic" + (t.shared ? " shared" : "")});
+  }
+  for (const n of D.nodes) {
+    const d = degree(n.id);
+    const fs = d >= 15 || (n.kind === "outcome" && n.topic !== "grower") ? 17 : d >= 8 ? 13 : 11;
+    els.push({group: "nodes", position: pos.get(n.id),
+      data: {id: n.id, parent: "topic:" + n.topic, label: n.short, kind: n.kind, size: Math.round(18 + 4 * Math.sqrt(d)), fs},
+      classes: "node" + (TOPIC.get(n.topic)?.shared ? " in-shared" : "")});
+  }
+  for (const p of PAIRS.values()) {
+    els.push({group: "edges", data: {id: p.id, source: p.s, target: p.t, verdict: "none", n: 1, best: "D"}, classes: "pair" + (p.assoc ? " assoc" : "")});
+    for (const c of p.claims) {
+      els.push({group: "edges", data: {id: "c:" + c.id, source: c.s, target: c.t, verdict: claimVerdict(c), best: c.ti, claim: c.id, pv: "none"}, classes: "paper" + (p.assoc ? " assoc" : "")});
+    }
+  }
+  for (const e of D.structure) {
+    els.push({group: "edges", data: {id: "s:" + e.id, source: e.s, target: e.t, rel: e.ty}, classes: "struct st-" + e.ty});
+  }
+  return els;
+}
+
+/** Read the theme tokens from CSS so the canvas follows light and dark mode. */
+function tokens() {
+  const cs = getComputedStyle(document.documentElement);
+  const g = k => cs.getPropertyValue(k).trim();
+  return {canvas: g("--canvas"), box: g("--box"), boxShared: g("--box-shared"), boxLine: g("--box-line"), ink: g("--ink"),
+    muted: g("--muted"), faint: g("--faint"), accent: g("--accent"), pos: g("--pos"), neg: g("--neg"), conflict: g("--conflict"),
+    zero: g("--zero"), kind: {driver: g("--k-driver"), state: g("--k-state"), constituent: g("--k-constituent"),
+      outcome: g("--k-outcome"), aggregate: g("--k-outcome"), variable: g("--k-variable")}};
+}
+
+/** Cytoscape stylesheet built from the theme tokens. */
+function styles(T) {
+  const pairWidth = e => 1 + Math.min(e.data("n") || 1, 5) * 0.75;
+  return [
+    {selector: "node.node", style: {
+      "shape": e => SHAPE[e.data("kind")] || "ellipse", "width": "data(size)", "height": "data(size)",
+      "background-color": e => T.kind[e.data("kind")] || T.muted, "border-width": 1.5, "border-color": T.box,
+      "label": "data(label)", "font-family": FONT, "font-size": "data(fs)", "font-weight": e => e.data("fs") >= 17 ? 600 : 400,
+      "color": T.ink, "text-valign": "bottom", "text-halign": "center", "text-margin-y": 4, "text-wrap": "wrap", "text-max-width": 104,
+      "text-outline-color": T.box, "text-outline-width": 2.5, "text-outline-opacity": 1, "min-zoomed-font-size": 7, "overlay-opacity": 0}},
+    {selector: "node.in-shared", style: {"border-color": T.boxShared, "text-outline-color": T.boxShared}},
+    {selector: "node.node[kind = \"variable\"]", style: {"background-opacity": 0, "border-width": 2, "border-style": "dashed", "border-color": T.kind.variable}},
+    {selector: "node.topic", style: {
+      "shape": "round-rectangle", "background-color": T.box, "background-opacity": 1, "border-width": 1, "border-color": T.boxLine,
+      "label": "data(label)", "font-family": FONT, "font-weight": 600, "font-size": 13, "text-transform": "uppercase", "color": T.muted,
+      "text-valign": "top", "text-halign": "center", "text-margin-y": -6, "padding": 18, "min-zoomed-font-size": 0,
+      "z-compound-depth": "bottom", "overlay-opacity": 0}},
+    {selector: "node.topic.shared", style: {"background-color": T.boxShared, "border-style": "dashed"}},
+    {selector: "edge", style: {"curve-style": "bezier", "control-point-step-size": 16, "width": 1.3, "line-color": T.zero,
+      "target-arrow-color": T.zero, "target-arrow-shape": "triangle", "arrow-scale": 0.8, "opacity": 0.45, "overlay-opacity": 0}},
+    {selector: "edge.pair", style: {"width": pairWidth}},
+    {selector: "edge[verdict = \"up\"]", style: {"line-color": T.pos, "target-arrow-color": T.pos}},
+    {selector: "edge[verdict = \"down\"]", style: {"line-color": T.neg, "target-arrow-color": T.neg}},
+    {selector: "edge[verdict = \"mixed\"], edge[verdict = \"hump\"]", style: {"line-color": T.conflict, "target-arrow-color": T.conflict}},
+    {selector: "edge[verdict = \"none\"]", style: {"target-arrow-shape": "tee"}},
+    {selector: "edge[best = \"C\"]", style: {"line-style": "dashed", "line-dash-pattern": [6, 4]}},
+    {selector: "edge[best = \"D\"]", style: {"line-style": "dotted"}},
+    {selector: "edge.assoc", style: {"line-color": T.faint, "target-arrow-shape": "none", "line-style": "dotted"}},
+    {selector: "edge.struct", style: {"line-color": T.muted, "target-arrow-color": T.muted, "target-arrow-shape": "vee", "width": 1.2, "opacity": 0.5}},
+    {selector: "edge.st-instance_of", style: {"line-color": T.kind.variable, "target-arrow-shape": "none", "line-style": "dashed", "line-dash-pattern": [3, 3]}},
+    {selector: ".off", style: {"display": "none"}},
+    {selector: "node.node.dim", style: {"opacity": 0.14}},
+    {selector: "edge.dim", style: {"opacity": 0.04}},
+    {selector: "edge.hl", style: {"opacity": 0.95, "z-index": 10}},
+    {selector: "node.node.hl", style: {"min-zoomed-font-size": 4}},
+    {selector: "node.node.sel", style: {"underlay-color": T.accent, "underlay-padding": 7, "underlay-opacity": 0.28, "underlay-shape": "ellipse", "border-color": T.ink, "border-width": 2.5}},
+    {selector: "edge.sel", style: {"width": e => (e.hasClass("pair") ? pairWidth(e) : 1.3) + 2.2, "opacity": 1, "z-index": 20}},
+  ];
+}
+
+const panel = document.getElementById("panel");
+const statusEl = document.getElementById("status");
+const tip = document.getElementById("tip");
+let cy = null;
+
+/** Show or clear the status note in the corner of the canvas. */
+function setStatus(text) {
+  statusEl.textContent = text;
+  statusEl.hidden = !text;
+}
+
+/** The pair id behind an edge (pair or per-paper), or null for structural edges. */
+function edgePairId(e) {
+  if (e.hasClass("pair")) return e.id();
+  if (e.hasClass("paper")) return PAIR_OF.get(e.data("claim"))?.id ?? null;
+  return null;
+}
+
+/** Whether a node is shown under the current filters. */
+function visibleNode(id) {
+  const el = cy.getElementById(id);
+  return el.length > 0 && !el.hasClass("off");
+}
+
+/** Whether an edge and both of its ends are shown. */
+function visibleEdge(e) {
+  return !e.hasClass("off") && !e.source().hasClass("off") && !e.target().hasClass("off");
+}
+
+/** Whether an edge carries a cause: effects that are not zero, relevance and structure, but not associations or ranges. */
+function causal(e) {
+  if (e.hasClass("struct")) return e.data("rel") !== "instance_of";
+  if (e.hasClass("assoc")) return false;
+  return e.data("verdict") !== "none";
+}
+
+/** Apply topic, variable, tier, association and line-mode filters to the graph. */
+function applyFilters() {
+  cy.batch(() => {
+    for (const t of D.topics) {
+      if (t.n) cy.getElementById("topic:" + t.id).toggleClass("off", state.hidden.has(t.id));
+    }
+    cy.nodes(".node").forEach(el => {
+      const n = NODE.get(el.id());
+      el.toggleClass("off", state.hidden.has(n.topic) || (n.kind === "variable" && !state.variables));
+    });
+    for (const p of PAIRS.values()) {
+      const s = summarise(p);
+      const el = cy.getElementById(p.id);
+      if (s) el.data({verdict: s.verdict, n: s.n, best: s.best});
+      el.toggleClass("off", state.mode !== "pair" || !s);
+      for (const c of p.claims) {
+        cy.getElementById("c:" + c.id).data("pv", s ? s.verdict : "none").toggleClass("off", state.mode !== "paper" || !claimShown(c));
+      }
+    }
+    cy.edges(".struct").forEach(e => e.toggleClass("off", e.data("rel") === "instance_of" ? !state.variables : !state.structure));
+  });
+  if (state.sel?.type === "node" && !visibleNode(state.sel.id)) { state.sel = null; state.trace = null; }
+  if (state.sel?.type === "topic" && state.hidden.has(state.sel.id)) state.sel = null;
+  highlight();
+  renderPanel();
+}
+
+/** Follow causal edges up or down from a node, up to a number of steps (0 = no limit). */
+function traceSet(start, dir, depth) {
+  const dist = new Map([[start, 0]]);
+  const used = [];
+  let frontier = [start];
+  for (let d = 1; frontier.length && (!depth || d <= depth); d++) {
+    const next = [];
+    for (const id of frontier) {
+      const node = cy.getElementById(id);
+      const edges = (dir === "down" ? node.outgoers("edge") : node.incomers("edge")).filter(e => visibleEdge(e) && causal(e));
+      edges.forEach(e => {
+        const other = (dir === "down" ? e.target() : e.source()).id();
+        used.push(e);
+        if (!dist.has(other)) { dist.set(other, d); next.push(other); }
+      });
+    }
+    frontier = next;
+  }
+  return {dist, edges: cy.collection(used), nodes: cy.collection([...dist.keys()].map(id => cy.getElementById(id)))};
+}
+
+/** Dim everything outside the current selection, trace or contested set; return the highlighted nodes. */
+function highlight() {
+  let nodes = null, edges = null;
+  state.traceResult = null;
+  const sel = state.sel;
+  cy.batch(() => {
+    cy.elements().removeClass("dim hl sel");
+    if (sel?.type === "node") {
+      const n = cy.getElementById(sel.id);
+      if (state.trace) {
+        const r = traceSet(sel.id, state.trace.dir, state.trace.depth);
+        nodes = r.nodes; edges = r.edges; state.traceResult = r.dist;
+      } else {
+        edges = n.connectedEdges().filter(visibleEdge);
+        nodes = edges.connectedNodes().union(n);
+      }
+      n.addClass("sel");
+    } else if (sel?.type === "pair") {
+      const p = PAIRS.get(sel.id);
+      edges = cy.edges(".pair, .paper").filter(e => visibleEdge(e) && edgePairId(e) === sel.id);
+      nodes = cy.getElementById(p.s).union(cy.getElementById(p.t));
+      edges.addClass("sel");
+    } else if (sel?.type === "struct") {
+      edges = cy.getElementById(sel.id);
+      nodes = edges.connectedNodes();
+      edges.addClass("sel");
+    } else if (sel?.type === "topic") {
+      const own = cy.nodes(".node").filter(el => NODE.get(el.id()).topic === sel.id && !el.hasClass("off"));
+      edges = own.connectedEdges().filter(visibleEdge);
+      nodes = own.union(edges.connectedNodes());
+    } else if (state.contested) {
+      edges = cy.edges(".pair, .paper").filter(e => visibleEdge(e) && (e.hasClass("pair") ? e.data("verdict") : e.data("pv")) === "mixed");
+      nodes = edges.connectedNodes();
+    }
+    if (nodes) {
+      cy.nodes(".node").not(nodes).addClass("dim");
+      cy.edges().not(edges).addClass("dim");
+      nodes.addClass("hl");
+      edges.addClass("hl");
+    }
+  });
+  return nodes;
+}
+
+/** Pan and zoom so that a set of elements fills the canvas, without zooming in too far. */
+function focus(eles) {
+  if (!eles || !eles.length) return;
+  const bb = eles.boundingBox();
+  const w = cy.width(), h = cy.height(), pad = 50;
+  const zoom = Math.max(cy.minZoom(), Math.min(1.4, (w - 2 * pad) / Math.max(bb.w, 1), (h - 2 * pad) / Math.max(bb.h, 1)));
+  const pan = {x: w / 2 - zoom * (bb.x1 + bb.w / 2), y: h / 2 - zoom * (bb.y1 + bb.h / 2)};
+  cy.stop();
+  cy.animate({zoom, pan, duration: REDUCED ? 0 : 380, easing: "ease-in-out-cubic"});
+}
+
+/** Visible elements, for fitting the whole map. */
+const shownElements = () => cy.elements().filter(e => !e.hasClass("off"));
+
+/** Select a node, pair, structural edge or topic (or nothing) and update graph, panel and link. */
+function select(sel, {zoomTo = false, keepTrace = false} = {}) {
+  state.sel = sel;
+  if (!keepTrace) state.trace = null;
+  const nodes = highlight();
+  renderPanel();
+  writeHash();
+  if (zoomTo && nodes) focus(nodes);
+}
+
+/** Select a node from outside the canvas, showing its topic and the variables first if they are hidden. */
+function pickNode(id, zoomTo = true) {
+  const n = NODE.get(id);
+  if (!n) return;
+  let changed = false;
+  if (state.hidden.has(n.topic)) { state.hidden.delete(n.topic); changed = true; }
+  if (n.kind === "variable" && !state.variables) { state.variables = true; document.getElementById("f-var").checked = true; changed = true; }
+  if (changed) { renderChips(); applyFilters(); }
+  select({type: "node", id}, {zoomTo});
+}
+
+/** Write the selected node or topic into the page link. */
+function writeHash() {
+  const sel = state.sel;
+  const token = sel?.type === "node" ? sel.id.replace(":", ".") : sel?.type === "topic" ? "topic." + sel.id : "";
+  if (!token) return;
+  try { history.replaceState(null, "", "#" + token); } catch (err) {}
+}
+
+/** Open the node or topic named in the page link. */
+function readHash() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h) return;
+  if (h.startsWith("topic.") && TOPIC.has(h.slice(6))) return select({type: "topic", id: h.slice(6)}, {zoomTo: true});
+  const id = NODE.has(h) ? h : h.replace(".", ":");
+  if (NODE.has(id)) pickNode(id, true);
+}
+
+const backBtn = () => `<button type="button" class="back" data-clear>← Overview</button>`;
+
+/** One row in a list of links from or to the selected node. */
+function linkRow(r) {
+  const v = VERDICT[r.s.verdict];
+  return `<button type="button" class="row" data-pair="${esc(r.p.id)}"><span class="sg ${v.cls}" title="${esc(v.short)}">${v.glyph}</span>`
+    + `<span class="who">${esc(shortOf(r.other))}<small>${esc(topicOf(r.other)?.label ?? "")}</small></span>`
+    + `<span class="meta">${plural(r.s.n, "paper")}<span class="tier t-${r.s.best}" title="Best evidence: tier ${r.s.best}, ${esc(TIER_TEXT[r.s.best])}">${r.s.best}</span></span></button>`;
+}
+
+/** One row for a structural edge (part of, turns into, implies). */
+function structRow(e, outgoing) {
+  const other = outgoing ? e.t : e.s;
+  const text = outgoing ? `${STRUCT[e.ty]} <b>${esc(shortOf(other))}</b>` : `<b>${esc(shortOf(other))}</b> ${STRUCT[e.ty]} this`;
+  return `<button type="button" class="row" data-struct="s:${esc(e.id)}"><span class="sg struct">⊂</span><span class="who">${text}<small>structure</small></span><span class="meta"></span></button>`;
+}
+
+/** Overview panel: how to use the map and the topics with their size. */
+function introHTML() {
+  const rows = D.topics.map(t => {
+    if (!t.n) return `<tr class="empty"><th scope="row">${esc(t.label)}</th><td colspan="3">not researched yet</td></tr>`;
+    const st = TOPIC_STATS.get(t.id);
+    return `<tr><th scope="row"><button type="button" class="lnk" data-topic="${t.id}">${esc(t.label)}</button>${t.shared ? '<span class="tag">shared</span>' : ""}</th>`
+      + `<td class="num">${t.n}</td><td class="num">${st.links}</td><td class="num">${st.papers.size}</td></tr>`;
+  }).join("");
+  const tries = TRY.filter(id => NODE.has(id)).map(id => `<button type="button" class="chip" data-node="${esc(id)}">${esc(shortOf(id))}</button>`).join("");
+  return `<div class="p-head"><span class="eyebrow">Start here</span><h2>Pick a node or a line</h2></div>
+    <p class="p-text">Click a node to see what it changes and what changes it, then trace the chain back to its causes or forward to the cup. Click a line to read the papers behind it. Drag to pan; scroll or pinch to zoom.</p>
+    <div class="chips">${tries}</div>
+    <h3>Topics</h3>
+    <table class="topic-table"><thead><tr><th scope="col">Topic</th><th scope="col" class="r">Nodes</th><th scope="col" class="r">Links</th><th scope="col" class="r">Papers</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="p-note">Solid boxes are the topics of the notes. Dashed boxes are shared layers that every topic acts on: the chemistry of the leaf and infusion, the cup and the grower's yield. Links counts each node pair once for every topic it touches.</p>`;
+}
+
+/** Panel listing the links where papers disagree. */
+function contestedHTML() {
+  const rows = [];
+  for (const p of PAIRS.values()) {
+    const s = summarise(p);
+    if (s && s.verdict === "mixed" && visibleNode(p.s) && visibleNode(p.t)) rows.push({p, s});
+  }
+  rows.sort((a, b) => b.s.n - a.s.n || shortOf(a.p.s).localeCompare(shortOf(b.p.s)));
+  return `<div class="p-head"><span class="eyebrow">Where papers disagree</span><h2>${plural(rows.length, "contested link")}</h2></div>
+    <p class="p-text">Papers point in different directions, or one finds an effect and another none. Pick one to compare the papers side by side.</p>
+    <div class="rows">${rows.map(r => `<button type="button" class="row" data-pair="${esc(r.p.id)}"><span class="sg mixed">±</span><span class="who">${esc(shortOf(r.p.s))} → ${esc(shortOf(r.p.t))}<small>${esc(topicOf(r.p.s)?.label ?? "")}</small></span><span class="meta">${plural(r.s.n, "paper")}</span></button>`).join("")}</div>`;
+}
+
+/** Trace result: the nodes reached, grouped by topic, with their distance in steps. */
+function traceHTML() {
+  const dist = state.traceResult;
+  if (!dist || !state.trace) return "";
+  const ids = [...dist.keys()].filter(id => id !== state.sel.id);
+  const up = state.trace.dir === "up";
+  const steps = state.trace.depth ? `within ${plural(state.trace.depth, "step")}` : "at any distance";
+  if (!ids.length) return `<div class="trace-res"><p>Nothing ${up ? "leads here" : "follows from here"} with the current filters.</p></div>`;
+  const verb = up ? (ids.length === 1 ? "leads here" : "lead here") : (ids.length === 1 ? "follows from here" : "follow from here");
+  const groups = D.topics.map(t => [t, ids.filter(id => NODE.get(id).topic === t.id).sort((a, b) => dist.get(a) - dist.get(b) || shortOf(a).localeCompare(shortOf(b)))]).filter(([, xs]) => xs.length);
+  return `<div class="trace-res"><p><b>${plural(ids.length, "node")}</b> ${verb} ${steps}, by topic (the small number is the steps away):</p>`
+    + groups.map(([t, xs]) => `<div class="grp"><b>${esc(t.label)}</b><div class="chips">${xs.map(id => `<button type="button" class="chip" data-node="${esc(id)}">${esc(shortOf(id))} <small>${dist.get(id)}</small></button>`).join("")}</div></div>`).join("")
+    + `</div>`;
+}
+
+/** Node panel: definition, trace controls and the links out of and into the node. */
+function nodeHTML(id) {
+  const n = NODE.get(id), t = TOPIC.get(n.topic);
+  const out = [], inc = [];
+  let hidden = 0;
+  const papers = new Set();
+  for (const p of PAIRS.values()) {
+    if (p.s !== id && p.t !== id) continue;
+    const other = p.s === id ? p.t : p.s;
+    const s = summarise(p);
+    if (!s || !visibleNode(other)) { hidden++; continue; }
+    s.claims.forEach(c => papers.add(c.d));
+    (p.s === id ? out : inc).push({p, s, other});
+  }
+  const order = (a, b) => b.s.n - a.s.n || TIER[a.s.best] - TIER[b.s.best] || shortOf(a.other).localeCompare(shortOf(b.other));
+  out.sort(order);
+  inc.sort(order);
+  const sOut = state.structure ? D.structure.filter(e => e.s === id && e.ty !== "instance_of" && visibleNode(e.t)) : [];
+  const sIn = state.structure ? D.structure.filter(e => e.t === id && e.ty !== "instance_of" && visibleNode(e.s)) : [];
+  const ranges = D.structure.filter(e => e.t === id && e.ty === "instance_of");
+  const variable = n.vid ? NODE.get(n.vid) : null;
+  const kv = [
+    n.variable && ["Measures", esc(n.variable)],
+    n.unit && ["Unit or levels", `<span class="mono">${esc(n.unit)}</span>`],
+    n.polarity && ["Plus means", esc(n.polarity)],
+    n.stage && ["Stage", esc(n.stage)],
+    variable && ["Range of", `<button type="button" class="lnk" data-node="${esc(variable.id)}">${esc(variable.short)}</button>${n.qual ? ": " + esc(n.qual) : ""}`],
+    ranges.length && ["Ranges", ranges.map(e => `<button type="button" class="lnk" data-node="${esc(e.s)}">${esc(shortOf(e.s))}</button>`).join(", ")],
+    n.composite && ["Bundles", esc(n.composite)],
+    n.note && ["Note", esc(n.note)],
+  ].filter(Boolean);
+  const list = (title, rows, structs, outgoing) => {
+    const total = rows.length + structs.length;
+    if (!total) return `<h3>${title} <span class="ct">0</span></h3><p class="p-note">Nothing with the current filters.</p>`;
+    return `<h3>${title} <span class="ct">${total}</span></h3><div class="rows">${rows.map(linkRow).join("")}${structs.map(e => structRow(e, outgoing)).join("")}</div>`;
+  };
+  const pressed = dir => String(state.trace?.dir === dir);
+  const depthBtns = [1, 2, 3, 0].map(d => `<button type="button" data-depth="${d}" aria-pressed="${state.depth === d}">${d || "All"}</button>`).join("");
+  return `${backBtn()}<div class="p-head">
+      <div class="badges"><span class="badge"><span class="dot" style="--c: var(--k-${n.kind === "aggregate" ? "outcome" : n.kind})"></span>${esc(KIND_TEXT[n.kind])}</span><button type="button" class="badge" data-topic="${esc(t.id)}">${esc(t.label)}</button></div>
+      <h2>${esc(n.label)}</h2>
+    </div>
+    ${kv.length ? `<dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>` : ""}
+    <div class="statline"><span><b>${out.length + inc.length}</b> links</span><span><b>${papers.size}</b> papers</span></div>
+    <div class="trace">
+      <div class="seg" role="group" aria-label="Trace the chain"><button type="button" data-trace="up" aria-pressed="${pressed("up")}">↑ What leads here</button><button type="button" data-trace="down" aria-pressed="${pressed("down")}">↓ Where it leads</button></div>
+      <div class="seg" role="group" aria-label="Steps to follow">${depthBtns}</div>
+    </div>
+    ${traceHTML()}
+    ${list("Leads to", out, sOut, true)}
+    ${list("Comes from", inc, sIn, false)}
+    ${hidden ? `<p class="p-note">${plural(hidden, "more link")} hidden by the filters.</p>` : ""}
+    ${n.aliases.length ? `<details class="aka"><summary>Also called (${n.aliases.length})</summary><p>${n.aliases.map(esc).join(" · ")}</p></details>` : ""}`;
+}
+
+/** One claim: direction, paper, tier, size of the effect, conditions, where it sits in the notes and the citation. */
+function claimHTML(c, focused) {
+  const v = VERDICT[claimVerdict(c)];
+  const doc = D.docs[c.d];
+  const theme = D.themes[c.th];
+  const origin = c.th
+    ? `<span class="mono">${esc(c.th)}${c.ch ? " · " + esc(c.ch) : ""}</span>${theme ? ` <span class="faint">${esc(theme.split(":")[0])}</span>` : ""}`
+    : c.ty === "relevance" ? "Cup relevance table" : "Matrix entry without a chain";
+  const rows = [
+    c.con && ["Compared", esc(c.con)],
+    c.sc && ["Conditions", esc(c.sc)],
+    c.loc && ["In the paper", esc(c.loc)],
+    ["Notes file", origin],
+  ].filter(Boolean);
+  return `<article class="claim${focused ? " focus" : ""}">
+      <div class="c-top"><span class="sg ${v.cls}" title="${esc(v.short)}">${v.glyph}</span><span class="doc">${esc(c.d)}</span><span class="tier t-${esc(c.ti)}" title="Tier ${esc(c.ti)}: ${esc(TIER_TEXT[c.ti] ?? "")}">${esc(c.ti)}</span><span class="ev">${esc(c.ev)}</span></div>
+      ${c.mag || c.dir ? `<p class="mag">${esc(c.mag || c.dir)}</p>` : ""}
+      <dl class="kv">${rows.map(([k, val]) => `<dt>${k}</dt><dd>${val}</dd>`).join("")}</dl>
+      ${c.b ? `<p class="basis">${esc(c.b)}</p>` : ""}
+      ${c.no ? `<p class="basis">${esc(c.no)}</p>` : ""}
+      ${doc ? `<p class="cite">${citeHTML(doc.cite)}${doc.ok ? "" : '<span class="tag">not retrieved</span>'}</p>` : ""}
+    </article>`;
+}
+
+/** Link panel: the verdict across papers and every paper's claim. */
+function pairHTML(pid, focusClaim) {
+  const p = PAIRS.get(pid);
+  const s = summarise(p);
+  const claims = (s ? s.claims.slice() : []).sort((a, b) => (b.id === focusClaim) - (a.id === focusClaim) || TIER[a.ti] - TIER[b.ti] || a.d.localeCompare(b.d));
+  const S = esc(shortOf(p.s)), T = esc(shortOf(p.t));
+  const byVerdict = new Map();
+  for (const c of claims) {
+    const v = claimVerdict(c);
+    if (!byVerdict.has(v)) byVerdict.set(v, new Set());
+    byVerdict.get(v).add(c.d);
+  }
+  const tallies = [...byVerdict].map(([v, docs]) => `<span class="tally"><span class="sg ${VERDICT[v].cls}">${VERDICT[v].glyph}</span>${plural(docs.size, "paper")}: ${VERDICT[v].short}</span>`).join("");
+  let verdict;
+  if (p.assoc) verdict = `${S} and ${T} vary together across cultivars. That is not a mechanism, so traces skip this link.`;
+  else if (!s) verdict = "Every claim on this link is hidden by the evidence filter.";
+  else if (s.verdict === "mixed") verdict = `Papers disagree on how ${S} changes ${T}.`;
+  else verdict = `${s.n > 1 ? plural(s.n, "paper") + " agree" : "One paper"}: ${S} ${VERDICT[s.verdict].say} ${T}.`;
+  const hiddenN = p.claims.length - claims.length;
+  return `${backBtn()}<div class="p-head"><span class="eyebrow">Link</span><h2><button type="button" class="lnk" data-node="${esc(p.s)}">${S}</button> → <button type="button" class="lnk" data-node="${esc(p.t)}">${T}</button></h2></div>
+    <p class="verdict">${verdict}</p>
+    ${tallies ? `<div class="tallies">${tallies}</div>` : ""}
+    <div class="claims">${claims.map(c => claimHTML(c, c.id === focusClaim)).join("")}</div>
+    ${hiddenN ? `<p class="p-note">${plural(hiddenN, "more claim")} hidden by the evidence filter.</p>` : ""}`;
+}
+
+/** Panel for a structural edge. */
+function structHTML(sid) {
+  const e = STRUCT_BY_ID.get(sid);
+  return `${backBtn()}<div class="p-head"><span class="eyebrow">Structure</span><h2><button type="button" class="lnk" data-node="${esc(e.s)}">${esc(shortOf(e.s))}</button> ${STRUCT[e.ty]} <button type="button" class="lnk" data-node="${esc(e.t)}">${esc(shortOf(e.t))}</button></h2></div>
+    ${e.no ? `<p class="p-text">${esc(e.no)}</p>` : ""}
+    <p class="p-note">A link in the model itself, not a measured effect${e.d && e.d !== "definition" ? ` (source: <span class="mono">${esc(e.d)}</span>)` : ""}. Traces follow it, except “is a range of”.</p>`;
+}
+
+/** Topic panel: where it comes from in the notes, its files and its nodes by kind. */
+function topicHTML(tid) {
+  const t = TOPIC.get(tid);
+  const st = TOPIC_STATS.get(tid);
+  const nodes = D.nodes.filter(n => n.topic === tid);
+  const kinds = ["driver", "state", "constituent", "outcome", "aggregate", "variable"].map(k => [k, nodes.filter(n => n.kind === k)]).filter(([, ns]) => ns.length);
+  const files = t.files.map(f => `<li><span class="mono">${esc(f)}</span><span>${esc(D.themes[f] ?? "")}</span></li>`).join("");
+  const onlyThis = OUTCOME_LAYERS.has(tid) ? "" : `<button type="button" class="btn" data-only="${esc(tid)}">Show only this topic, chemistry and outcomes</button>`;
+  return `${backBtn()}<div class="p-head"><span class="eyebrow">${t.shared ? "Shared layer" : "Topic from the notes"}</span><h2>${esc(t.label)}</h2>${t.heading ? `<p class="sub">Notes.md: “${esc(t.heading)}”</p>` : ""}</div>
+    <p class="p-text">${esc(t.note)}</p>
+    <div class="statline"><span><b>${t.n}</b> nodes</span><span><b>${st.links}</b> links</span><span><b>${st.papers.size}</b> papers</span></div>
+    <div class="btns">${onlyThis}<button type="button" class="btn" data-showall>Show all topics</button></div>
+    ${files ? `<h3>Notes files</h3><ul class="files">${files}</ul>` : ""}
+    ${kinds.map(([k, ns]) => `<h3>${KIND_PLURAL[k]} <span class="ct">${ns.length}</span></h3><div class="chips">${ns.sort((a, b) => a.short.localeCompare(b.short)).map(n => `<button type="button" class="chip" data-node="${esc(n.id)}">${esc(n.short)}</button>`).join("")}</div>`).join("")}`;
+}
+
+/** Render the side panel for the current selection. */
+function renderPanel() {
+  const sel = state.sel;
+  let html;
+  if (!sel) html = state.contested ? contestedHTML() : introHTML();
+  else if (sel.type === "node") html = nodeHTML(sel.id);
+  else if (sel.type === "pair") html = pairHTML(sel.id, sel.claim);
+  else if (sel.type === "struct") html = structHTML(sel.id);
+  else html = topicHTML(sel.id);
+  panel.innerHTML = html;
+  panel.scrollTop = 0;
+}
+
+/** Render the topic chips above the map. */
+function renderChips() {
+  document.getElementById("topics").innerHTML = `<span class="lab">Topics</span>` + D.topics.map(t => t.n
+    ? `<button type="button" class="chip${t.shared ? " shared" : ""}" data-chip="${t.id}" aria-pressed="${!state.hidden.has(t.id)}" title="${esc(t.note)}">${esc(t.label)}<span class="ct">${t.n}</span></button>`
+    : `<span class="chip ghost" title="${esc(t.note)}">${esc(t.label)}<span class="ct">not yet</span></span>`).join("");
+}
+
+/** Find nodes by short label, full label or alias. */
+function searchNodes(q) {
+  q = q.trim().toLowerCase();
+  if (!q) return [];
+  const hits = [];
+  for (const n of D.nodes) {
+    const s = n.short.toLowerCase();
+    const score = s.startsWith(q) ? 0 : s.includes(q) ? 1 : n.label.toLowerCase().includes(q) ? 2 : n.aliases.some(a => a.toLowerCase().includes(q)) ? 3 : -1;
+    if (score >= 0) hits.push([score, n]);
+  }
+  return hits.sort((a, b) => a[0] - b[0] || a[1].short.localeCompare(b[1].short)).slice(0, 8).map(h => h[1]);
+}
+
+/** Show the search suggestions for the current query. */
+function showSuggestions() {
+  const q = document.getElementById("q").value;
+  const box = document.getElementById("sugg");
+  if (!q.trim()) { box.hidden = true; return; }
+  const hits = searchNodes(q);
+  box.innerHTML = hits.length
+    ? hits.map(n => `<button type="button" data-node="${esc(n.id)}"><span>${esc(n.short)}</span><small>${esc(KIND_TEXT[n.kind])} · ${esc(TOPIC.get(n.topic)?.label ?? "")}</small></button>`).join("")
+    : `<p class="none">No node matches “${esc(q.trim())}”.</p>`;
+  box.hidden = false;
+}
+
+/** Tooltip text for a node, topic box or edge under the pointer. */
+function tipHTML(t) {
+  if (t.isNode()) {
+    if (t.hasClass("topic")) { const tp = TOPIC.get(t.data("topic")); return `${esc(tp.label)}<small>${plural(tp.n, "node")}</small>`; }
+    const n = NODE.get(t.id());
+    return `${esc(n.label)}<small>${esc(KIND_TEXT[n.kind])} · ${esc(TOPIC.get(n.topic)?.label ?? "")}</small>`;
+  }
+  if (t.hasClass("struct")) { const e = STRUCT_BY_ID.get(t.id()); return `${esc(shortOf(e.s))} ${STRUCT[e.ty]} ${esc(shortOf(e.t))}`; }
+  const p = PAIRS.get(edgePairId(t));
+  if (!p) return "";
+  if (t.hasClass("paper")) {
+    const c = CLAIM.get(t.data("claim"));
+    return `${esc(shortOf(p.s))} → ${esc(shortOf(p.t))}<small>${esc(c.d)} · ${VERDICT[claimVerdict(c)].short} · tier ${esc(c.ti)}</small>`;
+  }
+  const s = summarise(p);
+  return s ? `${esc(shortOf(p.s))} → ${esc(shortOf(p.t))}<small>${VERDICT[s.verdict].short} · ${plural(s.n, "paper")} · best tier ${s.best}</small>` : "";
+}
+
+/** Keep topic box labels a readable size at any zoom. */
+function updateTopicLabels() {
+  const z = cy.zoom();
+  cy.nodes(".topic").style({"font-size": Math.min(70, Math.max(12, 12.5 / z)), "text-margin-y": -Math.min(28, 6 / z)});
+}
+
+/** Run the fCoSE layout (fall back to CoSE if the extension did not load), then fit the map; greedy sampling gives the same map on every load. */
+function runLayout(reshuffle) {
+  setStatus("Arranging the map…");
+  setTimeout(() => {
+    const eles = cy.elements().filter(e => !e.hasClass("paper") && !e.hasClass("off"));
+    const done = () => { setStatus(""); cy.fit(shownElements(), 24); updateTopicLabels(); };
+    const fcose = {name: "fcose", quality: "proof", randomize: true, samplingType: !reshuffle, animate: false, fit: false,
+      nodeDimensionsIncludeLabels: true, packComponents: true, tile: true, nodeRepulsion: () => 5000, idealEdgeLength: () => 60,
+      edgeElasticity: () => 0.45, nestingFactor: 0.1, gravity: 0.25, gravityCompound: 1.0, gravityRangeCompound: 1.5,
+      gravityRange: 3.8, numIter: 2500, stop: done};
+    try { eles.layout(fcose).run(); }
+    catch (err) { eles.layout({name: "cose", animate: false, fit: false, randomize: false, stop: done}).run(); }
+  }, 30);
+}
+
+/** Restyle the canvas after a theme change. */
+function restyle() {
+  cy.style(styles(tokens()));
+  updateTopicLabels();
+}
+
+/** Wire up the toolbar, chips, search, panel, zoom buttons, tooltips and theme changes. */
+function wire() {
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => {
+    state.mode = b.dataset.mode;
+    document.querySelectorAll("[data-mode]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    applyFilters();
+  }));
+  document.getElementById("tier").addEventListener("change", e => { state.tier = e.target.value; applyFilters(); });
+  document.getElementById("f-struct").addEventListener("change", e => { state.structure = e.target.checked; applyFilters(); });
+  document.getElementById("f-assoc").addEventListener("change", e => { state.assoc = e.target.checked; applyFilters(); });
+  document.getElementById("f-var").addEventListener("change", e => { state.variables = e.target.checked; applyFilters(); });
+  document.getElementById("f-contested").addEventListener("change", e => {
+    state.contested = e.target.checked;
+    select(null);
+    if (state.contested) focus(cy.nodes(".node.hl"));
+  });
+
+  document.getElementById("topics").addEventListener("click", e => {
+    const b = e.target.closest("[data-chip]");
+    if (!b) return;
+    const id = b.dataset.chip;
+    if (state.hidden.has(id)) state.hidden.delete(id); else state.hidden.add(id);
+    renderChips();
+    applyFilters();
+  });
+
+  const q = document.getElementById("q");
+  const sugg = document.getElementById("sugg");
+  q.addEventListener("input", showSuggestions);
+  q.addEventListener("focus", showSuggestions);
+  q.addEventListener("keydown", e => {
+    if (e.key === "Enter") { e.preventDefault(); sugg.querySelector("button[data-node]")?.click(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); sugg.querySelector("button")?.focus(); }
+    else if (e.key === "Escape") { sugg.hidden = true; }
+  });
+  sugg.addEventListener("keydown", e => {
+    const items = [...sugg.querySelectorAll("button")];
+    const i = items.indexOf(document.activeElement);
+    if (e.key === "ArrowDown") { e.preventDefault(); items[Math.min(i + 1, items.length - 1)]?.focus(); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); if (i <= 0) q.focus(); else items[i - 1].focus(); }
+    else if (e.key === "Escape") { sugg.hidden = true; q.focus(); }
+  });
+  sugg.addEventListener("click", e => {
+    const b = e.target.closest("button[data-node]");
+    if (!b) return;
+    sugg.hidden = true;
+    q.value = "";
+    pickNode(b.dataset.node, true);
+  });
+  document.addEventListener("click", e => { if (!e.target.closest(".search")) sugg.hidden = true; });
+
+  panel.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    const d = b.dataset;
+    if (d.node) return pickNode(d.node, true);
+    if (d.pair) return select({type: "pair", id: d.pair}, {zoomTo: true});
+    if (d.struct) return select({type: "struct", id: d.struct}, {zoomTo: true});
+    if (d.topic) return select({type: "topic", id: d.topic}, {zoomTo: true});
+    if (d.trace) {
+      state.trace = state.trace?.dir === d.trace ? null : {dir: d.trace, depth: state.depth};
+      return select(state.sel, {zoomTo: true, keepTrace: true});
+    }
+    if (d.depth !== undefined) {
+      state.depth = Number(d.depth);
+      if (state.trace) state.trace.depth = state.depth;
+      return select(state.sel, {zoomTo: Boolean(state.trace), keepTrace: true});
+    }
+    if (d.only) {
+      state.hidden = new Set(D.topics.filter(t => t.n && t.id !== d.only && !OUTCOME_LAYERS.has(t.id)).map(t => t.id));
+      renderChips();
+      applyFilters();
+      return focus(cy.nodes(".node").filter(el => !el.hasClass("off")));
+    }
+    if ("showall" in d) {
+      state.hidden.clear();
+      renderChips();
+      applyFilters();
+      return focus(cy.nodes(".node").filter(el => !el.hasClass("off")));
+    }
+    if ("clear" in d) return select(null);
+  });
+
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape" && state.sel && !e.target.closest(".search")) select(null);
+  });
+
+  const zoomBy = f => {
+    cy.stop();
+    cy.animate({zoom: {level: Math.min(cy.maxZoom(), Math.max(cy.minZoom(), cy.zoom() * f)), renderedPosition: {x: cy.width() / 2, y: cy.height() / 2}}, duration: REDUCED ? 0 : 200});
+  };
+  document.getElementById("z-in").addEventListener("click", () => zoomBy(1.35));
+  document.getElementById("z-out").addEventListener("click", () => zoomBy(1 / 1.35));
+  document.getElementById("z-fit").addEventListener("click", () => { cy.stop(); cy.animate({fit: {eles: shownElements(), padding: 24}, duration: REDUCED ? 0 : 300}); });
+  document.getElementById("z-lay").addEventListener("click", () => runLayout(true));
+
+  cy.on("tap", e => {
+    const t = e.target;
+    if (t === cy) return select(null);
+    if (t.isNode()) return t.hasClass("topic") ? select({type: "topic", id: t.data("topic")}) : select({type: "node", id: t.id()});
+    if (t.hasClass("struct")) return select({type: "struct", id: t.id()});
+    const pid = edgePairId(t);
+    if (pid) select({type: "pair", id: pid, claim: t.hasClass("paper") ? t.data("claim") : null});
+  });
+  cy.on("mouseover", e => {
+    const t = e.target;
+    if (t === cy || !e.renderedPosition) return;
+    const html = tipHTML(t);
+    if (!html) return;
+    tip.innerHTML = html;
+    tip.hidden = false;
+    const x = Math.max(8, Math.min(e.renderedPosition.x + 14, cy.width() - tip.offsetWidth - 8));
+    const y = e.renderedPosition.y - tip.offsetHeight - 12 < 8 ? e.renderedPosition.y + 16 : e.renderedPosition.y - tip.offsetHeight - 12;
+    tip.style.transform = `translate(${x}px, ${y}px)`;
+  });
+  cy.on("mouseout", () => { tip.hidden = true; });
+  cy.on("pan zoom", () => { tip.hidden = true; });
+  cy.on("zoom", updateTopicLabels);
+
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", restyle);
+  new MutationObserver(restyle).observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+  document.fonts?.ready.then(() => cy.style().update());
+}
+
+/** Fill in the header and footer counts. */
+function renderText() {
+  const c = D.counts;
+  document.getElementById("lede").innerHTML = `${c.nodes} variables and ${c.claims} claims from ${c.papers} papers, boxed by the topics of the notes: biology, terroir, water, cultivar, farming, harvest, processing, storage and the drinker. The <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a> ranks what reaches the cup; the <a href="${D.links.stats}" target="_blank" rel="noopener">statistics page</a> counts the evidence.`;
+  document.getElementById("footer").textContent = `Built ${D.built} from connections/graph (nodes.csv, edges.csv, topics.csv): ${c.nodes} nodes, ${c.pairs} links, ${c.claims} claims, ${c.papers} papers. Drawn with Cytoscape.js and the fCoSE layout.`;
+}
+
+renderText();
+renderChips();
+if (typeof cytoscape === "undefined") {
+  document.getElementById("canvas").insertAdjacentHTML("beforeend", `<p class="fail">The graph library did not load. Check the connection and reload the page.</p>`);
+  panel.innerHTML = introHTML().replace(/<button type="button" class="chip"[^>]*>[^<]*<\/button>/g, "");
+} else {
+  cy = cytoscape({container: document.getElementById("cy"), elements: elements(), style: styles(tokens()), layout: {name: "preset"},
+    minZoom: 0.06, maxZoom: 3, boxSelectionEnabled: false, autounselectify: true});
+  wire();
+  applyFilters();
+  runLayout(false);
+  setTimeout(readHash, 120);
+}
+</script>

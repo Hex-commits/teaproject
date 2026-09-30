@@ -221,6 +221,8 @@ lignin / toughness: low --------------> high
 
 **Conflict:** the review's "theanine peaks in spring" vs Mississippi's fall peak. Likely climate (hot southern US summer and mild fall) and young plants. Flagged in README.md.
 
+**Update (harvest theme):** two HPLC studies put summer theanine at ×0.55–0.56 of spring, and bud theanine peaks around late March (harvest.md HV1, HV3). Spring vs autumn remains open (HV2).
+
 ---
 
 ## F11. Theanine: made in roots, delivered to the growing flush

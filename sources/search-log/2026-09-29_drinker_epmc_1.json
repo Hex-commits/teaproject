@@ -1,0 +1,752 @@
+{
+ "thea-caf": [
+  {
+   "doi": "10.4062/biomolther.2025.160",
+   "pmcid": "PMC13324641",
+   "title": "Combined Administration of Cannabidiol and L-Theanine Improves Sleep-Related Outcomes in Caffeine-Induced Sleep Disturbances Mouse Model.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Biomolecules & therapeutics"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1751673",
+   "pmcid": "PMC12884062",
+   "title": "Acute effects of combined and isolated caffeine and theanine supplementation on physical and cognitive performance in competitive athletes: a randomized, double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2564238",
+   "pmcid": "PMC12456047",
+   "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 3,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1017/s0007114525104169",
+   "pmcid": "PMC12491391",
+   "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "The British journal of nutrition"
+  },
+  {
+   "doi": "10.3390/foods14132313",
+   "pmcid": "PMC12248710",
+   "title": "Determination of L-Theanine and Caffeine Contents in Tea Infusions with Different Fermentation Degrees and Brewing Conditions Using the Chromatographic Method.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1080/15502783.2023.2267536",
+   "pmcid": "PMC10566444",
+   "title": "Effect of single or combined caffeine and L-Theanine supplementation on shooting and cognitive performance in elite curling athletes: a double-blind, placebo-controlled study.",
+   "year": "2023",
+   "lic": "cc by-nc",
+   "cites": 14,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.7759/cureus.20828",
+   "pmcid": "PMC8794723",
+   "title": "The Cognitive-Enhancing Outcomes of Caffeine and L-theanine: A Systematic Review.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Cureus"
+  },
+  {
+   "doi": "10.3390/foods14010103",
+   "pmcid": "PMC11720457",
+   "title": "Stress-Relieving Effects of Japanese Green Tea: Evaluation Using the Molar Ratio of Caffeine and Epigallocatechin Gallate to Theanine and Arginine as an Indicator.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12970-019-0326-3",
+   "pmcid": "PMC6880365",
+   "title": "Effects of acute caffeine, theanine and tyrosine supplementation on mental and physical performance in athletes.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1038/s41598-020-70037-7",
+   "pmcid": "PMC7403383",
+   "title": "Effects of L-theanine-caffeine combination on sustained attention and inhibitory control among children with ADHD: a proof-of-concept neuroimaging RCT.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 28,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1149182",
+   "pmcid": "PMC10076774",
+   "title": "The biosynthesis of EGCG, theanine and caffeine in response to temperature is mediated by hormone signal transduction factors in tea plant (<i>Camellia sinensis</i> L.).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1016/j.crfs.2020.07.004",
+   "pmcid": "PMC7782930",
+   "title": "Variability of antioxidant properties, catechins, caffeine, L-theanine and other amino acids in different plant parts of Azorean &lt;i&gt;Camellia sinensis&lt;/i&gt;.",
+   "year": "2020",
+   "lic": "cc by-nc-nd",
+   "cites": 26,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.1007/s00213-015-3895-0",
+   "pmcid": "PMC4480845",
+   "title": "A double-blind, placebo-controlled study evaluating the effects of caffeine and L-theanine both alone and in combination on cerebral blood flow, cognition and mood.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 65,
+   "venue": "Psychopharmacology"
+  },
+  {
+   "doi": "10.4103/0973-1296.176061",
+   "pmcid": "PMC4787341",
+   "title": "Theanine and Caffeine Content of Infusions Prepared from Commercial Tea Samples.",
+   "year": "2016",
+   "lic": "cc by-nc-sa",
+   "cites": 34,
+   "venue": "Pharmacognosy magazine"
+  }
+ ],
+ "thea-alone": [
+  {
+   "doi": "10.3389/fnut.2026.1922819",
+   "pmcid": "PMC13587617",
+   "title": "Effects of L-theanine on cognition, mood and sleep: evidence from human trials.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1177/20420188261451345",
+   "pmcid": "PMC13195228",
+   "title": "Multisystem pathology in chronic variable stress: gut-liver-brain axis disruption and the therapeutic promise of magnesium-L-theanine.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Therapeutic advances in endocrinology and metabolism"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.1016/j.nutres.2024.12.008",
+   "pmcid": "PMC12892352",
+   "title": "l-theanine: From tea leaf to trending supplement - does the science match the hype for brain health and relaxation?",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Nutrition research (New York, N.Y.)"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2564238",
+   "pmcid": "PMC12456047",
+   "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 3,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1186/s12888-024-06285-y",
+   "pmcid": "PMC11616108",
+   "title": "The effects of L-theanine supplementation on the outcomes of patients with mental disorders: a systematic review.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 12,
+   "venue": "BMC psychiatry"
+  },
+  {
+   "doi": "10.3390/jcm14217710",
+   "pmcid": "PMC12609247",
+   "title": "Promising, but Not Completely Conclusive-The Effect of l-Theanine on Cognitive Performance Based on the Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Clinical Trials.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Journal of clinical medicine"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1751673",
+   "pmcid": "PMC12884062",
+   "title": "Acute effects of combined and isolated caffeine and theanine supplementation on physical and cognitive performance in competitive athletes: a randomized, double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.38212/2224-6614.3565",
+   "pmcid": "PMC12795334",
+   "title": "Effects of chamomile and -theanine beverage on menstrual pain, menstrual symptoms, mood, and sleep quality in young women experiencing primary dysmenorrhea: A randomized, double-blind, placebo-controlled study.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Journal of food and drug analysis"
+  },
+  {
+   "doi": "10.1007/s40120-024-00624-7",
+   "pmcid": "PMC11263523",
+   "title": "Safety and Efficacy of AlphaWave<sup>\u00ae</sup> L-Theanine Supplementation for 28\u00a0Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 11,
+   "venue": "Neurology and therapy"
+  },
+  {
+   "doi": "10.20463/pan.2024.0034",
+   "pmcid": "PMC11811612",
+   "title": "Effects of supplement L-theanine on cognitive anxiety, salivary alpha-amylase, and cortisol in archery competition.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Physical activity and nutrition"
+  },
+  {
+   "doi": "10.4103/joacp.joacp_417_23",
+   "pmcid": "PMC11867345",
+   "title": "Comparison of the effects of two amino acids, Gamma-aminobutyric acid (GABA) and L-theanine, on sedation, anxiety, and cognition in preoperative surgical patients - A randomized controlled study.",
+   "year": "2025",
+   "lic": "cc by-nc-sa",
+   "cites": 0,
+   "venue": "Journal of anaesthesiology, clinical pharmacology"
+  },
+  {
+   "doi": "10.1186/s40780-026-00562-6",
+   "pmcid": "PMC13113039",
+   "title": "Clinical assessment of blood glucose responses to 300-mg dose of L-theanine, an amino acid unique to green tea, in a fixed-sequence, two-period trial.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of pharmaceutical health care and sciences"
+  },
+  {
+   "doi": "10.2147/ijn.s615104",
+   "pmcid": "PMC13404193",
+   "title": "A Surface-Engineered Cerium Oxide Nanozyme Functionalized with L-Theanine for Redox and Inflammatory Modulation in Neuropathic Pain.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "International journal of nanomedicine"
+  },
+  {
+   "doi": "10.1017/s0007114525104169",
+   "pmcid": "PMC12491391",
+   "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "The British journal of nutrition"
+  }
+ ],
+ "caf-dose": [
+  {
+   "doi": "10.1017/jns.2026.10122",
+   "pmcid": "PMC13439017",
+   "title": "Consumption of caffeine-containing beverages improves sustained attention and alertness but has no effect on strength or static muscular endurance.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of nutritional science"
+  },
+  {
+   "doi": "10.3390/nu18172771",
+   "pmcid": "PMC13567239",
+   "title": "Effects of Acute Caffeine Ingestion on Morning Temperature, Mood, Reactive Agility and Cognitive Measures in Males: A Standardized Approach.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1007/s00394-026-03926-8",
+   "pmcid": "PMC12953322",
+   "title": "Comparable improvements in selective, but not sustained, attention in response to a multi-ingredient nootropic formulation when compared with caffeine.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "European journal of nutrition"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.1017/s0007114525104169",
+   "pmcid": "PMC12491391",
+   "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "The British journal of nutrition"
+  },
+  {
+   "doi": "10.1038/s41598-025-89680-z",
+   "pmcid": "PMC11825729",
+   "title": "Effects of taurine combined with caffeine on repetitive sprint exercise performance and cognition in a hypoxic environment.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 7,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1007/s00394-024-03514-8",
+   "pmcid": "PMC11604789",
+   "title": "Concurrent consumption of cocoa flavanols and caffeine does not acutely modulate working memory and attention.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "European journal of nutrition"
+  },
+  {
+   "doi": "10.1038/s41526-023-00332-w",
+   "pmcid": "PMC10730879",
+   "title": "Effectiveness of caffeine and blue-enriched light on cognitive performance and electroencephalography correlates of alertness in a spaceflight robotics simulation.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "NPJ microgravity"
+  },
+  {
+   "doi": "10.3390/nu16162767",
+   "pmcid": "PMC11356906",
+   "title": "Impact of CYP1A2 Genotypes on the Ergogenic Effects and Subjective Mood States of Caffeine Ingestion in Resistance-Trained Women.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1038/s41526-023-00299-8",
+   "pmcid": "PMC10730832",
+   "title": "Effects of caffeine and blue-enriched light on spare visual attention during simulated space teleoperation.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "NPJ microgravity"
+  },
+  {
+   "doi": "10.7759/cureus.20534",
+   "pmcid": "PMC8768451",
+   "title": "A Combination of Caffeine, TeaCrine\u00ae (Theacrine), and Dynamine\u00ae (Methylliberine) Increases Cognitive Performance and Reaction Time Without Interfering With Mood in Adult Male Egamers.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Cureus"
+  },
+  {
+   "doi": "10.1007/s00213-020-05695-6",
+   "pmcid": "PMC7683449",
+   "title": "The effects of caffeine on olfactory function and mood: an exploratory study.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Psychopharmacology"
+  },
+  {
+   "doi": "10.2196/resprot.6727",
+   "pmcid": "PMC5608989",
+   "title": "Effect of Caffeine on Attention and Alertness Measured in a Home-Setting, Using Web-Based Cognition Tests.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "JMIR research protocols"
+  },
+  {
+   "doi": "10.3389/fnins.2022.978336",
+   "pmcid": "PMC9412016",
+   "title": "The therapeutic potential of exercise and caffeine on attention-deficit/hyperactivity disorder in athletes.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Frontiers in neuroscience"
+  },
+  {
+   "doi": "10.3389/fpsyg.2021.720493",
+   "pmcid": "PMC8473839",
+   "title": "The Effect of Experimental Recuperative and Appetitive Post-lunch Nap Opportunities, With or Without Caffeine, on Mood and Reaction Time in Highly Trained Athletes.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Frontiers in psychology"
+  }
+ ],
+ "tea-cog": [
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.3390/biomedicines13071656",
+   "pmcid": "PMC12292568",
+   "title": "The Impact of Green Tea and Its Bioactive Compounds on Mood Disorder Symptomology and Brain Derived Neurotrophic Factor: A Systematic Review of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Biomedicines"
+  },
+  {
+   "doi": "10.1097/md.0000000000050137",
+   "pmcid": "PMC13456770",
+   "title": "Tea and cognitive health in aging: Current evidence and future directions.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Medicine"
+  },
+  {
+   "doi": "10.3390/nu18183017",
+   "pmcid": "PMC13610373",
+   "title": "Tibetan Butter Tea Consumption and Cognitive Performance Among Tibetan Adolescents at High Altitude.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1002/hup.70005",
+   "pmcid": "PMC11973245",
+   "title": "A Randomized Placebo-Controlled Clinical Trial Exploring the Short-Term Cognitive and Cerebrovascular Effects of Consuming Peppermint Tea: A Mediation Study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Human psychopharmacology"
+  },
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1038/s41538-026-00914-4",
+   "pmcid": "PMC13554131",
+   "title": "Green tea catechin EGCG attenuates hippocampal atrophy and cognitive impairment in obesity via autophagy signaling.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/nu15245018",
+   "pmcid": "PMC10745489",
+   "title": "Acute Effects of Naturally Occurring Guayusa Tea and Nordic Lion's Mane Extracts on Cognitive Performance.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1177/13872877251361058",
+   "pmcid": "PMC12361686",
+   "title": "Moderate coffee and tea consumption is associated with slower cognitive decline.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Journal of Alzheimer's disease : JAD"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1569850",
+   "pmcid": "PMC12218255",
+   "title": "Maintaining long-term frequent tea consumption could reduce the risk of cognitive decline: results from a 10-year longitudinal study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1371/journal.pone.0328394",
+   "pmcid": "PMC12244585",
+   "title": "Green tea consumption rapidly enhances cognitive performance and flow state during mental tasks in healthy young adults.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1155/2024/7465045",
+   "pmcid": "PMC11461078",
+   "title": "The Combined Effect of Green Tea, Saffron, Resveratrol, and Citicoline against Neurodegeneration Induced by Oxidative Stress in an <i>In Vitro</i> Model of Cognitive Decline.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Oxidative medicine and cellular longevity"
+  },
+  {
+   "doi": "10.3390/molecules27217604",
+   "pmcid": "PMC9655201",
+   "title": "Green Tea Catechins Attenuate Neurodegenerative Diseases and Cognitive Deficits.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 43,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/nu14142949",
+   "pmcid": "PMC9319139",
+   "title": "Improvement of Depressed Mood with Green Tea Intake.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/nu12123639",
+   "pmcid": "PMC7760932",
+   "title": "Effects of Matcha Green Tea Powder on Cognitive Functions of Community-Dwelling Elderly Individuals.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 33,
+   "venue": "Nutrients"
+  }
+ ],
+ "iron-tea": [
+  {
+   "doi": "10.4103/jfmpc.jfmpc_766_25",
+   "pmcid": "PMC12517606",
+   "title": "Community awareness of association between black tea consumption and iron deficiency anemia.",
+   "year": "2025",
+   "lic": "cc by-nc-sa",
+   "cites": 0,
+   "venue": "Journal of family medicine and primary care"
+  },
+  {
+   "doi": "10.3390/antiox15080990",
+   "pmcid": "PMC13509167",
+   "title": "Green Tea Extract Attenuates Oxidative Stress and Prolongs Red Blood Cell Survival in Iron-Overloaded \u03b2-Thalassemic Mice.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods14244337",
+   "pmcid": "PMC12733163",
+   "title": "One-Step Synthesis of Tea Polyphenol-Iron Nanoparticles for Enhanced Antioxidant and Antibacterial Properties.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-025-34828-0",
+   "pmcid": "PMC12886848",
+   "title": "In vitro release kinetics and in vivo plasma exposure of green tea polyphenols and caffeine from iron oxide chitosan nanoparticles.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/nano15191460",
+   "pmcid": "PMC12525840",
+   "title": "Green Synthesis of Biochar-Supported Nanoscale Zero-Valent Iron Using Tea Polyphenol for Efficient Cadmium Immobilization in Soil.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Nanomaterials (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules31091463",
+   "pmcid": "PMC13164616",
+   "title": "TEA-NaOAC Synergistic System for Hydrothermal Synthesis of Fe&lt;sub&gt;3&lt;/sub&gt;O&lt;sub&gt;4&lt;/sub&gt; with Tunable Morphologies from a Single Iron Source.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.mtbio.2025.101598",
+   "pmcid": "PMC11894331",
+   "title": "A metal-polyphenol network-based iron supplement with improved stability and reduced gastrointestinal toxicity for iron deficiency anemia therapy.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Materials today. Bio"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e36666",
+   "pmcid": "PMC11387339",
+   "title": "Severe iron-deficiency anemia after short-term moderate consumption of green tea in woman: A rare case report.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1021/acsomega.5c03914",
+   "pmcid": "PMC12290623",
+   "title": "Role of Solvents in Iron Nanoparticle Synthesis: Analyzing Water and 1\u2011Methyl-2-Pyrrolidone with Green Tea Extract as a Reducing Agent.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "ACS omega"
+  },
+  {
+   "doi": "10.1038/s41538-025-00601-w",
+   "pmcid": "PMC12627706",
+   "title": "Administration of green tea polyphenols mitigates iron-overload-induced bone loss in a \u03b2-thalassemia mouse model.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.1002/adhm.202505910",
+   "pmcid": "PMC13356545",
+   "title": "Photothermal-Activated Antibacterial Amyloid-Polyphenol-Iron Hydrogels for Synergistic Wound Healing.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Advanced healthcare materials"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103876",
+   "pmcid": "PMC13122782",
+   "title": "Iron-aluminum co-regulation of elemental partitioning and organic matrix remodeling shapes leaf chemical composition and quality traits in tea.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.4082/kjfm.44.2e",
+   "pmcid": "PMC10040266",
+   "title": "Association between Coffee and Green Tea Consumption and Iron Deficiency Anemia in Korea.",
+   "year": "2023",
+   "lic": "cc by-nc",
+   "cites": 4,
+   "venue": "Korean journal of family medicine"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1249702",
+   "pmcid": "PMC10449390",
+   "title": "Association between green tea and coffee consumption and body iron storage in Japanese men and women: a cross-sectional study from the J-MICC Study Saga.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1017/jns.2023.107",
+   "pmcid": "PMC10753450",
+   "title": "Effects of green tea polyphenols on inflammation and iron status.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Journal of nutritional science"
+  }
+ ],
+ "iron-meta": [
+  {
+   "doi": "10.3390/antiox15080990",
+   "pmcid": "PMC13509167",
+   "title": "Green Tea Extract Attenuates Oxidative Stress and Prolongs Red Blood Cell Survival in Iron-Overloaded \u03b2-Thalassemic Mice.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/antiox14070874",
+   "pmcid": "PMC12292158",
+   "title": "Green Tea Extract Containing Epigallocatechin-3-Gallate Facilitates Bone Formation and Mineralization by Alleviating Iron-Overload-Induced Oxidative Stress in Human Osteoblast-like (MG-63) Cells.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e36666",
+   "pmcid": "PMC11387339",
+   "title": "Severe iron-deficiency anemia after short-term moderate consumption of green tea in woman: A rare case report.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.7759/cureus.64801",
+   "pmcid": "PMC11329890",
+   "title": "Association Between Tea Drinking and Anemia in Women of Reproductive Age: A Cross-Sectional Study From the Mekran Division, Balochistan, Pakistan.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Cureus"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1249702",
+   "pmcid": "PMC10449390",
+   "title": "Association between green tea and coffee consumption and body iron storage in Japanese men and women: a cross-sectional study from the J-MICC Study Saga.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1002/ccr3.707",
+   "pmcid": "PMC5093162",
+   "title": "Iron deficiency anemia due to excessive green tea drinking.",
+   "year": "2016",
+   "lic": "cc by-nc-nd",
+   "cites": 37,
+   "venue": "Clinical case reports"
+  },
+  {
+   "doi": "10.1155/2021/5539666",
+   "pmcid": "PMC8079199",
+   "title": "Protection of Iron-Induced Oxidative Damage in Neuroblastoma (SH-SY5Y) Cells by Combination of 1-(N-Acetyl-6-aminohexyl)-3-hydroxy-2-methylpyridin-4-one and Green Tea Extract.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Bioinorganic chemistry and applications"
+  }
+ ]
+}

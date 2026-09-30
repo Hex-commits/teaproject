@@ -1,0 +1,79 @@
+source,target,document,sign,note,scope,evidence_type
+aba,bud_break,hao2017,-1,Literature cited: ABA high in dormant buds,,
+aba,bud_break,tang2023,1,ABA higher in bud-break buds,,
+drought,total_catechins,wang2016-dr,-1,Severe PEG drought 5 d: −29.6 %,,
+drought,total_catechins,ahmed2014a,1,Field spring drought: up to 2× the monsoon crop,,
+drought,total_catechins,ahmed2019,hump,Review: short drought ↑; extended ↓,,
+drought,caffeine,wang2016-dr,-1,PEG drought −32 %,,
+drought,caffeine,ahmed2014b,-1,Greenhouse: lowest methylxanthines at low water,,
+drought,caffeine,ahmed2014a,1,Field: spring drought higher than monsoon,,
+drought,caffeine,liu2022-env,hump,Review: mild ↑; severe ↓,,
+drought,terpene_volatiles,wu2025,1,Review claim: linalool / geraniol ↑,,
+drought,terpene_volatiles,liu2022-env,-1,Terpene synthases down; volatile terpenes ↓,,
+drought,egcg,wang2016-dr,-1,PEG 5 d: −39 %,,
+drought,egcg,ahmed2014a,1,Field drought: higher than monsoon,,
+drought,egcg,ahmed2014b,0,Greenhouse water level: no effect,,
+drought,polyphenols,wang2016-dr,-1,Severe PEG drought ↓,,
+drought,polyphenols,gu2020,1,96 h without water ↑,,
+drought,polyphenols,ahmed2019,1,Review: 7 of 10 studies ↑,,
+rain_after_drought,caffeine,ahmed2014a,-1,Field: up to 50 % lower after monsoon onset,,
+rain_after_drought,caffeine,ahmed2014b,1,Greenhouse: more water raised methylxanthines,,
+altitude,total_catechins,su2019,1,+11 % (Lu'an inner mountain),,
+altitude,total_catechins,wu2025,-1,Review claim: fewer at altitude,,
+altitude,total_catechins,ahmed2019,1,Wei 2011 (cited): more at elevation,,
+anthracnose,caffeine,li2023,0,No induced increase (C. camelliae),C. camelliae; detached leaves of Zhongcha 108 / Longjing 43,measured in the plant
+anthracnose,caffeine,jeyaraj2023,1,Citing wang2016: rise in resistant young tissue,"C. fructicola, resistant tissue (Wang 2016, not retrieved)",review or cited claim
+chilling,theanine,zheng2016,-1,Theanine-pathway genes (GS / GOGAT) down under cold,,
+chilling,theanine,liu2022-env,1,Review claim: cold pre-treatment enhances umami,,
+chilling,terpene_volatiles,zheng2016,1,Terpene-synthase genes up under cold,,
+chilling,terpene_volatiles,cheng2023,-1,Claim: leaf aroma compounds fall at low temperature,,
+temperature,frost_injury,wang2021b,-1,China: frost days −2.7 d per decade with warming,,
+temperature,frost_injury,kimura2021,1,Japan: earlier budburst; frost risk rose in hill gardens,,
+temperature,total_catechins,liu2022-env,1,Review: 30/27 °C raises catechins,,
+temperature,total_catechins,ahmed2019,-1,3 of 4 studies: warmer → fewer catechins,,
+temperature,caffeine,liu2022-env,1,Review: 30/27 °C raises caffeine,,
+temperature,caffeine,ahmed2019,-1,Lee 2010 (cited): warm-grown tea lower caffeine,,
+autumn,theanine,gong2020,-1,114 → 12 mg/g in Xinyang (coarse September shoots),,
+autumn,theanine,zhang2020,1,Fall peak in 7 of 9 Mississippi cultivars,,
+autumn,hotrienol,zheng2025,-1,Higher in spring Tieguanyin,,
+autumn,hotrienol,wang2022-hl,1,×11 in autumn Laoshan green tea,,
+stem_inclusion,caffeine,paiva2020,1,Stem the highest-caffeine part (51.5 mg/g),,
+stem_inclusion,caffeine,wu2023-kucha,-1,Stem the lowest-caffeine part (21.2 mg/g),,
+tree_age,free_aa,yang2022,1,+22 % in ancient vs modern gardens,,
+tree_age,free_aa,yue2022,-1,−24 % in one cultivar; no change in the other (40 vs 7 yr),,
+tree_age,free_aa,zhang2026,hump,Peak at 10 yr,,
+tree_age,theanine,yue2022,0,Mixed: −40 % and +9 % in two cultivars,,
+tree_age,caffeine,long2024,-1,−19 % in 1000-yr vs decades-old tree black tea,,
+tree_age,caffeine,yang2022,1,+6 % in ancient gardens,,
+ferment_temp,theabrownins,zhu2022-fe,1,Rise faster at 35 °C,,
+pile_fermentation,thearubigins,ma2017-ss,-1,7.0 → 2.7 %,,
+pile_fermentation,thearubigins,wang2023-pe,-1,Decreased,,
+pile_fermentation,thearubigins,chen2026-rp,1,Increased in all four lines,,
+pile_fermentation,leaf_sugars,wang2023-pe,1,3.5 → 7.6 % (fungal cellulases and pectinases),,
+pile_fermentation,leaf_sugars,chen2026-rp,-1,Consumed by microbes in all four lines,,
+theobromine,outcome:bitterness,ye2025,0,Bitterness reconstituted without theobromine,,
+theobromine,outcome:bitterness,zeng2022,1,Caffeine-free C. gymnogyna tea (theobromine only) was the most bitter,wild C. gymnogyna green tea,sensory panel
+theanine,outcome:stimulant,payne2025,1,Theanine alone sped choice reaction time (SMD −0.35 = faster),theanine ≥ 50 mg alone,meta-analysis
+theanine,outcome:stimulant,dodd2015,-1,With 75 mg caffeine: theanine cancelled caffeine's attention and mood gains,50 mg theanine with 75 mg caffeine,randomised trial
+pile_fermentation,caffeine,chen2026-rp,0,Variable between lines,,
+total_catechins,anthracnose,lu2018,,"In vitro only: agar plates, 0.03–16 mg/mL; 100 % inhibition at 16 mg/mL; the aggressive C. camelliae was inhibited less than C. fructicola. In planta the resistant cultivar Zijuan has 0.79× the catechins of susceptible LJ43 (li2023)",C. camelliae and C. fructicola mycelium on PDA,in vitro
+caffeine,anthracnose,lu2018,,"In vitro only: agar plates; inhibition from 0.06 mg/mL, stronger on C. fructicola. li2023: caffeine is not induced by C. camelliae and is not a phytoalexin in tea",C. camelliae and C. fructicola mycelium on PDA,in vitro
+anthracnose,egcg,li2023,,EGCG only 70 % of control in infected leaves; EGCG and EGC showed minimal induction,"C. camelliae; Zhongcha 108 leaves, pink ring",measured in the plant
+anthracnose,egcg,liu2023-cc,,EGCG significantly lower in infected Longjing 43; partly recovered with the ΔCcCp1 mutant,C. camelliae; Longjing 43,measured in the plant
+anthracnose,anthocyanins,li2023,,Cyanidin-3-O-galactoside 122× higher in the pink ring than in the rest of the leaf; anthocyanin genes 7.8–42× induced at 6 dpi,C. camelliae; Zhongcha 108 leaves,measured in the plant
+anthocyanins,anthracnose,li2023,,Transient overexpression of anthocyanin genes in susceptible LJ43 shrank lesions; AsODN silencing in resistant ZC108 enlarged them; anthocyanin-rich Zijuan (393.6× cyanidin-3-O-galactoside) had smaller lesions,C. camelliae; transient gene expression in tea leaves,measured in the plant (gene manipulation)
+anthracnose,flavonol_glycosides,li2023,,Higher inside and outside the pink ring than in uninfected leaves (figure),C. camelliae; Zhongcha 108 leaves,measured in the plant
+anthracnose,theobromine,li2023,,Theobromine peak area reduced (Fig S10),C. camelliae,measured in the plant
+anthracnose,callose,lu2020,,Aniline-blue callose deposits at infection sites at 24 and 72 hpi; callose genes induced,C. camelliae,measured in the plant
+leafhopper_long,total_catechins,zhao2020,,Flavanols 'drastically increased' after 3 weeks (heatmap); the paper cites Liao 2019: catechins not changed by leafhopper attack; after 4 days scott2020 found EGCG lower,"3-week caged feeding, Jinxuan",measured in the plant
+leafhopper_long,egcg,zhao2020,,EGCG up after 3 weeks (heatmap); contested (Liao 2019 cited: no change; scott2020 4 days: lower),"3-week caged feeding, Jinxuan",measured in the plant
+leafhopper_long,free_aa,zhao2020,,Total amino acids −59 %; glutathione near the detection limit,"3-week caged feeding, Jinxuan",measured in the plant
+leafhopper_long,theanine,zhao2020,,"Theanine declined with glutamate, aspartate and serine (share of the −59 % not given)","3-week caged feeding, Jinxuan",measured in the plant
+leafhopper_long,leaf_thickness,scott2020,,Leaf thickening is listed among hopperburn symptoms in the introduction; not measured,hopperburn symptom,review or cited claim
+free_aa,leafhopper_pressure,kanu2025,,"'Cultivars with high free amino acids, especially theanine, are more appealing' (citing refs 52, 72)",between cultivars (host preference),review or cited claim
+polyphenols,leafhopper_pressure,kanu2025,,"'Cultivars with higher polyphenols, tannins … tend to be less susceptible … deter feeding and egg-laying' (citing refs 11, 60, 73)",between cultivars (host preference),review or cited claim
+leaf_thickness,leafhopper_pressure,kanu2025,,"'Cultivars with thicker, tougher leaves are less preferred' (no primary tea data in the sentence)",between cultivars (host preference),review or cited claim
+callose,leafhopper_pressure,chen2020,,"'Callose sealing also prevents sucking herbivores from ingesting sap' (general mechanism, cited refs); in tea only co-induced with other defences by (E)-nerolidol",mechanism from other plants,review or cited claim
+bud_break,frost_injury,xu2021,,'The frost resistance ability of tea trees decreases after the sprouting of tea buds' (introduction),spring frost after budburst,review or cited claim
+bud_break,frost_injury,kimura2021,,"Frost-risk index weights cold by % budburst, because cold hardiness falls during bud development (cited Kimura et al.)",model assumption,model assumption
+frost_injury,bud_break,xu2021,,"'Frost damage … stops the germination of tea buds, causes bud death, and delays the picking period' (introduction)",spring frost after budburst,review or cited claim

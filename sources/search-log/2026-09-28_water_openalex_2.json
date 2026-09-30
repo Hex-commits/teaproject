@@ -1,0 +1,974 @@
+{
+ "iron catechin complex colour tea": [
+  {
+   "title": "Scientific opinion on the safety of green tea catechins",
+   "doi": "10.2903/j.efsa.2018.5239",
+   "year": 2018,
+   "cited_by": 315,
+   "oa": "gold",
+   "license": "cc-by-nd"
+  },
+  {
+   "title": "Suppressive Effects of Tea Catechins on Breast Cancer",
+   "doi": "10.3390/nu8080458",
+   "year": 2016,
+   "cited_by": 131,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Chemistry and Biological Activities of Flavonoids: An Overview",
+   "doi": "10.1155/2013/162750",
+   "year": 2013,
+   "cited_by": 5000,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Iron Complexes of Flavonoids-Antioxidant Capacity and Beyond",
+   "doi": "10.3390/ijms22020646",
+   "year": 2021,
+   "cited_by": 202,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Kombucha Tea—A Double Power of Bioactive Compounds from Tea and Symbiotic Culture of Bacteria and Yeasts (SCOBY)",
+   "doi": "10.3390/antiox10101541",
+   "year": 2021,
+   "cited_by": 239,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Phenolics and polyphenolics in foods, beverages and spices: Antioxidant activity and health effects – A review",
+   "doi": "10.1016/j.jff.2015.06.018",
+   "year": 2015,
+   "cited_by": 3055,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Phenolic compounds of green tea: Health benefits and technological application in food",
+   "doi": "10.1016/j.apjtb.2016.06.010",
+   "year": 2016,
+   "cited_by": 241,
+   "oa": "diamond",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Antioxidant and free radical scavenging activity of iron chelators",
+   "doi": "10.1016/j.toxrep.2015.04.005",
+   "year": 2015,
+   "cited_by": 295,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "De novo assembly and transcriptome characterization: novel insights into catechins biosynthesis in Camellia sinensis",
+   "doi": "10.1186/s12870-014-0277-4",
+   "year": 2014,
+   "cited_by": 107,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Antidiabetic Effects of Tea",
+   "doi": "10.3390/molecules22050849",
+   "year": 2017,
+   "cited_by": 122,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Changes in major catechins, caffeine, and antioxidant activity during CTC processing of black tea from North East India",
+   "doi": "10.1039/d0ra09529j",
+   "year": 2021,
+   "cited_by": 65,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "doi": "10.1515/fhort-2017-0019",
+   "year": 2017,
+   "cited_by": 116,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Antioxidant Properties and Nutritional Composition of Matcha Green Tea",
+   "doi": "10.3390/foods9040483",
+   "year": 2020,
+   "cited_by": 123,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Green and white teas as health-promoting foods",
+   "doi": "10.1039/d1fo00261a",
+   "year": 2021,
+   "cited_by": 89,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Comparative Evaluation of Various Total Antioxidant Capacity Assays Applied to Phenolic Compounds with the CUPRAC Assay",
+   "doi": "10.3390/12071496",
+   "year": 2007,
+   "cited_by": 1244,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Health Benefits of Tea Consumption",
+   "doi": "10.4314/tjpr.v6i3.14660",
+   "year": 2007,
+   "cited_by": 82,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Tea from the drinking to the synthesis of metal complexes and fabrication of PVA based polymer composites with controlled optical band gap",
+   "doi": "10.1038/s41598-020-75138-x",
+   "year": 2020,
+   "cited_by": 94,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Targeting Bacterial Biofilms by the Green Tea Polyphenol EGCG",
+   "doi": "10.3390/molecules24132403",
+   "year": 2019,
+   "cited_by": 102,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Ultrasound irradiation alters the spatial structure and improves the antioxidant activity of the yellow tea polysaccharide",
+   "doi": "10.1016/j.ultsonch.2020.105355",
+   "year": 2020,
+   "cited_by": 137,
+   "oa": "hybrid",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Biofilm formation by Streptococcus mutans and its inhibition by green tea extracts",
+   "doi": "10.1186/s13568-021-01232-6",
+   "year": 2021,
+   "cited_by": 91,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea infusion colour pH alkaline water theaflavins": [
+  {
+   "title": "Scientific opinion on the safety of green tea catechins",
+   "doi": "10.2903/j.efsa.2018.5239",
+   "year": 2018,
+   "cited_by": 315,
+   "oa": "gold",
+   "license": "cc-by-nd"
+  },
+  {
+   "title": "Tannase immobilisation by amino-functionalised magnetic Fe3O4-chitosan nanoparticles and its application in tea infusion",
+   "doi": "10.1016/j.ijbiomac.2018.03.077",
+   "year": 2018,
+   "cited_by": 54,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Efficient extraction strategies of tea (Camellia sinensis) biomolecules",
+   "doi": "10.1007/s13197-014-1487-3",
+   "year": 2014,
+   "cited_by": 95,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Characterization of tea and tea infusion: A study of marketed black tea samples from some tea growing regions of India",
+   "doi": "10.22271/phyto.2020.v9.i5v.12553",
+   "year": 2020,
+   "cited_by": 17,
+   "oa": "diamond",
+   "license": null
+  },
+  {
+   "title": "Anticancer effect of black tea extract in human cancer cell lines",
+   "doi": "10.1186/s40064-015-0871-4",
+   "year": 2015,
+   "cited_by": 56,
+   "oa": "diamond",
+   "license": "cc-by"
+  },
+  {
+   "title": "Colon Cancer Chemoprevention by Sage Tea Drinking: Decreased DNA Damage and Cell Proliferation",
+   "doi": "10.1002/ptr.5531",
+   "year": 2015,
+   "cited_by": 39,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Enhancing the quality of naturally oxidized tea with ascorbic acid",
+   "doi": "10.22161/ijaers.74.50",
+   "year": 2020,
+   "cited_by": 8,
+   "oa": "diamond",
+   "license": null
+  },
+  {
+   "title": "Available technologies on improving the stability of polyphenols in food processing",
+   "doi": "10.1002/fft2.65",
+   "year": 2021,
+   "cited_by": 326,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effect of tea and herbal infusions on mammalian reproduction and fertility",
+   "doi": "",
+   "year": 2013,
+   "cited_by": 4,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Identification and Evaluation of Colour Change in Rosemary and Biluochun Tea Infusions",
+   "doi": "10.3390/metabo15040265",
+   "year": 2025,
+   "cited_by": 1,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Identification and Classification of the Tea Samples by Using Sensory Mechanism and Arduino UNO",
+   "doi": "10.3390/inventions6040094",
+   "year": 2021,
+   "cited_by": 11,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The significance of magnesium for crop quality",
+   "doi": "10.1007/s11104-012-1555-2",
+   "year": 2013,
+   "cited_by": 336,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Research progress on alternative kombucha substrate transformation and the resulting active components",
+   "doi": "10.3389/fmicb.2023.1254014",
+   "year": 2023,
+   "cited_by": 42,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "A combined analytical-chemometric approach for the in vitro determination of polyphenol bioaccessibility by simulated gastrointestinal digestion",
+   "doi": "10.1007/s00216-022-03922-x",
+   "year": 2022,
+   "cited_by": 26,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Distinguishable short-term effects of tea and water drinking on human saliva redox",
+   "doi": "10.1038/s41538-024-00266-x",
+   "year": 2024,
+   "cited_by": 3,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "The application of encapsulation technology in the food Industry: Classifications, recent Advances, and perspectives",
+   "doi": "10.1016/j.fochx.2024.101240",
+   "year": 2024,
+   "cited_by": 156,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "Phenolic compounds in agri-food by-products, their bioavailability and health effects",
+   "doi": "10.31665/jfb.2019.5178",
+   "year": 2019,
+   "cited_by": 165,
+   "oa": "diamond",
+   "license": null
+  },
+  {
+   "title": "Insights on the Formulation of Herbal Beverages with Medicinal Claims According with Their Antioxidant Properties",
+   "doi": "10.3390/molecules18032851",
+   "year": 2013,
+   "cited_by": 29,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Comparative analysis of antioxidant and anti-inflammatory activities of red, blue, and black tea for health benefits",
+   "doi": "10.14295/bjs.v2i4.299",
+   "year": 2023,
+   "cited_by": 5,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Ginger (Zingiber officinale) Mass Ratio on Physicochemical And Sensory Characteristics of Liang Tea",
+   "doi": "10.32662/gatj.v0i0.2443",
+   "year": 2022,
+   "cited_by": 2,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  }
+ ],
+ "tea scum film calcium carbonate hard water": [
+  {
+   "title": "The Influence of Water Composition on Flavor and Nutrient Extraction in Green and Black Tea",
+   "doi": "10.3390/nu11010080",
+   "year": 2019,
+   "cited_by": 57,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Bone char as a green sorbent for removing health threatening fluoride from drinking water",
+   "doi": "10.1016/j.envint.2019.03.065",
+   "year": 2019,
+   "cited_by": 147,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "A primer on water quality",
+   "doi": "10.3133/7000057",
+   "year": 1965,
+   "cited_by": 60,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "Tea film formation in artificial tap water",
+   "doi": "10.1039/d3sm00169e",
+   "year": 2023,
+   "cited_by": 1,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "A primer on water",
+   "doi": "10.3133/7000045",
+   "year": 1960,
+   "cited_by": 14,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "Effects of water chemistry and panning on flavor volatiles and catechins in teas (Camellia sinensis)",
+   "doi": "",
+   "year": 2014,
+   "cited_by": 3,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Quartz Crystal Microbalance Electronic Interfacing Systems: A Review",
+   "doi": "10.3390/s17122799",
+   "year": 2017,
+   "cited_by": 186,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Off‐flavors in pond‐grown ictalurid catfish: Causes and management options",
+   "doi": "10.1111/jwas.12672",
+   "year": 2019,
+   "cited_by": 56,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Fifteenth Annual Report, 1922-1923",
+   "doi": "10.35256/ar15",
+   "year": 1923,
+   "cited_by": 47,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "Steeped",
+   "doi": "10.1039/9781837670383",
+   "year": 2024,
+   "cited_by": 3,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "The home medical library",
+   "doi": "10.5479/sil.448804.39088007554439",
+   "year": 1907,
+   "cited_by": 2,
+   "oa": "hybrid",
+   "license": "public-domain"
+  },
+  {
+   "title": "An exploratory analysis on pH levels and water hardness that affect the rate of brewing as well as the colour on different types of ‘tea’ (Green, Black tea and Oolong tea.)",
+   "doi": "10.35629/2995-10100109",
+   "year": 2024,
+   "cited_by": 0,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Calligraphy and painting scraps of old and new Asian papers, their simulation, performance, sources, and characteristics",
+   "doi": "10.24294/jpse.v6i1.3260",
+   "year": 2024,
+   "cited_by": 4,
+   "oa": "diamond",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "The purification of some textile and other factory wastes",
+   "doi": "10.3133/wsp235",
+   "year": 1909,
+   "cited_by": 2,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "Bacteria, especially as they are related to the economy of nature,",
+   "doi": "10.5962/bhl.title.36911",
+   "year": 1899,
+   "cited_by": 1,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Damming Grand Canyon: The 1923 USGS Colorado River Expedition",
+   "doi": "10.2307/45063135",
+   "year": 2008,
+   "cited_by": 4,
+   "oa": "hybrid",
+   "license": "public-domain"
+  },
+  {
+   "title": "Chemical Problems of Farm Water Supplies",
+   "doi": "",
+   "year": 1954,
+   "cited_by": 0,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Plant anatomy from the standpoint of the development and functions of the tissues, and handbook of micro-technic",
+   "doi": "10.5962/bhl.title.55047",
+   "year": 1910,
+   "cited_by": 2,
+   "oa": "hybrid",
+   "license": "public-domain"
+  },
+  {
+   "title": "Civic science in the home",
+   "doi": "10.5962/bhl.title.24203",
+   "year": 1921,
+   "cited_by": 1,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "The life of inland waters; an elementary text book of fresh-water biology for students",
+   "doi": "10.5962/bhl.title.19682",
+   "year": 1937,
+   "cited_by": 0,
+   "oa": "gold",
+   "license": null
+  }
+ ],
+ "black tea infusion hard water colour brightness": [
+  {
+   "title": "A Review of Withering in the Processing of Black Tea",
+   "doi": "10.5307/jbe.2016.41.4.365",
+   "year": 2016,
+   "cited_by": 103,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Tea Harvesting and Processing Techniques and Its Effect on Phytochemical Profile and Final Quality of Black Tea: A Review",
+   "doi": "10.3390/foods12244467",
+   "year": 2023,
+   "cited_by": 90,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Characterization of tea and tea infusion: A study of marketed black tea samples from some tea growing regions of India",
+   "doi": "10.22271/phyto.2020.v9.i5v.12553",
+   "year": 2020,
+   "cited_by": 17,
+   "oa": "diamond",
+   "license": null
+  },
+  {
+   "title": "Comparative Assessment of the Antibacterial Efficacies and Mechanisms of Different Tea Extracts",
+   "doi": "10.3390/foods11040620",
+   "year": 2022,
+   "cited_by": 63,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Studies on the “fermentation” of Ceylon tea",
+   "doi": "10.1042/bj0341472",
+   "year": 1940,
+   "cited_by": 31,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Influence of Various Tea Utensils on Sensory and Chemical Quality of Different Teas",
+   "doi": "10.3390/plants13050669",
+   "year": 2024,
+   "cited_by": 13,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Nanoparticle classification, physicochemical properties, characterization, and applications: a comprehensive review for biologists",
+   "doi": "10.1186/s12951-022-01477-8",
+   "year": 2022,
+   "cited_by": 1892,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Missionary travels and researches in South Africa /",
+   "doi": "10.5962/bhl.title.60213",
+   "year": 1899,
+   "cited_by": 523,
+   "oa": "hybrid",
+   "license": "public-domain"
+  },
+  {
+   "title": "Application of Electronic Nose to Predict the Optimum Fermentation Time for Low-Country Sri Lankan Tea",
+   "doi": "10.1155/2022/7703352",
+   "year": 2022,
+   "cited_by": 16,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Biochemical Changes During Withering Process of CTC Black Tea Manufacture",
+   "doi": "10.13005/ojc/350409",
+   "year": 2019,
+   "cited_by": 4,
+   "oa": "diamond",
+   "license": "cc-by"
+  },
+  {
+   "title": "Colour Change of Hot Immersed Polymerized Acrylic Resin Steeped into Roselle Tea (Hibiscus sabdariffa) and Black Tea (Camellia sinensis)",
+   "doi": "10.18196/di.v11i2.14382",
+   "year": 2022,
+   "cited_by": 2,
+   "oa": "gold",
+   "license": "cc-by-sa"
+  },
+  {
+   "title": "Robust cholesteric liquid crystal elastomer fibres for mechanochromic textiles",
+   "doi": "10.1038/s41563-022-01355-6",
+   "year": 2022,
+   "cited_by": 243,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Enzymatic Treatment of Spent Green Tea Leaves and Their Use in High-Fiber Cookie Production",
+   "doi": "10.17113/ftb.60.03.22.7474",
+   "year": 2022,
+   "cited_by": 12,
+   "oa": "diamond",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effects of water chemistry and panning on flavor volatiles and catechins in teas (Camellia sinensis)",
+   "doi": "",
+   "year": 2014,
+   "cited_by": 3,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Drinking tea in St. John's: a study of diasporic Chinese tea drinking and ethnic identity",
+   "doi": "",
+   "year": 2019,
+   "cited_by": 3,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Potential of bacterial cellulose for sustainable fashion and textile applications: A review",
+   "doi": "10.1007/s10853-024-09577-6",
+   "year": 2024,
+   "cited_by": 51,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Brewing with Starchy Adjuncts: Its Influence on the Sensory and Nutritional Properties of Beer",
+   "doi": "10.3390/foods10081726",
+   "year": 2021,
+   "cited_by": 90,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Recent Advances and Applications of Imaging and Spectroscopy Technologies for Tea Quality Assessment: A Review",
+   "doi": "10.3390/agronomy15071507",
+   "year": 2025,
+   "cited_by": 4,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Potter's cyclopaedia of botanical drugs and preparations",
+   "doi": "10.5962/bhl.title.31311",
+   "year": 1915,
+   "cited_by": 57,
+   "oa": "gold",
+   "license": null
+  },
+  {
+   "title": "A review on nutritional, bioactive, toxicological properties and preservation of edible flowers",
+   "doi": "10.1016/j.fufo.2021.100078",
+   "year": 2021,
+   "cited_by": 99,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "ferric ion polyphenol complex darkening beverage": [
+  {
+   "title": "Polyphenol-Rich Dry Common Beans (Phaseolus vulgaris L.) and Their Health Benefits",
+   "doi": "10.3390/ijms18112331",
+   "year": 2017,
+   "cited_by": 335,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Teff (Eragrostis tef) as a raw material for malting, brewing and manufacturing of gluten-free foods and beverages: a review",
+   "doi": "10.1007/s13197-012-0745-5",
+   "year": 2012,
+   "cited_by": 256,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "From polyphenol to o ‐quinone: Occurrence, significance, and intervention strategies in foods and health implications",
+   "doi": "10.1111/1541-4337.13182",
+   "year": 2023,
+   "cited_by": 85,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "New insights of the application of water or ethanol-water plant extract rich in active compounds in food",
+   "doi": "10.3389/fnut.2023.1118761",
+   "year": 2023,
+   "cited_by": 332,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Fermentation of Betaphycus gelatinum Using Lactobacillus brevis: Growth of Probiotics, Total Polyphenol Content, Polyphenol Profile, and Antioxidant Capacity",
+   "doi": "10.3390/foods12183334",
+   "year": 2023,
+   "cited_by": 27,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Antioxidants: a comprehensive review",
+   "doi": "10.1007/s00204-025-03997-2",
+   "year": 2025,
+   "cited_by": 363,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Enrichment of nutritional value of Phyllanthus emblica fruit juice using the probiotic bacterium, Lactobacillus paracasei HII01 mediated fermentation",
+   "doi": "10.1590/1678-457x.0064",
+   "year": 2016,
+   "cited_by": 48,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Polyphenols, ascorbate and antioxidant capacity of the Kei-apple (Dovyalis caffra)",
+   "doi": "",
+   "year": 2006,
+   "cited_by": 9,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Trace metal metabolism in plants",
+   "doi": "10.1093/jxb/erx465",
+   "year": 2017,
+   "cited_by": 428,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Biofortified Beverage with Chlorogenic Acid from Stressed Carrots: Anti-Obesogenic, Antioxidant, and Anti-Inflammatory Properties",
+   "doi": "10.3390/foods12213959",
+   "year": 2023,
+   "cited_by": 14,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Photoprotection of natural flavonoids",
+   "doi": "10.7324/japs.2013.3923",
+   "year": 2013,
+   "cited_by": 212,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "Polyphenol Extracts from Sage (Salvia lavandulifolia Vahl) By-Products as Natural Antioxidants for Pasteurised Chilled Yoghurt Sauce",
+   "doi": "10.3390/antiox12020364",
+   "year": 2023,
+   "cited_by": 8,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Natural processing for beverages: from a Hibiscus sabdariffa (Roselle) beverage perspective",
+   "doi": "",
+   "year": 2017,
+   "cited_by": 3,
+   "oa": "green",
+   "license": "other-oa"
+  },
+  {
+   "title": "Health Benefits and Applications of Goji Berries in Functional Food Products Development: A Review",
+   "doi": "10.3390/antiox11020248",
+   "year": 2022,
+   "cited_by": 183,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Natural products with preservative properties for enhancing the microbiological safety and extending the shelf-life of seafood: A review",
+   "doi": "10.1016/j.foodres.2019.108762",
+   "year": 2019,
+   "cited_by": 268,
+   "oa": "bronze",
+   "license": null
+  },
+  {
+   "title": "Modulating the Bioavailability and Bioaccessibility of Polyphenolic Compounds and Enhancing Health-Promoting Properties Through the Addition of Herbal Extracts to a Functional Beverage",
+   "doi": "10.3390/molecules30244796",
+   "year": 2025,
+   "cited_by": 6,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Preparation of Functional Food with Enhanced Antioxidant Properties by Adding Aronia melanocarpa Polyphenol Honey",
+   "doi": "10.3390/foods13233852",
+   "year": 2024,
+   "cited_by": 4,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "A Comparative Study on UHPLC-HRMS Profiles and Biological Activities of Inula sarana Different Extracts and Its Beta-Cyclodextrin Complex: Effective Insights for Novel Applications",
+   "doi": "10.3390/antiox12101842",
+   "year": 2023,
+   "cited_by": 23,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Plant-based pecan nut cake beverage enrichment of phytochemicals and antioxidant properties using multi-stage block freeze concentration",
+   "doi": "10.1186/s43014-022-00116-x",
+   "year": 2022,
+   "cited_by": 4,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Grape Pomace: A Review of Its Bioactive Phenolic Compounds, Health Benefits, and Applications",
+   "doi": "10.3390/molecules30020362",
+   "year": 2025,
+   "cited_by": 122,
+   "oa": "gold",
+   "license": "cc-by"
+  }
+ ],
+ "tea infusion bicarbonate alkalinity catechin stability": [
+  {
+   "title": "Effect of Water Hardness on Catechin and Caffeine Content in Green Tea Infusions",
+   "doi": "10.3390/molecules26123485",
+   "year": 2021,
+   "cited_by": 35,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "United States Pharmacopeia (USP) comprehensive review of the hepatotoxicity of green tea extracts",
+   "doi": "10.1016/j.toxrep.2020.02.008",
+   "year": 2020,
+   "cited_by": 167,
+   "oa": "gold",
+   "license": "cc-by-nc-nd"
+  },
+  {
+   "title": "The Influence of Green and Black Tea Infusion Parameters on Total Polyphenol Content and Antioxidant Activity by ABTS and DPPH Assays",
+   "doi": "10.3390/beverages8020018",
+   "year": 2022,
+   "cited_by": 56,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Hibiscus sabdariffa L. – A phytochemical and pharmacological review",
+   "doi": "10.1016/j.foodchem.2014.05.002",
+   "year": 2014,
+   "cited_by": 929,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "A FRAP Assay at pH 7 unveils Extra Antioxidant Activity from Green, Black, White and Rooibos Tea but not Apple Tea",
+   "doi": "10.24218/fnr.2015.03",
+   "year": 2015,
+   "cited_by": 18,
+   "oa": "diamond",
+   "license": null
+  },
+  {
+   "title": "Edible Coatings and Films for Preparation of Grapevine By-Product Infusions and in Freshly Processed Products",
+   "doi": "10.3390/coatings13081350",
+   "year": 2023,
+   "cited_by": 20,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Effect of the type of brewing water on the sensory and physicochemical properties of light-scented and strong-scented Tieguanyin oolong teas",
+   "doi": "10.1016/j.fochx.2023.101099",
+   "year": 2023,
+   "cited_by": 15,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Theabrownins from dark tea: formation, gut microbiota-mediated biotransformation, health benefits, and potential in functional food applications",
+   "doi": "10.1039/d5fo02046h",
+   "year": 2025,
+   "cited_by": 16,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Analysis of Characteristics in the Macro-Composition and Volatile Compounds of Understory Xiaobai White Tea",
+   "doi": "10.3390/plants12244102",
+   "year": 2023,
+   "cited_by": 12,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Comprehensive LC‐MS/MS phenolic profiling of Arum elongatum plant and bioaccessibility of phenolics in their infusions",
+   "doi": "10.1002/efd2.124",
+   "year": 2023,
+   "cited_by": 9,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Optimized Isolation of White Tea Infusion Micro-Nanoparticles and Stability Mechanism: A Composition–Structure–Stability Perspective",
+   "doi": "10.3390/foods15081408",
+   "year": 2026,
+   "cited_by": 1,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "A modern scientific perspective on the flavor and functional properties of diverse teas in traditional cuisine “tea-flavored fish”: From macroscopic quality to microscopic variations",
+   "doi": "10.1016/j.fochx.2024.102122",
+   "year": 2024,
+   "cited_by": 4,
+   "oa": "gold",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Inhibitory effect of zingiber officinale towards Streptococcus mutans virulence and caries development: in vitro and in vivo studies",
+   "doi": "10.1186/s12866-014-0320-5",
+   "year": 2015,
+   "cited_by": 201,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Identification of key components in water extracts of tea (Camellia Sinensis) using UPLC-PDA-ESiMS and evaluation of their possible antimalarial properties",
+   "doi": "10.15406/ppij.2023.11.00412",
+   "year": 2023,
+   "cited_by": 3,
+   "oa": "hybrid",
+   "license": "cc-by-nc"
+  },
+  {
+   "title": "Natural Products for the Prevention and Treatment of Oral Mucositis—A Review",
+   "doi": "10.3390/ijms23084385",
+   "year": 2022,
+   "cited_by": 78,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Mitochondria: a new therapeutic target in chronic kidney disease",
+   "doi": "10.1186/s12986-015-0044-z",
+   "year": 2015,
+   "cited_by": 122,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Casein–phenol interactions occur during digestion and affect bioactive peptide and phenol bioaccessibility",
+   "doi": "10.1039/d3fo02630b",
+   "year": 2023,
+   "cited_by": 23,
+   "oa": "hybrid",
+   "license": "cc-by"
+  },
+  {
+   "title": "The Effect of Water Mineralization on the Extraction of Active Compounds from Selected Herbs and on the Antioxidant Properties of the Obtained Brews",
+   "doi": "10.3390/foods10061227",
+   "year": 2021,
+   "cited_by": 18,
+   "oa": "gold",
+   "license": "cc-by"
+  },
+  {
+   "title": "Deodorization of Garlic Breath Volatiles by Food and Food Components",
+   "doi": "10.1111/1750-3841.12394",
+   "year": 2014,
+   "cited_by": 43,
+   "oa": "green",
+   "license": null
+  },
+  {
+   "title": "Improvement of phenolic compound bioaccessibility from yerba mate (Ilex paraguariensis) extracts after biosorption on Saccharomyces cerevisiae",
+   "doi": "10.1016/j.foodres.2019.108623",
+   "year": 2019,
+   "cited_by": 49,
+   "oa": "bronze",
+   "license": null
+  }
+ ]
+}

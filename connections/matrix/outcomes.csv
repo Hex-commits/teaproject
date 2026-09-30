@@ -1,11 +1,18 @@
-id,short,label,audience,more_means
-bitterness,BITTER,Bitterness,drinker,"Harsher; wanted only in small amounts (green tea); part of 'brisk' strength"
-astringency,ASTRINGE,Astringency (drying / puckering),drinker,"Rougher, more drying; some gives body and 'briskness', too much is a fault"
-umami,UMAMI,Umami / brothy freshness,drinker,"Fresher, more savoury-sweet, 'mellow'; prized in shaded and spring teas"
-sweetness,SWEET,Sweetness,drinker,"Rounder, softer finish"
-floral,FLORAL,Floral / honey aroma,drinker,"More perfumed (linalool, geraniol) and honeyed (hotrienol); prized in oolongs and bug-bitten tea"
-grassy,GRASSY,Grassy / fresh-green aroma,drinker,"Greener, 'clean' leafy smell; fresh in green tea, raw if excessive"
-green_colour,COLOUR,Green colour of leaf and infusion,drinker,"Brighter, deeper green dry leaf and infused leaf; valued in green tea (appearance 25 % of the grading score)"
-stimulant,KICK,Caffeine kick,drinker,"Stronger stimulant effect"
-yield,YIELD,Yield,grower,"More harvestable shoots"
-pest,PESTS,Pest & disease pressure,grower,"More crop loss (unless the goal is bug-bitten tea)"
+id,short,label,audience,more_means,group
+bitterness,BITTER,Bitterness,drinker,Harsher; wanted only in small amounts (green tea); part of 'brisk' strength,Taste
+astringency,ASTRINGE,Astringency (drying / puckering),drinker,"Rougher, more drying; some gives body and 'briskness', too much is a fault",Taste
+umami,UMAMI,Umami / brothy freshness,drinker,"Fresher, more savoury-sweet, 'mellow'; prized in shaded and spring teas",Taste
+sweetness,SWEET,Sweetness,drinker,"Rounder, softer finish",Taste
+floral,FLORAL,Floral aroma,drinker,"More perfumed (linalool, geraniol, nerolidol); prized in oolongs",Aroma
+honey,HONEY,Honey / fruity note,drinker,The honey note of bug-bitten teas such as Oriental Beauty (hotrienol),Aroma
+grassy,GRASSY,Grassy / fresh-green aroma,drinker,"Greener, 'clean' leafy smell; fresh in green tea, raw if excessive",Aroma
+aged_note,AGED,Aged / woody / stale aroma,drinker,"Woody, stale, camphor-herbal 'aged' note; prized in aged pu-erh and dark tea, a fault in green tea",Aroma
+leaf_colour,LEAF-COL,Green colour of the leaf,drinker,"Brighter, deeper green dry and infused leaf; valued in green tea (appearance 25 % of the grading score)",Look
+liquor_colour,LIQ-COL,Green-yellow infusion (not brown),drinker,Fresh green-yellow liquor; oxidation and browning turn it brown,Look
+clarity,CLARITY,Clarity of the infusion,drinker,"Clear liquor; hard water gives haze, tea cream and a surface film",Look
+brightness,BRIGHT,Brightness of a black-tea liquor,drinker,Bright orange-red liquor (theaflavins) rather than dull brown,Look
+stimulant,ALERT,Alertness and attention (caffeine kick),drinker,"Faster, more accurate attention and more alert mood for 1–2 h; caffeine does most of it",Body
+calm,CALM,Calm / stress relief,drinker,"More relaxed; claimed for theanine-rich, low-caffeine teas (e.g. gyokuro), evidence weak",Body
+iron_absorption,IRON,Iron absorbed from a meal,drinker,More non-haem iron absorbed; tea drunk with a meal lowers it,Body
+yield,YIELD,Yield,grower,More harvestable shoots,Grower
+pest,PESTS,Pest & disease pressure,grower,More crop loss (unless the goal is bug-bitten tea),Grower

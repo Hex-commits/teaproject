@@ -1,0 +1,514 @@
+{
+ "wither-degree": [
+  {
+   "doi": "10.3390/nu11020474",
+   "pmcid": "PMC6412948",
+   "title": "A Review of the Role of Green Tea (<i>Camellia sinensis</i>) in Antiphotoaging, Stress Resistance, Neuroprotection, and Autophagy.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 234,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/molecules21030338",
+   "pmcid": "PMC6273888",
+   "title": "Recent Advances in Volatiles of Teas.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 132,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1080/15592324.2022.2030082",
+   "pmcid": "PMC10730164",
+   "title": "Sulfur nutrition and its role in plant growth and development.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 131,
+   "venue": "Plant signaling & behavior"
+  },
+  {
+   "doi": "10.1186/s13020-022-00571-1",
+   "pmcid": "PMC8861626",
+   "title": "Tea and tea drinking: China's outstanding contributions to the mankind.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 129,
+   "venue": "Chinese medicine"
+  },
+  {
+   "doi": "10.1007/s10311-022-01424-x",
+   "pmcid": "PMC9077033",
+   "title": "Biochar for agronomy, animal farming, anaerobic digestion, composting, water treatment, soil remediation, construction, energy storage, and carbon sequestration: a review.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 107,
+   "venue": "Environmental chemistry letters"
+  },
+  {
+   "doi": "10.3390/ijms22179109",
+   "pmcid": "PMC8430757",
+   "title": "Cellular Defensive Mechanisms of Tea Polyphenols: Structure-Activity Relationship.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 96,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1093/jxb/erw307",
+   "pmcid": "PMC5049392",
+   "title": "The photomorphogenic factors UV-B RECEPTOR 1, ELONGATED HYPOCOTYL 5, and HY5 HOMOLOGUE are part of the UV-B signalling pathway in grapevine and mediate flavonol accumulation in response to the environment.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 96,
+   "venue": "Journal of experimental botany"
+  },
+  {
+   "doi": "10.1038/srep16858",
+   "pmcid": "PMC4645219",
+   "title": "Regulation of formation of volatile compounds of tea (Camellia sinensis) leaves by single light wavelength.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 94,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/plants9111571",
+   "pmcid": "PMC7697004",
+   "title": "Phytotoxic Effects and Mechanism of Action of Essential Oils and Terpenoids.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 91,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ijms23116075",
+   "pmcid": "PMC9181147",
+   "title": "The Potential of Epigallocatechin Gallate (EGCG) in Targeting Autophagy for Cancer Treatment: A Narrative Review.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 72,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/molecules23020104",
+   "pmcid": "PMC6017971",
+   "title": "Metabolite Profiling of 14 Wuyi Rock Tea Cultivars Using UPLC-QTOF MS and UPLC-QqQ MS Combined with Chemometrics.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 70,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods9010066",
+   "pmcid": "PMC7022896",
+   "title": "Enzymatic Reaction-Related Protein Degradation and Proteinaceous Amino Acid Metabolism during the Black Tea (<i>Camellia sinensis</i>) Manufacturing Process.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 61,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules23051061",
+   "pmcid": "PMC6099651",
+   "title": "Essential Oils and Their Constituents Targeting the GABAergic System and Sodium Channels as Treatment of Neurological Diseases.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 61,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11101490",
+   "pmcid": "PMC9141390",
+   "title": "Chitosan-Based Materials: An Overview of Potential Applications in Food Packaging.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 59,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2019.01638",
+   "pmcid": "PMC6941427",
+   "title": "Transcriptome and Phytochemical Analyses Provide New Insights Into Long Non-Coding RNAs Modulating Characteristic Secondary Metabolites of Oolong Tea (<i>Camellia sinensis</i>) in Solar-Withering.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 58,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "wither-temp": [
+  {
+   "doi": "10.1016/j.fochx.2023.100710",
+   "pmcid": "PMC10314143",
+   "title": "Comparative volatiles profiling in milk-flavored white tea and traditional white tea Shoumei via HS-SPME-GC-TOFMS and OAV analyses.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 52,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods12244467",
+   "pmcid": "PMC10743253",
+   "title": "Tea Harvesting and Processing Techniques and Its Effect on Phytochemical Profile and Final Quality of Black Tea: A Review.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 30,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1104926",
+   "pmcid": "PMC10043258",
+   "title": "Analyzing the influence of withering degree on the dynamic changes in non-volatile metabolites and sensory quality of Longjing green tea by non-targeted metabolomics.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 28,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods10112627",
+   "pmcid": "PMC8618261",
+   "title": "Different Withering Times Affect Sensory Qualities, Chemical Components, and Nutritional Characteristics of Black Tea.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 26,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100731",
+   "pmcid": "PMC10314197",
+   "title": "Study on taste quality formation and leaf conducting tissue changes in six types of tea during their manufacturing processes.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods13233977",
+   "pmcid": "PMC11641482",
+   "title": "Integrated Transcriptomic and Metabolomic Analyses Reveal Changes in Aroma- and Taste-Related Substances During the Withering Process of Black Tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13020325",
+   "pmcid": "PMC10815122",
+   "title": "Non-Targeted Metabolomics Reveals the Effects of Different Rolling Methods on Black Tea Quality.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1859865",
+   "pmcid": "PMC13576263",
+   "title": "Comparative profiling of surface-sterilized leaf-associated microbiota and flavor-associated metabolites in two Gougunao tea cultivars across fresh and fermented leaf stages.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods15122120",
+   "pmcid": "PMC13298860",
+   "title": "Impact of Warm-Air Withering Methods on Aroma Quality of White Teas from Four Tea Cultivars.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods15112027",
+   "pmcid": "PMC13256369",
+   "title": "Decoding the Modulation of Temperature During Withering on the Flavor Quality and Appearance of Taiping Kuihong Black Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  }
+ ],
+ "wither-light": [
+  {
+   "doi": "10.3390/nu11020474",
+   "pmcid": "PMC6412948",
+   "title": "A Review of the Role of Green Tea (<i>Camellia sinensis</i>) in Antiphotoaging, Stress Resistance, Neuroprotection, and Autophagy.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 234,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/molecules21030338",
+   "pmcid": "PMC6273888",
+   "title": "Recent Advances in Volatiles of Teas.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 132,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s13020-022-00571-1",
+   "pmcid": "PMC8861626",
+   "title": "Tea and tea drinking: China's outstanding contributions to the mankind.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 129,
+   "venue": "Chinese medicine"
+  },
+  {
+   "doi": "10.3390/ijms22179109",
+   "pmcid": "PMC8430757",
+   "title": "Cellular Defensive Mechanisms of Tea Polyphenols: Structure-Activity Relationship.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 96,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1038/srep16858",
+   "pmcid": "PMC4645219",
+   "title": "Regulation of formation of volatile compounds of tea (Camellia sinensis) leaves by single light wavelength.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 94,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/molecules23020104",
+   "pmcid": "PMC6017971",
+   "title": "Metabolite Profiling of 14 Wuyi Rock Tea Cultivars Using UPLC-QTOF MS and UPLC-QqQ MS Combined with Chemometrics.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 70,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules23051061",
+   "pmcid": "PMC6099651",
+   "title": "Essential Oils and Their Constituents Targeting the GABAergic System and Sodium Channels as Treatment of Neurological Diseases.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 61,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11101490",
+   "pmcid": "PMC9141390",
+   "title": "Chitosan-Based Materials: An Overview of Potential Applications in Food Packaging.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 59,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2019.01638",
+   "pmcid": "PMC6941427",
+   "title": "Transcriptome and Phytochemical Analyses Provide New Insights Into Long Non-Coding RNAs Modulating Characteristic Secondary Metabolites of Oolong Tea (<i>Camellia sinensis</i>) in Solar-Withering.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 58,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1021/cr900105w",
+   "pmcid": "PMC2855180",
+   "title": "Molecular gastronomy: a new emerging scientific discipline.",
+   "year": "2010",
+   "lic": null,
+   "cites": 56,
+   "venue": "Chemical reviews"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100710",
+   "pmcid": "PMC10314143",
+   "title": "Comparative volatiles profiling in milk-flavored white tea and traditional white tea Shoumei via HS-SPME-GC-TOFMS and OAV analyses.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 52,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11162502",
+   "pmcid": "PMC9407123",
+   "title": "Effects of Three Different Withering Treatments on the Aroma of White Tea.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 52,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11091228",
+   "pmcid": "PMC9102106",
+   "title": "Dynamic Changes in Volatile Compounds of Shaken Black Tea during Its Manufacture by GC \u00d7 GC-TOFMS and Multivariate Data Analysis.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 52,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ijms24086937",
+   "pmcid": "PMC10138656",
+   "title": "Biosynthesis and the Transcriptional Regulation of Terpenoids in Tea Plants (<i>Camellia sinensis</i>).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 50,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1038/s41598-018-28767-2",
+   "pmcid": "PMC6043511",
+   "title": "Prediction of Congou Black Tea Fermentation Quality Indices from Color Features Using Non-Linear Regression Methods.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 41,
+   "venue": "Scientific reports"
+  }
+ ],
+ "ferment-time": [
+  {
+   "doi": "10.1073/pnas.1719622115",
+   "pmcid": "PMC5939082",
+   "title": "Draft genome sequence of <i>Camellia sinensis</i> var. <i>sinensis</i> provides insights into the evolution of the tea genome and tea quality.",
+   "year": "2018",
+   "lic": "cc by-nc-nd",
+   "cites": 640,
+   "venue": "Proceedings of the National Academy of Sciences of the United States of America"
+  },
+  {
+   "doi": "10.3390/nu13010273",
+   "pmcid": "PMC7833401",
+   "title": "Polyphenols and Human Health: The Role of Bioavailability.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 596,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1038/s41467-019-12896-x",
+   "pmcid": "PMC6823360",
+   "title": "Theabrownin from Pu-erh tea attenuates hypercholesterolemia via modulation of gut microbiota and bile acid metabolism.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 576,
+   "venue": "Nature communications"
+  },
+  {
+   "doi": "10.3389/fmicb.2016.00053",
+   "pmcid": "PMC4746253",
+   "title": "Porphyromonas gingivalis: An Overview of Periodontopathic Pathogen below the Gum Line.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 567,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3389/fphar.2022.806470",
+   "pmcid": "PMC8882865",
+   "title": "Dietary Polyphenols and Their Role in Oxidative Stress-Induced Human Diseases: Insights Into Protective Effects, Antioxidant Potentials and Mechanism(s) of Action.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 557,
+   "venue": "Frontiers in pharmacology"
+  },
+  {
+   "doi": "10.3390/nu11010039",
+   "pmcid": "PMC6356332",
+   "title": "Tea Polyphenols in Promotion of Human Health.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 462,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1186/1749-8546-5-13",
+   "pmcid": "PMC2855614",
+   "title": "Beneficial effects of green tea: a literature review.",
+   "year": "2010",
+   "lic": "cc by",
+   "cites": 454,
+   "venue": "Chinese medicine"
+  },
+  {
+   "doi": "10.3390/ijms21051744",
+   "pmcid": "PMC7084675",
+   "title": "Beneficial Properties of Green Tea Catechins.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 425,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1016/j.aninu.2020.01.001",
+   "pmcid": "PMC7283370",
+   "title": "Antioxidant mechanism of tea polyphenols and its impact on health benefits.",
+   "year": "2020",
+   "lic": "cc by-nc-nd",
+   "cites": 372,
+   "venue": "Animal nutrition (Zhongguo xu mu shou yi xue hui)"
+  },
+  {
+   "doi": "10.3390/nu14010137",
+   "pmcid": "PMC8747136",
+   "title": "Polyphenols-Gut Microbiota Interrelationship: A Transition to a New Generation of Prebiotics.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 254,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/ijms19061573",
+   "pmcid": "PMC6032343",
+   "title": "Bioactivities of Phenolics by Focusing on Suppression of Chronic Diseases: A Review.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 248,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/ijms20246196",
+   "pmcid": "PMC6941079",
+   "title": "Health Functions and Related Molecular Mechanisms of Tea Components: An Update Review.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 236,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/nu11020474",
+   "pmcid": "PMC6412948",
+   "title": "A Review of the Role of Green Tea (<i>Camellia sinensis</i>) in Antiphotoaging, Stress Resistance, Neuroprotection, and Autophagy.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 234,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/antiox10020188",
+   "pmcid": "PMC7911950",
+   "title": "The Interactions between Polyphenols and Microorganisms, Especially Gut Microbiota.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 230,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41392-023-01553-x",
+   "pmcid": "PMC10423725",
+   "title": "Mechanisms and regulation of defensins in host defense.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 174,
+   "venue": "Signal transduction and targeted therapy"
+  }
+ ]
+}

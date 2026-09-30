@@ -1,0 +1,10 @@
+node_id,kind,label,variable,unit_or_levels,polarity,stage,note,topic
+irradiance,variable,Irradiance at the bush,Photosynthetically active radiation reaching the leaves,µmol m⁻² s⁻¹ PAR,+ = more light,field,Instances: shade (below ambient; inverted) and excess_light (above the optimum). The response of catechins is hump-shaped across the two ranges,biology
+air_temperature,variable,Air temperature,Air temperature around the bushes,°C,+ = warmer,field,Instances: chilling (0–10 °C; inverted) / temperature (12–30 °C) / heat (> 35 °C). Frost injury is a separate plant state,biology
+water_supply,variable,Water supply,Water available to the bushes,soil water / rainfall,+ = more water,field,Instances: drought (deficit; inverted) / rain after a dry spell / monsoon excess,biology
+day_length,variable,Day length,Photoperiod,hours,+ = longer days,field,Instance: short days (< ~11 h; inverted),biology
+harvest_season,variable,Harvest season,When in the year the leaf is plucked,spring (reference) / late spring / summer / autumn,contrast against spring,harvest,Instances: summer / autumn / late spring picks. Each claim's contrast says which level is compared with spring,harvest
+leafhopper_feeding,variable,Leafhopper feeding,Feeding by Empoasca onukii on the leaf,fed vs unfed; duration,+ = fed,field,Instances: ≤ 4 days / ~3 weeks. Leafhopper population is the separate state leafhopper_pressure,biology
+soluble_sugars,variable,Soluble sugars,Soluble sugars in tea tissue,% DW,+ = more,leaf chemistry,Instances: bud (dormancy physiology) / plucked shoot (cup-relevant),chemistry
+storage_time,variable,Storage time,Time the made tea is kept,months or years,+ = longer,storage,"Instances: green tea (months, sealed) / raw pu-erh and white tea (years) / ripe pu-erh and dark tea (years)",storage
+shoot_colour,variable,Shoot colour type,Leaf-colour phenotype of the cultivar,green (reference) / albino-yellow / purple,contrast against green,genotype,Instances: albino or yellow / purple cultivars,cultivar

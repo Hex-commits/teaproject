@@ -1,0 +1,51 @@
+level,source,target,kind,signs,documents,claims
+node pair,aba,bud_break,opposite,-1 | 1,hao2017 (-1) | tang2023 (1),C0083 | C0084
+node pair,altitude,total_catechins,opposite,-1 | 1,su2019 (1) | wu2025 (-1) | ahmed2019 (1),C0123 | C0124 | C0125
+node pair,anthracnose,caffeine,effect vs none/hump,0 | 1,li2023 (0) | jeyaraj2023 (1),C0173 | C0174
+node pair,autumn,hotrienol,opposite,-1 | 1,zheng2025 (-1) | wang2022-hl (1),C0363 | C0364
+node pair,autumn,theanine,opposite,-1 | 1,gong2020 (-1) | zhang2020 (1),C0350 | C0351
+node pair,autumn,total_volatiles,opposite,-1 | 1,huang2025 (-1) | zheng2025 (1) | wang2022-hl (1),C0360 | C0361 | C0362
+node pair,chilling,terpene_volatiles,opposite,-1 | 1,zheng2016 (1) | cheng2023 (-1),C0216 | C0217
+node pair,chilling,theanine,opposite,-1 | 1,liu2022-env (1) | zheng2016 (-1),C0209 | C0210
+node pair,drought,caffeine,opposite,-1 | 1 | hump,wang2016-dr (-1) | ahmed2014b (-1) | ahmed2014a (1) | liu2022-env (hump),C0107 | C0108 | C0109 | C0110
+node pair,drought,egcg,opposite,-1 | 0 | 1,wang2016-dr (-1) | ahmed2014a (1) | ahmed2014b (0),C0230 | C0231 | C0232
+node pair,drought,polyphenols,opposite,-1 | 1,wang2016-dr (-1) | gu2020 (1) | ahmed2019 (1),C0234 | C0235 | C0236
+node pair,drought,terpene_volatiles,opposite,-1 | 1,wu2025 (1) | liu2022-env (-1),C0114 | C0115
+node pair,drought,total_catechins,opposite,-1 | 1 | hump,wang2016-dr (-1) | ahmed2014a (1) | ahmed2019 (hump),C0102 | C0103 | C0104
+node pair,ferment_temp,theabrownins,effect vs none/hump,0 | 1,li2024-ft (0) | zhu2022-fe (1),C0428 | C0429
+node pair,oxidation,theaflavins,effect vs none/hump,1 | hump,zhu2022-fe (hump) | jiang2025 (1),C0418 | C0419
+node pair,pile_fermentation,caffeine,effect vs none/hump,-1 | 0,ma2017-ss (0) | wang2023-pe (-1) | chen2026-rp (0),C0441 | C0442 | C0443
+node pair,pile_fermentation,leaf_sugars,opposite,-1 | 1,wang2023-pe (1) | chen2026-rp (-1),C0452 | C0453
+node pair,pile_fermentation,theaflavins,opposite,-1 | 1,ma2017-ss (-1) | wang2023-pe (-1) | chen2026-rp (1),C0449 | C0450 | C0451
+node pair,pile_fermentation,thearubigins,opposite,-1 | 1,ma2017-ss (-1) | wang2023-pe (-1) | chen2026-rp (1),C0446 | C0447 | C0448
+node pair,rain_after_drought,caffeine,opposite,-1 | 1,ahmed2014a (-1) | ahmed2014b (1),C0242 | C0243
+node pair,stem_inclusion,caffeine,opposite,-1 | 1,paiva2020 (1) | wu2023-kucha (-1),C0382 | C0383
+node pair,summer,caffeine,opposite,-1 | 0 | 1,zhang2020 (1) | ye2022 (1) | gong2020 (0) | liu2023-yh9 (-1),C0345 | C0346 | C0347 | C0348
+node pair,temperature,caffeine,opposite,-1 | 1,liu2022-env (1) | ahmed2019 (-1),C0252 | C0253
+node pair,temperature,frost_injury,opposite,-1 | 1,wang2021b (-1) | kimura2021 (1),C0226 | C0227
+node pair,temperature,total_catechins,opposite,-1 | 1,liu2022-env (1) | ahmed2019 (-1),C0250 | C0251
+node pair,theanine,outcome:stimulant,opposite,-1 | 1,payne2025 (1) | dodd2015 (-1),C0558 | C0559
+node pair,theobromine,outcome:bitterness,effect vs none/hump,0 | 1,ye2025 (0) | zeng2022 (1),C0511 | C0512
+node pair,tree_age,caffeine,opposite,-1 | 1,long2024 (-1) | yang2022 (1),C0399 | C0400
+node pair,tree_age,free_aa,opposite,-1 | 1 | hump,yang2022 (1) | yue2022 (-1) | zhang2026 (hump),C0392 | C0393 | C0394
+node pair,tree_age,theanine,opposite,-1 | 0 | 1,long2024 (1) | wei2026 (1) | shi2025 (-1) | yue2022 (0),C0395 | C0396 | C0397 | C0398
+node pair,var_assamica,egcg,effect vs none/hump,0 | 1,sabhapondit2012 (1) | yu2020 (0),C0308 | C0309
+node pair,var_assamica,flavonol_glycosides,opposite,-1 | 1,yu2020 (1) | sabhapondit2012 (-1),C0312 | C0313
+node pair,water_minerals,total_volatiles,effect vs none/hump,0 | hump,bai2023 (hump) | ma2024 (hump) | sanchez2020 (0),C0301 | C0302 | C0303
+node pair,withering,theanine,opposite,-1 | 1,chen2020-wi (-1) | shan2023 (1),C0408 | C0409
+variable (by range / level),air_temperature,anthracnose,range- or level-dependent,> 35 °C (heat stress): -1 | ~12–30 °C (growing range): 1,lu2018,C0184 | C0185
+variable (by range / level),air_temperature,frost_injury,range- or level-dependent,"~0–10 °C, no ice (chilling): 1 | ~12–30 °C (growing range): -1/1",cheng2023 | kimura2021 | wang2021b,C0218 | C0226 | C0227
+variable (by range / level),air_temperature,leafhopper_pressure,range- or level-dependent,> 35 °C (heat stress): -1 | ~12–30 °C (growing range): 1,kanu2025,C0089 | C0095
+variable (by range / level),air_temperature,photosynthesis,range- or level-dependent,> 35 °C (heat stress): -1 | ~12–30 °C (growing range): 0,decosta2007,C0094 | C0096
+variable (by range / level),air_temperature,theanine,range- or level-dependent,"> 35 °C (heat stress): -1 | ~0–10 °C, no ice (chilling): -1/1 | ~12–30 °C (growing range): -1",li2018-ht | liu2022-env | zheng2016,C0097 | C0209 | C0210 | C0254 | C0255
+variable (by range / level),air_temperature,total_catechins,range- or level-dependent,"~0–10 °C, no ice (chilling): 1 | ~12–30 °C (growing range): -1/1",ahmed2019 | liu2022-env | zheng2016,C0213 | C0214 | C0250 | C0251
+variable (by range / level),harvest_season,caffeine,range- or level-dependent,autumn vs spring: 1 | later spring pick vs first pickings: 1 | summer vs spring: -1/0/1,gong2020 | huang2025 | liu2023-yh9 | ye2022 | yin2022 | zhang2020,C0345 | C0346 | C0347 | C0348 | C0354 | C0355 | C0367
+variable (by range / level),harvest_season,theanine,range- or level-dependent,autumn vs spring: -1/1 | later spring pick vs first pickings: -1 | summer vs spring: -1,gong2020 | li2019-th | zhang2020 | zhu2023,C0333 | C0334 | C0335 | C0350 | C0351 | C0368
+variable (by range / level),irradiance,egcg,range- or level-dependent,above the photosynthetic optimum: -1 | below ambient (shading): 1,niu2025 | xiang2021,C0007 | C0017
+variable (by range / level),irradiance,total_catechins,range- or level-dependent,above the photosynthetic optimum: -1 | below ambient (shading): 1,niu2025 | xiang2021,C0006 | C0016
+variable (by range / level),storage_time,caffeine,range- or level-dependent,"raw pu-erh, white and other unfermented teas (years): 0 | ripe pu-erh and dark teas (years): -1",bo2026-9y | ma2025-aa | zheng2026-ra | zhou2025-wt,C0470 | C0471 | C0487 | C0488
+variable (by range / level),storage_time,theabrownins,range- or level-dependent,"raw pu-erh, white and other unfermented teas (years): 1 | ripe pu-erh and dark teas (years): 0",bo2026-9y | xu2025-raw,C0472 | C0490
+variable (by range / level),water_supply,caffeine,range- or level-dependent,deficit (drought): -1/1/hump | rain after a dry spell vs before: -1/1,ahmed2014a | ahmed2014b | liu2022-env | wang2016-dr,C0107 | C0108 | C0109 | C0110 | C0242 | C0243
+variable (by range / level),water_supply,polyphenols,range- or level-dependent,deficit (drought): -1/1 | rain after a dry spell vs before: 1,ahmed2014a | ahmed2019 | gu2020 | wang2016-dr,C0234 | C0235 | C0236 | C0246
+variable (by range / level),water_supply,total_catechins,range- or level-dependent,deficit (drought): -1/1/hump | rain after a dry spell vs before: -1,ahmed2014a | ahmed2019 | wang2016-dr,C0102 | C0103 | C0104 | C0241
+variable (by range / level),water_supply,yield,range- or level-dependent,"deficit (drought): 1 | monsoon excess (season rain, late retreat): -1",boehm2016 | gu2020,C0240 | C0247

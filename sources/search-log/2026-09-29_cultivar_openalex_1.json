@@ -1,0 +1,961 @@
+{
+ "albino": [
+  {
+   "doi": "https://doi.org/10.1038/srep45062",
+   "title": "Metabolic Flux Redirection and Transcriptomic Reprogramming in the Albino Tea Cultivar \u2018Yu-Jin-Xiang\u2019 with an Emphasis on Catechin Production",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 65,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2019.01543",
+   "title": "Dissection of Chemical Composition and Associated Gene Expression in the Pigment-Deficient Tea Cultivar \u2018Xiaoxueya\u2019 Reveals an Albino Phenotype and Metabolite Formation",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 56,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/1477-5956-9-44",
+   "title": "Proteomic analysis of young leaves at three developmental stages in an albino tea cultivar",
+   "year": 2011,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 105,
+   "venue": "Proteome Science"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2017.00498",
+   "title": "L-Theanine Content and Related Gene Expression: Novel Insights into Theanine Biosynthesis and Hydrolysis among Different Tea Plant (Camellia sinensis L.) Tissues and Cultivars",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 75,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s13020-022-00571-1",
+   "title": "Tea and tea drinking: China\u2019s outstanding contributions to the mankind",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 296,
+   "venue": "Chinese Medicine"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fnut.2022.853846",
+   "title": "L-Theanine: A Unique Functional Amino Acid in Tea (Camellia sinensis L.) With Multiple Health Benefits and Food Applications",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 143,
+   "venue": "Frontiers in Nutrition"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-014-0352-x",
+   "title": "Biochemical and transcriptome analyses of a novel chlorophyll-deficient chlorina tea plant cultivar",
+   "year": 2014,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 112,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.3390/ijms20246196",
+   "title": "Health Functions and Related Molecular Mechanisms of Tea Components: An Update Review",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 411,
+   "venue": "International Journal of Molecular Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-015-0574-6",
+   "title": "Transcriptomic and phytochemical analysis of the biosynthesis of characteristic constituents in tea (Camellia sinensis) compared with oil tea (Camellia oleifera)",
+   "year": 2015,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 128,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.2139/ssrn.4211404",
+   "title": "Chemical Constituents of Green Teas Processed from Albino Tea Cultivars with White and Yellow Shoots",
+   "year": 2022,
+   "oa": "green",
+   "lic": null,
+   "cites": 18,
+   "venue": "SSRN Electronic Journal"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules23020104",
+   "title": "Metabolite Profiling of 14 Wuyi Rock Tea Cultivars Using UPLC-QTOF MS and UPLC-QqQ MS Combined with Chemometrics",
+   "year": 2018,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 107,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fochms.2022.100143",
+   "title": "Chemical constituents of green teas processed from albino tea cultivars with white and yellow shoots",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 13,
+   "venue": "Food Chemistry Molecular Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41438-019-0225-4",
+   "title": "Tea plant genomics: achievements, challenges and perspectives",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 236,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-021-03260-7",
+   "title": "Light control of catechin accumulation is mediated by photosynthetic capacity in tea plant (Camellia sinensis)",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 89,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1111/pbi.13445",
+   "title": "Nonaqueous fractionation and overexpression of fluorescent\u2010tagged enzymes reveals the subcellular sites of L\u2010theanine biosynthesis in tea",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 72,
+   "venue": "Plant Biotechnology Journal"
+  }
+ ],
+ "yellow": [
+  {
+   "doi": "https://doi.org/10.1186/s12870-014-0352-x",
+   "title": "Biochemical and transcriptome analyses of a novel chlorophyll-deficient chlorina tea plant cultivar",
+   "year": 2014,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 112,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-016-0885-2",
+   "title": "Biochemical and transcriptomic analyses reveal different metabolite biosynthesis profiles among three color and developmental stages in \u2018Anji Baicha\u2019 (Camellia sinensis)",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 120,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1038/srep45062",
+   "title": "Metabolic Flux Redirection and Transcriptomic Reprogramming in the Albino Tea Cultivar \u2018Yu-Jin-Xiang\u2019 with an Emphasis on Catechin Production",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 65,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2017.00498",
+   "title": "L-Theanine Content and Related Gene Expression: Novel Insights into Theanine Biosynthesis and Hydrolysis among Different Tea Plant (Camellia sinensis L.) Tissues and Cultivars",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 75,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s13020-022-00571-1",
+   "title": "Tea and tea drinking: China\u2019s outstanding contributions to the mankind",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 296,
+   "venue": "Chinese Medicine"
+  },
+  {
+   "doi": "https://doi.org/10.5897/ajb2008.000-5036",
+   "title": "Effect of temperature on accumulation of chlorophylls and leaf ultrastructure of low temperature induced albino tea plant",
+   "year": 2008,
+   "oa": "diamond",
+   "lic": "cc-by",
+   "cites": 63,
+   "venue": "AFRICAN JOURNAL OF BIOTECHNOLOGY"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2017.00291",
+   "title": "Integrated Transcriptome and Metabolic Analyses Reveals Novel Insights into Free Amino Acid Metabolism in Huangjinya Tea Cultivar",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 91,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-020-73745-2",
+   "title": "Dissection of hyperspectral reflectance to estimate nitrogen and chlorophyll contents in tea leaves based on machine learning algorithms",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 76,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2019.01543",
+   "title": "Dissection of Chemical Composition and Associated Gene Expression in the Pigment-Deficient Tea Cultivar \u2018Xiaoxueya\u2019 Reveals an Albino Phenotype and Metabolite Formation",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 56,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-19441-1",
+   "title": "Metabolite signatures of diverse Camellia sinensis tea populations",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 172,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2016.01858",
+   "title": "Global Transcriptional Analysis Reveals the Complex Relationship between Tea Quality, Leaf Senescence and the Responses to Cold-Drought Combined Stress in Camellia sinensis",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 93,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12864-019-5643-z",
+   "title": "De novo transcriptome and phytochemical analyses reveal differentially expressed genes and characteristic secondary metabolites in the original oolong tea (Camellia sinensis) cultivar \u2018Tieguanyin\u2019 compared with cultivar \u2018Benshan\u2019",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 61,
+   "venue": "BMC Genomics"
+  },
+  {
+   "doi": "https://doi.org/10.3390/ijms251910772",
+   "title": "Chlorophyll and Carotenoid Metabolism Varies with Growth Temperatures among Tea Genotypes with Different Leaf Colors in Camellia sinensis",
+   "year": 2024,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 27,
+   "venue": "International Journal of Molecular Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules26113290",
+   "title": "Gibberellin Increases the Bud Yield and Theanine Accumulation in Camellia sinensis (L.) Kuntze",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 32,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.48130/bpr-2023-0023",
+   "title": "Strong biosynthesis and weak catabolism of theanine in new shoots contribute to the high theanine accumulation in Albino/etiolated tea plant (Camellia sinensis)",
+   "year": 2023,
+   "oa": "diamond",
+   "lic": "cc-by",
+   "cites": 18,
+   "venue": "Beverage Plant Research"
+  }
+ ],
+ "assamica": [
+  {
+   "doi": "https://doi.org/10.1007/s13197-015-2030-x",
+   "title": "Evaluation of seven different drying treatments in respect to total flavonoid, phenolic, vitamin C content, chlorophyll, antioxidant activity and color of green tea (Camellia sinensis or C. assamica) leaves",
+   "year": 2015,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 316,
+   "venue": "Journal of Food Science and Technology"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-17498-6",
+   "title": "Genome assembly of wild tea tree DASZ reveals pedigree and selection history of tea varieties",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 220,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-18228-8",
+   "title": "Population sequencing enhances understanding of tea plant evolution",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 245,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s13020-022-00571-1",
+   "title": "Tea and tea drinking: China\u2019s outstanding contributions to the mankind",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 296,
+   "venue": "Chinese Medicine"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s13205-014-0230-0",
+   "title": "Biochemical characterization and pharmacognostic evaluation of purified catechins in green tea (Camellia sinensis) cultivars of India",
+   "year": 2014,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 59,
+   "venue": "3 Biotech"
+  },
+  {
+   "doi": "https://doi.org/10.1111/nph.18026",
+   "title": "CsMYB1 integrates the regulation of trichome development and catechins biosynthesis in tea plant domestication",
+   "year": 2022,
+   "oa": "hybrid",
+   "lic": "cc-by-nc",
+   "cites": 123,
+   "venue": "New Phytologist"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jef.2017.08.006",
+   "title": "Recent research advances and ethno-botanical history of miang , a traditional fermented tea ( Camellia sinensis var. assamica ) of northern Thailand",
+   "year": 2017,
+   "oa": "diamond",
+   "lic": "cc-by-nc-nd",
+   "cites": 61,
+   "venue": "Journal of Ethnic Foods"
+  },
+  {
+   "doi": "https://doi.org/10.1100/2012/485193",
+   "title": "Diversity of Catechin in Northeast Indian Tea Cultivars",
+   "year": 2012,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 58,
+   "venue": "The Scientific World JOURNAL"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.micres.2021.126890",
+   "title": "Exploring tea (Camellia sinensis) microbiome: Insights into the functional characteristics and their impact on tea growth promotion",
+   "year": 2021,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 96,
+   "venue": "Microbiological Research"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41438-019-0225-4",
+   "title": "Tea plant genomics: achievements, challenges and perspectives",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 236,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.3390/horticulturae9121253",
+   "title": "The Chemistry, Sensory Properties and Health Benefits of Aroma Compounds of Black Tea Produced by Camellia sinensis and Camellia assamica",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 39,
+   "venue": "Horticulturae"
+  },
+  {
+   "doi": "https://doi.org/10.1038/srep37244",
+   "title": "Comparative Transcriptome Analysis of Chinary, Assamica and Cambod tea (Camellia sinensis) Types during Development and Seasonal Variation using RNA-seq Technology",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 43,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12864-019-6347-0",
+   "title": "Characterization of genome-wide genetic variations between two varieties of tea plant (Camellia sinensis) and development of InDel markers for genetic research",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 62,
+   "venue": "BMC Genomics"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fochx.2021.100160",
+   "title": "Processing, chemical signature and food industry applications of Camellia sinensis teas: An overview",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 66,
+   "venue": "Food Chemistry X"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2019.00939",
+   "title": "Environmental Factors Variably Impact Tea Secondary Metabolites in the Context of Climate Change",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 219,
+   "venue": "Frontiers in Plant Science"
+  }
+ ],
+ "germplasm": [
+  {
+   "doi": "https://doi.org/10.1038/s41438-019-0225-4",
+   "title": "Tea plant genomics: achievements, challenges and perspectives",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 236,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1111/nph.18026",
+   "title": "CsMYB1 integrates the regulation of trichome development and catechins biosynthesis in tea plant domestication",
+   "year": 2022,
+   "oa": "hybrid",
+   "lic": "cc-by-nc",
+   "cites": 123,
+   "venue": "New Phytologist"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fmicb.2018.01509",
+   "title": "Biochemical Components Associated With Microbial Community Shift During the Pile-Fermentation of Primary Dark Tea",
+   "year": 2018,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 145,
+   "venue": "Frontiers in Microbiology"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s13205-014-0230-0",
+   "title": "Biochemical characterization and pharmacognostic evaluation of purified catechins in green tea (Camellia sinensis) cultivars of India",
+   "year": 2014,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 59,
+   "venue": "3 Biotech"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-19441-1",
+   "title": "Metabolite signatures of diverse Camellia sinensis tea populations",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 172,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-014-0277-4",
+   "title": "De novo assembly and transcriptome characterization: novel insights into catechins biosynthesis in Camellia sinensis",
+   "year": 2014,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 107,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1093/hr/uhad263",
+   "title": "Comprehensive dissection of variation and accumulation of free amino acids in tea accessions",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 38,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s10722-017-0524-2",
+   "title": "A treasure reservoir of genetic resource of tea plant (Camellia sinensis) in Dayao Mountain",
+   "year": 2017,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 11,
+   "venue": "Genetic Resources and Crop Evolution"
+  },
+  {
+   "doi": "https://doi.org/10.1038/srep00042",
+   "title": "Commercial Teas Highlight Plant DNA Barcode Identification Successes and Obstacles",
+   "year": 2011,
+   "oa": "gold",
+   "lic": "cc-by-nc-sa",
+   "cites": 180,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.1515/fhort-2017-0019",
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 116,
+   "venue": "Folia Horticulturae"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-017-07098-8",
+   "title": "Fungal community succession and major components change during manufacturing process of Fu brick tea",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 148,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.4038/jnsfsr.v41i4.6252",
+   "title": "Use of biochemical compounds in tea germplasm characterization and its implications in tea breeding in Sri Lanka",
+   "year": 2013,
+   "oa": "diamond",
+   "lic": "cc-by-nd",
+   "cites": 15,
+   "venue": "Journal of the National Science Foundation of Sri Lanka"
+  },
+  {
+   "doi": "https://doi.org/10.1080/10408398.2019.1581726",
+   "title": "An overview of the physical and biochemical transformation of cocoa seeds to beans and to chocolate: Flavor formation",
+   "year": 2019,
+   "oa": "hybrid",
+   "lic": "cc-by-nc-nd",
+   "cites": 186,
+   "venue": "Critical Reviews in Food Science and Nutrition"
+  },
+  {
+   "doi": "https://doi.org/10.1371/journal.pone.0137925",
+   "title": "Transcriptome Analysis Reveals Key Flavonoid 3\u2032-Hydroxylase and Flavonoid 3\u2032,5\u2032-Hydroxylase Genes in Affecting the Ratio of Dihydroxylated to Trihydroxylated Catechins in Camellia sinensis",
+   "year": 2015,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 67,
+   "venue": "PLoS ONE"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2023.1249202",
+   "title": "Nitrogen transport and assimilation in tea plant (Camellia sinensis): a review",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 51,
+   "venue": "Frontiers in Plant Science"
+  }
+ ],
+ "cultivar-aroma": [
+  {
+   "doi": "https://doi.org/10.1016/j.fshw.2015.04.001",
+   "title": "Tea aroma formation",
+   "year": 2015,
+   "oa": "diamond",
+   "lic": "cc-by-nc-nd",
+   "cites": 924,
+   "venue": "Food Science and Human Wellness"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules21030338",
+   "title": "Recent Advances in Volatiles of Teas",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 235,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41438-021-00542-x",
+   "title": "Genetic basis of high aroma and stress tolerance in the oolong tea cultivar genome",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by-nc",
+   "cites": 158,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.lwt.2022.113666",
+   "title": "Volatile metabolomics and coexpression network analyses provide insight into the formation of the characteristic cultivar aroma of oolong tea (Camellia sinensis)",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 60,
+   "venue": "LWT"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.molp.2017.04.002",
+   "title": "The Tea Tree Genome Provides Insights into Tea Flavor and Independent Evolution of Caffeine Biosynthesis",
+   "year": 2017,
+   "oa": "hybrid",
+   "lic": "cc-by-nc-nd",
+   "cites": 669,
+   "venue": "Molecular Plant"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules18054887",
+   "title": "Associations of Volatile Compounds with Sensory Aroma and Flavor: The Complex Nature of Flavor",
+   "year": 2013,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 247,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.foodres.2020.109479",
+   "title": "Influence of fixation methods on the chestnut-like aroma of green tea and dynamics of key aroma substances",
+   "year": 2020,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 143,
+   "venue": "Food Research International"
+  },
+  {
+   "doi": "https://doi.org/10.5344/ajev.2014.14104",
+   "title": "Glycosidically Bound Volatile Aroma Compounds in Grapes and Wine: A Review",
+   "year": 2014,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 183,
+   "venue": "American Journal of Enology and Viticulture"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s11306-019-1493-6",
+   "title": "Mass spectrometry-based metabolomics of volatiles as a new tool for understanding aroma and flavour chemistry in processed food products",
+   "year": 2019,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 244,
+   "venue": "Metabolomics"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fochx.2023.100730",
+   "title": "The aroma characteristics of oolong tea are jointly determined by processing mode and tea cultivars",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 51,
+   "venue": "Food Chemistry X"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s13020-022-00571-1",
+   "title": "Tea and tea drinking: China\u2019s outstanding contributions to the mankind",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 296,
+   "venue": "Chinese Medicine"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.fochx.2023.100586",
+   "title": "Aroma characteristics of Wuyi rock tea prepared from 16 different tea plant varieties",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 81,
+   "venue": "Food Chemistry X"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2022.860157",
+   "title": "Floral Scents and Fruit Aromas: Functions, Compositions, Biosynthesis, and Regulation",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 221,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-015-0609-z",
+   "title": "Transcriptional responses and flavor volatiles biosynthesis in methyl jasmonate-treated tea leaves",
+   "year": 2015,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 131,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1155/2017/5849501",
+   "title": "Differential Contribution of Jasmine Floral Volatiles to the Aroma of Scented Green Tea",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 50,
+   "venue": "Journal of Food Quality"
+  }
+ ],
+ "purple": [
+  {
+   "doi": "https://doi.org/10.3390/molecules25020354",
+   "title": "The Effects of Ultraviolet A/B Treatments on Anthocyanin Accumulation and Gene Expression in Dark-Purple Tea Cultivar \u2018Ziyan\u2019 (Camellia sinensis)",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 104,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1016/j.jff.2015.05.043",
+   "title": "Identification of the anthocyanins from the purple leaf coloured tea cultivar Zijuan ( Camellia sinensis var. assamica ) and characterization of their antioxidant activities",
+   "year": 2015,
+   "oa": "green",
+   "lic": "cc-by-sa",
+   "cites": 69,
+   "venue": "Journal of Functional Foods"
+  },
+  {
+   "doi": "https://doi.org/10.1111/tpj.14161",
+   "title": "A coupled role for CsMYB75 and CsGSTF1 in anthocyanin hyperaccumulation in purple tea",
+   "year": 2018,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 167,
+   "venue": "The Plant Journal"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41438-017-0010-1",
+   "title": "Metabolic analyses reveal different mechanisms of leaf color change in two purple-leaf tea plant (Camellia sinensis L.) cultivars",
+   "year": 2018,
+   "oa": "gold",
+   "lic": "cc-by-nc",
+   "cites": 134,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules24061064",
+   "title": "Metabolome and Transcriptome Sequencing Analysis Reveals Anthocyanin Metabolism in Pink Flowers of Anthocyanin-Rich Tea (Camellia sinensis)",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 114,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1038/srep32534",
+   "title": "Purple foliage coloration in tea (Camellia sinensis L.) arises from activation of the R2R3-MYB transcription factor CsAN1",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 139,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules25235500",
+   "title": "Anthocyanin Pigments: Beyond Aesthetics",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 399,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules25010190",
+   "title": "Metabolome and Transcriptome Analysis Reveals Putative Genes Involved in Anthocyanin Accumulation and Coloration in White and Pink Tea (Camellia sinensis) Flower",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 126,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.3390/ijms22063103",
+   "title": "MYB-Mediated Regulation of Anthocyanin Biosynthesis",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 435,
+   "venue": "International Journal of Molecular Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.3390/ijms11041679",
+   "title": "Flavanols and Anthocyanins in Cardiovascular Health: A Review of Current Evidence",
+   "year": 2010,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 562,
+   "venue": "International Journal of Molecular Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2022.880227",
+   "title": "An Integrated Metabolome and Transcriptome Analysis Reveal the Regulation Mechanisms of Flavonoid Biosynthesis in a Purple Tea Plant Cultivar",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 55,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.6090/jarq.37.167",
+   "title": "Physiological Functionality of Purple-Fleshed Sweet Potatoes Containing Anthocyanins and Their Utilization in Foods",
+   "year": 2003,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 192,
+   "venue": "Japan Agricultural Research Quarterly JARQ"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-020-80437-4",
+   "title": "Transcriptional analysis reveals key insights into seasonal induced anthocyanin degradation and leaf color transition in purple tea (Camellia sinensis (L.) O. Kuntze)",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 55,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3390/molecules24020329",
+   "title": "Phytochemical Composition and Antioxidant Activities of Two Different Color Chrysanthemum Flower Teas",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 76,
+   "venue": "Molecules"
+  },
+  {
+   "doi": "https://doi.org/10.1161/circulationaha.112.122408",
+   "title": "High Anthocyanin Intake Is Associated With a Reduced Risk of Myocardial Infarction in Young and Middle-Aged Women",
+   "year": 2013,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 507,
+   "venue": "Circulation"
+  }
+ ],
+ "low-caffeine": [
+  {
+   "doi": "https://doi.org/10.1016/j.molp.2017.04.002",
+   "title": "The Tea Tree Genome Provides Insights into Tea Flavor and Independent Evolution of Caffeine Biosynthesis",
+   "year": 2017,
+   "oa": "hybrid",
+   "lic": "cc-by-nc-nd",
+   "cites": 669,
+   "venue": "Molecular Plant"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-19441-1",
+   "title": "Metabolite signatures of diverse Camellia sinensis tea populations",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 172,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12864-015-1773-0",
+   "title": "Global transcriptome and gene regulation network for secondary metabolite biosynthesis of tea plant (Camellia sinensis)",
+   "year": 2015,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 186,
+   "venue": "BMC Genomics"
+  },
+  {
+   "doi": "https://doi.org/10.1111/pbi.13111",
+   "title": "Tea Plant Information Archive: a comprehensive genomics and bioinformatics platform for tea plant",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 333,
+   "venue": "Plant Biotechnology Journal"
+  },
+  {
+   "doi": "https://doi.org/10.1111/j.1750-3841.2007.00535.x",
+   "title": "Yerba Mate Tea ( Ilex paraguariensis ): A Comprehensive Review on Chemistry, Health Implications, and Technological Considerations",
+   "year": 2007,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 708,
+   "venue": "Journal of Food Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s13020-022-00571-1",
+   "title": "Tea and tea drinking: China\u2019s outstanding contributions to the mankind",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 296,
+   "venue": "Chinese Medicine"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s13197-014-1487-3",
+   "title": "Efficient extraction strategies of tea (Camellia sinensis) biomolecules",
+   "year": 2014,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 95,
+   "venue": "Journal of Food Science and Technology"
+  },
+  {
+   "doi": "https://doi.org/10.1093/hr/uhab083",
+   "title": "The reference genome of Camellia chekiangoleosa provides insights into Camellia evolution and tea oil biosynthesis",
+   "year": 2022,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 72,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12864-019-5988-3",
+   "title": "Comparative transcriptomic analysis reveals gene expression associated with cold adaptation in the tea plant Camellia sinensis",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 136,
+   "venue": "BMC Genomics"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41438-019-0225-4",
+   "title": "Tea plant genomics: achievements, challenges and perspectives",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 236,
+   "venue": "Horticulture Research"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41467-020-18228-8",
+   "title": "Population sequencing enhances understanding of tea plant evolution",
+   "year": 2020,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 245,
+   "venue": "Nature Communications"
+  },
+  {
+   "doi": "https://doi.org/10.1371/journal.pone.0217018",
+   "title": "The effects of chemical and organic fertilizer usage on rhizosphere soil in tea orchards",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 376,
+   "venue": "PLoS ONE"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-019-1917-5",
+   "title": "Genetic diversity, linkage disequilibrium, and population structure analysis of the tea plant (Camellia sinensis) from an origin center, Guizhou plateau, using genome-wide SNPs developed by genotyping-by-sequencing",
+   "year": 2019,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 142,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.1038/srep30412",
+   "title": "Transcriptome Analysis Reveals Candidate Genes involved in Blister Blight defense in Tea (Camellia sinensis (L) Kuntze)",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 110,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2017.02270",
+   "title": "Domestication Origin and Breeding History of the Tea Plant (Camellia sinensis) in China and India Based on Nuclear Microsatellites and cpDNA Sequence Data",
+   "year": 2018,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 98,
+   "venue": "Frontiers in Plant Science"
+  }
+ ]
+}

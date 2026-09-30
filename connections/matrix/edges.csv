@@ -30,8 +30,8 @@ leaf_age,terpene_volatiles,-0.5,?,C,F9,wu2025 §3.2.5,Review claim (monoterpenes
 leaf_age,glv,0.5,?,C,F9,wu2025 §3.2.5,Review claim (fatty-acid-derived volatiles)
 leaf_age,lignin,0.5,~,B,T3,wang2022 Fig 6,Lignin-building peroxidase 3rd > 1st leaf
 leaf_age,photosynthesis,0.5,~,A,F8,okano1996 Fig 3; decosta2007,Rises from near zero in the unfolding leaf to mature level at plucking
-chlorophyll,free_aa,-0.75,?,C,S9,fan2024 §3.1,Across cultivars only (albino/yellow vs green); 'much higher' in low-chlorophyll leaves
-chlorophyll,theanine,-0.75,?,C,S9,fan2024 §3.1,Across cultivars only; not within a plant under shade
+chlorophyll,free_aa,-0.75,,A,S9,fan2024 §3.1; huang2023 Fig 2B,"Across cultivars only; albino set: Arg, Asp, Glu, theanine vs total chlorophyll r < −0.8 (huang2023)"
+chlorophyll,theanine,-0.75,,A,S9,fan2024 §3.1; huang2023 Fig 2B,"Across cultivars only; albino set: theanine, Arg, Asp, Glu vs chlorophyll r < −0.8 (huang2023)"
 chlorophyll,total_catechins,0.5,?,C,S9,fan2024 §3.2,Across cultivars only
 photosynthesis,egcg,1.0,,B,S5,xiang2025 Fig 3,Surface model R² = 0.912 (r ≈ 0.95)
 bud_break,bud_sugars,-0.5,~,B,F6,tang2023 sugar figure,"Glucose, sucrose, soluble sugars sig. lower at bud break"
@@ -103,10 +103,6 @@ altitude,hotrienol,1.0,,A,S12,wang2022-dancong Table 1,"Hotrienol 1,100 → 2,66
 altitude,total_catechins,0,±,A,TE3,su2019 Table 1 vs wu2025 §3.2.4; ahmed2019 §Temperature,"Lu an higher inner-mountain tea: 5 catechins +11 % (derived, 14.7 vs 13.2 %); Wei 2011 (via ahmed2019) more catechins at elevation; wu2025 review claims fewer"
 altitude,caffeine,-0.5,?,C,S12,wu2025 §3.2.4,Review claim
 altitude,shoot_growth,-0.5,?,C,F3,decosta2007 citing Squire 1993,"Slower extension, longer cycle"
-summer,total_catechins,0.5,?,C,F10,wu2025 §3.2.5,Review claim ('summer bitterness')
-summer,polyphenols,0.5,~,A,F10,zhang2020 Fig 2D,Highest in summer for most cultivars
-summer,caffeine,0.5,~,A,F10,zhang2020 Fig 2C,Summer > spring > fall in all 9 cultivars
-summer,theanine,0,±,A,F10,zhang2020 Table 5 vs wu2025,"Summer lower in 3 cultivars, higher in 2, n.s. in 4; review says spring peak"
 nitrogen,leafhopper_pressure,0.5,?,C,B12,kanu2025 §5.4,Review claim
 nitrogen,theanine,0.5,?,C,—,wu2025 §4.2,Review claim
 nitrogen,polyphenols,-0.5,?,C,—,wu2025 §3.1.1,Review claim (N deficiency raises polyphenols)
@@ -226,3 +222,142 @@ altitude,egcg,0.25,,A,TE3,su2019 Table 1,"Inner (higher) vs outer mountain Lu an
 altitude,theanine,0,,A,TE3,su2019 Table 1,"1.00 vs 1.05 % (−4 %); minor amino acids (Val, Leu, Ile, Phe) lower at higher sites"
 altitude,yield,-0.5,?,C,TE3,hajiboland2017 §Requirements citing Carr & Stephens 1992,Lower-elevation tea out-yields higher-elevation tea under good management
 uvb,egcg,0.5,~,B,TE6,liu2018-uv Results,Supplemental UV-B raised EGCG in leaves; UVR8 pathway; size in figure
+water_alkalinity,total_catechins,-1.0,,A,WA1,cabrera2021 Fig 3 & 5,"Very hard (pH 8.3, 338 ppm CaCO3) vs very soft water: 164.6 → 67.5 mg/cup (×2.4 lower, log2 −1.29); bicarbonate alone reproduces the EGC/EGCG loss, Ca/Mg salts alone do not"
+water_alkalinity,egcg,-1.0,,A,WA1,cabrera2021 Fig 3 & 5b; ma2024 Table S2–S3,EGCG ×3.2 lower in very hard water; ~2 mg EGCG and 3 mg EGC lost per hour per cup by autoxidation; oolong EGCG vs boiled-water pH r = −0.951
+water_alkalinity,simple_catechins,-1.0,,A,WA1,cabrera2021 Fig 3,EGC ×3.1 lower (EC ×1.4); GC and C unchanged
+water_alkalinity,caffeine,0,±,A,WA1,cabrera2021 Fig 3 & 5a,One brand ×1.4 lower in very hard water; two brands unchanged; bicarbonate alone slightly raised caffeine extraction
+water_alkalinity,infusion_browning,1.0,,A,WA2,cabrera2021 Fig 2 & 4; ma2024 Fig 2D,Green tea turns yellow-green → dark brown once tea pH > 6.3 and hardness > 42 ppm; oolong lightness L* vs water pH r = −0.911
+water_alkalinity,total_volatiles,0,±,B,WA4,bai2023 Fig 6C,"∩: aroma lowest at pH 4.5 (121.9 mg/L), rising to a maximum at pH 6.5, lower again at 7.5"
+water_minerals,egcg,-1.0,,A,WA1,franks2019 Fig 2; ma2024 Table 1,"Tap water (Ca 53.6, Mg 9.5 mg/L) ~half the EGCG of bottled or deionised water (log2 ≈ −1); high-mineral water: oolong EGCG 131 → 27 mg/L (−79 %); EGCG vs conductivity r = −0.997"
+water_minerals,total_catechins,-1.0,,A,WA1,ma2024 Table 1,"Light-scented Tieguanyin: 288 → 100 mg/L (×2.9 lower) with high-mineral water (300 µS/cm, pH > 7.5)"
+water_minerals,infusion_turbidity,1.0,,A,WA3,franks2019 Fig 1B; giacomin2023; ma2024 §3.3.2,Tap-water green tea ~145 NTU more turbid (black ~80 NTU); Ca > 40 mg/L precipitates with oxalate; hard water gives brittle surface films
+water_minerals,infusion_browning,0.75,,A,WA2,franks2019 Fig 1; ma2024 Fig 2D; bai2023 Fig 4B,Tap water: lower L* (darker) in green and black tea; oolong L* vs conductivity r = −0.978
+water_minerals,total_volatiles,0,±,A,WA4,bai2023 Fig 5–6; ma2024 Fig 4B; sanchez2020,"∩: Ca up to 30 mg/L raised aroma 192.7 → 297.5 mg/L (+54 %), above it fell; very mineral water lowest (32 vs 87 mg/L); moderate waters best, pure water −32 %; hardness had the smallest effect of all brewing factors (sanchez2020)"
+water_iron,total_volatiles,0,±,B,WA5,bai2023 Fig 6A,∩: Fe3+ 0.1 mg/L gave the most aroma; 0.2–0.4 mg/L progressively less; more kinds of volatiles with Fe
+water_iron,glv,-0.5,?,C,WA5,bai2023 & ma2024 citing Gao 2021,"Fe2+ causes loss of green, grassy volatiles (claim)"
+var_assamica,total_catechins,0.75,,A,CV1,sabhapondit2012 Table 1,"Same garden (Tocklai, Assam): Assam type 231 vs China type 157 mg/g (+47 %), Cambod 202; yu2020 also higher C, EC, ECG in var. assamica"
+var_assamica,egcg,0.5,±,A,CV1,sabhapondit2012 Table 1 vs yu2020 §Metabolite signatures,"Assam type ~127 vs China type ~84 mg/g (+51 %, derived) in one garden; yu2020 (136 Chinese accessions): EGCG 'stable among groups'"
+var_assamica,simple_catechins,0.5,±,A,CV1,yu2020 Table 3 vs sabhapondit2012 Table 1,"var. assamica: catechin ×6, EC ×2, GC ×2.3 (yu2020); EGC higher in var. sinensis (yu2020) but ×1.9 higher in Assam type (sabhapondit2012)"
+var_assamica,flavonol_glycosides,0.75,±,A,CV1,yu2020 Table 3 vs sabhapondit2012 §1,"Rutin ×4–8, quercetin 3-O-glucoside ×2.5–6, kaempferol rutinoside ×2.5–9 in var. assamica (yu2020); older work cited in sabhapondit2012 says these glycosides are absent from Assam type"
+var_assamica,caffeine,0,,A,CV1,yu2020 Fig 4f,No significant difference among the five genetic groups; caffeine is fixed by domestication
+var_assamica,theanine,0,,A,CV1,huang2023 Table 1,"var. sinensis 13.90 vs var. assamica 12.33 mg/g, n.s. (339 accessions, two years)"
+var_assamica,free_aa,-0.5,,A,CV1,huang2023 Table 1,"Arg 1.21 vs 1.70, Gln 1.80 vs 3.29 mg/g lower in var. assamica; sum of five main amino acids −16 % (derived)"
+var_assamica,theobromine,0.5,~,B,CV1,yu2020 Fig 4c,"Enriched in the var. assamica group (heatmap), similar in group 2"
+albino_cultivar,chlorophyll,-1.0,,A,CV2,"wang2014-ch §Results, Fig 1C","Yellow cultivar Zhonghuang 2: chlorophyll a ~14 %, b ~20 % of green Longjing 43; li2019-xx, liu2017, li2016-ab the same direction"
+albino_cultivar,theanine,1.0,,A,CV2,li2019-xx Table 1,"Xiaoxueya albino leaf 23.38 vs green leaf 8.40 mg/g (×2.8); higher also in Zhonghuang 2, Yu-Jin-Xiang, Anji Baicha (figures). Albino 3rd vs green 2nd leaf of the same shoot"
+albino_cultivar,free_aa,0.75,,A,CV2,li2019-xx Table 1,67.43 vs 38.74 mg/g (×1.74); polyphenol : amino-acid ratio 2.41 vs 7.31
+albino_cultivar,total_catechins,-0.75,,A,CV2,li2019-xx Table 1,94.71 vs 151.34 mg/g (−37 %); lower also in Yu-Jin-Xiang and Zhonghuang 2 (figures)
+albino_cultivar,egcg,-0.75,,A,CV2,li2019-xx Table 1,47.13 vs 89.55 mg/g (−47 %); ECG 8.44 vs 19.79; non-galloylated catechins no clear trend
+albino_cultivar,polyphenols,-0.75,,A,CV2,li2019-xx Table 1,162.16 vs 283.04 mg/g (−43 %)
+albino_cultivar,caffeine,-0.5,±,A,CV2,li2019-xx Table 1 vs liu2017 Fig 2,Xiaoxueya 24.34 vs 34.29 mg/g (−29 %); Yu-Jin-Xiang: caffeine unchanged vs green cultivar
+albino_cultivar,theobromine,-1.0,,A,CV2,li2019-xx Table 1,0.61 vs 1.80 mg/g (×0.34)
+albino_cultivar,flavonol_glycosides,0.75,~,B,CV2,liu2017 Fig 2,Quercetin 'tremendously higher' in pale Yu-Jin-Xiang leaves than in green Shu-Cha-Zao; flux diverted from catechins to flavonols
+purple_cultivar,anthocyanins,1.0,,A,CV3,hu2020 Table 3,"Purple hybrid B-2: 1,315 µg/g FW total anthocyanins (12 compounds), highest of five lines; the purple colour is anthocyanin"
+theobromine_type,caffeine,-1.0,,A,CV4,ying2023 Fig 1a; zeng2022 Table 3,"26 of 32 C. ptilophylla plants had no caffeine; C. gymnogyna 0 %, C. sinensis var. pubilimba 0.15 % mean, vs 2–5 % in ordinary tea"
+theobromine_type,theobromine,1.0,,A,CV4,ying2023 Fig 1a; zeng2022 Table 3,Theobromine 27–61 mg/g in caffeine-free C. ptilophylla vs 2.4–4.3 mg/g in C. sinensis (cited); > 90 % of purine alkaloids in wild relatives
+summer,theanine,-0.75,,A,HV1,gong2020 Fig 6b; zhu2023 Tables 1–2; zhang2020 Table 5,"Spring → summer ×0.56 (gong2020, Xinyang, HPLC) and ×0.55 (zhu2023, derived: theanine share × total amino acids). Exception: Mississippi, 9 cultivars mixed (zhang2020)"
+summer,free_aa,-0.5,,A,HV1,zhu2023 Table 2; liu2023-yh9 Table S2; ye2022 Table 1,Fresh leaf ×0.69 (zhu2023); −9 % in 42 paired commercial black teas (liu2023-yh9); ns to −8 % (ye2022)
+summer,total_catechins,0.5,,A,HV1,gong2020 Fig 4b; zhu2023 Table 2; liu2023-yh9 Table S3,"×1.34 (gong2020), ×1.54 (zhu2023), ×1.28 in 42 paired black teas (liu2023-yh9)"
+summer,egcg,0.75,,A,HV1,gong2020 Fig 4b,"98 → 140 mg/g, ×1.42 (log2 0.51)"
+summer,polyphenols,0.5,~,A,HV1,zhang2020 Fig 2D; liu2023-yh9 Table S2,Highest in summer for most Mississippi cultivars; +11 % in 42 paired black teas (higher in 26 of 42)
+summer,caffeine,0,±,A,HV1,zhang2020 Fig 2C; ye2022 Table 1 vs gong2020 Fig 5b; liu2023-yh9 Table S3,Up in all 9 Mississippi cultivars (zhang2020) and +13 to +33 % in Guangdong black tea (ye2022); no change in Xinyang (gong2020); −10 % in 42 paired commercial black teas (liu2023-yh9)
+summer,terpene_volatiles,-0.5,~,B,HV4,wang2022-hl Table 2,"Geraniol not detected in summer (0.43 % in spring), phenethyl alcohol 6.9 → 1.3 %, β-ionone lowest; relative peak areas only. Summer aroma scored lowest"
+autumn,theanine,0,±,A,HV2,gong2020 Fig 6b vs zhang2020 Table 5,"114 → 12 mg/g (×0.10) in Xinyang, where September shoots were coarse (gong2020); but fall was the theanine peak in 7 of 9 cultivars in Mississippi (zhang2020)"
+autumn,free_aa,-0.5,,A,HV2,yin2022 Table 1; huang2025 Table 2,"−7 % (Xinyang Maojian green tea, 4 dates per season); −16 % and −33 % (Sichuan white buds; 'autumn' = August)"
+autumn,caffeine,0.5,,A,HV2,huang2025 Table 2; yin2022 Table 1,"+35 % and +32 % (white buds, August); +4 % (green tea, Sep–Oct)"
+autumn,polyphenols,0.5,,A,HV2,huang2025 Table 2,+28 % and +31 % (two cultivars)
+autumn,leaf_sugars,-0.5,,A,HV2,huang2025 Table 2,"Soluble sugar −28 % and −19 % (log2 −0.48, −0.30)"
+autumn,terpene_volatiles,-0.5,,A,HV4,yin2022 Table 2; huang2025 Table 3,Geraniol −57 % (yin2022) and halved (huang2025); (Z)-jasmone ×0.13–0.24; linalool unchanged in both
+autumn,total_volatiles,0,±,B,HV4,huang2025 Fig 3 vs zheng2025 §2.4; wang2022-hl,"−25 to −31 % in autumn white tea (huang2025) but higher in autumn Tieguanyin (266 products, zheng2025) and more alcohols in autumn Laoshan green tea (wang2022-hl)"
+autumn,hotrienol,0,±,B,HV4,zheng2025 Fig 1C vs wang2022-hl Table 2,"Higher in spring Tieguanyin (zheng2025) but ×11 in autumn Laoshan green tea (relative %, wang2022-hl)"
+late_spring,free_aa,-0.5,,A,HV3,yin2022 §3.1,"24 Mar → 20 Apr: 2.01 → 1.66 % (−17 %, log2 −0.28)"
+late_spring,egcg,0.75,,A,HV3,yin2022 §3.1,"4.53 → 6.79 % (+50 %, log2 0.58)"
+late_spring,caffeine,0.25,,A,HV3,yin2022 §3.1,3.32 → 3.74 % (+13 %)
+late_spring,theanine,-0.5,~,B,HV3,li2019-th Fig 5B,Bud theanine peaks around 23 March and falls by 13 April in most of 13 cultivars; late-sprouting cultivars still rising; size in figure
+coarse_plucking,caffeine,-0.75,,C,HV6,aaqil2023 Table 2; hu2026 Fig 1I; wu2023-kucha Table 2,"Bud + 2 → bud + 4 leaves: 2.11 → 1.29 % (×0.61, review table of Kenyan data). Primary: 1 → 2 leaves −16 % (hu2026); bud → 4th leaf −25 % (wu2023-kucha)"
+coarse_plucking,terpene_volatiles,-0.5,,C,HV6,aaqil2023 Table 2,"Floral Group II volatiles (linalool, geraniol) 6.94 → 5.06 (−27 %) from bud + 2 to bud + 4 leaves"
+coarse_plucking,glv,0.25,,C,HV6,aaqil2023 Table 2,Grassy Group I volatiles 4.63 → 5.23 (+13 %); flavour index 1.50 → 0.97
+coarse_plucking,leaf_thickness,0.75,,C,HV6,aaqil2023 Table 2,Crude fibre 10.2 → 14.9 % (log2 0.54)
+coarse_plucking,free_aa,-0.25,,A,HV6,liu2026-tender Fig 2D; hu2026 Fig 1C,"Bud + 2 vs bud + 1 leaf: −11 % (liu2026-tender); −6 %, ns (hu2026)"
+coarse_plucking,polyphenols,-0.25,,A,HV6,hu2026 Fig 1A; liu2026-tender Fig 2E,"Bud + 2 vs bud + 1 leaf: −13 % (hu2026), −19 % (liu2026-tender)"
+stem_inclusion,theanine,1.0,,A,HV6,paiva2020 Table 5; wu2023-kucha Table 2,Stem 17.0 vs leaves 2.3–2.7 mg/g; bud + 2 leaves + stem 10.6 vs 2.7 mg/g without (×3.9) (paiva2020). Stem 28.1 vs leaves 11–14 mg/g (wu2023-kucha)
+stem_inclusion,free_aa,0.75,,A,HV6,paiva2020 Table 5,"With stem 43.8 vs 22.4 mg/g (×1.95, log2 0.96)"
+stem_inclusion,caffeine,0,±,A,HV6,paiva2020 Table 2 vs wu2023-kucha Table 2,"Stem 51.5 mg/g, the highest part (paiva2020, Azores) vs 21.2 mg/g, the lowest part (wu2023-kucha)"
+machine_harvest,total_catechins,-1.0,,B,HV7,zhou2024-mech §2.1; aaqil2023 Table 1,"Catechins among metabolites ≥ 50 % lower in 53 machine- vs 132 hand-picked Tieguanyin (relative MS; same site, same 5 days). Hand-held shears only −1 to −3 % (aaqil2023, citing Ravichandran 1998)"
+machine_harvest,flavonol_glycosides,-0.75,,B,HV7,zhou2024-mech Fig 4B,"Quercetin, kaempferol and myricetin glycosides and rutin ≥ 1.5-fold lower; the top markers of the sensory decline"
+machine_harvest,theanine,-0.5,~,B,HV7,zhou2024-mech Fig 4A,"Among the top-10 sensory markers, lower in low-grade products; size not given"
+plucking_interval,caffeine,-0.25,,C,HV8,aaqil2023 Table 2,5 → 11 day rounds: 4.4 → 3.81 % (−13 %); tasters 'very good' → 'fair'
+plucking_interval,leaf_thickness,0.75,,C,HV8,aaqil2023 Table 2,Crude fibre 6.7 → 10.15 % (log2 0.60)
+tree_age,egcg,-0.5,,A,HV9,yang2022 Table 2; chen2024-age,"Ancient (> 100 yr) vs modern garden −16 % (yang2022); lower in 60- vs 5-yr bushes (chen2024-age, relative). Opposite in wild C. tachangensis (shi2025)"
+tree_age,free_aa,0,±,A,HV9,yang2022 Table 1 vs yue2022 Fig 1; zhang2026,+22 % in ancient vs modern gardens (yang2022); −24 % in one cultivar and no change in another at 40 vs 7 yr (yue2022); hump peaking at 10 yr (zhang2026)
+tree_age,theanine,0,±,B,HV9,long2024; wei2026 vs shi2025; yue2022,"Highest in 1,000-yr-tree black tea (long2024), higher in forest tea (wei2026, relative); lower in 80- and 800-yr wild trees (shi2025); −40 % / +9 % in two cultivars (yue2022)"
+tree_age,caffeine,0,±,A,HV9,long2024 Table 1 vs yang2022 Table 1,"−19 % in 1,000-yr vs decades-old tree black tea (long2024) vs +6 % in ancient gardens (yang2022)"
+pruning,free_aa,-0.75,,A,HV10,li2022-unprune §3.2,"Pruned 7.22 vs unpruned 11.05 mg/g (×0.65, log2 −0.61); same plantations, 11 years apart in management"
+pruning,theanine,-0.5,~,A,HV10,li2022-unprune Fig 3A,Theanine significantly higher in unpruned trees; size in figure
+pruning,egcg,0.5,,A,HV10,li2022-unprune §3.2,"Pruned 21.6–24.5 vs unpruned 17.7–19.6 mg/g (≈ +23 %, derived)"
+pruning,flavonol_glycosides,0.5,~,B,HV10,li2022-unprune Fig 6B,27 flavonoids incl. kaempferol and flavone glycosides > 2-fold higher in pruned bushes (relative MS)
+pruning,yield,0.5,?,C,HV10,li2022-unprune Introduction,"Claim: yield falls once bushes are left to grow into trees, while price rises"
+withering,free_aa,0.5,,A,PR1,chen2020-wi Table 1; shan2023 Table 1,"Black tea: sum of free amino acids 10.9 → 14.4 mg/g after withering (+32 %, derived); Phe ×39, Leu ×34, Ile ×27 from protein breakdown. Green tea: 3.19 → 3.72 % at 70 % moisture (+17 %)"
+withering,theanine,-0.25,±,A,PR1,chen2020-wi Table 1 vs shan2023 Table 2,"Black tea: 6.87 → 5.28 mg/g (−23 %) during withering; green tea (Longjing, 0.5 → 11.5 h): ×1.16"
+withering,total_catechins,-0.25,,A,PR1,ntezimana2021 Table S2 (text),13.47 → 11.69 mg/g from 4 to 12 h withering (−13 %); green tea: no clear change (shan2023)
+withering,terpene_volatiles,0.5,±,A,PR1,ntezimana2021 Table 3; wu2023-sw Table 1,"∩: linalool 2.20 → 3.55 µg/g at 10 h (+61 %), then 2.53 at 12 h; sun-withered black tea best at 66–69 % moisture. Quality scores also ∩ (81.3 → 86.9 → 84.6)"
+sun_withering,terpene_volatiles,0.25,,A,PR2,wu2022-wt Table 1,"White tea, sun vs indoor withering: linalool 9.5 → 11.1, geraniol 30.0 → 35.3 (+17–18 %); flavour-dilution factor ×4; panel: more floral"
+oxidation,polyphenols,-0.75,,A,PR3,jiang2025 §3.3,Extra oxygen 0 → 3 h during fermentation: tea polyphenols 12.52 → 6.72 % (−46 %)
+oxidation,total_catechins,-1.0,~,B,PR3,chen2023-ox; jiang2025,"Catechins oxidise with first-order kinetics, k 0.15–0.49 (GCG, GC, EGC fastest); oxygen-limited (k vs O2 R² > 0.95)"
+oxidation,flavonol_glycosides,-0.25,,A,PR3,chen2023-ox §3,"Flavonol glycosides mostly oxidise far slower (rutin k 0.04, quercetin-3-glucoside 0.02 vs catechins 0.15–0.49), so they carry through into black tea"
+oxidation,theaflavins,0,±,B,PR3,zhu2022-fe Fig 4a; jiang2025 Fig 5,∩: theaflavins peak after ~3.5 h (25 °C) and then fall as they convert to thearubigins and theabrownins; extra oxygen raised them
+oxidation,thearubigins,0.75,~,B,PR3,jiang2025 Fig 5; zhu2022-fe Fig 4b,Most pronounced increase with oxygen; keep rising through fermentation at 25–30 °C
+oxidation,theabrownins,0.75,~,B,PR3,zhu2022-fe Fig 4c; jiang2025 Fig 5,"Rise through fermentation, fastest at 35 °C"
+oxidation,free_aa,0,,A,PR3,jiang2025 §3.3; chen2020-wi Table 1,"Oxygen treatment: 3.03 vs 2.97 %, n.s.; normal fermentation −13 % (13.4 → 11.7 mg/g, derived)"
+ferment_temp,theaflavins,-1.0,,A,PR4,li2024-ft Table 1,20 → 30 °C: 0.31 → 0.13 % (−58 %); also lower at 35 °C late in fermentation (zhu2022-fe)
+ferment_temp,thearubigins,-0.5,,A,PR4,li2024-ft Table 1,7.14 → 5.30 % (−26 %)
+ferment_temp,theabrownins,0,±,A,PR4,li2024-ft Table 1 vs zhu2022-fe Fig 4c,"7.36 vs 7.36 %, unchanged 20–30 °C (li2024-ft); rise faster at 35 °C (zhu2022-fe)"
+ferment_temp,polyphenols,-0.5,,A,PR4,li2024-ft Table 1,9.24 → 7.30 % (−21 %)
+ferment_temp,total_catechins,-0.75,,A,PR4,li2024-ft Table 1,2.19 → 1.44 % (−34 %)
+drying,theanine,-0.75,,A,PR5,chen2020-wi Table 1,4.62 → 2.56 mg/g (−45 %) in the drying step; fresh leaf → dry tea −63 %
+drying,free_aa,-0.75,,A,PR5,chen2020-wi Table 1,"11.7 → 6.8 mg/g (−42 %, derived); amino acids consumed by Maillard / Strecker reactions"
+pile_fermentation,polyphenols,-1.0,,A,ST1,ma2017-ss Table 1; wang2023-pe Fig 2,"37.9 → 10.6 % in 35 days (×0.28, ma2017-ss); 21.6 → 10.6 % in 36 days (×0.49, wang2023-pe)"
+pile_fermentation,egcg,-1.0,,A,ST1,ma2017-ss Table 1,59.7 → 1.0 mg/g (×0.02); ECG 39.6 → 0.6 mg/g; decreased in all four lines of chen2026-rp
+pile_fermentation,total_catechins,-1.0,,A,ST1,ma2017-ss Table 1; chen2026-rp Table S1,"All catechins to trace levels; EGC and EC rise briefly (day 7) from hydrolysis of galloylated catechins, then fall"
+pile_fermentation,free_aa,-1.0,,A,ST1,ma2017-ss Table 1; chen2026-rp,2.52 → 0.62 % (×0.25); decreased in all four lines of chen2026-rp
+pile_fermentation,caffeine,0,±,A,ST1,ma2017-ss Table 1 vs wang2023-pe Fig 2; chen2026-rp,"No change (28.5 → 30.5 mg/g, ma2017-ss) vs significant decrease (wang2023-pe); variable between lines (chen2026-rp)"
+pile_fermentation,theabrownins,1.0,,A,ST1,ma2017-ss Table 1; wang2023-pe Fig 2,"3.2 → 15.1 % (×4.7, ma2017-ss); 2.1 → 12.3 % (×5.8, wang2023-pe)"
+pile_fermentation,thearubigins,0,±,A,ST1,ma2017-ss Table 1; wang2023-pe vs chen2026-rp,"7.0 → 2.7 % (×0.38, ma2017-ss) and decreased (wang2023-pe) vs increased in all four lines (chen2026-rp)"
+pile_fermentation,theaflavins,0,±,A,ST1,ma2017-ss Table 1; wang2023-pe vs chen2026-rp,0.35 → 0.22 % (ma2017-ss) and decreased (wang2023-pe) vs increased (chen2026-rp)
+pile_fermentation,leaf_sugars,0,±,A,ST1,wang2023-pe Fig 2 vs chen2026-rp,"3.5 → 7.6 % (×2.2; fungal cellulases and pectinases, wang2023-pe) vs consumed by microbes in all four lines (chen2026-rp)"
+pile_fermentation,infusion_browning,1.0,,A,ST2,yang2025-pf Fig 1B–D; wang2023-pe Fig 1C,"Liquor L* 92.7 → 53.4, a* 0.6 → 39.5 over 60 days: yellow-green → red-brown"
+pile_fermentation,aged_aroma,1.0,,B,ST2,yang2025-pf Fig 1A; wang2023-pe Fig 1A,"Clean fragrance → musty (10–30 days) → sweet, aged, mellow (50–60 days); fresh → 'stale' aroma (panels)"
+fungal_flowering,egcg,-0.75,,A,ST3,ma2026-fu Fig 1g,"2.54 → 1.34 % (−47 %), 10 paired factory samples; all 8 catechins down"
+fungal_flowering,theanine,-0.75,,A,ST3,ma2026-fu Fig 1i,0.49 → 0.26 % (−47 %)
+fungal_flowering,free_aa,-0.75,,A,ST3,ma2026-fu Fig 1h,−38 %; all 19 amino acids lower
+fungal_flowering,polyphenols,-0.25,,A,ST3,ma2026-fu Fig 1,−13 %
+fungal_flowering,caffeine,0,,A,ST3,ma2026-fu Fig 1,No significant change
+aging_raw,free_aa,-0.75,,A,ST4,zhou2025-wt Table 3; ma2025-aa Table S2,White tea 6 yr vs new: 4.54 vs 7.24 % (−37 %); raw pu-erh: significant fall (P < 0.01)
+aging_raw,polyphenols,-0.5,~,B,ST4,ma2025-aa Table S2; xu2025-raw Fig S1; zhou2025-wt Table 3,Steady fall over 1–10+ years (raw pu-erh); −12 % in 6-yr white tea
+aging_raw,egcg,-0.5,~,B,ST4,ma2025-aa Table S2; xu2025-raw Fig S1,Galloylated catechins fall; CG and GCG rise (epimerisation)
+aging_raw,caffeine,0,,A,ST4,ma2025-aa Table S2; zhou2025-wt Table 3,"Unchanged (raw pu-erh, P > 0.05; white tea 4.96 vs 5.01 %)"
+aging_raw,theabrownins,0.5,~,B,ST4,xu2025-raw Fig S1,"Theaflavins, thearubigins and theabrownins rise steadily over 10 years"
+aging_raw,thearubigins,0.5,~,B,ST4,xu2025-raw Fig S1,Rise with storage years
+aging_raw,terpene_volatiles,-0.75,,A,ST6,zhou2025-wt Table 1; xu2025-raw Table S4; ma2025-aa Fig 1B,"Linalool 676 → 255 µg/kg (−62 %, 6-yr white tea); linalool OAV 41,900 → 26,100–29,100 (raw pu-erh); floral QDA down (P < 0.01)"
+aging_raw,aged_aroma,1.0,,A,ST6,ma2025-aa Fig 1B & 5F; wang2022-cw Fig 2C; xu2025-raw Table 2,"Woody, herbal, smoky QDA up (P < 0.01); 18 compounds recombined into the aged note; compressed white tea stale after 3 yr"
+aging_raw,infusion_browning,0.75,~,B,ST4,xu2025-raw Table 2; ma2025-aa,Liquor yellow-green → yellow → orange after 7+ years
+aging_ripe,polyphenols,-0.75,,A,ST5,bo2026-9y Table 2; zheng2026-ra,7.71 → 4.41 % over 1 → 9 yr (×0.57); hump peaking at 10–15 yr in zheng2026-ra
+aging_ripe,egcg,-0.75,,A,ST5,bo2026-9y Table 2,0.43 → 0.27 mg/g (log2 −0.67); ECG 0.52 → 0.33
+aging_ripe,free_aa,-0.5,,A,ST5,bo2026-9y Table 2; zheng2026-ra Table S2,0.55 → 0.40 % (−27 %); 1980s samples 1.39 % vs 1.69 % at 10–15 yr; umami 5.0 → 2.5
+aging_ripe,caffeine,-0.25,,A,ST5,zheng2026-ra; bo2026-9y Table 2,4.15 → 3.29 % from 2 yr to the 1980s (−21 %); ≈ stable over 1–9 yr (bo2026-9y)
+aging_ripe,thearubigins,1.0,,A,ST5,bo2026-9y Table 2,2.17 → 6.10 % (×2.8)
+aging_ripe,theabrownins,0,,A,ST5,bo2026-9y Table 2,Stable at ~14 % over 9 years
+aging_ripe,aged_aroma,0.5,,B,ST6,bo2026-9y Table 3; li2026-rs Table 1,"1,2,3-trimethoxybenzene ROAV 11.6 → 15.8; cedrol (woody) rises; stale aroma 'purifies'"
+shelf_time,total_catechins,-1.0,,B,ST7,li2024-hs §3,"187 → 74–85 mg/g within 360 days in sealed foil (×0.40–0.45), most in the first 90 days; caffeine unchanged"
+storage_temp,total_catechins,-0.25,~,B,ST7,li2024-hs §3; zhao2024-gt Fig 2,"25 °C vs 4 °C after a year: 74 vs 85 mg/g (−13 %); EC, ECG, GCG lower at 40 °C, EGCG not (zhao2024-gt)"
+storage_temp,chlorophyll,-0.5,~,B,ST7,zhao2024-gt Abstract & §3.1,Only tea kept at −20 °C retained its emerald colour after 12 months
+visible_damage,ppo,0.5,?,C,B5,scott2020 citing Liao 2019,"Damage raises polyphenol oxidase activity, which oxidises catechins to theaflavins and thearubigins (claimed)"
+ppo,egcg,-0.5,?,C,B5,scott2020 (chain B5),PPO oxidises EGCG and the other catechins; seen as EGCG ↓ with damage (scott2020 Fig 5)
+ppo,theaflavins,0.5,?,C,B5,scott2020 citing Liao 2019,"PPO turns catechins into theaflavins (claimed; the black-tea mechanism, processing.md PR3)"
+ppo,thearubigins,0.5,?,C,B5,scott2020 citing Liao 2019,Oxidation products polymerise to brown thearubigins (claimed)
+machine_harvest,coarse_plucking,0.5,?,C,HV7,liu2026-pick,Reciprocating cutters take broken shoots and old leaves with the tip (review)
+machine_harvest,stem_inclusion,0.5,?,C,HV7,liu2026-pick,Cutters take stems with the leaf (review)
+intercropping,temperature,-0.5,?,C,S12,wu2025 §5 citing ref. 124,Tea–forest intercropping (medium density): canopy −5.5 °C
+intercropping,humidity,0.25,?,C,S12,wu2025 §5 citing ref. 124,Canopy humidity +6.6 %
+summer,heat,0.75,,B,HV1,zhu2023,"August canopy 39–40 °C from 10:00 to 14:00 (Hefei), inside the heat-stress range (> 35 °C); see harvest.md cross-link 1"
+leafhopper_short,callose,0.5,~,B,B11,chen2020 Fig 8c,Leafhopper infestation (15 adults per plant, leaves taken after 12 h) induced callose ('basal and TLH-induced callose contents'); (E)-nerolidol raised it further; size only in the figure

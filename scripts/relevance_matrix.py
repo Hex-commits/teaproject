@@ -28,6 +28,7 @@ import build_matrix as bm
 import compact_matrix as cm
 
 WEAKNESS = {"": 0, "~": 1, "?": 2}
+POST_HARVEST = {"processing", "brewing", "storage"}
 
 
 def load_csv(name):
@@ -72,13 +73,21 @@ def self_edges(edges, nodes):
 
 
 def propagate(edges, weights, nodes):
-    """Return {(cause, outcome): {'v','marker','paths','offsetting'}} for detailed causes."""
+    """Return {(cause, outcome): {'v','marker','paths','offsetting'}} for detailed causes.
+
+    Causes that act after harvest (POST_HARVEST categories) cannot change yield or pest
+    pressure, so their paths into grower outcomes are dropped.
+    """
+    grower = {o["id"] for o in load_csv("outcomes.csv") if o["audience"] == "grower"}
     by_node = defaultdict(list)
     for w in weights:
         by_node[w["node"]].append(w)
     paths = defaultdict(list)
     for e in edges + self_edges(edges, nodes):
+        post_harvest = nodes[e["cause"]]["category"] in POST_HARVEST
         for w in by_node.get(e["effect"], []):
+            if post_harvest and w["outcome"] in grower:
+                continue
             x = float(e["value"]) * float(w["weight"])
             paths[(e["cause"], w["outcome"])].append({"x": x, "edge": e, "w": w})
     cells = {}

@@ -1,0 +1,276 @@
+{
+ "ferment-title": [
+  {
+   "doi": "10.3390/foods15101729",
+   "pmcid": "PMC13205800",
+   "title": "Effects of Exogenous Tannase and Papain on the Flavor Quality of Black Tea During Fermentation.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods15101760",
+   "pmcid": "PMC13205958",
+   "title": "Classification of Different Fermentation Stages of Black Tea Using a Lightweight CNN Optimized by Knowledge Distillation.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103975",
+   "pmcid": "PMC13208830",
+   "title": "Exploring the combined effect of fermentation time, and first drying temperature on black tea flavor profile characterized by GC-MS and GC-IMS.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/molecules30030452",
+   "pmcid": "PMC11820008",
+   "title": "Theaflavins Are Improved by the Oxidation of Catechins in Tannase Treatment During Black Tea Fermentation.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41538-025-00516-6",
+   "pmcid": "PMC12334655",
+   "title": "Convolutional neural network based on transfer learning for discriminating the fermentation degree of black tea.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/foods14152736",
+   "pmcid": "PMC12346489",
+   "title": "Increased Oxygen Treatment in the Fermentation Process Improves the Taste and Liquor Color Qualities of Black Tea.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102885",
+   "pmcid": "PMC12357286",
+   "title": "Effect of porphyrin structure on aroma sensing response based on DFT: A case study of black tea fermentation.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2024.1498605",
+   "pmcid": "PMC11576308",
+   "title": "Effect of fermentation temperature on the non-volatile components and <i>in vitro</i> hypoglycemic activity of Jinxuan black tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100615",
+   "pmcid": "PMC10039259",
+   "title": "Structural insight into polyphenol oxidation during black tea fermentation.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fmicb.2023.1287802",
+   "pmcid": "PMC10750952",
+   "title": "Metabolic improvements of novel microbial fermentation on black tea by <i>Eurotium cristatum</i>.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3390/foods12081726",
+   "pmcid": "PMC10138149",
+   "title": "Effect of Fermentation Humidity on Quality of Congou Black Tea.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12193702",
+   "pmcid": "PMC10572315",
+   "title": "Re-Rolling Treatment in the Fermentation Process Improves the Aroma Quality of Black Tea.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101143",
+   "pmcid": "PMC10837478",
+   "title": "Re-rolling treatment in the fermentation process improves the taste and liquor color qualities of black tea.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 8,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1186/s40643-023-00686-9",
+   "pmcid": "PMC10991964",
+   "title": "Optimization of tannase production by Aspergillus glaucus in solid-state fermentation of black tea waste.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Bioresources and bioprocessing"
+  },
+  {
+   "doi": "10.3390/nu16070998",
+   "pmcid": "PMC11013065",
+   "title": "Microbial Fermentation Enhances the Effect of Black Tea on Hyperlipidemia by Mediating Bile Acid Metabolism and Remodeling Intestinal Microbes.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Nutrients"
+  }
+ ],
+ "steps-title": [
+  {
+   "doi": "10.1039/d5ra08177g",
+   "pmcid": "PMC12780732",
+   "title": "Detection of polyphenols-to-amino acids ratio in Wuyi Rock Tea &lt;i&gt;via&lt;/i&gt; CARS-PLSR processing of near infrared spectroscopy.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "RSC advances"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1886403",
+   "pmcid": "PMC13447350",
+   "title": "Impacts of fixation processing workflows on the volatile and non-volatile metabolomic profiles of Gougunao green tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102461",
+   "pmcid": "PMC12020909",
+   "title": "The distribution of catechins and their derivatives among 114 &lt;i&gt;Camellia&lt;/i&gt; plants and their correlation in different species and tea-processing suitability.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.103347",
+   "pmcid": "PMC12719175",
+   "title": "Characterization of volatiles in tea leaf cuticular wax during white tea processing across distinct climatic regions.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/plants15142125",
+   "pmcid": "PMC13414789",
+   "title": "Effects of Optimized Key Processing Parameters on Macro-Compositions and Volatile Organic Compounds in High-Altitude Oolong Tea (&lt;i&gt;Camellia sinensis&lt;/i&gt; (L.) O. Kuntze).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103991",
+   "pmcid": "PMC13213778",
+   "title": "Using comprehensive two-dimensional liquid chromatography to unveil and mitigate the bidirectional quantification biases of non-volatile compounds in Chinese black tea processing.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1038/s41538-025-00628-z",
+   "pmcid": "PMC12722236",
+   "title": "Metabolomics and sensomics reveal non-volatile flavor dynamics in summer-autumn steamed green tea flakes processing.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 4,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/foods12234334",
+   "pmcid": "PMC10706478",
+   "title": "Optimizing Processing Techniques of Oolong Tea Balancing between High Retention of Catechins and Sensory Quality.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13233968",
+   "pmcid": "PMC11641255",
+   "title": "Analysis of the Changes in Volatile Components During the Processing of Enshi Yulu Tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101969",
+   "pmcid": "PMC11584953",
+   "title": "Correlation analysis between key volatile compounds and core functional bacterial community during Sichuan black tea processing.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods13193108",
+   "pmcid": "PMC11475071",
+   "title": "Dynamic Change of Volatile Fatty Acid Derivatives (VFADs) and Their Related Genes Analysis during Innovative Black Tea Processing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101155",
+   "pmcid": "PMC10869310",
+   "title": "Analysis of aroma precursors in Jinmudan fresh tea leaves and dynamic change of fatty acid volatile during black tea processing.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 13,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1002/fsn3.4374",
+   "pmcid": "PMC11521720",
+   "title": "Characterization of the volatile components in the processing of &lt;i&gt;Citri Exocarpium Rubrum&lt;/i&gt; black tea based on HS-SPME and GC/MS.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.3390/foods13050728",
+   "pmcid": "PMC10930892",
+   "title": "Uncovering the Dynamic Alterations of Volatile Components in Sweet and Floral Aroma Black Tea during Processing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ]
+}

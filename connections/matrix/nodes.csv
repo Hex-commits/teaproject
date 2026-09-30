@@ -4,7 +4,7 @@ excess_light,HI-LIGHT,Light above photosynthetic optimum,light,excess light|high
 uvb,UV-B,UV-B exposure,light,uv|uv-b|ultraviolet|ultraviolet b
 flush_growth,FLUSH,New flush growing over older leaves,plant-state,flush growth|first flush growth|new shoot canopy
 leaf_age,LEAF-AGE,Leaf age (lower position on the shoot),plant-state,leaf age|leaf maturity|leaf position|older leaf|mature leaf position
-chlorophyll,CHL,Chlorophyll content,plant-state,chlorophyll|chl|albino|chlorina|leaf greenness
+chlorophyll,CHL,Chlorophyll content,plant-state,chlorophyll|chl|leaf greenness
 photosynthesis,PHOTOSYN,Photosynthesis (net rate / capacity),plant-state,photosynthesis|net photosynthesis|photosynthetic rate|photosynthetic capacity|pn|pmax|carbon assimilation|photoinhibition
 bud_break,BUDBREAK,Bud break / active flushing (opposite of dormancy),plant-state,bud break|bud flush|sprouting|bud sprouting|flushing|dormancy|bud dormancy|banjhi|dormancy release
 leaf_thickness,THICK,Leaf thickness / toughness,plant-state,leaf thickness|thick leaves|leaf toughness|tough leaves|thicker leaves
@@ -34,7 +34,7 @@ photoperiod_short,SHORT-DAY,Short days (< ~11 h),climate,short days|short photop
 altitude,ALT,Altitude (higher),climate,altitude|elevation|high altitude
 sunshine,SUN-HRS,Sunshine hours (more; less cloud),climate,sunshine hours|sunshine duration|bright sunshine|sunny weather|cloud cover
 leaf_wetness,LEAF-WET,Leaf wetness duration (longer),climate,leaf wetness|surface wetness|leaf wetness duration|wet leaf surface|dew duration
-summer,SUMMER,Summer harvest (vs spring),climate,summer|summer harvest|summer tea|season summer
+summer,SUMMER,Summer harvest (vs spring),harvest,summer|summer harvest|summer tea|season summer
 soil_ph,SOIL-PH,Soil pH (higher; tea range ~3.3–6.5),soil,soil ph|soil acidity|soil acidification|acid soil|rhizosphere ph
 soil_fertility,SOIL-FERT,"Soil fertility (organic matter, available N and P)",soil,soil fertility|soil organic matter|soil nutrients|available nitrogen|available phosphorus
 plantation_age,MONOCROP,Years of continuous tea monoculture (soil sickness),soil,plantation age|continuous monoculture|monocropping|soil sickness|replant problem|consecutive cropping
@@ -65,7 +65,7 @@ bound_aroma,,Bound aroma precursors (glycosides),aroma,glycosidically bound vola
 total_volatiles,,Total volatiles (overall aroma load),aroma,total volatiles|volatile content|aroma intensity|total aroma compounds
 sa,,Salicylic acid,signal,salicylic acid|sa
 glutathione,,Glutathione,defence,glutathione|gsh
-ppo,,Polyphenol oxidase activity,defence,ppo|polyphenol oxidase
+ppo,PPO,Polyphenol oxidase activity,defence,ppo|polyphenol oxidase
 callose,,Callose,defence,callose
 lignin,,Lignin,defence,lignin|lignification
 wax_alkanes,,Cuticular wax alkanes,defence,wax alkanes|cuticular wax|c29 alkanes
@@ -77,3 +77,33 @@ grey_blight,GREY-BLT,Grey blight infection (Pestalotiopsis-like fungi; wounded m
 bud_sugars,,Soluble sugars in the bud,phenology,bud sugars|soluble sugars|sugar reserves in bud
 shoot_growth,,Shoot growth (rate / weight),phenology,shoot growth|shoot extension|shoot weight|shoot biomass|leaf appearance rate
 yield,,Yield,phenology,yield|leaf yield|harvest
+water_alkalinity,ALK-W,Brewing-water alkalinity / pH (bicarbonate),brewing,water alkalinity|water ph|alkaline water|bicarbonate|brewing water ph
+water_minerals,HARD-W,"Brewing-water hardness and minerals (Ca, Mg, dissolved solids)",brewing,water hardness|hard water|mineral water|water minerals|mineralisation|total dissolved solids|calcium in water|magnesium in water
+water_iron,IRON-W,Iron in brewing water,brewing,iron in water|water iron|ferric iron|ferrous iron
+infusion_browning,,Browning / darkening of the infusion,infusion,infusion browning|darker infusion|infusion darkening|autoxidation browning
+infusion_turbidity,,"Haze, tea cream and surface film (scum)",infusion,turbidity|tea cream|tea scum|tea film|cloudiness|haze
+var_assamica,ASSAMICA,"Assam-type genotype (var. assamica, large leaf; vs China type / var. sinensis)",genotype,assamica|assam type|var. assamica|large-leaf variety|cambod
+albino_cultivar,ALBINO,Albino / yellow-leaf cultivar (chlorophyll-deficient shoots; vs green leaves),genotype,albino|chlorina|albino cultivar|yellow-leaf cultivar|white-leaf cultivar|anji baicha|huangjinya
+purple_cultivar,PURPLE,Purple-leaf cultivar (anthocyanin-rich shoots),genotype,purple tea|purple-leaf cultivar|zijuan
+theobromine_type,NO-CAF,"Theobromine-type genotype (caffeine-free relatives: cocoa tea, wild Camellia)",genotype,caffeine-free tea|cocoa tea|camellia ptilophylla|hongyacha|low-caffeine genotype
+autumn,AUTUMN,Autumn harvest (vs spring),harvest,autumn|autumn harvest|autumn tea|fall harvest|season autumn
+late_spring,LATE-SPR,Later pick within the spring flush (weeks after the first pluck),harvest,late spring pick|later spring picking|within spring season
+coarse_plucking,COARSE,Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2),harvest,coarse plucking|coarse leaf|plucking standard coarse
+stem_inclusion,STEMS,Stems (internodes) kept in the plucked leaf,harvest,stems kept|internodes|stem inclusion|tea stems
+machine_harvest,MACHINE,Machine harvesting (non-selective cutter) instead of hand plucking,harvest,machine harvesting|mechanical harvesting|machine plucking|mechanized harvest
+tree_age,TREE-AGE,Tree age (old or ancient trees vs young bushes),plant-state,tree age|ancient trees|old tea trees|ancient tea tree|plant age|stand age
+withering,WITHER,Withering degree / time (more moisture loss),processing,withering|withering degree|withering time|wither|moisture loss
+sun_withering,SUN-WITHER,Sun or light withering (vs indoor),processing,sun withering|solar withering|light withering|sunlight withering
+oxidation,OXID,"Oxidation extent in black-tea fermentation (longer, more oxygen)",processing,oxidation|fermentation time|oxidation time|oxygen supply|degree of fermentation
+ferment_temp,FERM-TEMP,"Fermentation temperature (higher, ~20–35 °C)",processing,fermentation temperature|oxidation temperature
+drying,DRYING,Drying / firing (black tea),processing,drying|firing|final drying
+theaflavins,,"Theaflavins (orange, 'bright' black-tea pigment)",taste,theaflavins|theaflavin|tf|tfs
+thearubigins,,Thearubigins (red-brown black-tea pigment),taste,thearubigins|thearubigin|tr|trs
+theabrownins,,Theabrownins (dark brown polymers),taste,theabrownins|theabrownin|tb|tbs
+pile_fermentation,PILE-FERM,"Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days)",storage,pile fermentation|wodui|ripe pu-erh fermentation|dark tea fermentation|solid-state fermentation of tea|post-fermentation
+fungal_flowering,FLOWERING,Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum),storage,flowering process|golden flower|eurotium cristatum|aspergillus cristatus|fu brick fermentation
+aging_raw,AGE-RAW,"Years of storage: raw pu-erh, white and other unfermented teas",storage,raw pu-erh storage|aged white tea|aged raw tea|storage years raw pu-erh|vintage raw tea
+aging_ripe,AGE-RIPE,Years of storage: ripe pu-erh and dark teas (already fermented),storage,ripe pu-erh storage|aged ripe pu-erh|aged dark tea|storage years ripe pu-erh|vintage dark tea
+shelf_time,SHELF,"Months on the shelf (green tea, sealed)",storage,shelf life|shelf time|green tea storage time|months of storage
+storage_temp,STORE-T,Warmer storage (green tea; room / 40 °C vs refrigerated / frozen),storage,storage temperature|warm storage|refrigerated storage|cold storage of tea
+aged_aroma,,"Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)",aroma,aged aroma|stale aroma|woody aroma|chen xiang|methoxybenzenes|trimethoxybenzene

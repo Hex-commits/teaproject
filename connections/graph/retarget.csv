@@ -1,0 +1,17 @@
+source,target,new_source,new_target,edge_type,note
+chlorophyll,free_aa,chlorophyll,free_aa,association,Cross-cultivar co-variation (albino vs green); not a mechanism. Excluded from causal paths
+chlorophyll,theanine,chlorophyll,theanine,association,Cross-cultivar co-variation (albino vs green); not a mechanism. Excluded from causal paths
+chlorophyll,total_catechins,chlorophyll,total_catechins,association,Cross-cultivar co-variation; not a mechanism. Excluded from causal paths
+free_aa,outcome:pest,free_aa,leafhopper_pressure,effect,The claim is about leafhoppers (amino-acid-rich leaves attract them)
+polyphenols,outcome:pest,polyphenols,leafhopper_pressure,effect,The claim is about leafhoppers (polyphenols deter them)
+leaf_thickness,outcome:pest,leaf_thickness,leafhopper_pressure,effect,The claim is about leafhoppers (tough leaves are harder to pierce)
+callose,outcome:pest,callose,leafhopper_pressure,effect,The claim is about leafhoppers (callose seals stylet insertion sites)
+lignin,outcome:pest,lignin,leafhopper_pressure,effect,The claim is about leafhoppers (physical barrier)
+leafhopper_pressure,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of edge
+blister_blight,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of edge
+leaf_spot,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of edge
+anthracnose,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of edge
+grey_blight,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of edge
+yield,outcome:yield,,,drop,Identity ('Same thing'): the yield node is itself the grower outcome
+shoot_growth,outcome:yield,shoot_growth,yield,relevance,Retargeted to the yield node (outcome:yield merged into it)
+bud_break,outcome:yield,bud_break,yield,relevance,Retargeted to the yield node (outcome:yield merged into it)

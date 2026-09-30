@@ -1,0 +1,27 @@
+source,target,relation,sign,document,tier,note
+theanine,free_aa,part_of,1,definition,D,Theanine is the largest free amino acid (> 40–60 % of the total)
+egcg,total_catechins,part_of,1,definition,D,EGCG is one of the eight catechins
+simple_catechins,total_catechins,part_of,1,definition,D,C / EC / EGC are catechins
+total_catechins,polyphenols,part_of,1,definition,D,Catechins are 70–80 % of tea polyphenols
+flavonol_glycosides,polyphenols,part_of,1,definition,D,Flavonol glycosides are polyphenols
+anthocyanins,polyphenols,part_of,1,definition,D,Anthocyanins are polyphenols
+hotrienol,terpene_volatiles,part_of,1,definition,D,Hotrienol is a monoterpene alcohol
+farnesene,terpene_volatiles,part_of,1,definition,D,α-Farnesene is a sesquiterpene
+terpene_volatiles,total_volatiles,part_of,1,definition,D,Part of the total volatile load
+glv,total_volatiles,part_of,1,definition,D,Part of the total volatile load
+aged_aroma,total_volatiles,part_of,1,definition,D,Part of the total volatile load
+leafhopper_pressure,outcome:pest,part_of,1,definition,D,The pest-and-disease outcome is the aggregate of these nodes
+blister_blight,outcome:pest,part_of,1,definition,D,The pest-and-disease outcome is the aggregate of these nodes
+leaf_spot,outcome:pest,part_of,1,definition,D,The pest-and-disease outcome is the aggregate of these nodes
+anthracnose,outcome:pest,part_of,1,definition,D,The pest-and-disease outcome is the aggregate of these nodes
+grey_blight,outcome:pest,part_of,1,definition,D,The pest-and-disease outcome is the aggregate of these nodes
+total_catechins,theaflavins,precursor_of,1,chen2023-ox,C,Catechins oxidise to theaflavins during fermentation (processing.md PR3)
+theaflavins,thearubigins,precursor_of,1,zhu2022-fe,C,Theaflavins convert onward to thearubigins after ~3.5 h (processing.md PR3)
+thearubigins,theabrownins,precursor_of,1,zhu2022-fe,C,Thearubigins polymerise to theabrownins (processing.md PR3; storage.md cross-link 1)
+bound_aroma,terpene_volatiles,precursor_of,1,niu2025,C,Glycoside-bound linalool / geraniol are released during processing (bug-bitten.md B3)
+theobromine,caffeine,precursor_of,1,yu2020,C,Caffeine synthase (TCS) methylates theobromine to caffeine; blocked in theobromine-type plants (cultivar.md CV4)
+bud_break,flush_growth,implies,1,definition,D,A new flush grows only after bud break
+coarse_plucking,leaf_age,implies,1,definition,D,Bud + 3–4 leaves includes older leaves than bud + 1–2
+intercropping,shade,implies,1,definition,D,Intercropped trees shade the bushes
+leafhopper_pressure,leafhopper_long,implies,1,bug-bitten.md B12,D,More leafhoppers means more and longer feeding; B12 treats leafhopper numbers as the driver of bug-bitten intensity
+leafhopper_pressure,leafhopper_short,implies,1,bug-bitten.md B12,D,More leafhoppers means more short-term feeding as well
