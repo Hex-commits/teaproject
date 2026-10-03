@@ -40,6 +40,19 @@ def split_row(line):
     return [clean(c) for c in cells]
 
 
+def subject(finding):
+    """Return the part of 'X → Y' before the first arrow outside parentheses, or '' if there is none."""
+    depth = 0
+    for i, ch in enumerate(finding):
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth = max(0, depth - 1)
+        elif depth == 0 and finding.startswith(" → ", i):
+            return finding[:i]
+    return ""
+
+
 def is_separator(cells):
     """Return True for a header separator row like |---|:--:|."""
     return all(re.fullmatch(r":?-{2,}:?", c) for c in cells if c) and any(cells)
@@ -167,8 +180,8 @@ def export_file(path, readme=False):
                         other.append(f"{header}: {cell}")
                 if not rec["finding"]:
                     rec["finding"] = last_finding
-                elif rec["finding"].startswith("→") and " → " in last_finding:
-                    rec["finding"] = last_finding.split(" → ")[0] + " " + rec["finding"]
+                elif rec["finding"].startswith("→") and subject(last_finding):
+                    rec["finding"] = subject(last_finding) + " " + rec["finding"]
                 last_finding = rec["finding"]
                 if rec["conditions"].lower().rstrip(".") in ("same", "as above"):
                     rec["conditions"] = last_conditions

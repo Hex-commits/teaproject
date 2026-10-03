@@ -227,6 +227,8 @@ button.badge:hover { color: var(--ink); border-color: var(--box-line); }
 .tallies { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
 .tally { display: inline-flex; gap: 6px; align-items: center; }
 .verdict { margin: 0; font-size: 14px; }
+.review { margin: 0; font-size: 13px; line-height: 1.5; color: var(--muted); }
+.rtag { display: inline-block; margin-right: 4px; padding: 0 7px; border: 1px solid currentColor; border-radius: 999px; color: var(--conflict); font-size: 11.5px; font-weight: 600; white-space: nowrap; }
 .btns { display: flex; flex-wrap: wrap; gap: 6px; }
 .btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 5px 10px; cursor: pointer; font-size: 12.5px; }
 .btn:hover { background: var(--surface-2); }
@@ -354,6 +356,11 @@ for (const c of D.claims) {
   PAIRS.get(id).claims.push(c);
   PAIR_OF.set(c.id, PAIRS.get(id));
 }
+const REVIEW_LABEL = {resolved: "Resolved", leaning: "Leans one way", range: "Depends on the range", context: "Depends on the setting", weak: "Weak evidence", genuine: "Unexplained", removed: "Conflict removed"};
+/** The conflict-review verdict for a link, or null. */
+const reviewOf = p => p.assoc ? null : (D.reviews?.[`${p.s}|${p.t}`] ?? null);
+/** A small verdict tag, with the leaning when there is one. */
+const reviewTag = rv => `<span class="rtag">${rv.v === "leaning" && rv.l ? `Leans ${esc(rv.l)}` : esc(REVIEW_LABEL[rv.v] ?? rv.v) + (rv.l && rv.l !== "none" ? ` · leans ${esc(rv.l)}` : "")}</span>`;
 
 const NEIGHBOURS = new Map(D.nodes.map(n => [n.id, new Set()]));
 for (const p of PAIRS.values()) { NEIGHBOURS.get(p.s)?.add(p.t); NEIGHBOURS.get(p.t)?.add(p.s); }
@@ -735,8 +742,8 @@ function contestedHTML() {
   }
   rows.sort((a, b) => b.s.n - a.s.n || shortOf(a.p.s).localeCompare(shortOf(b.p.s)));
   return `<div class="p-head"><span class="eyebrow">Where papers disagree</span><h2>${plural(rows.length, "contested link")}</h2></div>
-    <p class="p-text">Papers point in different directions, or one finds an effect and another none. Pick one to compare the papers side by side.</p>
-    <div class="rows">${rows.map(r => `<button type="button" class="row" data-pair="${esc(r.p.id)}"><span class="sg mixed">±</span><span class="who">${esc(shortOf(r.p.s))} → ${esc(shortOf(r.p.t))}<small>${esc(topicOf(r.p.s)?.label ?? "")}</small></span><span class="meta">${plural(r.s.n, "paper")}</span></button>`).join("")}</div>`;
+    <p class="p-text">Papers point in different directions, or one finds an effect and another none. Each link carries the verdict of the conflict review. Pick one to compare the papers side by side.</p>
+    <div class="rows">${rows.map(r => { const rv = reviewOf(r.p); return `<button type="button" class="row" data-pair="${esc(r.p.id)}"><span class="sg mixed">±</span><span class="who">${esc(shortOf(r.p.s))} → ${esc(shortOf(r.p.t))}<small>${esc(topicOf(r.p.s)?.label ?? "")}${rv ? ` · ${esc(REVIEW_LABEL[rv.v] ?? rv.v)}` : ""}</small></span><span class="meta">${plural(r.s.n, "paper")}</span></button>`; }).join("")}</div>`;
 }
 
 /** Trace result: the nodes reached, grouped by topic, with their distance in steps. */
@@ -852,8 +859,10 @@ function pairHTML(pid, focusClaim) {
   else if (s.verdict === "mixed") verdict = `Papers disagree on how ${S} changes ${T}.`;
   else verdict = `${s.n > 1 ? plural(s.n, "paper") + " agree" : "One paper"}: ${S} ${VERDICT[s.verdict].say} ${T}.`;
   const hiddenN = p.claims.length - claims.length;
+  const rv = reviewOf(p);
   return `${backBtn()}<div class="p-head"><span class="eyebrow">Link</span><h2><button type="button" class="lnk" data-node="${esc(p.s)}">${S}</button> → <button type="button" class="lnk" data-node="${esc(p.t)}">${T}</button></h2></div>
     <p class="verdict">${verdict}</p>
+    ${rv ? `<p class="review">${reviewTag(rv)} ${esc(rv.x)}</p>` : ""}
     ${tallies ? `<div class="tallies">${tallies}</div>` : ""}
     <div class="claims">${claims.map(c => claimHTML(c, c.id === focusClaim)).join("")}</div>
     ${hiddenN ? `<p class="p-note">${plural(hiddenN, "more claim")} hidden by the evidence filter.</p>` : ""}`;

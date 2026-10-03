@@ -794,3 +794,146 @@ TEMPERATURE / THERMAL TIME
 # luo2026-100 (Foods; one 1920 raw pu-erh, one 1999 raw, one 2024 ripe; untargeted; n=1 per age) — century-old tea enriched in hydrolysable tannins, sucrose; simpler bacterial community. Anecdotal, text only
 # hu2022-mf (Front Nutr review) — fermentation lowers polyphenols (catechins -> theabrownins), bitterness, astringency; Aspergillus niger, Eurotium cristatum, yeasts, Bacillus as main agents. Tier C
 # zheng2024-an (Molecules; A. niger inoculated vs natural pu-erh fermentation) — inoculation changed 200 metabolites (mostly amino-acid pathways) and raised Bacillales/Pseudomonas; no sensory; text only
+
+# ---- Tea types: processing routes (theme 16, 2026-09-30; open access; Europe PMC search) ----
+# li2023-six (re-read for the routes; six types from Mingke No.1; Food Chem X)
+- Methods give the model routes: green = spread 6 h → fix 280 °C 4–5 min → roll 40 min → dry 110 / 80 °C; yellow = green route + yellowing 45 °C, 70 % RH, 10 h under wet cloth; dark = finished green tea re-wetted to ~29 % water, piled 110 cm, 30 days; white = wither 72 h at 25–28 °C, 67–80 % RH → dry 60 °C; oolong = indoor wither 6 h → 3 turnings (1, 4, 8 min) with 1, 2, 8 h rests → fix → roll 20 min → dry; black = wither 12 h → roll 60 min → ferment 28 °C 90 % RH 4 h → dry.
+- PCA: the leaf after the defining step sits closest to the finished tea (green: fixing; yellow: yellowing; dark: pile fermentation; oolong: turning-over; black: fermentation; white: long withering).
+- EGCG loss by step: fermentation > pile fermentation > turning-over > long withering > yellowing > fixing (no significant change in green tea). Simple catechins and gallic acid rise in the damp-heat steps.
+- Dark tea raw material 6.17 % water → 29.87 % after humidifying. Theanine high in green and yellow, low in white; caffeine highest in white. Tier B (supplementary tables), A for the methods and Table 1 panel.
+# gui2023-steam (steamed green tea, Longjing 43, Enshi; widely targeted metabolomics; Foods)
+- Route: wither ~4 h at 20–25 °C → steam + hot air 40–50 s (steam 3.8–4.0 MPa, air 520–550 °C) → dewater 150–180 °C 40–50 s → roll 40 min → dry to ~45 % water → shape at 90–110 °C → 90 °C to 25 % → dry 90–100 °C to < 6 %.
+- 735 metabolites; 256 changed. Steaming changed 206 (109 up, 97 down), rolling 41, shaping 55, drying 35. Steaming: amino acids and peptides, phenolic acids, organic acids, nucleotides up; lipids down.
+- Tier A for counts (relative abundances only).
+# yin2022-xm (Xinyang Maojian green tea, industrial line; HS-SPME-GC-MS; Foods)
+- Route: spread 4–6 h at ~20 °C → roller-hot-air fixing 200 °C 120 s → roll 40 min → scatter 86 °C 15 min → shape 115 °C 6 min → dry 80 °C 20 min.
+- Table 1 totals of 73 volatiles (µg/L, derived): 168,219 / 163,857 / 38,960 / 38,578 / 43,070 / 49,360 / 44,852 → spreading −3 %, fixing −76 %, rolling −1 %, scattering +12 %, shaping +15 %, drying −9 %; −73.3 % overall (paper).
+- Fixing: linalool 39,634 → 4,265 (−89 %); methyl salicylate 10,676 → 353 (−97 %); β-ocimene 10,669 → 573; (E)-nerolidol 4,422 → 2,673 (−40 %). Spreading: cis-jasmone 1,806 → 3,330 (×1.8).
+- Tier A.
+# shi2022-pan (22 Chinese pan-fried green teas vs baked, steamed, sun-dried; SBSE-GC-MS/GC-O; Curr Res Food Sci)
+- 88 volatiles; geraniol most abundant (484.8 µg/kg); trans-β-ionone highest aroma intensity and OAV.
+- Pan-fried green tea higher in β-myrcene, methyl salicylate, (E)-nerolidol, geraniol, methyl jasmonate than the other three kinds (PLS-DA, heatmap). Tier B (figure).
+# deng2022-wt (white tea, Fuding Dahao; withering 25 °C 8 h → 30 °C 16 h → 38 °C 6 h; metabolomics + proteomics; Foods)
+- Moisture 73.32 % (0 h) → 65.9 % (12 h) → 34.89 % (30 h); weight loss 3.1 → 25.7 → 65.5 %; leaf 24.5 → 28.6 → 36.7 °C.
+- Main flavonoid glycosides fall; aglycones and sugars rise; total flavonoids 41.2–54.2 mg/g, peak at 12 h, +6.53 mg/g at 30 h vs fresh; soluble saccharides dip at 12 h and recover. Glycosidases in a co-expression module; degradation read as an antioxidant response.
+- Intro (cited): prolonged withering takes leaves from 70–78 % to 20–30 % water. Tier A (water), B (glycosides in Table S3).
+# sun2024-gy (green vs yellow tea, Yinghong No.9; UPLC-MS/MS; Food Chem X)
+- 532 metabolites. Withering regulates bitterness and astringency; fixing bitterness, astringency and sweetness; yellowing sweetness. Yellowing 4 / 8 / 16 / 24 / 48 h: 2 / 3 / 5 / 7 / 12 differential metabolites vs rolled leaf. trans-4-hydroxy-L-proline (sweet) and reduced glutathione (fullness) rise.
+- Panel: yellow tea sweet and mellow, green tea bitter, astringent and sweet; yellow liquor bright yellow vs orange (colour mechanism cited from Yu 2019). Tier B.
+# fan2022-yl (yellow tea, Zhenong 113; yellowing 0–13 h; Molecules)
+- Route: spread 6 h → roller fixing 300 °C → roll 25 min → yellow 13 h at 45 ± 2 °C leaf temperature, 37 ± 3 % leaf water, 80 ± 5 % RH → dry 90 °C 30 min to < 6.5 %.
+- At 0 h: catechins 208.90, flavonol glycosides 10.59, alkaloids 42.43, amino acids 33.21 mg/g; catechins fall to their lowest at 13 h; amino acids min 28.45 mg/g at 7.5 h, then up; soluble sugars higher at 3–13 h than at 0 h.
+- Panel: umami 8.67 and green-tea aroma 8.83 at 0 h, falling; sweet taste 8.00 and sweet aroma 9.00 at 10 h (maximum), lower after; over-oxidation aroma after long yellowing. Tier A (panel), B (chemistry in Fig 2).
+# hu2023-jgy (Jinguanyin oolong; widely targeted metabolomics; Front Nutr)
+- Route (Table 1): indoor wither 3 h → turning 3 / 4 / 21 min with settings 1.5 / 3 / 11 h at 20 °C, 60 % RH → fixing 270 °C 3 min → roll → dry 65 °C.
+- Differential metabolites between steps: ST→TT 257, TT→BF 206, BF→PT 175, vs 101–115 for the early steps. Amino acids and alkaloids up to BF, down after fixing; 25 of 26 changed free fatty acids up at TT; jasmonic acid ×10.73, dihydrojasmonic acid ×40.18 (FL vs PT); flavonol 3-O-glycosides fall late; apigenin C-glycosides rise after fixing; caffeine, theobromine, theophylline n.s.; theaflavins highest at TT or BF; sugars fall.
+- Tier B (figures), A for the numbers in text.
+# li2024-tgy (Tieguanyin vs Jinguanyin oolong through 7 stages; Food Chem X)
+- Route: sun wither 30 min → indoor 1 h → turnings 3–4 / 4–7 / 21–33 min with 1.5 h and 3 h settings → 7 h tanqing → fixing 270 °C 3 min → roll → dry 65 °C.
+- Amino acids peak at BF; glutamate peaks at WT/FT then falls (−26.4 % TGY, −64.9 % JGY over processing); theaflavins rise after FT, peak at TT, fall with tanqing and fixing; catechins fall throughout; hyperin and rutin fall. TGY changes most at BF → PT (fixing), JGY at ST → TT.
+- Cultivar sets "Yin rhyme": theanine ×9.36 in TGY fresh leaf; TGY liquor light yellow 93.1, aroma 95.0, taste 92.1. Tier B.
+# lin2016-shake (Taiwan oolong, 'Chin-Hsin-Dah-Pang' and 'Chin-Hsin-Gan-Tzu'; sampling before and 15 min after each of 4 shakings; J Food Drug Anal)
+- Water 72.97 → 63.19 % by the end of fermentation. Catechins drop after every shaking and recover over the 1.5–2 h setting.
+- Table 1 (% relative to AS4): fresh leaf EC +4.45, ECG −3.48, EGC +47.24, EGCG +17.40 → start → end of the tossing phase EGC −32 %, EGCG −15 %, EC −4 % (derived).
+- Floral alcohols (geraniol, linalool and oxides, phenylethyl alcohol) above fresh leaf by AS4; trans-β-ocimene, indole, 3-hexenyl hexanoate up after the 2nd–3rd shaking; grassy aldehydes opposite. Phenylethyl alcohol vs ECG r = 0.89, vs EGCG 0.87. Theasinensins typical of light fermentation, theaflavins of heavy. Tier A (Table 1), B (figures).
+# zheng2022-wound (Tieguanyin leaves wounded like a turnover; 11 time points over 220 min; transcriptome + volatiles; Front Plant Sci)
+- Transcription burst within 10 min; indole, α-farnesene, ocimene, (E)-nerolidol "increased explosively" about 40 min after wounding, which explains the rest (setting) after each turnover. Intro cites CsLOX1 → jasmine lactone, CsTSB2 → indole, CsNES → (E)-nerolidol under continuous wounding. Tier B.
+# sheibani2016 (unpanned vs panned Jin Xuan oolong; 120 °C convection oven 6 h after drying; GC-MS, GC-O; Food Sci Nutr)
+- Panning here = re-roasting finished tea. Alcohols, ketones, acids, esters down; trans-nerolidol, 2-hexenal, benzaldehyde, indole, geraniol, benzeneacetaldehyde down; linalool oxide, cis-jasmone, methyl salicylate up; GC-O sweet notes up, fruity and smoky down.
+- Intro (claim): oolong fermented about 10–60 %; Baozhong ~10 %, Dongding 15–25 %, Oriental Beauty 60–80 %. Tier A (Table 1), C (oxidation ranges).
+# cao2021-roast (Tieguanyin roasted 105 °C for 1 / 3 / 5 h, then 130 °C 1 h; Food Chem X)
+- Table 1 (mg/g, BT1 → BT5 → AHT): GA 0.227 → 0.282 → 0.392; GC 2.673 → 3.376 → 4.300; GCG 0.479 → 0.539 → 0.854; EC 7.221 → 6.829 → 6.138; EGC 35.690 → 33.957 → 30.365; EGCG 55.4 → 53.4 → 52.3 (n.s.); caffeine 24.6–25.5 (n.s.); theanine 1.657 → 3.726 → 0.715.
+- Panel: astringency down, sweet aftertaste up, bitterness stable; floral down, roasted up. Infusion L* r = −0.953, a* r = 0.999, b* r = 0.917 with roasting time. At 130 °C: indole, (E)-nerolidol down, α-farnesene undetected; pyrazines, pyrroles, furans and N-ethyl-2-pyrrolidinone flavan-3-ols form. Tier A.
+# liu2021-wuyi (Wuyi rock tea, 4 cultivars × light / moderate / full charcoal roast; RSC Adv)
+- Route: sun wither 30 min at 28–32 °C → indoor 1 h at 20 °C → shaking and setting 8 h → fix 260 °C 8 min → roll 12 min → dry 120 °C 20 min → roast.
+- Full vs light: free amino acids 72–85 % and theaflavins 71–80 % of light; theanine −52 to −80 % (e.g. QZ 5.49 → 1.08 mg/g); HPLC total amino acids −35 to −64 %; total catechins 13–17 % below peak; caffeine highest at moderate (+3–16 %); thearubigins, theabrownins, soluble solids unchanged; umami Asp + Glu + theanine −34 to −65 %; polyphenol / amino acid ratio up. Liquor yellowish → reddish from Maillard products. Tier A.
+# deka2021 (CTC black tea, 8 Assam cultivars; RSC Adv)
+- Route: wither 16–18 h (76–78 → 68–70 % water) → roll 15 min → CTC ×3 → ferment 60 min at 30 °C, 95 % RH → dry 120 °C 10 min + 90 °C 10 min.
+- Fresh → black tea: total catechins −96 %, EGCG −97 %, ECG −89 %; total polyphenols −26 to −37 %; caffeine ×1.09–1.27 (withering +3 to +18 %); theaflavins form from withering, fast after CTC, peak at 20 min, −13 to −36 % by 40 min; EGCG −78 to −91 % from CTC to 40 min; DPPH −17 to −41 %, FRAP −48 to −67 %. Tier A (text), B (figures).
+# ye2021-dry (Yihong Congou black tea, E'cha No.1; hot-air vs hot-roller drying; Molecules)
+- Route: wither 16 h at 28 °C to 60 % water → roll 90 min → ferment 6 h at 28 °C, 90 % RH → dry.
+- Hot air vs hot roller: panel 89.0 vs 87.1; polyphenols 13.28 vs 9.09 %; TF 0.40 vs 0.35 %; TR 4.61 vs 4.06 %; TB 9.35 vs 7.67 %; amino acids 3.01 vs 2.84 %; water extract 29.10 vs 27.46 %; hot air sweeter and more floral, roller more fruity. Tier A.
+# li2018-dark (primary dark tea, Anhua; pile fermentation 0–12 h; Front Microbiol)
+- Route: mature leaves (bud + 3–6 leaves) sprinkled with water → fix 280–320 °C → roll twice → pile ~930 kg, 1.1 m high, ~28 °C, 12 h → dry 120–130 °C twice or in the sun.
+- 12 h vs 0 h: water extract −5.43 %, amino acids −47.90 %, tea polyphenols −31.68 %, flavonoids −18.84 %, soluble sugars −44.24 % (slight rise at 3 h). PPO 0 → 0.92 U (6 h), cellulase 0.22 U and pectinase 0.21 U (3 h), POD −74.56 %. Fungi Cyberlindnera, Aspergillus; bacteria Klebsiella, Lactobacillus. Tier A (text numbers).
+# chen2022-sun (raw pu-erh sun drying, 100 batches, Simao; images + weather → moisture and quality; Food Sci Nutr)
+- Raw pu-erh route: spread → fix → roll → sun dry; moisture tested every 2 h (546 tests), from > 60 % to < 10 %; humidity, radiation, UV and wind drive quality. Intro (claim, citing Lv 2013): sun drying is the most crucial step and what distinguishes raw pu-erh. Tier B / C.
+
+# ---- Famous teas (theme 17, 2026-09-30; open access; Europe PMC title and abstract search) ----
+# zheng2024-dc (Phoenix Dancong: Zhuye, Tuofu, Jianghuaxiang, Juduo, Yashixiang; HS-SPME-GC-MS; Sci Rep)
+- Dancong = single-bush (monotypic) selections from Fenghuang Shuixian; each bush picked and made separately; >900 years; aroma types named after flowers and fruits (Rougui, Zhilan, Huangzhi, Xingren, Milan, Yulan, Jianghua, Guihua...).
+- Yashixiang: 13 components; hotrienol 22.8 %, indole 18.9 %, 2-hydroxy-2,6,6-trimethylbicyclo[3.1.1]heptan-3-one 13.1 % (unique to Yashixiang); ketones 35.87 % of volatiles vs 9.30–20.47 % in the other four. Hotrienol is the most abundant shared compound in all five; (Z)-jasmone the main shared ketone.
+- The paper puts Yashixiang (with Tuofu) in the Huangzhixiang family in one place and the Xingrenxiang family in another. Tier A (Table 1).
+# li2020-dc (nine Fenghuang Dancong aroma types; PLoS One)
+- Youhua, Qilan, Zhilan, Yelai, Moli, Xinren, Huangzhi, Tongtian, Qunti; 122 volatiles, 22 shared (linalool, dehydrolinalool, linalool oxides); similarity 46.79–95.94 %; four clusters. Tier A.
+# kun2025-dc (Fenghuang Dancong cup aroma; sensomics; Food Chem X)
+- Cup aroma nectar, ginger-like, floral; infusion tropical fruit, sweet, floral; 17 key odorants in the cup (α-ionone, geraniol, 4-methylpent-3-en-2-one, (E)-2-nonenal, heptanal, limonene, linalool, (Z)-2-penten-1-ol at GC-O intensity ≥ 3); recombination reproduced the floral honey-like cup aroma; "baked" is one of the panel's descriptors. Tier A.
+# li2022-dc (21 samples of Fenghuang Dancong, Tieguanyin, Dahongpao; PLoS One)
+- Dancong: highest linalool; β-ocimene and α-pinene higher; limonene detected. Tieguanyin: highest benzyl alcohol; with Dahongpao more nerolidol, α-farnesene, hexyl hexanoate. Dahongpao: highest geraniol and furfural (processing / roasting). Tier B (relative contents).
+# deng2026-rg (Rougui Wuyi rock tea cinnamon-like aroma; sensomics; Food Chem X)
+- Benzenepropanal and α-terpineol carry the cinnamon note; linalool masks it (reconstruction 5.83 → 2.00; infusion 6.67 → 4.33); thermal model: linalool lost, little α-terpineol formed. Tier A.
+# zheng2025-lc (Laocong Shuixian, Wuyi old-bush tea; Foods)
+- "Cong flavour": woody, bamboo leaf, glutinous rice; 36 aroma-active compounds; theaspirone OAV 500.05 (woody), δ-decalactone 65.6, 2-acetylpyrrole 163 (rice-like). Tier A.
+# wu2024-rock (Wuyi vs Huizhou rock tea, 6 teas; Foods)
+- Wuyi rock tea more acceptable than Huizhou (p < 0.01); theanine 0.183 % (Wuyi Shuixian) and 0.103 % (Wuyi Rougui), higher than the others; taste drivers CG > ECG > caffeine > EGCG > theanine. Tier A.
+# su2021-tw (eight Taiwan specialty teas; six sensory wheels; Foods)
+- Bi-Luo-Chun (green), Wenshan Paochong (fragrant strip type), High-Mountain Oolong (fragrant ball type), Dongding / Tieh-Kuan-Yin / Red Oolong (heavy-roast ball type), Oriental Beauty, Taiwan black tea; 22–169 samples each.
+- Oriental Beauty: honey flavour; leaves fed on by Jacobiasca formosana; the plant secretes a monoterpenediol and hotrienol (cited); grown without pesticides; also called white-tip oolong. Ripe-fruit descriptors 2 → 15 and nutty 6 → 0 from green to black tea wheels. Summer leaves too bitter for oolong are made into black tea (claim). Tier B / C.
+# wang2023-dd (Dong Ding oolong key aroma; sensomics; Foods)
+- Caramel aroma; 23 aroma-active compounds; 2-ethyl-5-methylpyrazine, 2-ethyl-3,5-dimethylpyrazine, 2,3-diethyl-5-methylpyrazine key (omission test); high grades richer in pyrazines and (Z)-jasmone, medium grades in nerolidol, linalool, geraniol. Tier A.
+# kong2025-lh (Jinguanyin and Jinmudan oolong made by the "beauty tea" process at different leafhopper damage; Food Chem X)
+- Medium puncturing raised volatiles in Jinguanyin: linalool 2,750, geraniol 24,752, dihydrolinalool 17,131, (Z)-linalool oxide 8,172 µg/kg (OAV 1,833 / 3,300 / 156 / 24,517); low puncturing best for Jinmudan. Tier A.
+# niu2022-black (Jinjunmei, Keemun, Dianhong; SAFE, GC-O; Molecules)
+- 70 odorants; Jinjunmei most floral (linalool top OAV); Keemun greenest (hexanal top OAV); Dianhong most roasted (furfuryl alcohol, caramel-sweet); methyl salicylate masks or enhances floral odorants. Jinjunmei from the Wuyishan reserve. Tier A.
+# tao2022-keemun (fresh vs 1-year-stored Keemun; GC-O/AEDA; Foods)
+- 27 odorants with FD ≥ 16; dimethyl sulfide, 3-methylbutanal, 2-methylpropanal, linalool with the highest OAVs; sweet, malty, floral, green aromas; all OAV > 1 volatiles except β-damascenone lower after one year. Tier A.
+# tian2025-smoke (Souchong black tea smoked with fuel rods vs traditional Lapsang Souchong; Food Chem X)
+- Lapsang Souchong: Tongmu village, Wuyi Mountain reserve; considered the ancestor of black tea; smoked over burning pinewood in a smokehouse; local pine gives a richer, dried-longan-like smoke (cited). β-caryophyllene, nerolidol, guaiacol, α-terpineol (OAV > 1) highest in the traditional process. Tier A (volatiles), C (history).
+# huang2024-tphk (Taiping Houkui, 'Shidacha 2', 14 regions; Food Chem X)
+- Bud + two leaves, flat and straight, orchid fragrance; theanine and glutamate (umami) and caffeine drive taste differences between regions; linalool OAV 165.7–888.5, geraniol 11.9–141.4. Tier A.
+# zou2023-baked (baked green teas: Huangshan Maofeng, Taiping Houkui, Shucheng Xiaolanhua; grades; Molecules)
+- Grade A: much more D-limonene and linalool; taste markers galloylglucoses, strictinin, gallic acid. Tier B.
+# lei2023-blc (Biluochun tea plant populations, Dongting Mountain; GWAS; Plants)
+- 95 plants from local populations, two genetic groups, high trait diversity; SNPs linked to GCG, GC and caffeine. Tier B.
+# unno2026-jp (Japanese green teas; narrative review with tables from the authors' studies; Molecules)
+- Gyokuro and authentic matcha shaded > 20 days before the first flush; umami, low astringency, seaweed-like aroma. Matcha is not rolled; food-grade matcha is under-shaded or later-harvest.
+- Table 2 matcha: theanine 41.4 vs 8.5–8.7 mg/g (Japan authentic vs lower grades); EGCG 57.3 vs 76–80; CE/TA 1.0 vs 5.7–6.2. Table 3 sencha theanine 20.4 (first flush) → 3.3 mg/g (autumn bancha), CE/TA 2.1 → 14.6. Table 5 gyokuro leaf theanine 31, caffeine 35, EGCG 53 mg/g. Tier C (review), A for the underlying tables.
+# chen2020-wt (Baihaoyinzhen, Baimudan, Shoumei; GC×GC-TOFMS, GC-O; Molecules)
+- Silver needle = bud only; white peony = bud + 1–2 leaves; Shoumei = > 2 leaves. 238 volatiles; 44 higher in silver needle and white peony, 59 higher in Shoumei; phenylethyl alcohol, γ-nonalactone, trans-β-ionone, trans-linalool oxide, α-ionone, cis-3-hexenyl butyrate separate the grades. Tier A.
+# ma2022-wt (Chinese white teas from three regions; Food Chem X)
+- Regions separate by 12 compounds; Yunnan white tea highest in 6 catechins, 4 flavonoids, 2 purine alkaloids and antioxidant ability. Tier A.
+# wu2025-yt (Pingyang Huangtang yellow tea; sealed yellowing parameters and cultivars; Food Chem X)
+- Best at 60 °C, 70 % RH, 10 h with two ventilations; vs green tea: chlorophylls lower, pheophytins higher, carotenoids little changed; chlorophylls fall and pheophytins rise with yellowing temperature (Fig 2i–k); galloylated catechins and the polyphenol / amino acid ratio fall. 'Zhenong 801', 'Zhongcha 108', 'Jiukengzao', '5–21' better than 'Pingyang Tezao'. Tier A / B.
+# ye2026-aroma (Liupao tea aroma; review; Foods)
+- "Red, heavy, aged and mellow"; > 2,000 volatiles reported; betel-nut note tied to cis-linalool oxide (furanoid, ~37 % higher than in other dark teas), methyl salicylate and 2-pentylfuran; fungi (Aspergillus, Rhodotorula, Wallemia, Penicillium...) drive fermentation and ageing. Tier C.
+# xia2026-ql (Anhua Qianliang, 2–25 years; Foods)
+- A steamed "roll tea" of Anhua; with storage total polyphenols, free amino acids and most catechins fall, alkaloids stable; sensory changes follow catechins, phenolic acids and amino-acid compounds. Tier A / B.
+# ---- Conflict review (index section 18, 2026-09-30; open access; Europe PMC title and abstract search per disputed pair) ----
+# chen2014-alt ('Chin-Shin' oolong, one mountain area of central Taiwan, 170–1,600 m; J Food Drug Anal)
+- Infusion catechins 5.12 (170 m) → 2.58 mM (1,600 m), −50 %; 200 → 1,300 m: 4.93 → 3.19 mM (−35 %). EGCG 1.92 → 0.67 mM (−65 %). Galloylation (ECG/(EC+ECG), EGCG/(EGC+EGCG)) falls with altitude in infusions and fresh leaves. Nov–Dec 2012 harvest; low-altitude leaf fermented slightly more (would bias against the finding). Proposed cause: cooler nights at altitude slow the galloylating enzyme (optimum 30 °C). Table 1, Fig 2–3. Tier A.
+# ren2025-alt (Lingtou Dancong, Fenghuang Mountain, 396 / 518 / 623 m; Plants)
+- Same management for > 50 years; one bud + two leaves. Catechins highest at 518 m, lowest at 623 m (12.91 %); caffeine −24.8 % and theanine −58.2 % at 623 vs 396 m; EGCG ns. Soil TP and TK lowest at the top; theanine tracks soil K; the authors attribute the quality drop to soil, "rather than the altitude factor". Fig 4A (text gives the percentages). Tier A / B.
+# chen2026-lsy (Lushan Yunwu green tea, local cultivar, 100–300 / 600–800 / 1,000–1,200 m, two picks; Food Chem X)
+- First pick: catechins, caffeine, theobromine, gallic acid fall with altitude (Fig 3). Second pick: they peak at 600–800 m and are higher than in the first pick. Total amino acids: first pick 25.4 / 39.4 / 33.4 mg/g; second pick 31.7 / 32.3 / 27.0 (§3.2); theanine 12.2–19.4 mg/g. High-altitude first pick most floral, woody, fruity. Tier A (amino acids) / B (catechins).
+# zhang2014-sh (Longjing 43, Shaoxing, summer; black net vs insulating film, both ~80 % shade, film 2–4 °C cooler; PLoS One)
+- Table 2 fold changes, film/net (cooler/warmer at equal light): catechin 1.14, EC 1.08, EGCG 1.05, GCG 1.04, procyanidin 1.08, theanine 1.16, caffeine 1.03 (VIP 2.9); flavonol glycosides 0.68–0.90. Shade vs open: EGC 0.77, GC 0.71, EC 0.72, catechin 0.71; theanine 1.96; caffeine 1.12. So warmth at equal light lowers catechins slightly; light drives them strongly. Relative LC-MS intensities. Tier A.
+# cheng2022-wrky (withering, Longjing 43, 25 °C, 65 % RH, dark; Hortic Res)
+- 24 h withering: moisture 74.5 → 67.3 %, theanine 13.9 → 6.4 mg/g (−54 %); shoots standing in water: theanine and ABA unchanged; 25 % PEG: theanine → 5.3 mg/g (−62 %). CsWRKY40 activates the theanine hydrolase gene CsPDX2.1 (373-fold on the promoter). Fig 4–5. Tier A.
+# wang2022-wo (oolong leaves, solar vs indoor withering vs fresh; metabolomics + proteomics; Foods)
+- Theanine decomposed during solar withering (lower in solar- than indoor-withered leaves; Fig 5); flavonoids, xanthine alkaloids and several amino acids fall; GABA up in solar withering; terpenoids and phenylpropanoids kept or raised. Relative. Tier B.
+# zhang2022-stem (Lu'an Guapian leaves vs stems of the same tenderness; Foods)
+- Leaves: more water extract, polyphenols, caffeine, EGCG, ECG, total catechins (p ≤ 0.05); stems: more free amino acids, C, EC, sugars; stem infusions sweeter and more umami. Tenderer stems richer. Figures only. Tier B.
+# huang2024-stem (large-leaf yellow tea, Huoshan; stems vs leaves; Food Chem X)
+- Caffeine: whole tea 26.9, stems 15.6, leaves 31.2 mg/g; all catechins higher in leaves; stems' free amino acids 2.87 mg/g, 20 % above leaves, mostly theanine; stems give the roasty, nutty rice-crust note through Maillard pyrazines. Tier A.
+# liu2024-md (Fuding Dabai and Wuniuzao, Guizhou; 20 d without irrigation, soil water 55 %; fresh leaves; Foods)
+- Table 1 OAV, control → drought: linalool 3,155 → 1,577 (FD) and 2,308 → 2,191 (WNZ); geraniol 119 → 116 and 131 → 100; (Z)-3-hexenol 1.66 → n.d. (FD); (Z)-3-hexenyl acetate 1.58 → 0.25 (WNZ); methyl salicylate 0.27 → 1.18 (WNZ). Linalool oxides, monoterpene oxides and fatty alcohols up; sesquiterpenes down; total VOC concentration down in both (Fig 3A). Green, grassy notes weaker; sweet, fruity, earthy notes stronger. Leaves not processed into tea. Tier A.
+# zhang2022-wt (white peony and Shou Mei, one Fuding garden, 'Fudingdahaocha', spring Apr–May vs autumn Sep–Oct, 2019–2021; Foods)
+- Spring higher in free amino acids, polyphenols and caffeine; autumn higher in flavonoids (Fig 3, figure only). Panel (12 assessors): spring more umami, smooth, thick, astringent, floral and fresh. Volatiles: same composition, slightly different amounts (relative %); rose oxides, sabinene, (2E,4E)-2,4-octadienal higher in spring. Tier B.
+# fang2025-at (ancient trees ≥ 100 yr, var. sinensis, vs 'Qiancha 1'; white tea, Yanhe, Guizhou, July 2024; Food Chem X)
+- Ancient-tree tea: caffeine 46.65 vs 42.73 mg/g (+9 %); total catechins 247.8 vs 215.6 mg/g; galloylated catechins 222.8 vs 188.7 mg/g; more floral (β-ionone), more bitter and astringent; QC1 more citrus / fruity (β-damascenone). Genotype differs, so age is confounded. Tier A.
+# samarina2020 (Caucasian tea, frost-tolerant 'Gruzinskii 7' vs sensitive 'Kolkhida'; cold 0 to +2 °C for 7 d, frost −6 to −8 °C for 5 d; PeerJ)
+- Cold: Ser ×3.24, Leu ×3.5, Val ×3.7, Gly ×4.0, Thr ×4.8, Met ×5.3 (tolerant); Ser ×3.3, Met ×4.0 (sensitive). Frost raised total soluble amino acids in both; protein ×3–4; K, Ca, Mg up. Theanine not measured. Fig 5. Tier A / B.
+# liu2025-cold (tea plants after −5 °C for 2 h; volatiles released during recovery; Plant Biotechnol J)
+- 19 volatiles released more after cold, among them geraniol, linalool, MeSA (Fig 1a, Table S1); nerolidol, geraniol, linalool also cited (Zhao 2020). (Z)-3-hexenol and thymol raise cytosolic Ca²⁺ and cold tolerance of neighbouring plants via CsCDPK4. Emission, not leaf content; freezing, not chilling. Tier B.
+# wang2025-th (L-theanine metabolism review; Plants)
+- §3.1: theanine synthesis best at 15–25 °C; at 38 °C synthesis enzymes fall; low temperature raises CsFd-GOGAT expression, which is negatively correlated with theanine; root-to-bud transport weakest in summer and winter, strongest in early spring (CsAAP1/2 low in winter). Glycine betaine raises theanine at low temperature. Tier C.

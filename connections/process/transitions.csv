@@ -1,0 +1,45 @@
+tea_id,order,from,to,handed_on,detail,conditions,source,tier
+green,1,fresh_leaf,withering,"Shoot, 73–78 % water","Bud + 1–2 leaves, alive, enzymes active","Plucked in spring","deng2022-wt Fig 1B; lin2016-shake §3.1; deka2021 Methods",A
+green,2,withering,fixing,Wilted; volatiles −3 %,"Spread 4–6 h: total volatiles −3 %, cis-jasmone ×1.8, linalool −13 %; the leaf is soft enough to fix evenly","4–6 h at ~20 °C",yin2022-xm Table 1,A
+green,3,fixing,rolling,Enzymes dead; aroma −76 %,"Enzymes dead, catechins and green colour kept (EGCG unchanged); total volatiles −76 % (linalool −89 %, methyl salicylate −97 %); umami amino acids +31 to +72 %; steaming alone changes 206 of 735 metabolites","Roller or pan 200–300 °C for 2–5 min, or steam for 40–50 s","yin2022-xm Table 1; xue2023 Table 1; li2023-six; gui2023-steam §3.2",A
+green,4,rolling,drying,Twisted; little change,"Shaped, cells broken; volatiles −1 %, the fewest metabolite changes of any step",40 min,"yin2022-xm Table 1; gui2023-steam §3.2",A
+green,5,drying,tea:green,< 6 % water; net aroma −73 %,"Shaping and drying: volatiles +12 % and +15 % at 86–115 °C, then −9 % in the final drying at 80 °C, so the dry tea keeps 27 % of the shoot's volatiles. Pan-fired tea keeps more geraniol, nerolidol and methyl salicylate than steamed tea",80–120 °C,"yin2022-xm Table 1; gui2023-steam §2.2; shi2022-pan Figs 2C, 3",A
+white,1,fresh_leaf,withering,"Shoot, 73 % water","Bud + 2 leaves (Fuding Dahao), alive",,deng2022-wt Fig 1B,A
+white,2,withering,drying,35 % water; glycosides split,"After 30 h: 34.9 % water, 65 % of the weight gone, leaf at 37 °C; flavonol glycosides split into aglycones and sugars; EGCG slightly down; caffeine is still made. No fixing, no rolling","30–72 h at 25–38 °C, 60–80 % RH, 2–3 cm layers","deng2022-wt Figs 1–2; li2023-six",A
+white,3,drying,tea:white,Floral and sweet; most caffeine,"Gentle drying locks in the withered state: fresh floral-fruity aroma, clean and sweet taste; of the six types the most caffeine and the least theanine",60 °C for 1.5 h,"li2023-six Table 1, Table S3",B
+yellow,1,fresh_leaf,withering,"Shoot, bud + 2 leaves",Fresh shoot,,fan2022-yl §4.1,A
+yellow,2,withering,fixing,Wilted leaf,"Spread 6 h as for green tea; withering mainly sets the later bitterness and astringency",6 h indoors,"fan2022-yl §4.1; sun2024-gy",B
+yellow,3,fixing,rolling,Enzymes dead,Roller fixing at 300 °C; from here on no enzyme reactions,300 °C,fan2022-yl §4.1,A
+yellow,4,rolling,yellowing,"Warm, 37 % water","The rolled leaf is kept at 45 °C with 37 % leaf water and 80 % humidity",Rolled 25 min,fan2022-yl §4.1,A
+yellow,5,yellowing,drying,Catechins ↓; sweetest at 10 h,"After 10–13 h of damp heat: catechins, flavonol glycosides and caffeine down; umami (8.7) and green aroma (8.8) fade; sweet taste 8.0 and sweet aroma 9.0 at 10 h, then a stale note; amino acids dip, then rise","10–13 h at 45 °C, 80 % RH","fan2022-yl Figs 1–2; sun2024-gy",A
+yellow,6,drying,tea:yellow,"Bright yellow, sweet","Dried below 6.5 % water: bright-yellow liquor, sweet and mellow",90 °C for 30 min,"fan2022-yl §4.1; sun2024-gy",B
+oolong,1,fresh_leaf,withering,"Shoot, 73 % water","Bud + 3–4 leaves, more mature than for green tea",,"lin2016-shake §3.1; li2024-tgy Methods",A
+oolong,2,withering,tossing,"Soft, stressed leaf","Sun 30 min, then indoors 1–3 h: water loss and UV start the stress response","Sun at 28–32 °C, then 20 °C indoors","li2024-tgy Methods; liu2021-wuyi",A
+oolong,3,tossing,fixing,Edges bruised; 10–60 % oxidised,"After 3–4 rounds of tossing and rest: water 73 → 63 %; EGC −32 %, EGCG −15 %; theaflavins at their peak; jasmonic acid ×10.7; free fatty acids up; indole, nerolidol and farnesene released about 40 min after each tossing; amino acids at their peak","6–18 h in all, ~20 °C, 60 % RH","lin2016-shake Table 1; hu2023-jgy; li2024-tgy Fig 4; zheng2022-wound Fig 1C; sheibani2016",A
+oolong,4,fixing,rolling,Oxidation stopped,"Fixed at 260–270 °C: oxidation stops; amino acids and theaflavins start to fall; flavonol glycosides fall; for Tieguanyin the largest single change",3–8 min,"li2024-tgy Fig 3C; hu2023-jgy",B
+oolong,5,rolling,drying,Balled or twisted,Rolled into balls (Tieguanyin) or twists (Wuyi),Room temperature,"li2024-tgy Methods; liu2021-wuyi",A
+oolong,6,drying,tea:oolong,"Floral, golden-yellow","Dried at 65 °C: sweet floral-fruity aroma, mellow, golden-yellow liquor; caffeine unchanged along the whole route",65–120 °C,"li2024-tgy Table 1; hu2023-jgy",A
+oolong_roasted,1,drying,roasting,Dry light oolong,"The finished light oolong, 1–7 % water",,"liu2021-wuyi Table 1; cao2021-roast Materials",A
+oolong_roasted,2,roasting,tea:oolong_roasted,Theanine −52 to −81 %; roasted,"Theanine −52 to −81 %, amino acids −35 to −64 %, theaflavins −20 to −29 %, catechins −13 to −17 %, caffeine within ±20 %; floral volatiles collapse at 130 °C (α-farnesene gone) while pyrazines, pyrroles and furans form; astringency down, sweet aftertaste up; liquor darkens from yellow to orange-red",105–130 °C for 1–5 h or more,"liu2021-wuyi Tables 1–3; cao2021-roast Table 1, Figs 1–2, 5; sheibani2016",A
+black,1,fresh_leaf,withering,"Shoot, 76–78 % water",Bud + 2–3 leaves,,deka2021 Methods,A
+black,2,withering,rolling,"Flaccid, 60–70 % water","After 12–18 h: 60–70 % water; amino acids +32 % (phenylalanine ×39); caffeine +3 to +18 %; theanine −23 %",12–18 h at ~28 °C,"deka2021 Fig 5; chen2020-wi Table 1; ye2021-dry §2.2",A
+black,3,rolling,oxidation,Cells broken open,"Rolled for 15–90 min or cut by CTC: cells ruptured, catechins meet polyphenol oxidase, and theaflavins start forming at once",15–90 min; CTC three times,deka2021 Results,B
+black,4,oxidation,drying,Catechins −96 %; red pigments,"After 1–6 h: catechins −96 % (EGCG −97 %), polyphenols −26 to −37 %; theaflavins peak (20 min in CTC, ~3.5 h orthodox) and then fall 13–36 %; thearubigins and theabrownins keep rising; the liquor turns red","28–30 °C, 90–95 % RH","deka2021 Figs 3–4; zhu2022-fe Fig 4; jiang2025",A
+black,5,drying,tea:black,Theanine −45 %; enzymes stopped,"Drying stops the enzymes; theanine −45 % and amino acids −42 % in this step. Hot-air drying keeps more polyphenols (13.3 vs 9.1 %) and theaflavins (0.40 vs 0.35 %) than a hot roller and scores higher (89.0 vs 87.1)","120 °C, then 90 °C","chen2020-wi Table 1; ye2021-dry Tables 1, 3",A
+dark,1,fresh_leaf,fixing,"Mature leaf, wetted","Mature leaves (bud + 3–6 leaves), sprinkled with water","Anhua, Hunan",li2018-dark Methods,A
+dark,2,fixing,rolling,Enzymes dead,Fixed at 280–320 °C,,li2018-dark Methods,A
+dark,3,rolling,piling,Rolled twice,Rolled twice; ~930 kg heaped 1.1 m high,~28 °C,li2018-dark Methods,A
+dark,4,piling,drying,Amino acids −48 %; microbial enzymes,"After 12 h: amino acids −48 %, sugars −44 %, polyphenols −32 %, flavonoids −19 %; microbial polyphenol oxidase, cellulase and pectinase appear (yeast Cyberlindnera, Aspergillus, Klebsiella) while the leaf's own peroxidase falls 75 %",12 h,li2018-dark Figs 1–2,A
+dark,5,drying,pressing,Primary dark tea,"Dried twice at 120–130 °C, or in the sun",,li2018-dark Methods,A
+dark,6,pressing,tea:dark,Bricks,"Pressed into Fu, Hei or Hua brick or Qianliang tea; Fu bricks then grow the golden-flower fungus (EGCG and theanine −47 %)",,"li2018-dark Introduction; storage.md ST3 (ma2026-fu)",A
+raw_puerh,1,fresh_leaf,withering,Large-leaf shoot,"Large-leaf (assamica) shoots, bud + 2–3 leaves",Yunnan,chen2022-sun Methods,B
+raw_puerh,2,withering,fixing,Spread leaf,"Spread, then fixed by machine",,chen2022-sun Methods,C
+raw_puerh,3,fixing,rolling,Fixed leaf,Rolled by machine,,chen2022-sun Methods,C
+raw_puerh,4,rolling,sun_drying,"Rolled, moist leaf",The rolled leaf is spread out in the sun,,chen2022-sun Methods,B
+raw_puerh,5,sun_drying,pressing,"Maocha, < 10 % water","Sun-dried from > 60 % to < 10 % water over about a day; humidity, radiation and UV set the quality; claimed to be the step that defines raw pu-erh",About a day in the sun,"chen2022-sun Results, Introduction",B
+raw_puerh,6,pressing,ageing,Cakes,Pressed cakes go into storage,,storage.md ST4,C
+raw_puerh,7,ageing,tea:raw_puerh,Score 92 → 84 → 94,"Over years the score goes 92 (year 1) → 84 (year 4) → 94 (year 9); catechins and amino acids fall, theaflavins, thearubigins and theabrownins rise; caffeine unchanged",Years in a warehouse,"storage.md ST4 (xu2025-raw; ma2025-aa)",A
+ripe_puerh,1,sun_drying,piling,Maocha re-wetted to 20–40 %,Maocha re-wetted to ~20–40 % water and heaped ~1 m high,40–60 °C inside the pile,"storage.md ST1 (ma2017-ss; wang2023-pe)",A
+ripe_puerh,2,piling,drying,EGCG ×0.02; theabrownins ×5,"After 30–60 days: EGCG ×0.02, polyphenols ×0.3–0.5, amino acids ×0.25, theabrownins ×4.7–5.8, caffeine ≈; astringency 8 → 0, sweetness 0 → 6; liquor red-brown; stale, then aged aroma",Turned every ~10 days,"storage.md ST1–ST2 (ma2017-ss; wang2023-pe; yang2025-pf)",A
+ripe_puerh,3,drying,pressing,Dried ripe leaf,Dried and sorted,,storage.md ST1,C
+ripe_puerh,4,pressing,tea:ripe_puerh,Cakes or bricks,"Pressed; keeps softening for 10–15 years (polyphenols ×0.57, thearubigins ×2.8)",,storage.md ST5,B

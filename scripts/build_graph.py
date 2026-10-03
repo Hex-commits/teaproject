@@ -16,6 +16,9 @@ Inputs:
     connections/graph/retarget.csv              rules applied to matrix edges before splitting them per document
                                                 (retype as association, move to an atomic outcome, or drop)
     connections/graph/claim_overrides.csv       per-claim corrections: sign (optional), note, scope, evidence type
+    connections/graph/conflict_review.csv       one verdict per contradicting node pair (resolved, leaning, range,
+                                                context, weak, genuine), the leaning, why, and what was changed;
+                                                'removed' keeps pairs whose conflict a data correction took away
     connections/findings.csv                    per-document table rows from the theme files
     sources/index.md                            the list of valid document keys
 
@@ -25,7 +28,9 @@ Outputs (connections/graph/):
     edges.csv           claims (one per source, target, document) and structural edges; disagreement stays as
                         parallel claim edges; 'theme' names the theme file the claim's chain comes from
     label_map.csv       each document's own wording → canonical node, with contrast and scope qualifiers
-    contradictions.csv  pairs whose documents disagree in sign, and variables whose effect depends on the range
+    contradictions.csv  pairs whose documents disagree in sign, with the verdict from conflict_review.csv, and
+                        variables whose effect depends on the range
+    conflicts.md        the contradicting pairs grouped by verdict, plus the pairs removed by a correction
     tea.graphml         the same nodes and edges as a directed multigraph (networkx, Neo4j, Gephi)
 
 Edge types:
@@ -86,6 +91,23 @@ DEFAULT_EVIDENCE = {"A": "measured (primary study)", "B": "measured (primary stu
                     "C": "review or cited claim", "D": "inference or definition"}
 CITED = re.compile(r"(?:citing|via)\s+(" + r"[a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?" + r")\b")
 LABEL_FIELDS = ["document", "doc_label", "role", "node_id", "method", "contrast", "scope", "file", "chain_id"]
+CONTRA_FIELDS = ["level", "source", "target", "kind", "signs", "documents", "claims", "verdict", "leaning",
+                 "explanation", "change"]
+SETTLED = {"resolved", "leaning"}
+OPEN = {"range", "context", "weak", "genuine"}
+REMOVED = {"removed"}
+VERDICT_ORDER = ["resolved", "leaning", "range", "context", "weak", "genuine"]
+VERDICT_MEANING = {
+    "resolved": "One side was a misread or misplaced claim; after the correction the papers do not really disagree",
+    "leaning": "The weight of evidence points one way; the exceptions are explained or stand alone",
+    "range": "The sign depends on dose, time or level (a peak or a threshold)",
+    "context": "The sign depends on the setting: tea type, region, month, cultivar, species, pathogen or what is "
+               "taken with it",
+    "weak": "At least one side is only a review claim, a gene-expression result or a model; no measurement "
+            "settles it",
+    "genuine": "Measured studies disagree and no reason is known",
+    "removed": "A data error (a paper counted twice, or a cited claim scored as a measurement); after the "
+               "correction the pair no longer disagrees"}
 POS = re.compile(r"↑|\bhigher\b|\bmore\b|\brose\b|\bincreas|\brais|\bpeak|\bup\b|\+\d|×\s?\d", re.I)
 NEG = re.compile(r"↓|\blower\b|\bless\b|\bfewer\b|\bfell\b|\bfall|\bdecreas|\breduc|\babsent\b|\bdown\b|−\d|-\d", re.I)
 ZERO = re.compile(r"≈|≠|n\.s\.|\bno (?:\w+ )?(?:difference|change|effect|increase|decrease)|unchanged|stable|"
@@ -183,10 +205,15 @@ def match_node(text, candidates, aliases):
 
 
 def split_finding(text):
-    """Split a finding label 'X → Y' into (subject, object)."""
-    if " → " in text:
-        left, right = text.split(" → ", 1)
-        return left.strip(), right.strip()
+    """Split a finding label 'X → Y' into (subject, object) at the first arrow outside parentheses."""
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth = max(0, depth - 1)
+        elif depth == 0 and text.startswith(" → ", i):
+            return text[:i].strip(), text[i + 3:].strip()
     return "", text.strip()
 
 
@@ -430,6 +457,94 @@ def contradictions(by_pair, nodes):
     return out
 
 
+def review(contra, by_pair):
+    """Merge conflict_review.csv into the node-pair contradictions.
+
+    Returns (pairs still without a verdict, rows with verdict 'removed'). Stops on a verdict for a pair that no
+    longer contradicts, on a 'removed' pair that contradicts again, on an unknown verdict, and when the matrix
+    marker does not match the verdict: settled pairs (resolved, leaning, removed) must have lost their '±', open
+    pairs (range, context, weak, genuine) must keep it so that the cup model scores them 0.
+    """
+    rows = {(r["source"], r["target"]): r for r in read(GRAPH / "conflict_review.csv")}
+    pairs = {(c["source"], c["target"]) for c in contra if c["level"] == "node pair"}
+    removed = {k: r for k, r in rows.items() if r["verdict"] in REMOVED}
+    live = {k: r for k, r in rows.items() if k not in removed}
+    stale = sorted(live.keys() - pairs)
+    if stale:
+        sys.exit(f"conflict_review.csv rows for pairs that no longer contradict (mark them 'removed'): {stale}")
+    again = sorted(removed.keys() & pairs)
+    if again:
+        sys.exit(f"conflict_review.csv: pairs marked 'removed' contradict again (review them): {again}")
+    problems = []
+    for key, r in sorted(rows.items()):
+        disputed = any("±" in c["marker"] for c in by_pair.get(key, []))
+        if r["verdict"] not in SETTLED | OPEN | REMOVED:
+            problems.append(f"{key}: unknown verdict '{r['verdict']}'")
+        elif r["verdict"] in SETTLED | REMOVED and disputed:
+            problems.append(f"{key}: verdict '{r['verdict']}' but the edge is still marked ±")
+        elif r["verdict"] in OPEN and not disputed:
+            problems.append(f"{key}: verdict '{r['verdict']}' but the edge is not marked ±")
+    if problems:
+        sys.exit("conflict_review.csv does not match the matrix:\n  " + "\n  ".join(problems))
+    for c in contra:
+        r = live.get((c["source"], c["target"])) if c["level"] == "node pair" else None
+        c.update({k: r[k] if r else "" for k in ("verdict", "leaning", "explanation", "change")})
+    return sorted(pairs - live.keys()), [removed[k] for k in sorted(removed)]
+
+
+def conflicts_md(contra, removed, nodes):
+    """Write connections/graph/conflicts.md: every contradicting node pair grouped by its verdict."""
+    label = {n["node_id"]: re.sub(r"\s*\(.*\)$", "", n["label"]) for n in nodes}
+    glyph = {"1": "↑", "-1": "↓", "0": "none", "hump": "∩"}
+
+    def link(s, t):
+        return f"{label.get(s, s)} → {label.get(t, t)}"
+
+    def papers(c):
+        out = []
+        for part in c["documents"].split(" | "):
+            m = re.match(r"(.+) \((.+)\)$", part)
+            out.append(f"{m.group(1)} {glyph.get(m.group(2), m.group(2))}" if m else part)
+        return " · ".join(out)
+
+    pairs = [c for c in contra if c["level"] == "node pair"]
+    groups = {v: [c for c in pairs if c["verdict"] == v] for v in VERDICT_ORDER}
+    groups["removed"] = removed
+    counts = ", ".join(f"{len(groups[v])} {v}" for v in VERDICT_ORDER if groups[v])
+    if removed:
+        counts += f"; {len(removed)} more were removed by a data correction"
+    lines = ["# Conflicts in the evidence graph", "",
+             "Generated by `scripts/build_graph.py` from `contradictions.csv` and `conflict_review.csv`. "
+             "Edit the review file, not this page.", "",
+             "A conflict is a pair of nodes on which papers disagree: one finds a rise and another a fall, or one "
+             "an effect and another none or a peak. Each conflict has a verdict:", "",
+             "| Verdict | Meaning | In the matrix |", "|---|---|---|"]
+    lines += [f"| **{v}** | {VERDICT_MEANING[v]} | {'scored' if v in SETTLED | REMOVED else '± (scored 0 in the cup model)'} |"
+              for v in VERDICT_ORDER + ["removed"]]
+    lines += ["", f"{len(pairs)} node pairs still disagree ({counts}). Arrows after each paper give its "
+              "direction: ↑ up, ↓ down, ∩ peak, none no effect.", ""]
+    for v in ["resolved", "removed"] + [x for x in VERDICT_ORDER if x != "resolved"]:
+        rows = groups[v]
+        if not rows:
+            continue
+        lines += [f"## {v.capitalize()} ({len(rows)})", ""]
+        if v == "removed":
+            lines += ["| Link | Leaning | What was wrong and what changed |", "|---|---|---|"]
+            lines += [f"| {link(r['source'], r['target'])} | {r['leaning']} | {r['explanation']} {r['change']} |"
+                      for r in rows]
+        else:
+            lines += ["| Link | Papers | Leaning | Why | Changed in the review |", "|---|---|---|---|---|"]
+            lines += [f"| {link(c['source'], c['target'])} | {papers(c)} | {c['leaning']} | {c['explanation']} | "
+                      f"{c['change']} |" for c in rows]
+        lines.append("")
+    unreviewed = [c for c in pairs if not c["verdict"]]
+    if unreviewed:
+        lines += [f"## Not yet reviewed ({len(unreviewed)})", "", "| Link | Papers |", "|---|---|"]
+        lines += [f"| {link(c['source'], c['target'])} | {papers(c)} |" for c in unreviewed]
+        lines.append("")
+    (GRAPH / "conflicts.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def check_topics(nodes, edges):
     """Stop unless every theme file belongs to one topic and every node has a topic; return nodes per topic."""
     topics = read(GRAPH / "topics.csv")
@@ -496,10 +611,12 @@ def main():
     labels += unmapped_findings(nodes, labels)
     by_pair = agreement(edges)
     contra = contradictions(by_pair, nodes)
+    unreviewed, removed = review(contra, by_pair)
+    conflicts_md(contra, removed, nodes)
     write(GRAPH / "nodes.csv", NODE_FIELDS, nodes)
     write(GRAPH / "edges.csv", EDGE_FIELDS, edges)
     write(GRAPH / "label_map.csv", LABEL_FIELDS, labels)
-    write(GRAPH / "contradictions.csv", ["level", "source", "target", "kind", "signs", "documents", "claims"], contra)
+    write(GRAPH / "contradictions.csv", CONTRA_FIELDS, contra)
     graphml(nodes, edges, GRAPH / "tea.graphml")
     types = defaultdict(int)
     methods = defaultdict(int)
@@ -513,6 +630,10 @@ def main():
     print(f"OK: {len(nodes)} nodes, {len(edges)} edges {dict(types)}")
     print(f"    {len(by_pair)} claim pairs, {pairs} contradicting pairs, "
           f"{len(contra) - pairs} range- or level-dependent variable effects")
+    verdicts = Counter(c["verdict"] for c in contra if c["level"] == "node pair" and c["verdict"])
+    print(f"    conflict verdicts: {dict(verdicts)}")
+    if unreviewed:
+        print(f"    contradicting pairs without a verdict in conflict_review.csv: {unreviewed}")
     print(f"    claim sign methods: {dict(methods)}")
     print(f"    label map: {len(labels)} rows, {mapped} mapped to a node, {len(labels) - mapped} not a variable")
     if bad_docs:

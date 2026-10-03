@@ -1,0 +1,366 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Food Drug Anal</journal-id><journal-id journal-id-type="iso-abbrev">J Food Drug Anal</journal-id><journal-id journal-id-type="pmc-domain-id">4225</journal-id><journal-id journal-id-type="pmc-domain">jfda</journal-id><journal-id journal-id-type="nlm-id">101630927</journal-id><journal-title-group><journal-title>Journal of Food and Drug Analysis</journal-title></journal-title-group><issn pub-type="ppub">1021-9498</issn><issn pub-type="epub">2224-6614</issn><publisher><publisher-name>Food and Drug Administration, Taiwan</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9354868</article-id><article-id pub-id-type="pmcid-ver">PMC9354868.1</article-id><article-id pub-id-type="pmcaid">9354868</article-id><article-id pub-id-type="pmcaiid">9354868</article-id><article-id pub-id-type="pmid">28911419</article-id><article-id pub-id-type="doi">10.1016/j.jfda.2013.12.001</article-id><article-id pub-id-type="publisher-id">jfda-22-03-303</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Original Article</subject></subj-group></article-categories><title-group><article-title>Catechin content and the degree of its galloylation in oolong tea are inversely correlated with cultivation altitude</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="GH">Guan-Heng</given-names></name><xref rid="af1-jfda-22-03-303" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Yang</surname><given-names initials="CY">Chin-Ying</given-names></name><xref rid="af2-jfda-22-03-303" ref-type="aff">b</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="SJ">Sin-Jie</given-names></name><xref rid="af1-jfda-22-03-303" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Wu</surname><given-names initials="CC">Chia-Chang</given-names></name><xref rid="af3-jfda-22-03-303" ref-type="aff">c</xref></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Tzen</surname><given-names initials="JTC">Jason T.C.</given-names></name><xref rid="af1-jfda-22-03-303" ref-type="aff">a</xref><xref rid="af4-jfda-22-03-303" ref-type="aff">d</xref><xref rid="af5-jfda-22-03-303" ref-type="aff">e</xref><xref rid="c1-jfda-22-03-303" ref-type="corresp">*</xref></contrib></contrib-group><aff id="af1-jfda-22-03-303">
+<label>a</label>Graduate Institute of Biotechnology, National Chung-Hsing University, Taichung, 
+<country>Taiwan, ROC</country></aff><aff id="af2-jfda-22-03-303">
+<label>b</label>Department of Agronomy, National Chung-Hsing University, Taichung, 
+<country>Taiwan, ROC</country></aff><aff id="af3-jfda-22-03-303">
+<label>c</label>Wunshan Branch, Tea Research and Extension Station, New Taipei City, 
+<country>Taiwan, ROC</country></aff><aff id="af4-jfda-22-03-303">
+<label>d</label>School of Chinese Medicine, China Medical University, Taichung, 
+<country>Taiwan, ROC</country></aff><aff id="af5-jfda-22-03-303">
+<label>e</label>Agricultural Biotechnology Research Center, Academia Sinica, Taipei, 
+<country>Taiwan, ROC</country></aff><author-notes><corresp id="c1-jfda-22-03-303">
+<label>*</label>Corresponding author. Graduate Institute of Biotechnology and Department of Chemistry, National Chung-Hsing University, 250 Kuo-Kuang Road, Taichung 40227, Taiwan, ROC. E-mail address: <email>tctzen@dragon.nchu.edu.tw</email> (J.T.C. Tzen).</corresp></author-notes><pub-date date-type="collection" publication-format="electronic"><year>2014</year></pub-date><pub-date date-type="pub" publication-format="electronic"><day>28</day><month>2</month><year>2014</year></pub-date><volume>22</volume><issue>3</issue><issue-id pub-id-type="pmc-issue-id">414066</issue-id><fpage>303</fpage><lpage>309</lpage><history><date date-type="received"><day>02</day><month>9</month><year>2013</year></date><date date-type="rev-recd"><day>28</day><month>11</month><year>2013</year></date><date date-type="accepted"><day>06</day><month>12</month><year>2013</year></date></history><pub-history><event event-type="pmc-release"><date><day>28</day><month>02</month><year>2014</year></date></event><event event-type="pmc-live"><date><day>09</day><month>08</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-08-10 00:20:42.370"><day>10</day><month>08</month><year>2022</year></date></event></pub-history><permissions><copyright-statement>© 2014 Taiwan Food and Drug Administration</copyright-statement><copyright-year>2014</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the CC-BY-NC-ND license (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/" ext-link-type="uri">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="jfda-22-03-303.pdf"/><abstract><p>The taste quality of oolong tea generated from leaves of <italic toggle="yes">Camellia sinensis</italic> L. cultivated in the same mountain area is positively correlated to the cultivation altitude, partly due to the inverse correlation with the astringency of the tea infusion. The astringency of oolong tea mostly results from the presence of polyphenolic compounds, mainly catechins and their derivatives. Four catechins, (−)-epicatechin (EC) and (−)-epigallocatechin (EGC) together with their gallate derivatives (with relatively high astringency), (−)-EC gallate (ECG) and (−)-EGC gallate (EGCG), were detected as major compounds in oolong tea. The degrees of catechin galloylation, designated as ECG/(EC + ECG) and EGCG/(EGC + EGCG), in both oolong tea infusions and their fresh tea leaves, were found to be inversely correlated to the cultivation altitude at 200 m, 800 m, and 1300 m. A similar inverse correlation was observed when seven more oolong tea infusions and seven more fresh leaves harvested at altitude ranging from 170 m to 1600 m were recruited for the analyses. Moreover, catechin contents in oolong tea infusions were also found to be inversely correlated to the cultivation altitude. It is proposed that catechin content and the degree of its galloylation account for, at least partly, the inverse correlation between the astringency of oolong tea and the cultivation altitude.</p></abstract><kwd-group><kwd>Astringency</kwd><kwd>Catechin</kwd><kwd>Cultivation altitude</kwd><kwd>Galloylation</kwd><kwd>Oolong tea</kwd></kwd-group><funding-group><award-group><funding-source>National Science Council, Taiwan, R.O.C.</funding-source><award-id>NSC 100-3114-B-005-001 to J.T.C.T.</award-id></award-group><funding-statement>The work was supported by a grant from the National Science Council, Taiwan, R.O.C. (NSC 100-3114-B-005-001 to J.T.C.T.).</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro"><title>1. Introduction</title><p>Various teas have been consumed in the world for thousands of years, and many compounds in tea infusions have been identified with beneficial health functions [<xref rid="b1-jfda-22-03-303" ref-type="bibr">1</xref>–<xref rid="b3-jfda-22-03-303" ref-type="bibr">3</xref>]. They are mainly classified into green tea (unfermented), oolong tea (semi-fermented), and black tea (fully fermented) according to the degree of fermentation during their preparations, where the term “fermentation” refers to natural browning reactions induced by oxidative enzymes in the cells of tea leaves [<xref rid="b4-jfda-22-03-303" ref-type="bibr">4</xref>]. Oolong tea possessing a taste and color somewhere between green and black teas is the most popular tea in Taiwan [<xref rid="b5-jfda-22-03-303" ref-type="bibr">5</xref>,<xref rid="b6-jfda-22-03-303" ref-type="bibr">6</xref>]. The final fermentation degree of oolong tea is empirically controlled by experts during the semi-fermentation process, and usually ranges from 20% to 80%, depending on the demand of customers [<xref rid="b7-jfda-22-03-303" ref-type="bibr">7</xref>,<xref rid="b8-jfda-22-03-303" ref-type="bibr">8</xref>]. The taste quality of oolong tea infusion depends on several properties, such as smell of volatile fragrance, sensation of sweet or umami, and intensity of astringency.</p><p>Saliva contains diverse types of proteins that participate in the protection of the oral tissues against microorganisms and the lubricity of oral cavity [<xref rid="b9-jfda-22-03-303" ref-type="bibr">9</xref>]. Astringency perception, the complicated mouth-feel of rough, drying, puckering, shrinking, and tightening, is induced by polyphenolic compounds (tannins) mostly found in fruits and beverages of plant sources, such as red wines and teas [<xref rid="b10-jfda-22-03-303" ref-type="bibr">10</xref>]. The astringent taste results from the interaction of tannins with a specialized type of salivary proteins termed proline-rich proteins; the tannin-protein complexes consequently aggregate and precipitate, leading to the loss of lubricity in the oral cavity, and thus inducing the rough drying sensation in the mouth [<xref rid="b11-jfda-22-03-303" ref-type="bibr">11</xref>].</p><p>The astringency of tea is attributed to the presence of polyphenolic compounds, such as flavan-3-ols (catechins), flavon-3-ol glycosides, theaflavins, and thearubigins [<xref rid="b12-jfda-22-03-303" ref-type="bibr">12</xref>,<xref rid="b13-jfda-22-03-303" ref-type="bibr">13</xref>]. Among these polyphenolic compounds, two major types of catechins, (−)-epicatechin (EC) and (−)-epigallocatechin (EGC) together with their gallate derivatives, (−)-EC gallate (ECG) and (−)-EGC gallate (EGCG) comprise approximately 80% of total polyphenolic compounds in the infusion of green or oolong tea, and thus are assumed to be the major constituents responsible for the astringency of tea [<xref rid="b14-jfda-22-03-303" ref-type="bibr">14</xref>]. In comparison with their parent catechins (EC and EGC), the gallate derivatives (ECG and EGCG) are found to possess relatively reduced solubility and increased astringency [<xref rid="b12-jfda-22-03-303" ref-type="bibr">12</xref>,<xref rid="b15-jfda-22-03-303" ref-type="bibr">15</xref>]. In other words, a higher degree of catechin galloylation in tea leaves tends to trigger a stronger astringency of their corresponding tea infusions.</p><p>The quality of oolong tea generated from leaves of <italic toggle="yes">Camellia sinensis</italic> L. cultivated in the same mountain area of Center Taiwan is positively correlated to the cultivation altitude. Empirically, the astringency of tea infusion is inversely correlated to the cultivation altitude, i.e., the higher the altitude the tea plants are cultivated at, the less astringency the infusion of their consequent oolong tea is perceived. We wonder if the inverse correlation between tea astringency and cultivation altitude may result from, at least partly, the degree of catechin galloylation as well as the total catechin content in oolong tea. To test this speculation, catechin contents and the degrees of its galloylation in both oolong tea infusions and fresh tea leaves cultivated at altitudes ranging from 170 m to 1600 m were examined.</p></sec><sec sec-type="methods"><title>2. Methods</title><sec><title>2.1. Chemicals and materials</title><p>(−)-EC, (−)-EGC, (−)-EC gallate (ECG), and (−)-EGC gallate (EGCG) [high performance liquid chromatography (HPLC) ≥98%] were purchased from QualiFlex Co. (Taipei, Taiwan). Caffeine (≥99%) was obtained from Merck KGaA (Darmstadt, Germany). Acetic acid (99.7%) was purchased from J. T Baker (Mallinckrodt Baker, Inc., Phillipsburg, NJ, USA). Acetonitrile (HPLC grade) was obtained from Thermo Fisher Scientific (Waltham, MA, USA). Water was purified by a Millipore clear water purification system (Millipore Direct-Q, Millipore, Bedford, MA, USA).</p><p>All of the fresh tea leaves and oolong tea granules were obtained from the same tea plant cultivar, <italic toggle="yes">Camellia sinensis</italic> L., Chin-Shin oolong, grown at different altitudes in the same mountain area of Center Taiwan in November 2012 and December 2012. Both fresh tea leaves (with young green shoots used for the preparation of oolong tea) and their consequent oolong tea granules were obtained from three tea farms at altitudes of 200 m, 800 m, and 1300 m, respectively. In addition, seven more fresh leaves from altitudes of 220 m, 400 m, 1000 m, 1200 m, 1350 m, 1550 m, and 1600 m, as well as seven more oolong tea granules from altitudes of 170 m, 850 m, 900 m, 950 m, 1100 m, 1500 m, and 1600 m were collected for the following analysis.</p></sec><sec><title>2.2. Preparation of the extract of fresh tea leaves and infusion of oolong tea granules</title><p>Fresh tea leaves (young green shoots) of approximately 10 g were ground in liquid nitrogen and then extracted with 30 mL of water at 90 °C for 30 minutes [<xref rid="b16-jfda-22-03-303" ref-type="bibr">16</xref>]. The extract was filtered by filter paper, and the extraction was repeated twice. The three extracts were combined and powderized by the Labconco FreeZone 6 Plus Lyophilizer (Kansas City, MO, USA). For the HPLC analysis, 10 mg of the extract powder was dissolved in 1 mL of water and filtered through a 0.45 μm polyvinylidene difluoride (PVDF) membrane filter (Pall Corporation, Glen Cove, NY, USA). Tea infusions were prepared by adding 100 mL of boiling water to 5 g of oolong tea granules [<xref rid="b8-jfda-22-03-303" ref-type="bibr">8</xref>]. After 6 minutes, the brew was filtered through the PVDF membrane filter, and used for the HPLC analysis.</p></sec><sec><title>2.3. HPLC analysis</title><p>Fresh leaf extracts and oolong tea infusions were analyzed on a liquid chromatography system coupled to a Model 600E photodiode array detector (Waters Corporation, Milford, MA, USA) and performed using a Mightysil RP-18 GP column, 250 mm × 4.6 mm i.d., 5 μm (Kanto Chemical Co., Tokyo, Japan). The mobile phase consisted of (A) water containing 0.5% acetic acid and (B) acetonitrile. The program for gradient elution which started at 95% solvent A and 5% solvent B, increased linearly to 70% A and 30% B in 100 minutes [<xref rid="b5-jfda-22-03-303" ref-type="bibr">5</xref>]. In all experiments, the column was kept at room temperature, the flow rate was 1 mL/minute, and the injection volumes were 10 μL for the fresh leaf extracts and 15 μL for the oolong tea infusions, respectively. The UV absorbance detection wavelength was set at 280 nm.</p></sec><sec><title>2.4. Identification and quantitation of catechins</title><p>The four major catechins, EC, EGC, ECG, and EGCG, as well as caffeine in the HPLC analysis of tea samples were identified according to the same procedure as described previously [<xref rid="b16-jfda-22-03-303" ref-type="bibr">16</xref>]. To establish linear standard regression equations of the four catechins, standard solutions (5 μL each) of a serial dilution of known catechin concentrations, EC (0.02–0.80 mM), ECG (0.01–0.40 mM), EGC (0.20–8.00 mM), and EGCG (0.10–6.00 mM), were loaded onto HPLC and the cover areas of the peaks were recorded. The contents of the four catechins in the HPLC analysis of tea samples were quantitated by using the linear standard regression equations. Data were expressed as mean ± SE of three replicates, and the analysis of variance (two-way analysis of variance) was performed on Microsoft Excel 2007. Differences were considered statistically significant at <italic toggle="yes">p</italic> &lt; 0.05 and <italic toggle="yes">p</italic> &lt; 0.01.</p></sec></sec><sec sec-type="results"><title>3. Results</title><sec><title>3.1. Comparison of catechins in oolong tea infusions and their corresponding fresh tea leaves cultivated at three different altitudes</title><p>In the past 2 decades, the same tea plant cultivar, <italic toggle="yes">Camellia sinensis</italic> L., Chin-Shin oolong, has been cultivated at different altitudes ranging from 150 m to 1600 m in the same mountain area of central Taiwan, and used to generate oolong tea granules under almost the same preparation processes, although tea leaves harvested from relatively low altitudes tend to be prepared under a slightly higher degree of fermentation. Thus, the fresh tea leaves and their corresponding oolong tea granules in this mountain area provide adequate sources to evaluate the effects of cultivation altitude on the characteristics of oolong tea. To explore the fluctuation of catechin contents in oolong teas generated at different cultivation altitudes, three oolong tea infusions, together with their corresponding fresh tea leaves, cultivated at altitudes of 200 m, 800 m, and 1300 m were collected and analyzed. Regardless of cultivation altitude, similar patterns were observed for the six HPLC profiles, showing that four catechins, EC, ECG, EGC, and EGCG, comprised the major phenolic compounds in both oolong tea infusions and fresh tea leaves, although the relative contents of these four catechins varied substantially in these samples (<xref rid="f1-jfda-22-03-303" ref-type="fig">Fig. 1</xref>). In agreement with previous reports [<xref rid="b5-jfda-22-03-303" ref-type="bibr">5</xref>,<xref rid="b14-jfda-22-03-303" ref-type="bibr">14</xref>,<xref rid="b17-jfda-22-03-303" ref-type="bibr">17</xref>,<xref rid="b18-jfda-22-03-303" ref-type="bibr">18</xref>], these four catechins represent approximately 80% of total polyphenolic compounds in the oolong tea infusions, as well as in the fresh tea leaves.</p></sec><sec><title>3.2. The degree of catechin galloylation in oolong teas</title><p>To examine the degree of catechin galloylation in both oolong tea infusions and their corresponding fresh tea leaves cultivated at altitude of 200 m, 800 m, and 1300 m, values of ECG/(EC + ECG) and EGCG/(EGC + EGCG) were calculated. The calculations showed that the degree of catechin galloylation in both tea infusions and leaves was inversely correlated to the cultivation altitude (<xref rid="f2-jfda-22-03-303" ref-type="fig">Fig. 2</xref>). To further verify this inverse correlation, seven more oolong tea infusions and seven more fresh tea leaves harvested at altitudes ranging from 170 m to 1600 m were recruited for the analyses. The results showed that the trend of inverse correlation between the degree of catechin galloylation and cultivation altitude was fundamentally observed in the 10 oolong tea infusions, as well as in the 10 fresh tea leaves (<xref rid="f3-jfda-22-03-303" ref-type="fig">Fig. 3</xref>). It seems that the degree of catechin galloylation in oolong tea leaves cultivated at a lower altitude is higher than that in oolong tea leaves cultivated at a higher altitude.</p></sec><sec><title>3.3. Catechin contents in oolong teas</title><p>As the total content of catechins might affect the astringency of tea, the contents of the four catechins, EC, ECG, EGC, and EGCG in the 10 oolong tea infusions were analyzed. The data showed that the overall trends of contents of the four catechins in oolong teas, particularly of EGCG, were inclined to decrease when the cultivation altitude was elevated; consequently, the total content of catechins in oolong tea is apparently inversely correlated to cultivation altitude (<xref rid="t1-jfda-22-03-303" ref-type="table">Table 1</xref>).</p></sec></sec><sec sec-type="discussion"><title>4. Discussion</title><p>Catechins are biosynthesized through the flavonoid pathway, and several enzymes, such as leucoanthocyanidin reductase (LAR, EC 1.17.1.3) and anthocyanidin reductase (ANR, EC 1.17.1.3), play a key role in their formation [<xref rid="b19-jfda-22-03-303" ref-type="bibr">19</xref>]. According to <xref rid="t1-jfda-22-03-303" ref-type="table">Table 1</xref>, the total catechin contents were inclined to decrease when the cultivation altitude was elevated. Nongallate-type catechins are converted from leucoanthocyanidins and anthocyanidins by LAR and ANR, respectively [<xref rid="b20-jfda-22-03-303" ref-type="bibr">20</xref>]. Gallate-type catechins seem to be formed by esterification with gallic acid (firstly converted to <italic toggle="yes">β</italic>-glucogallin by galloyl-1-<italic toggle="yes">O-β</italic>-D-glucosyltransferase prior to reaction) to nongallate-type catechins, presumably via a specialized enzymatic reaction catalyzed by EC:1-<italic toggle="yes">O</italic>-galloyl-<italic toggle="yes">β</italic>-D-glucose <italic toggle="yes">O</italic>-galloyltransferase (ECGT) [<xref rid="b21-jfda-22-03-303" ref-type="bibr">21</xref>,<xref rid="b22-jfda-22-03-303" ref-type="bibr">22</xref>]. According to this biosynthetic pathway, ECG and EGCG are putatively derived from galloylation of EC and EGC (<xref rid="f4-jfda-22-03-303" ref-type="fig">Fig. 4</xref>). Therefore, the relative contents of nongallate-type catechins (EC and EGC) and gallate-type catechins (ECG and EGCG) in oolong tea leaves are possibly dependent on the degree of catechin galloylation controlled by the activity of the specialized enzyme, ECGT, as well as the kinetic transformation of total catechin contents.</p><p>It has been determined <italic toggle="yes">in vitro</italic> that a high level of the enzymatic activity of ECGT was detected over a broad range of 20–50°C, with the optimum temperature at 30°C [<xref rid="b19-jfda-22-03-303" ref-type="bibr">19</xref>]. In November and December in the mountain areas of central Taiwan, the high and low temperatures in the day and night time are around 25–30°C and 15–20°C, respectively, at an altitude of 200 m, 20–25°C and 10–15°C, respectively, at an altitude of 800 m, and 10–20°C and 5–10°C, respectively, at an altitude of 1600 m. Taken together, it is likely that the enzymatic activity of ECGT in oolong tea leaves cultivated in the mountain areas of Central Taiwan declines along with the elevation of cultivation altitude in this period of time. The putative attenuation of ECGT activity in oolong tea leaves, along with the elevation of cultivation altitude, seems to be in agreement with the inverse correlation between the degree of catechin galloylation and cultivation altitude observed in this study.</p><p>It has been generally accepted and supported by experimental examination that astringency results from the interaction of tannins and salivary proteins, leading to the precipitation of tannin-protein complexes in the oral cavity [<xref rid="b23-jfda-22-03-303" ref-type="bibr">23</xref>–<xref rid="b25-jfda-22-03-303" ref-type="bibr">25</xref>]. As expected, the strength of interaction and precipitation of tannin-protein complexes, proportional to the intensity of astringency, tends to positively depend on the concentration of tannins as observed in several assessments <italic toggle="yes">in vitro</italic> [<xref rid="b26-jfda-22-03-303" ref-type="bibr">26</xref>–<xref rid="b28-jfda-22-03-303" ref-type="bibr">28</xref>]. Therefore, a lower content of catechins in oolong tea seems to result in a lower perception of astringency. It is likely that the inverse correlation between catechin content in oolong tea and cultivation altitude observed in this study may partly account for the empirical tasting for the inverse correlation between tea astringency and cultivation altitude.</p><p>It has been noticed that a higher degree of galloylation of catechin contents in oolong tea leads to a stronger astringency perception [<xref rid="b15-jfda-22-03-303" ref-type="bibr">15</xref>]. Similarly, an enhanced astringency sensation (with increased rudeness, coarseness, drying, and chalkiness) was perceived with an increased degree of galloylation in a formal sensory descriptive analysis study [<xref rid="b29-jfda-22-03-303" ref-type="bibr">29</xref>]. Thus, a lower degree of catechin galloylation in oolong tea tends to cause a lower astringency perception. Presumably, the inverse correlation between the degree of catechin galloylation in oolong tea and cultivation altitude observed in this study may also partly account for the inverse correlation between tea astringency and cultivation altitude.</p></sec></body><back><ack><title>Acknowledgments</title><p>The work was supported by a grant from the National Science Council, Taiwan, R.O.C. (NSC 100-3114-B-005-001 to J.T.C.T.).</p></ack><fn-group><fn id="fn1-jfda-22-03-303" fn-type="COI-statement"><p>
+<bold>Conflicts of interest</bold>
+</p><p>All authors declare no conflicts of interest.</p></fn></fn-group><ref-list><title>REFERENCES</title><ref id="b1-jfda-22-03-303"><label>1</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Yukihiko</surname><given-names>H</given-names></name>
+</person-group>
+<article-title>Elucidation of physiological functions of tea catechins and their practical applications</article-title>
+<source>J Food Drug Anal</source>
+<year>2012</year>
+<volume>20</volume>
+<fpage>296</fpage>
+<lpage>300</lpage>
+</mixed-citation></ref><ref id="b2-jfda-22-03-303"><label>2</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Chung</surname><given-names>SY</given-names></name>
+<name name-style="western"><surname>Huanyu</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Fei</surname><given-names>G</given-names></name>
+<etal/>
+</person-group>
+<article-title>Cancer preventive activities of tea polyphenols</article-title>
+<source>J Food Drug Anal</source>
+<year>2012</year>
+<volume>20</volume>
+<fpage>318</fpage>
+<lpage>22</lpage>
+</mixed-citation></ref><ref id="b3-jfda-22-03-303"><label>3</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tsutomu</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Takeshi</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Yoshinori</surname><given-names>U</given-names></name>
+<etal/>
+</person-group>
+<article-title>Interaction of tea catechins with phospholipids – roles in their tastes and biological activities</article-title>
+<source>J Food Drug Anal</source>
+<year>2012</year>
+<volume>20</volume>
+<fpage>305</fpage>
+<lpage>8</lpage>
+</mixed-citation></ref><ref id="b4-jfda-22-03-303"><label>4</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Higdon</surname><given-names>JV</given-names></name>
+<name name-style="western"><surname>Frei</surname><given-names>B</given-names></name>
+</person-group>
+<article-title>Tea catechins and polyphenols: health effects, metabolism, and antioxidant functions</article-title>
+<source>Crit Rev Food Sci Nutr</source>
+<year>2003</year>
+<volume>43</volume>
+<fpage>89</fpage>
+<lpage>143</lpage>
+<pub-id pub-id-type="pmid">12587987</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408690390826464</pub-id></mixed-citation></ref><ref id="b5-jfda-22-03-303"><label>5</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Lee</surname><given-names>VSY</given-names></name>
+<name name-style="western"><surname>Dou</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>RJY</given-names></name>
+<etal/>
+</person-group>
+<article-title>Massive accumulation of gallic acid and unique occurrence of myricetin, quercetin and kaempferol in preparing old oolong tea</article-title>
+<source>J Agric Food Chem</source>
+<year>2008</year>
+<volume>56</volume>
+<fpage>7950</fpage>
+<lpage>6</lpage>
+<pub-id pub-id-type="pmid">18707114</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf801688b</pub-id></mixed-citation></ref><ref id="b6-jfda-22-03-303"><label>6</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Kuo</surname><given-names>PC</given-names></name>
+<name name-style="western"><surname>Lai</surname><given-names>YY</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>YJ</given-names></name>
+<etal/>
+</person-group>
+<article-title>Changes in volatile compounds upon aging and drying in oolong tea production</article-title>
+<source>J Sci Food Agric</source>
+<year>2011</year>
+<volume>56</volume>
+<fpage>293</fpage>
+<lpage>301</lpage>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jsfa.4184</pub-id><pub-id pub-id-type="pmid">20945506</pub-id></mixed-citation></ref><ref id="b7-jfda-22-03-303"><label>7</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Haslam</surname><given-names>E</given-names></name>
+</person-group>
+<article-title>Thoughts on thearubigins</article-title>
+<source>Phytochemistry</source>
+<year>2003</year>
+<volume>64</volume>
+<fpage>61</fpage>
+<lpage>73</lpage>
+<pub-id pub-id-type="pmid">12946406</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0031-9422(03)00355-8</pub-id></mixed-citation></ref><ref id="b8-jfda-22-03-303"><label>8</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>YJ</given-names></name>
+<name name-style="western"><surname>Kuo</surname><given-names>PC</given-names></name>
+<name name-style="western"><surname>Yang</surname><given-names>ML</given-names></name>
+<etal/>
+</person-group>
+<article-title>Effects of baking and aging on the changes of phenolic and volatile compounds in the preparation of old Tieguanyin oolong teas</article-title>
+<source>Food Res Int</source>
+<year>2013</year>
+<volume>53</volume>
+<fpage>732</fpage>
+<lpage>43</lpage>
+</mixed-citation></ref><ref id="b9-jfda-22-03-303"><label>9</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Nieuw Amerongen</surname><given-names>AV</given-names></name>
+<name name-style="western"><surname>Veerman</surname><given-names>EC</given-names></name>
+</person-group>
+<article-title>Current therapies for xerostomia and salivary gland hypofunction associated with cancer therapies</article-title>
+<source>Support Care Cancer</source>
+<year>2003</year>
+<volume>11</volume>
+<fpage>226</fpage>
+<lpage>31</lpage>
+<pub-id pub-id-type="pmid">12673460</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00520-002-0409-5</pub-id></mixed-citation></ref><ref id="b10-jfda-22-03-303"><label>10</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Soares</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Vitorino</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Osório</surname><given-names>H</given-names></name>
+<etal/>
+</person-group>
+<article-title>Reactivity of human salivary proteins families toward food polyphenols</article-title>
+<source>J Agric Food Chem</source>
+<year>2011</year>
+<volume>59</volume>
+<fpage>5535</fpage>
+<lpage>47</lpage>
+<pub-id pub-id-type="pmid">21417408</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf104975d</pub-id></mixed-citation></ref><ref id="b11-jfda-22-03-303"><label>11</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ferruzzi</surname><given-names>MG</given-names></name>
+<name name-style="western"><surname>Bordenave</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Hamaker</surname><given-names>BR</given-names></name>
+</person-group>
+<article-title>Does flavor impact function? Potential consequences of polyphenol-protein interactions in delivery and bioactivity of flavan-3-ols from foods</article-title>
+<source>Physiol Behav</source>
+<year>2012</year>
+<volume>107</volume>
+<fpage>591</fpage>
+<lpage>7</lpage>
+<pub-id pub-id-type="pmid">22387574</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.physbeh.2012.02.020</pub-id></mixed-citation></ref><ref id="b12-jfda-22-03-303"><label>12</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Scharbert</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Holzmann</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Hofmann</surname><given-names>T</given-names></name>
+</person-group>
+<article-title>Identification of the astringent taste compounds in black tea infusions by combining instrumental analysis and human bioresponse</article-title>
+<source>J Agric Food Chem</source>
+<year>2004</year>
+<volume>52</volume>
+<fpage>3498</fpage>
+<lpage>508</lpage>
+<pub-id pub-id-type="pmid">15161222</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf049802u</pub-id></mixed-citation></ref><ref id="b13-jfda-22-03-303"><label>13</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Scharbert</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Hofmann</surname><given-names>T</given-names></name>
+</person-group>
+<article-title>Molecular definition of black tea taste by means of quantitative studies, taste reconstitution, and omission experiments</article-title>
+<source>J Agric Food Chem</source>
+<year>2005</year>
+<volume>53</volume>
+<fpage>5377</fpage>
+<lpage>84</lpage>
+<pub-id pub-id-type="pmid">15969522</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf050294d</pub-id></mixed-citation></ref><ref id="b14-jfda-22-03-303"><label>14</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Zhen</surname><given-names>YS</given-names></name>
+</person-group>
+<source>Tea – bioactivity and therapeutic potential</source>
+<publisher-loc>London</publisher-loc>
+<publisher-name>Taylor and Francis</publisher-name>
+<year>2002</year>
+<fpage>57</fpage>
+<lpage>88</lpage>
+</mixed-citation></ref><ref id="b15-jfda-22-03-303"><label>15</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Hayashi</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Chen</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Hiraoka</surname><given-names>M</given-names></name>
+<etal/>
+</person-group>
+<article-title>Beta-cyclodextrin/surface plasmon resonance detection system for sensing bitter-astringent taste intensity of green tea catechins</article-title>
+<source>J Agric Food Chem</source>
+<year>2010</year>
+<volume>58</volume>
+<fpage>8351</fpage>
+<lpage>6</lpage>
+<pub-id pub-id-type="pmid">20572674</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf1012693</pub-id></mixed-citation></ref><ref id="b16-jfda-22-03-303"><label>16</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dou</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Lee</surname><given-names>VS</given-names></name>
+<name name-style="western"><surname>Tzen</surname><given-names>JTC</given-names></name>
+<etal/>
+</person-group>
+<article-title>Identification and comparison of phenolic compounds in the preparation of oolong tea manufactured by semifermentation and drying processes</article-title>
+<source>J Agric Food Chem</source>
+<year>2007</year>
+<volume>55</volume>
+<fpage>7462</fpage>
+<lpage>8</lpage>
+<pub-id pub-id-type="pmid">17696450</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf0718603</pub-id></mixed-citation></ref><ref id="b17-jfda-22-03-303"><label>17</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>Y</given-names></name>
+<name name-style="western"><surname>Ho</surname><given-names>CT</given-names></name>
+</person-group>
+<article-title>Polyphenolic chemistry of tea and coffee: a century of progress</article-title>
+<source>J Agric Food Chem</source>
+<year>2009</year>
+<volume>57</volume>
+<fpage>8109</fpage>
+<lpage>14</lpage>
+<pub-id pub-id-type="pmid">19719133</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jf804025c</pub-id></mixed-citation></ref><ref id="b18-jfda-22-03-303"><label>18</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Ashihara</surname><given-names>H</given-names></name>
+<name name-style="western"><surname>Deng</surname><given-names>WW</given-names></name>
+<name name-style="western"><surname>Mullen</surname><given-names>W</given-names></name>
+<etal/>
+</person-group>
+<article-title>Distribution and biosynthesis of flavan-3-ols in Camellia sinensis seedlings and expression of genes encoding biosynthetic enzymes</article-title>
+<source>Phytochemistry</source>
+<year>2010</year>
+<volume>71</volume>
+<fpage>559</fpage>
+<lpage>66</lpage>
+<pub-id pub-id-type="pmid">20189205</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.phytochem.2010.01.010</pub-id></mixed-citation></ref><ref id="b19-jfda-22-03-303"><label>19</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Tounekti</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Joubert</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Hernandez</surname><given-names>I</given-names></name>
+<etal/>
+</person-group>
+<article-title>Improving the polyphenol content of tea</article-title>
+<source>Crit Rev Plant Sci</source>
+<year>2013</year>
+<volume>32</volume>
+<fpage>192</fpage>
+<lpage>215</lpage>
+</mixed-citation></ref><ref id="b20-jfda-22-03-303"><label>20</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Rani</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Singh</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Ahuja</surname><given-names>PS</given-names></name>
+<etal/>
+</person-group>
+<article-title>Molecular regulation of catechins biosynthesis in tea [Camellia sinensis (L.) O. Kuntze]</article-title>
+<source>Gene</source>
+<year>2012</year>
+<volume>495</volume>
+<fpage>205</fpage>
+<lpage>10</lpage>
+<pub-id pub-id-type="pmid">22226811</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gene.2011.12.029</pub-id></mixed-citation></ref><ref id="b21-jfda-22-03-303"><label>21</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Saijo</surname><given-names>R</given-names></name>
+</person-group>
+<article-title>Pathway of gallic acid biosynthesis and its esterification with catechins in young tea shoots</article-title>
+<source>Agric Biol Chem</source>
+<year>1983</year>
+<volume>47</volume>
+<fpage>455</fpage>
+<lpage>60</lpage>
+</mixed-citation></ref><ref id="b22-jfda-22-03-303"><label>22</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Liu</surname><given-names>YJ</given-names></name>
+<name name-style="western"><surname>Gao</surname><given-names>LP</given-names></name>
+<name name-style="western"><surname>Liu</surname><given-names>L</given-names></name>
+<etal/>
+</person-group>
+<article-title>Purification and characterization of a novel galloyltransferase involved in catechin galloylation in the tea plant (<italic toggle="yes">Camellia sinensis</italic>)</article-title>
+<source>J Biol Chem</source>
+<year>2012</year>
+<volume>287</volume>
+<fpage>44406</fpage>
+<lpage>17</lpage>
+<pub-id pub-id-type="pmid">23132863</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M112.403071</pub-id><pub-id pub-id-type="pmcid">PMC3531754</pub-id></mixed-citation></ref><ref id="b23-jfda-22-03-303"><label>23</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Bajec</surname><given-names>MR</given-names></name>
+<name name-style="western"><surname>Pickering</surname><given-names>GJ</given-names></name>
+</person-group>
+<article-title>Astringency: mechanisms and perception</article-title>
+<source>Crit Rev Food Sci Nutr</source>
+<year>2008</year>
+<volume>48</volume>
+<fpage>858</fpage>
+<lpage>75</lpage>
+<pub-id pub-id-type="pmid">18788010</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/10408390701724223</pub-id></mixed-citation></ref><ref id="b24-jfda-22-03-303"><label>24</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Schwarz</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Hofmann</surname><given-names>T</given-names></name>
+</person-group>
+<article-title>Is there a direct relationship between oral astringency and human salivary protein binding?</article-title>
+<source>Eur Food Res Technol</source>
+<year>2008</year>
+<volume>227</volume>
+<fpage>1693</fpage>
+<lpage>8</lpage>
+</mixed-citation></ref><ref id="b25-jfda-22-03-303"><label>25</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Dinnella</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Recchia</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Vincenzi</surname><given-names>S</given-names></name>
+<etal/>
+</person-group>
+<article-title>Temporary modification of salivary protein profile and individual responses to repeated phenolic astringent stimuli</article-title>
+<source>Chem Senses</source>
+<year>2010</year>
+<volume>35</volume>
+<fpage>75</fpage>
+<lpage>85</lpage>
+<pub-id pub-id-type="pmid">19942580</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/chemse/bjp084</pub-id></mixed-citation></ref><ref id="b26-jfda-22-03-303"><label>26</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Cala</surname><given-names>O</given-names></name>
+<name name-style="western"><surname>Pinaud</surname><given-names>N</given-names></name>
+<name name-style="western"><surname>Simon</surname><given-names>C</given-names></name>
+<etal/>
+</person-group>
+<article-title>NMR and molecular modeling of wine tannins binding to saliva proteins: revisiting astringency from molecular and colloidal prospects</article-title>
+<source>FASEB J</source>
+<year>2010</year>
+<volume>24</volume>
+<fpage>4281</fpage>
+<lpage>90</lpage>
+<pub-id pub-id-type="pmid">20605948</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.10-158741</pub-id></mixed-citation></ref><ref id="b27-jfda-22-03-303"><label>27</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Soares</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Sousa</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Mateus</surname><given-names>N</given-names></name>
+<etal/>
+</person-group>
+<article-title>Effect of condensed tannins addition on the astringency of red wines</article-title>
+<source>Chem Senses</source>
+<year>2012</year>
+<volume>37</volume>
+<fpage>191</fpage>
+<lpage>8</lpage>
+<pub-id pub-id-type="pmid">22086902</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/chemse/bjr092</pub-id></mixed-citation></ref><ref id="b28-jfda-22-03-303"><label>28</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Canon</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Paté</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Cheynier</surname><given-names>V</given-names></name>
+<etal/>
+</person-group>
+<article-title>Aggregation of the salivary proline-rich protein IB5 in the presence of the tannin EGCG</article-title>
+<source>Langmuir</source>
+<year>2013</year>
+<volume>29</volume>
+<fpage>1926</fpage>
+<lpage>37</lpage>
+<pub-id pub-id-type="pmid">23297743</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/la3041715</pub-id></mixed-citation></ref><ref id="b29-jfda-22-03-303"><label>29</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Vidal</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Francis</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Guyot</surname><given-names>S</given-names></name>
+<etal/>
+</person-group>
+<article-title>The mouth-feel properties of grape and apple proanthocyanidins in a wine-like medium</article-title>
+<source>J Sci Food Agric</source>
+<year>2003</year>
+<volume>83</volume>
+<fpage>564</fpage>
+<lpage>73</lpage>
+</mixed-citation></ref></ref-list></back><floats-group><fig position="float" id="f1-jfda-22-03-303" orientation="portrait"><label>Fig. 1</label><caption><p>Liquid chromatography profiles (0–65 minutes) of oolong tea infusions and fresh tea leaves cultivated at altitudes of 200 m, 800 m, and 1300 m at 280 nm. Caffeine and the four major catechins, (−)-epicatechin (EC), (−)-epigallocatechin (EGC), (−)-EC gallate (ECG), and (−)-EGC gallate (EGCG) are indicated.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jfda-22-03-303f1.jpg"/></fig><fig position="float" id="f2-jfda-22-03-303" orientation="portrait"><label>Fig. 2</label><caption><p>Degree of catechin galloylation in oolong tea infusions and their corresponding fresh tea leaves cultivated at altitudes of 200 m, 800 m, and 1300 m. Degree of catechin galloylation was calculated as (−)-epicatechin gallate (ECG)/(EC + ECG) and (−)-epigallocatechin gallate (EGCG)/(EGC + EGCG). Data are presented as mean ± standard error of the mean of three replicates. <italic toggle="yes">*p</italic> &lt; 0.05, <italic toggle="yes">**p</italic> &lt; 0.01 versus altitude of 200 m.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jfda-22-03-303f2.jpg"/></fig><fig position="float" id="f3-jfda-22-03-303" orientation="portrait"><label>Fig. 3</label><caption><p>Degree of catechin galloylation in 10 oolong tea infusions and 10 fresh tea leaves cultivated at altitudes ranging from 170 m to 1600 m. Degree of catechin galloylation was calculated as (−)-epicatechin gallate (ECG)/(EC + ECG) and (−)-epigallocatechin gallate (EGCG)/(EGC + EGCG). Data are presented as mean ± standard error of three replicates.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jfda-22-03-303f3.jpg"/></fig><fig position="float" id="f4-jfda-22-03-303" orientation="portrait"><label>Fig. 4</label><caption><p>Chemical structures of (−)-epicatechin (EC), (−)-EC gallate (ECG), (−)-epigallocatechin (EGC), and (−)-EGC gallate (EGCG) and the putative galloylation catalyzed by the specialized enzyme, epicatechin:1-<italic toggle="yes">O</italic>-galloyl-<italic toggle="yes">β</italic>-D-glucose <italic toggle="yes">O</italic>-galloyltransferase. Gallate-type catechins (ECG and EGCG) are derived from nongallate-type catechins (EC and EGC) via esterification with gallic acid (indicated by broken circles in the structures of ECG and EGCG).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="jfda-22-03-303f4.jpg"/></fig><table-wrap position="float" id="t1-jfda-22-03-303" orientation="portrait"><label>Table 1</label><caption><p>Catechin [(−)-epicatechin (EC), (−)-epigallocatechin (EGC), (−)-EC gallate (ECG), and (−)-EGC gallate (EGCG)] contents in oolong tea infusions of different cultivation altitudes.</p></caption><table frame="box" rules="groups"><thead><tr><th rowspan="3" valign="top" align="left" colspan="1">Catechins (mM)</th><th colspan="10" valign="top" align="center" rowspan="1">Altitude (m)</th></tr><tr><th colspan="10" valign="top" align="center" rowspan="1">
+<hr/></th></tr><tr><th valign="top" align="center" rowspan="1" colspan="1">170</th><th valign="top" align="center" rowspan="1" colspan="1">200</th><th valign="top" align="center" rowspan="1" colspan="1">800</th><th valign="top" align="center" rowspan="1" colspan="1">850</th><th valign="top" align="center" rowspan="1" colspan="1">900</th><th valign="top" align="center" rowspan="1" colspan="1">950</th><th valign="top" align="center" rowspan="1" colspan="1">1100</th><th valign="top" align="center" rowspan="1" colspan="1">1300</th><th valign="top" align="center" rowspan="1" colspan="1">1500</th><th valign="top" align="center" rowspan="1" colspan="1">1600</th></tr></thead><tbody><tr><td valign="top" align="left" rowspan="1" colspan="1">EC</td><td valign="top" align="center" rowspan="1" colspan="1">0.49 ± 0.12</td><td valign="top" align="right" rowspan="1" colspan="1">0.45 ± 0.08</td><td valign="top" align="center" rowspan="1" colspan="1">0.36 ± 0.04</td><td valign="top" align="center" rowspan="1" colspan="1">0.30 ± 0.02</td><td valign="top" align="center" rowspan="1" colspan="1">0.34 ± 0.03</td><td valign="top" align="center" rowspan="1" colspan="1">0.32 ± 0.10</td><td valign="top" align="center" rowspan="1" colspan="1">0.34 ± 0.05</td><td valign="top" align="center" rowspan="1" colspan="1">0.37 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.35 ± 0.02</td><td valign="top" align="center" rowspan="1" colspan="1">0.28 ± 0.07</td></tr><tr><td valign="top" align="left" rowspan="1" colspan="1">ECG</td><td valign="top" align="center" rowspan="1" colspan="1">0.15 ± 0.04</td><td valign="top" align="right" rowspan="1" colspan="1">0.18 ± 0.03</td><td valign="top" align="center" rowspan="1" colspan="1">0.12 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.08 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.09 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.08 ± 0.03</td><td valign="top" align="center" rowspan="1" colspan="1">0.09 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.07 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.07 ± 0.01</td><td valign="top" align="center" rowspan="1" colspan="1">0.05 ± 0.01</td></tr><tr><td valign="top" align="left" rowspan="1" colspan="1">EGC</td><td valign="top" align="center" rowspan="1" colspan="1">2.56 ± 0.29</td><td valign="top" align="right" rowspan="1" colspan="1">2.3 ± 0.34</td><td valign="top" align="center" rowspan="1" colspan="1">2.21 ± 0.37</td><td valign="top" align="center" rowspan="1" colspan="1">2.03 ± 0.18</td><td valign="top" align="center" rowspan="1" colspan="1">2.00 ± 0.24</td><td valign="top" align="center" rowspan="1" colspan="1">1.91 ± 0.50</td><td valign="top" align="center" rowspan="1" colspan="1">1.93 ± 0.14</td><td valign="top" align="center" rowspan="1" colspan="1">1.90 ± 0.08</td><td valign="top" align="center" rowspan="1" colspan="1">1.95 ± 0.06</td><td valign="top" align="center" rowspan="1" colspan="1">1.57 ± 0.33</td></tr><tr><td valign="top" align="left" rowspan="1" colspan="1">EGCG</td><td valign="top" align="center" rowspan="1" colspan="1">1.92 ± 0.41</td><td valign="top" align="right" rowspan="1" colspan="1">2.01 ± 0.30</td><td valign="top" align="center" rowspan="1" colspan="1">1.61 ± 0.24</td><td valign="top" align="center" rowspan="1" colspan="1">1.21 ± 0.10</td><td valign="top" align="center" rowspan="1" colspan="1">1.20 ± 0.11</td><td valign="top" align="center" rowspan="1" colspan="1">1.08 ± 0.27</td><td valign="top" align="center" rowspan="1" colspan="1">1.17 ± 0.12</td><td valign="top" align="center" rowspan="1" colspan="1">0.85 ± 0.04</td><td valign="top" align="center" rowspan="1" colspan="1">0.99 ± 0.02</td><td valign="top" align="center" rowspan="1" colspan="1">0.67 ± 0.10</td></tr><tr><td valign="top" align="left" rowspan="1" colspan="1">Total</td><td valign="top" align="center" rowspan="1" colspan="1">5.12 ± 0.86</td><td valign="top" align="right" rowspan="1" colspan="1">4.93 ± 0.74</td><td valign="top" align="center" rowspan="1" colspan="1">4.30 ± 0.66</td><td valign="top" align="center" rowspan="1" colspan="1">3.62 ± 0.27</td><td valign="top" align="center" rowspan="1" colspan="1">3.64 ± 0.38</td><td valign="top" align="center" rowspan="1" colspan="1">3.39 ± 0.88</td><td valign="top" align="center" rowspan="1" colspan="1">3.53 ± 0.31</td><td valign="top" align="center" rowspan="1" colspan="1">3.19 ± 0.14</td><td valign="top" align="center" rowspan="1" colspan="1">3.36 ± 0.10</td><td valign="top" align="center" rowspan="1" colspan="1">2.58 ± 0.51</td></tr></tbody></table><table-wrap-foot><fn id="tfn1-jfda-22-03-303"><p>Data are mean ± standard error of three replicates.</p></fn></table-wrap-foot></table-wrap></floats-group></article></pmc-articleset>

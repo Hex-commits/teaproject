@@ -1,0 +1,51 @@
+{
+ "season2": [
+  {
+   "doi": "10.1016/j.fochx.2023.100998",
+   "pmcid": "PMC10739754",
+   "title": "Differences in the quality of black tea (<i>Camellia sinensis</i> var. Yinghong No. 9) in different seasons and the underlying factors.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 26,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/molecules27248720",
+   "pmcid": "PMC9782827",
+   "title": "Characterization of Effects of Different Tea Harvesting Seasons on Quality Components, Color and Sensory Quality of \"Yinghong 9\" and \"Huangyu\" Large-Leaf-Variety Black Tea.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12870-020-02443-y",
+   "pmcid": "PMC7322862",
+   "title": "Integrated transcriptomics and metabolomics analysis of catechins, caffeine and theanine biosynthesis in tea plant (Camellia sinensis) over the course of seasons.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 52,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.1038/srep37244",
+   "pmcid": "PMC5112563",
+   "title": "Comparative Transcriptome Analysis of Chinary, Assamica and Cambod tea (Camellia sinensis) Types during Development and Seasonal Variation using RNA-seq Technology.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Scientific reports"
+  }
+ ],
+ "season3": [
+  {
+   "doi": "10.3390/foods11223628",
+   "pmcid": "PMC9688969",
+   "title": "A Comprehensive Investigation of Macro-Composition and Volatile Compounds in Spring-Picked and Autumn-Picked White Tea.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 34,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ]
+}

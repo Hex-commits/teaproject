@@ -218,7 +218,7 @@ Albino and yellow cultivars (Anji Baicha / White Leaf No. 1 whitens in *cold*; H
 
 | Factor | Effect | Source (tier) |
 |---|---|---|
-| Higher altitude | Amino acids & aroma ↑; catechins & caffeine ↓ (chloroplast proteases ClpP3/DegP2 ↑; DFR, ANS, ANR ↓; MYB4 ↑) | wu2025 §3.2.4 (C) |
+| Higher altitude | Amino acids & aroma ↑; catechins & caffeine ↓ (chloroplast proteases ClpP3/DegP2 ↑; DFR, ANS, ANR ↓; MYB4 ↑). Measured: catechins and caffeine fall toward the top, amino acids inconsistent (terroir.md TE3) | wu2025 §3.2.4 (C) |
 | Tea–forest intercropping (medium density) | Canopy **−5.5 °C**, humidity **+6.6 %**, soil N/P/K **+41–230 %** → free amino acids **+50–212 %**, catechins **+92–242 %** vs monoculture | wu2025 §5, citing ref. 124 (C). The soil changes confound the shade effect |
 | Shade on leafhoppers | Fewer leafhoppers | kanu2025 §5.4 (C); see bug-bitten.md B12 |
 

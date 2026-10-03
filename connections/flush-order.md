@@ -110,6 +110,7 @@ Drought ends with rain --> many dormant buds break together --> "rush crop" (For
 | Drought-tolerant clones make more dormant shoots (saves water) | Qualitative | decosta2007 |
 | Dormant shoot density high in lean months, low during rush crop | Cyclic | decosta2007 |
 | Cool periods: carbohydrates go to roots; warm periods: moved back to shoots | Qualitative | decosta2007 |
+| Warming → earlier budburst | Modelled from 1981–2020 temperatures: initial budburst advanced **0.18–0.30 d/yr** in the plains and **0.33 d/yr** in the hills of Japanese tea areas | kimura2021, Fig 8 (model; see frost-cold.md FR7) |
 
 **Tier:** C.
 
@@ -137,10 +138,12 @@ Drought ends with rain --> many dormant buds break together --> "rush crop" (For
 |---|---|---|---|
 | Bud break → glucose, sucrose, soluble sugars, trehalose | ↓ | Sig. (consumed) | tang2023, sugar-content figure (B) |
 | Before break: sugar reserves accumulate + moderate oxidative stress (H₂O₂) | ↑ | Sig. | tang2023 (B) |
-| Bud break → zeatin (cytokinin), GA3, IAA, ABA all higher than in dormant buds; zeatin central; zeatin:ABA ratio matters | ↑ | Sig. | tang2023, Fig. 8 (B) |
+| Bud break → zeatin (cytokinin), GA3, IAA, ABA all higher than in dormant buds; zeatin central; zeatin:ABA ratio matters. ABA content rose although the ABA-signalling genes were switched down | ↑ | Sig. | tang2023, Fig. 8 and Discussion (B) |
 | Dormancy: free GA and auxin very low; ABA high; high putrescine | — | Claimed | hao2017, Introduction (C) |
 | Dormancy: callose plugs cell-to-cell channels (plasmodesmata); release reopens them (1,3-β-glucanase) | — | Gene sets | hao2017 (B), tang2023 (C) |
 | Exogenous GA3 releases dormant tea buds | ↑ | Claimed | tang2023, Discussion (C) |
+
+**ABA (resolved):** the graph used to read tang2023's higher ABA in bursting buds as "ABA → bud break ↑", against the literature that ABA holds buds dormant (hao2017). tang2023 measured ABA *content*; in the same buds the ABA-signalling genes were down-regulated, and the authors link sprouting to the zeatin:ABA ratio. So it is not evidence that ABA promotes bud break. The edge now reads ABA → bud break −0.5 (claim, tier C), with tang2023 recorded as no effect ([graph/conflicts.md](graph/conflicts.md)).
 
 ---
 

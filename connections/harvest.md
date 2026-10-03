@@ -13,14 +13,14 @@ Only open-access sources were used. See [README.md](README.md) for the legend. S
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
 | HV1 | Summer vs spring → theanine ↓, amino acids ↓, catechins and EGCG ↑ | **Strong** (theanine ×0.55; catechins ×1.3–1.5; catechin : amino-acid ratio ×2.2) | "Spring freshness, summer bitterness": summer green tea is more astringent and less brothy |
-| HV2 | Autumn vs spring → amino acids ↓, caffeine and polyphenols ↑, sugars ↓; theanine **conflict** | **Moderate** (caffeine +32–35 %, amino acids −7 to −33 %) | Autumn tea is more bitter and thinner than spring tea, and usually cheaper |
+| HV2 | Autumn vs spring → amino acids ↓, sugars ↓; caffeine and polyphenols ↑ in August picks, ↓ in Sep–Oct picks; theanine leans ↓ (Mississippi the exception) | **Moderate** (caffeine +32–35 % in August, amino acids −7 to −33 %) | Autumn tea is more bitter and thinner than spring tea, and usually cheaper |
 | HV3 | Later picks within spring → amino acids ↓, EGCG ↑ | **Moderate** (EGCG +50 %, amino acids −17 % over four weeks) | Why the first pickings of the year command the highest prices |
 | HV4 | Season → aroma | **Mixed** (floral terpenes ↓ in summer and autumn; total aroma load and hotrienol conflict) | Spring green tea: chestnut and fresh. Autumn Tieguanyin: stronger aroma, but a weaker taste |
 | HV5 | Season → which tea to make | Practice | Northern gardens make green tea in spring, black in summer, dark in autumn, turning bitter leaf into saleable tea |
-| HV6 | Plucking standard: coarser → caffeine ↓, floral ↓, fibre ↑; bud-only → most theanine; stems → theanine ↑↑ | **Strong** (caffeine ×0.61; stems ×2–7 theanine) | Finer plucking gives brighter, more aromatic tea. Keeping stems adds umami |
+| HV6 | Plucking standard: coarser → caffeine ↓, floral ↓, fibre ↑; bud-only → most theanine; stems → theanine ↑↑, caffeine ↓ | **Strong** (caffeine ×0.61; stems ×2–7 theanine; keeping stems −14 % caffeine) | Finer plucking gives brighter, more aromatic tea. Keeping stems adds umami and sweetness and softens bitterness |
 | HV7 | Machine harvesting → catechins, flavonol glycosides ↓ ≥ 50 %; low grades ×7 | **Strong** (non-selective cutter), **weak** (hand-held shears) | Flatter, less rich oolong; the damage comes from a lack of selectivity, not from machines as such |
 | HV8 | Longer plucking rounds → coarser leaf, caffeine ↓, fibre ↑ | **Moderate** (fibre +52 %, caffeine −13 %) | Picking every 5–7 days gives better black tea than every 11 days |
-| HV9 | Tree age → EGCG ↓; amino acids, theanine, caffeine **conflict**; panels: sweeter, mellower | **Weak–moderate** (EGCG −16 %; taste +4 to +7 points, total +1 to +3) | Ancient-tree tea is smoother, not stronger; its fragrance can be fainter |
+| HV9 | Tree age → EGCG ↓; amino acids, theanine, caffeine depend on genotype and site (−19 to +9 % caffeine); panels: sweeter, mellower | **Weak–moderate** (EGCG −16 %; taste +4 to +7 points, total +1 to +3) | Ancient-tree tea is smoother, not stronger; its fragrance can be fainter |
 | HV10 | Unpruned (arbor) vs pruned bushes → amino acids ↑, EGCG and flavonols ↓ | **Moderate–strong** (amino acids +53 %) | Letting bushes grow into trees trades yield for a sweeter, less bitter cup |
 
 ---
@@ -62,13 +62,14 @@ Summer (long days, strong light, 30–40 °C canopy) --> theanine used up / conv
 | | ↓ | 56.2 → 47.0 and 62.4 → 41.7 mg/g (**−16 %, −33 %**) | Sichuan white tea from single buds, two cultivars; "autumn" was **August**, 33–35 °C | huang2025, Table 2 |
 | Autumn → caffeine | ↑ | 35.5 → 47.9 and 34.3 → 45.3 mg/g (**+35 %, +32 %**); +4 % in Xinyang | same | huang2025; yin2022 |
 | Autumn → polyphenols | ↑ | 159 → 204 and 150 → 195 mg/g (**+28 %, +31 %**); ECG ×36–68 | same | huang2025, Table 2 |
+| Autumn (Sep–Oct) → free amino acids, caffeine, polyphenols | ↓ | All lower than in the spring tea of the same year (figure); flavonoids higher; panel: spring tea more umami, smoother, thicker, more floral and fresh | White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021 | zhang2022-wt, Fig 2–3 |
 | Autumn → EGCG | ≈ | No significant change (Xinyang; one of two white-tea cultivars) | — | yin2022; huang2025 |
 | Autumn → soluble sugar | ↓ | **−28 %** and −19 % | white tea | huang2025, Table 2 |
 | Autumn → sensory | — | Spring white tea: "fresh, brisk, sweet, mellow" (taste 92–95). Autumn: "astringency, more bitterness" (taste 85–86); thin buds, fewer trichomes | 8 certified assessors | huang2025, Table 1 |
 
 **Leaf minerals and aroma over a Black Sea season (May, July, September):** potassium 51,080 → 11,640 mg/kg, manganese 2,690 → 650, iron 230 → 70; calcium from not detected to 4,270. Lead appeared only in September (2.6 mg/kg). Flavonols fell (kaempferol −42 %, quercetin −46 %). Total volatiles peaked in July (×3.6 vs May), and benzaldehyde (×7) and methyl salicylate (×14) peaked in September. This was one composite sample per harvest, so it is indicative only (karka2026, Tables 2–6, tier B).
 
-**Autumn is not one thing.** In Chinese studies, "autumn" ranges from August (hot, a late summer) to mid-October (cool and dry). In Mississippi, the summer is the hot season and the fall is mild. That is the most likely reason the theanine direction flips.
+**Autumn is not one thing.** In Chinese studies, "autumn" ranges from August (hot, a late summer) to mid-October (cool and dry). The August white buds of huang2025 carry summer's high caffeine and polyphenols; the Sep–Oct white teas of zhang2022-wt have less of both than spring tea, and Sep–Oct green tea only +4 % caffeine (yin2022). In Mississippi, the summer is the hot season and the fall is mild. That is the most likely reason the theanine direction flips. Every Chinese series has fewer amino acids in autumn, so the matrix leans autumn → theanine down (−0.5, still ±) and autumn → caffeine and → polyphenols only slightly up (+0.25, ±); see [graph/conflicts.md](graph/conflicts.md).
 
 **Tier:** A.
 
@@ -99,6 +100,7 @@ Summer (long days, strong light, 30–40 °C canopy) --> theanine used up / conv
 | Xinyang Maojian green tea (µg/L) | Geraniol 151 | — | Geraniol 65 (**−57 %**); indole ×0.2; dimethyl sulfide **×3.4** (cooked-corn, cabbage-like note); linalool unchanged | yin2022, Tables 2–3 |
 | Sichuan white tea (µg/L, OAV) | Total volatiles 428–513 | — | 321–353 (**−25 to −31 %**); β-ionone OAV ×0.44–0.60; 5,6-epoxy-β-ionone lost; (Z)-jasmone ×0.13–0.24; linalool unchanged | huang2025, Table 3 |
 | Tieguanyin oolong (266 products) | Linalool, its oxides, diendiol I and **hotrienol higher** | — | **More total volatiles**, slightly higher aroma score | zheng2025 |
+| Fuding white peony and Shou Mei (relative %, 3 years) | Rose oxides, sabinene, (2E,4E)-2,4-octadienal higher; panel: more floral and fresh | — | Similar composition, slightly different amounts | zhang2022-wt |
 
 **What it means:** spring keeps the carotenoid-derived and glycoside-bound floral notes (β-ionone, geraniol). Autumn oolong still smells stronger, as the trade holds ("autumn Tieguanyin for aroma, spring for taste"). But the season explained only 33 % of the variance in aroma score against 94 % for the grade (zheng2025, two-way ANOVA): **a marginal effect**. Roasted (strong-scented) Tieguanyin showed no seasonal difference at all.
 
@@ -136,7 +138,9 @@ Bud --> 1st leaf --> 2nd leaf --> 3rd–4th leaf (coarser plucking)
 | b+1 vs b+2 (fresh leaf for black tea) | Polyphenols −13 %, flavonoids −26 %, caffeine **−16 %**, amino acids ns; black-tea score 91.8 vs 88.8 ("slight astringency, coarse") | Hainan Dayezhong | hu2026 |
 | Bud → 1st–4th leaf → stem | Theanine 14.1 / 11.2 / 11.7 / 12.7 / 12.5 / **28.1** mg/g; caffeine 37.4 → 28.0 (4th leaf) → 21.2 (stem); total catechins 134 → 164 (3rd leaf) | Jianghua Kucha, var. *assamica* | wu2023-kucha, Table 2 |
 | Stems kept in the pluck | Theanine: stem 17.0 vs leaves 2.3–2.7 mg/g; bud + 2 leaves **with** stem 10.6 vs 2.7 mg/g without (**×3.9**); total amino acids ×1.95 | Azores (Gorreana) | paiva2020, Table 5 |
-| Stems and caffeine | **Conflict:** stem the richest part (51.5 mg/g, paiva2020) vs the poorest (21.2 mg/g, wu2023-kucha) | — | — |
+| Stems and caffeine | Stems 15.6 vs leaves 31.2 mg/g; the whole tea 26.9 vs leaves alone 31.2 mg/g (**−14 %** from keeping the stems) | Large-leaf yellow tea, Huoshan | huang2024-stem, Table 2 |
+| | Leaves richer in caffeine and catechins than stems of the same tenderness; stems richer in amino acids and sugars (sweeter, more umami infusions) | Lu'an Guapian | zhang2022-stem, Fig 2–5 |
+| | Outlier: stem the richest part (51.5 mg/g) | Azores (Gorreana) | paiva2020, Table 2 |
 
 **Why stems are rich in theanine:** theanine is made in the roots and travels to the shoot, and the stem is the pipe (li2019-th; zhu2023). Heavy shade shifts theanine from the leaf into the young stem (zhu2023, Discussion). Stems are normally picked out by hand at a cost. The Azores authors argue that leaving them in raises theanine and saves labour.
 
@@ -188,6 +192,7 @@ Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In 
 | Single trees 20 / 200 / 1,200 yr and 50 / 100 / 400 yr, within 10 m, Yunnan maocha | One tree per age | Flavonoid and amino-acid pathways differ | Taste 87 → **94** and 88 → **92**; fragrance 93 → 88 and 91 → 86 ("dense → faint, more elegant"); totals 89.5 / 87.8 / **90.6** and 88.2 / 86.6 / **88.8** | li2023-age, Tables 4–5 |
 | 40- vs 7-year plants (cuttings of the same mothers), two cultivars | Same plot | 'Wulv 1': amino acids 3.60 → 2.75 % (**−24 %**), theanine **−40 %**; 'Gancha 4': ns, theanine +9 %; flavonoids up in both | — | yue2022 |
 | Wuyi Rougui bushes 5 / 10 / 20 / 40 yr, same management | 3 plots per age | **Hump**: amino acids and flavonoids peak at 10 yr; polyphenols, caffeine at 20 yr; sugar highest at 5 yr | — | zhang2026 |
+| Ancient trees (≥ 100 yr, var. *sinensis*) vs the cultivar 'Qiancha 1', white tea, Guizhou, July | Same garden area, alternating trays | Caffeine 46.7 vs 42.7 mg/g (**+9 %**); total catechins 247.8 vs 215.6 mg/g (+15 %); galloylated catechins +18 %; genotype differs | Ancient-tree tea more floral, more bitter and astringent | fang2025-at, Fig 5 |
 | Wild *C. tachangensis*, 10 / 80 / 800 yr | Different species | Theanine, glutamate **lower** in old trees; catechins (EGCG derivatives) higher; phenol : amino-acid ratio rises | Cites long2024 | shi2025 |
 | Ancient forest tea vs terrace tea, Guizhou | Exploratory, no sensory | Theanine and polyphenol-related features higher in forest tea (relative) | — | wei2026 |
 
@@ -228,13 +233,15 @@ Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In 
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Season of peak theanine | Spring > summer (gong2020 ×0.56; zhu2023 ×0.55); spring > autumn (gong2020 ×0.10; amino acids yin2022, huang2025) | Fall peak in 7 of 9 cultivars (zhang2020, Mississippi) | Climate: hot Southern summer, mild fall, young plants. Spring vs summer is **settled**; spring vs autumn is **not** |
-| Summer → caffeine | Up (zhang2020, all 9 cultivars; ye2022 +13 to +33 %) | Down −10 % (liu2023-yh9, 42 paired black teas); no change (gong2020) | Black-tea processing in the commercial sample (longer spring withering); cultivar |
-| Autumn → aroma | Lower total volatiles, fewer floral compounds (huang2025, yin2022) | More volatiles, higher aroma score (zheng2025, 266 oolongs); hotrienol ×11 (wang2022-hl) | Tea type: white and green tea keep leaf volatiles; oolong making builds aroma from a dry-season leaf |
+| Season of peak theanine | Spring > summer (gong2020 ×0.56; zhu2023 ×0.55); spring > autumn (gong2020 ×0.10; amino acids yin2022, huang2025, zhang2022-wt) | Fall peak in 7 of 9 cultivars (zhang2020, Mississippi) | **Context**, leaning ↓: climate (hot Southern summer, mild fall, young plants). Spring vs summer is settled; spring vs autumn leans spring in every Chinese series |
+| Summer → caffeine | Up (zhang2020, all 9 cultivars; ye2022 +13 to +33 %) | Down −10 % (liu2023-yh9, 42 paired black teas); no change (gong2020) | **Genuine:** perhaps black-tea processing in the commercial sample (longer spring withering) or cultivar; a new search found no further study |
+| Autumn → aroma | Lower total volatiles, fewer floral compounds (huang2025, yin2022); spring white tea more floral (zhang2022-wt) | More volatiles, higher aroma score (zheng2025, 266 oolongs); hotrienol ×11 (wang2022-hl) | **Context:** tea type. White and green tea keep leaf volatiles; oolong making builds aroma from a dry-season leaf |
+| Autumn → caffeine, polyphenols | Up: +32 to +35 % caffeine, +28 to +31 % polyphenols (huang2025, August); +4 % caffeine (yin2022, Sep–Oct) | Down in Sep–Oct white teas, three years (zhang2022-wt) | **Context:** the month of the "autumn" pick; August is a late summer |
 | Coarse plucking → bitterness | Derived: less bitter (caffeine ×0.6) | Panels: bud + 2 more bitter and astringent than bud + 1 (liu2026-tender, hu2026) | Polyphenol peak at bud + 1–2 leaves; the table ranges further (to bud + 5) |
-| Stems → caffeine | Highest in stems (paiva2020) | Lowest in stems (wu2023-kucha) | Cultivar (var. *assamica* Kucha vs Azorean var. *sinensis*) or method |
+| Stems → caffeine | Highest in stems (paiva2020, Azores) | Lowest in stems (wu2023-kucha); about half the leaf level (huang2024-stem, 15.6 vs 31.2 mg/g); lower than leaves (zhang2022-stem) | **Leaning ↓:** three studies against one; keeping the stems lowers the made tea's caffeine by 14 % (huang2024-stem) |
 | Machine harvesting → chemistry | ≥ 50 % losses (zhou2024-mech, reciprocating cutter) | −1 to −3 % (hand-held shears, 1998); no difference (yin2022 group) | Selectivity of the tool; oolong vs black and green tea |
-| Tree age → amino acids and theanine | Higher in old / ancient trees (yang2022 +22 %; long2024; wei2026) | Lower (shi2025; yue2022 'Wulv 1' −40 %); hump (zhang2026) | Cultivar and species; age tangled with pruning, soil and altitude |
+| Tree age → amino acids and theanine | Higher in old / ancient trees (yang2022 +22 %; long2024; wei2026) | Lower (shi2025, another species; yue2022 'Wulv 1' −40 %); hump (zhang2026) | **Context:** cultivar and species; age tangled with pruning, soil and altitude |
+| Tree age → caffeine | −19 % (long2024, 1,000-yr trees) | +6 % (yang2022), +9 % (fang2025-at); peak at 20 yr (zhang2026) | **Context:** genotype and site change with age; small either way |
 
 ---
 
@@ -251,6 +258,10 @@ Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In 
 
 ## Sources
 
+- **huang2024-stem**: Huang, W., Liu, Q., & Ning, J. (2024). Effect of tea stems on the quality formation of large-leaf yellow tea: Sensomics and flavoromics approaches. *Food Chemistry: X*, *24*, 101794. https://doi.org/10.1016/j.fochx.2024.101794
+- **zhang2022-stem**: Zhang, W., Guo, W., He, C., Tao, M., & Liu, Z. (2022). Exploring the Quality and Application Potential of the Remaining Tea Stems after the Postharvest Tea Leaves: The Example of Lu'an Guapian Tea (*Camellia sinensis* L.). *Foods*, *11*(15), 2357. https://doi.org/10.3390/foods11152357
+- **zhang2022-wt**: Zhang, C., et al. (2022). A Comprehensive Investigation of Macro-Composition and Volatile Compounds in Spring-Picked and Autumn-Picked White Tea. *Foods*, *11*(22), 3628. https://doi.org/10.3390/foods11223628
+- **fang2025-at**: Fang, S., et al. (2025). Characterizing flavor determinants and α-glucosidase inhibitory components in ancient tea plants and 'Qiancha 1' white teas. *Food Chemistry: X*, *27*, 102408. https://doi.org/10.1016/j.fochx.2025.102408
 - **gong2020**: Gong, A. D., Lian, S. B., Wu, N. N., Zhou, Y. J., Zhao, S. Q., Zhang, L. M., Cheng, L., & Yuan, H. Y. (2020). Integrated transcriptomics and metabolomics analysis of catechins, caffeine and theanine biosynthesis in tea plant (Camellia sinensis) over the course of seasons. *BMC Plant Biology*, *20*(1), 294. https://doi.org/10.1186/s12870-020-02443-y
 - **li2019-th**: Li, F., Dong, C., Yang, T., Ma, J., Zhang, S., Wei, C., Wan, X., & Zhang, Z. (2019). Seasonal Theanine Accumulation and Related Gene Expression in the Roots and Leaf Buds of Tea Plants (Camellia Sinensis L.). *Frontiers in Plant Science*, *10*, 1397. https://doi.org/10.3389/fpls.2019.01397
 - **zhu2023**: Zhu, W., Liu, X., Cheng, X., Li, Y., & Liu, L. (2023). Shading effects revisited: Comparisons of spring and autumn shading treatments reveal a seasonal-dependent regulation on amino acids in tea leaves. *Beverage Plant Research*, *3*(1), 1-9. https://doi.org/10.48130/bpr-2023-0005

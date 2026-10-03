@@ -18,9 +18,9 @@ Only open-access sources were used. See [README.md](README.md) for the legend.
 | FR2 | Freezing (−5 °C) → amino acids ↓ (to 39.5 %), polyphenol : amino-acid ratio +86 % | **Strong** (review) | Frosted shoots give a harsher, less umami cup |
 | FR3 | Frost → yield and income loss | **Strong** (one frost: 3,700 t early tea, 1.8 billion yuan in Zhejiang) | The first flush can be lost; picking is delayed |
 | FR4 | Cold acclimation → frost tolerance ↑ | **Strong** (Fv/Fm +69 % after −4 °C) | A gradual cooling hardens plants; a warm spell followed by a sudden frost is the worst case |
-| FR5 | Chilling → sugars ↑, amino acids ↑ (tolerant cultivars), anthocyanins ↑, catechins ↓ | **Strong** for sugars, claimed for the rest | Mild cold can make a sweeter, rounder, less astringent tea; shoots may turn purple |
+| FR5 | Chilling → sugars ↑, amino acids ↑ (×3–5, most in tolerant cultivars), anthocyanins ↑, catechins ↓; theanine probably ↓ (not measured) | **Strong** for sugars and amino acids, claimed for the rest | Mild cold can make a sweeter, rounder, less astringent tea; shoots may turn purple |
 | FR6 | Wind, fans, water bodies, slopes → less frost | Claimed / modelled | Radiation frost settles in calm, low-lying hollows; moving air or nearby water protects |
-| FR7 | Warming climate → fewer frost days, but earlier buds | **Conflict** | Frost days fell in China, but frost *risk* rose in Japanese hill gardens because buds now break earlier |
+| FR7 | Warming climate → fewer frost days, but earlier buds | **Depends on region and elevation** | Frost days fell in China, but frost *risk* rose in Japanese hill gardens because buds now break earlier |
 
 ---
 
@@ -109,13 +109,16 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 |---|---|---|---|---|
 | → sucrose, trehalose, raffinose | ↑ | Among metabolites up **≥ 2×** | 14 d acclimation, seedlings | cheng2023 §2.2 |
 | → amino acids | ↑ | Several ≥ 2× in the tolerant cultivar only; arginine **×11.9** vs the sensitive cultivar | same | cheng2023, Fig 2D |
-| → theanine-pathway genes (GS, GOGAT) | ↓ | Genes only | 15 d chilling to 4/2 °C | zheng2016, Fig 7B; liu2022-env |
+| → Ser, Leu, Val, Gly, Thr, Met | ↑ | **×3.2–5.3** in the frost-tolerant cultivar; Ser ×3.3 and Met ×4.0 in the sensitive one; theanine not measured | 0 to +2 °C for 7 d, two Caucasian cultivars | samarina2020, Fig 5 |
+| → theanine-pathway genes | mixed | GS and GOGAT down, ADC (makes ethylamine) up; genes only | 15 d chilling to 4/2 °C | zheng2016, Fig 7B |
+| Low temperature → theanine | ↓ | Review: synthesis works best at 15–25 °C; cold raises CsFd-GOGAT and lowers theanine; root-to-bud transport is weakest in winter | — | wang2025-th §3.1 (C) |
 | → catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑) | ↓ / ↑ | Genes + review | same | zheng2016, Fig 7A; liu2022-env §3.3 |
 | → flavonol glycosylation (UGT78A15 etc.) | ↑ | Review | — | liu2022-env §3.3 |
 | Cold pre-treatment of shoots enhances umami and sweet flavours of green and white tea | ↑ | Review claim | — | liu2022-env §4.2 |
 | Cold delays drought-induced leaf senescence | — | Combined cold + drought leaves stayed green; drought alone yellowed them | Growth chamber | zheng2016 |
+| Freezing (−5 °C, 2 h) → volatiles released during recovery | ↑ | 19 volatiles up, among them linalool, geraniol, nerolidol, (Z)-3-hexenol, thymol and α-farnesene; (Z)-3-hexenol and thymol prime neighbouring plants' cold tolerance | Potted plants; emission, not leaf content | liu2025-cold, Fig 1a (B) |
 
-**Caveats.** The theanine direction is disputed: genes point down, the review claim points to more umami. Aroma is also disputed: terpene-synthase genes rise under cold (zheng2016), yet leaf aroma compounds reportedly fall (cheng2023, citing another study). Both are scored as conflicts (±) in the matrix.
+**Caveats.** No study in the set measured theanine under chilling. The genes are mixed and two reviews disagree; the newer, theanine-specific review says cold lowers theanine synthesis (wang2025-th), so the matrix leans chilling → theanine down (−0.25) and keeps it ± (weak). Other amino acids clearly rise (×3–5). Aroma: terpene-synthase genes rise under cold (zheng2016), and a freeze makes the plant release more linalool, geraniol and nerolidol (liu2025-cold), but that is emission after frost, not leaf content after chilling; the claim that leaf aroma falls in the cold (cheng2023, citing another study) was not measured either. Chilling → terpenes stays ± (weak). See [graph/conflicts.md](graph/conflicts.md).
 **Tier:** A/B for sugars, C for the rest.
 
 ---
@@ -133,14 +136,14 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 
 ---
 
-## FR7. Is frost risk rising or falling with warming? (conflict)
+## FR7. Is frost risk rising or falling with warming? (both, depending on the buds)
 
 | Study | Finding | Why |
 |---|---|---|
 | wang2021b (China, MLRYR, 2003–2020) | Spring frost days **fell 2.7 d per decade** (p < 0.05); affected area fell 2.45 × 10⁴ ha/day | Counts nights below 4 °C, without phenology |
 | kimura2021 (Japan, 1981–2020) | Frost **risk rose** in hill gardens at 50–300 m, where most tea grows; budburst advanced **0.33 d/yr** (~13 days in 40 years) while cold accumulation did not fall | Weights frost by % buds already open |
 
-**Likely reason:** the answer depends on whether bud timing is counted. Warmer springs push bud break forward faster than they remove cold nights, so buds meet the remaining frosts at a more vulnerable stage. Farmers in Yunnan also report earlier spring harvests (94 %) and fewer frosts (72 %) (ahmed2014a).
+**Verdict (context):** both studies are right about different things. Warmer springs remove cold nights (wang2021b) but push bud break forward faster (kimura2021, modelled: 0.18–0.30 d/yr in the plains, 0.33 d/yr in the hills), so in hill gardens the remaining frosts meet buds at a more vulnerable stage. Which effect wins depends on region and elevation. The graph now carries the mechanism as two links: temperature → earlier bud break (kimura2021 added, as a model) and bud break → frost injury. Farmers in Yunnan also report earlier spring harvests (94 %) and fewer frosts (72 %) (ahmed2014a).
 **Tier:** A (both).
 
 ---
@@ -181,6 +184,9 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 - **wu2021**: Wu, H., et al. (2021). Transcriptome and metabolome analysis revealed the freezing resistance mechanism in 60-year-old overwintering *Camellia sinensis*. *Biology*, *10*(10), 996. https://doi.org/10.3390/biology10100996
 - **zheng2016**: Zheng, C., et al. (2016). Global transcriptional analysis reveals the complex relationship between tea quality, leaf senescence and the responses to cold-drought combined stress in *Camellia sinensis*. *Frontiers in Plant Science*, *7*, 1858. https://doi.org/10.3389/fpls.2016.01858
 - **liu2022-env**: Liu, J., et al. (2022). Molecular and metabolic changes under environmental stresses: The biosynthesis of quality components in preharvest tea shoots. *Horticulturae*, *8*(2), 173. https://doi.org/10.3390/horticulturae8020173
+- **samarina2020**: Samarina, L. S., et al. (2020). Physiological, biochemical and genetic responses of Caucasian tea (*Camellia sinensis* (L.) Kuntze) genotypes under cold and frost stress. *PeerJ*, *8*, e9787. https://doi.org/10.7717/peerj.9787
+- **wang2025-th**: Wang, Q., et al. (2025). L-Theanine Metabolism in Tea Plants: Biological Functions and Stress Tolerance Mechanisms. *Plants*, *14*(3), 492. https://doi.org/10.3390/plants14030492
+- **liu2025-cold**: Liu, Y., et al. (2025). Cold Stress-Induced (Z)-3-Hexenol and Thymol Enhance Cold Tolerance of Tea Plants by Activating Ca2+ Signalling. *Plant Biotechnology Journal*, *23*(12), 5833-5848. https://doi.org/10.1111/pbi.70346
 - **ahmed2014a**, **zhang2020**: see [sources/index.md](../sources/index.md).
 
 Full author lists are in [sources/index.md](../sources/index.md).

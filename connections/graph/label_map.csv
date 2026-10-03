@@ -128,24 +128,38 @@ decosta2007,Base temperature for shoot extension,target,shoot_growth,finding row
 decosta2007,Photoperiod < 11 h depresses shoot growth (esp. with warm 20 °C nights); dormancy tendency below 11.16 h,target,bud_break,finding row + chain edge,,,flush-order.md,F4
 wang2016-dr,7 catechins (sum),target,total_catechins,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
 wang2016-dr,Severe drought,source,drought,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
-ahmed2014a,Field spring drought vs monsoon crop,source,drought,finding row + chain edge,,"Yunnan, 1,800 m, extreme drought of 2012",drought-heat.md,DR1
 wang2016-dr,→ theanine,target,theanine,finding row + chain edge,,"20 % PEG, 5 d",drought-heat.md,DR2
 liu2022-env,"Review: theanine ↑ under mild drought, ↓ under moderate/severe",target,theanine,finding row + chain edge,,—,drought-heat.md,DR2
 wang2016-dr,caffeine,target,caffeine,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
 wang2016-dr,Severe drought,source,drought,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
-ahmed2014a,Field spring drought vs monsoon crop,source,drought,finding row + chain edge,,"Yunnan, 1,800 m, extreme drought of 2012",drought-heat.md,DR1
 liu2022-env,"caffeine ↑, severe ↓",target,caffeine,finding row + chain edge,Review: mild drought,—,drought-heat.md,DR1
 liu2022-env,Review: mild drought,source,drought,finding row + chain edge,Review: mild drought,—,drought-heat.md,DR1
-wu2025,Linalool and geraniol ↑,target,terpene_volatiles,finding row + chain edge,,,drought-heat.md,DR4
+liu2024-md,"linalool, geraniol (odour activity)",target,terpene_volatiles,finding row + chain edge,"Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
+liu2024-md,"Mild field drought (20 d without irrigation, soil water 55 %)",source,drought,finding row + chain edge,"Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
 liu2022-env,Volatile terpenes ↓ (terpene synthases down); carotenoid aroma precursors ↑,target,terpene_volatiles,finding row + chain edge,,,drought-heat.md,DR4
+wu2025,Linalool and geraniol ↑,target,terpene_volatiles,finding row + chain edge,,,drought-heat.md,DR4
 decosta2007,Photoperiod < 11 h depresses shoot growth (esp. with warm 20 °C nights); dormancy tendency below 11.16 h,target,bud_break,finding row + chain edge,,,flush-order.md,F4
 decosta2007,Photoperiod < 11 h depresses shoot growth (esp. with warm 20 °C nights); dormancy tendency below 11.16 h,target,bud_break,finding row + chain edge,,,flush-order.md,F4
 hao2017,Winter dormancy starts when photoperiod < 11 h 15 min and minimum temperature < 13 °C for ≥ 6 weeks,target,bud_break,finding row + chain edge,,,flush-order.md,F4
 decosta2007,Photoperiod < 11 h depresses shoot growth (esp. with warm 20 °C nights); dormancy tendency below 11.16 h,target,shoot_growth,finding row + chain edge,,,flush-order.md,F4
-wu2025,Higher altitude,source,altitude,finding row + chain edge,,,shade.md,S12
+chen2026-lsy,total amino acids,target,free_aa,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
+chen2026-lsy,"Altitude (100–300 / 600–800 / 1,000–1,200 m)",source,altitude,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
+chen2014-alt,catechins in the oolong infusion,target,total_catechins,finding row + chain edge,"Altitude (170–1,600 m)","'Chin-Shin' oolong, one mountain area of central Taiwan, 10 altitudes, Nov–Dec harvest; low-altitude leaf was fermented slightly more",terroir.md,TE3
+chen2014-alt,"Altitude (170–1,600 m)",source,altitude,finding row + chain edge,"Altitude (170–1,600 m)","'Chin-Shin' oolong, one mountain area of central Taiwan, 10 altitudes, Nov–Dec harvest; low-altitude leaf was fermented slightly more",terroir.md,TE3
+ren2025-alt,"catechins, caffeine, theanine",target,total_catechins,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
+ren2025-alt,Altitude (396 / 518 / 623 m),source,altitude,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
+chen2026-lsy,"catechins, caffeine",target,total_catechins,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
+chen2026-lsy,"Altitude (100–300 / 600–800 / 1,000–1,200 m)",source,altitude,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
+wu2025,catechins (reviews),target,total_catechins,finding row + chain edge,Altitude,—,terroir.md,TE3
+wu2025,Altitude,source,altitude,finding row + chain edge,Altitude,—,terroir.md,TE3
 su2019,5 catechins (sum),target,total_catechins,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
 su2019,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,source,altitude,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
-wu2025,Higher altitude,source,altitude,finding row + chain edge,,,shade.md,S12
+ahmed2019,catechins (reviews),target,total_catechins,finding row + chain edge,Altitude,—,terroir.md,TE3
+ahmed2019,Altitude,source,altitude,finding row + chain edge,Altitude,—,terroir.md,TE3
+ren2025-alt,"catechins, caffeine, theanine",target,caffeine,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
+ren2025-alt,Altitude (396 / 518 / 623 m),source,altitude,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
+chen2026-lsy,"catechins, caffeine",target,caffeine,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
+chen2026-lsy,"Altitude (100–300 / 600–800 / 1,000–1,200 m)",source,altitude,finding row + chain edge,"Altitude (100–300 / 600–800 / 1,000–1,200 m)","Lushan Yunwu, local cultivar, same practice; one bud + one leaf",terroir.md,TE3
 decosta2007,Base temperature for shoot extension,target,shoot_growth,finding row + chain edge,,—,flush-order.md,F3
 kanu2025,Excess nitrogen fertiliser,source,nitrogen,finding row + chain edge,,,bug-bitten.md,B12
 kanu2025,Frequent pruning,source,pruning,finding row + chain edge,,,bug-bitten.md,B12
@@ -205,13 +219,19 @@ lu2018,Catechins,source,caffeine,finding row + chain edge,Catechins,PDA plates,f
 li2023,Anthocyanin-rich cultivar Zijuan,source,anthocyanins,finding row + chain edge,,Leaf inoculation,fungal-disease.md,FG11
 cheng2023,"→ sucrose, trehalose, raffinose",target,leaf_sugars,finding row + chain edge,,"14 d acclimation, seedlings",frost-cold.md,FR5
 cheng2023,→ amino acids,target,free_aa,finding row + chain edge,,"14 d acclimation, seedlings",frost-cold.md,FR5
-liu2022-env,"→ theanine-pathway genes (GS, GOGAT)",target,theanine,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-zheng2016,"→ theanine-pathway genes (GS, GOGAT)",target,theanine,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-liu2022-env,"→ catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,anthocyanins,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-zheng2016,"→ catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,anthocyanins,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-liu2022-env,"→ catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,total_catechins,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-zheng2016,"→ catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,total_catechins,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
-liu2022-env,→ flavonol glycosylation (UGT78A15 etc.),target,flavonol_glycosides,finding row + chain edge,,—,frost-cold.md,FR5
+zheng2016,→ theanine-pathway genes,target,theanine,finding row + chain edge,,15 d chilling to 4/2 °C,frost-cold.md,FR5
+wang2025-th,theanine,target,theanine,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+wang2025-th,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,"catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,anthocyanins,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+zheng2016,"catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,anthocyanins,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+zheng2016,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,"catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,total_catechins,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+zheng2016,"catechins (LAR ↓), anthocyanins (DFR, LDOX, UFGT ↑)",target,total_catechins,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+zheng2016,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,flavonol glycosylation (UGT78A15 etc.),target,flavonol_glycosides,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
+liu2022-env,Low temperature,source,chilling,finding row + chain edge,Low temperature,—,frost-cold.md,FR5
 xu2021,County frost grade vs spring-tea yield,target,yield,finding row + chain edge,,,frost-cold.md,FR3
 liu2022-env,total amino acids,target,free_aa,finding row + chain edge,−5 °C,Freezing treatment on new flush,frost-cold.md,FR2
 liu2022-env,−5 °C,source,frost_injury,finding row + chain edge,−5 °C,Freezing treatment on new flush,frost-cold.md,FR2
@@ -221,12 +241,13 @@ wang2021b,Buds are damaged when daily minimum air temperature < 4 °C in spring,
 kimura2021,Frost fans,source,frost_protection,finding row + chain edge,,,frost-cold.md,FR6
 wang2016-dr,EGCG,target,egcg,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
 wang2016-dr,Severe drought,source,drought,finding row + chain edge,Severe drought,"2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf",drought-heat.md,DR1
-ahmed2014a,Field spring drought vs monsoon crop,source,drought,finding row + chain edge,,"Yunnan, 1,800 m, extreme drought of 2012",drought-heat.md,DR1
 wang2016-dr,→ total free amino acids,target,free_aa,finding row + chain edge,,"20 % PEG, 5 d",drought-heat.md,DR2
 gu2020,"total phenolics, flavonoids, lignin",target,polyphenols,finding row + chain edge,96 h without water,"cv. Zhongcha 108, mature leaves",drought-heat.md,DR1
 gu2020,96 h without water,source,drought,finding row + chain edge,96 h without water,"cv. Zhongcha 108, mature leaves",drought-heat.md,DR1
 ahmed2019,phenolics,target,polyphenols,finding row + chain edge,Review: drought,86-article systematic review,drought-heat.md,DR1
 ahmed2019,Review: drought,source,drought,finding row + chain edge,Review: drought,86-article systematic review,drought-heat.md,DR1
+liu2024-md,"green notes: (Z)-3-hexenol, (Z)-3-hexenyl acetate",target,glv,finding row + chain edge,"Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
+liu2024-md,"Mild field drought (20 d without irrigation, soil water 55 %)",source,drought,finding row + chain edge,"Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
 liu2022-env,"Green-leaf and benzenoid volatiles ↑ (LOX, HPL, ADH genes up)",target,glv,finding row + chain edge,,,drought-heat.md,DR4
 gu2020,"Flavonoids, lignin, total phenolics",target,lignin,finding row + chain edge,,,drought-heat.md,DR3
 wang2016-dr,→ chlorophyll,target,chlorophyll,finding row + chain edge,,"20 % PEG, 5 d",drought-heat.md,DR2
@@ -235,19 +256,19 @@ ahmed2014a,"individual catechins (EGC, EGCG, ECG, GCG, C, GA)",target,total_cate
 ahmed2014a,Rain,source,rain_after_drought,finding row + chain edge,Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 ahmed2014a,total methylxanthines,target,caffeine,finding row + chain edge,Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 ahmed2014a,Rain,source,rain_after_drought,finding row + chain edge,Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
-ahmed2014b,"new leaves ↑, methylxanthines ↑, ECG ↓",target,caffeine,finding row + chain edge,More water in the greenhouse,"2-year-old potted plants, 6 weeks",drought-heat.md,DR6
-ahmed2014b,More water in the greenhouse,source,rain_after_drought,finding row + chain edge,More water in the greenhouse,"2-year-old potted plants, 6 weeks",drought-heat.md,DR6
 ahmed2014a,"total phenolics, antioxidant activity",target,polyphenols,finding row + chain edge,Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 ahmed2014a,Rain,source,rain_after_drought,finding row + chain edge,Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 boehm2016,+1 % average daily rain during the monsoon,source,monsoon_rain,finding row + chain edge,,"15 provinces, 1980–2011, fixed-effects model",drought-heat.md,DR7
 seth2021,chlorophyll,target,chlorophyll,finding row + chain edge,"38 °C, 24 h",20 cultivars screened; 1-year-old plants,drought-heat.md,HT2
 seth2021,"38 °C, 24 h",source,heat,finding row + chain edge,"38 °C, 24 h",20 cultivars screened; 1-year-old plants,drought-heat.md,HT2
-liu2022-env,"30/27 °C for 2 days raises total polyphenols, catechins and caffeine, and lowers theanine: summer tea is bitter and astringent",target,total_catechins,finding row + chain edge,,,drought-heat.md,HT3
+zhang2014-sh,"Measured at equal light: leaves 2–4 °C cooler under the same ~80 % shade (insulating film vs black net, summer, Longjing 43) had catechin ×1.14, EC ×1.08, EGCG ×1.05, GCG ×1.04, caffeine ×1.03 and theanine ×1.16, but fewer flavonol glycosides (×0.68–0.90). Shade itself (−80 % light) cut EGC, GC, EC and catechin to ×0.7–0.8",target,total_catechins,finding row + chain edge,,,drought-heat.md,HT3
 ahmed2019,fewer catechins; warm-grown green tea lower in caffeine,target,total_catechins,finding row + chain edge,3 of 4 studies: higher temperature,,drought-heat.md,HT3
 ahmed2019,3 of 4 studies: higher temperature,source,temperature,finding row + chain edge,3 of 4 studies: higher temperature,,drought-heat.md,HT3
-liu2022-env,"30/27 °C for 2 days raises total polyphenols, catechins and caffeine, and lowers theanine: summer tea is bitter and astringent",target,caffeine,finding row + chain edge,,,drought-heat.md,HT3
+liu2022-env,"30/27 °C for 2 days raises total polyphenols, catechins and caffeine, and lowers theanine: summer tea is bitter and astringent",target,total_catechins,finding row + chain edge,,,drought-heat.md,HT3
+zhang2014-sh,"Measured at equal light: leaves 2–4 °C cooler under the same ~80 % shade (insulating film vs black net, summer, Longjing 43) had catechin ×1.14, EC ×1.08, EGCG ×1.05, GCG ×1.04, caffeine ×1.03 and theanine ×1.16, but fewer flavonol glycosides (×0.68–0.90). Shade itself (−80 % light) cut EGC, GC, EC and catechin to ×0.7–0.8",target,caffeine,finding row + chain edge,,,drought-heat.md,HT3
 ahmed2019,fewer catechins; warm-grown green tea lower in caffeine,target,caffeine,finding row + chain edge,3 of 4 studies: higher temperature,,drought-heat.md,HT3
 ahmed2019,3 of 4 studies: higher temperature,source,temperature,finding row + chain edge,3 of 4 studies: higher temperature,,drought-heat.md,HT3
+liu2022-env,"30/27 °C for 2 days raises total polyphenols, catechins and caffeine, and lowers theanine: summer tea is bitter and astringent",target,caffeine,finding row + chain edge,,,drought-heat.md,HT3
 liu2022-env,theanine ↓,target,theanine,finding row + chain edge,Warmer season,—,drought-heat.md,HT1
 liu2022-env,Warmer season,source,temperature,finding row + chain edge,Warmer season,—,drought-heat.md,HT1
 li2018-ht,theanine,target,theanine,finding row + chain edge,35 °C,"2-year-old Longjing 43, chamber, 1 bud + 2 leaves",drought-heat.md,HT1
@@ -288,6 +309,8 @@ huang2022,"polyphenols, caffeine",target,caffeine,finding row + chain edge,Soybe
 huang2022,Soybean intercropping (turned in),source,legume_intercrop,finding row + chain edge,Soybean intercropping (turned in),"Field, Nanjing (garden under ~20 years of monoculture); period II",terroir.md,TE5
 su2019,EGCG,target,egcg,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
 su2019,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,source,altitude,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
+ren2025-alt,"catechins, caffeine, theanine",target,theanine,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
+ren2025-alt,Altitude (396 / 518 / 623 m),source,altitude,finding row + chain edge,Altitude (396 / 518 / 623 m),"Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top",terroir.md,TE3
 su2019,theanine,target,theanine,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
 su2019,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,source,altitude,finding row + chain edge,Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
 hajiboland2017,yield,target,yield,finding row + chain edge,Altitude,Review,terroir.md,TE3
@@ -389,12 +412,18 @@ yin2022,amino acids,target,free_aa,finding row + chain edge,Autumn,"Xinyang Maoj
 yin2022,Autumn,source,autumn,finding row + chain edge,Autumn,"Xinyang Maojian green tea, 4 spring and 4 autumn dates",harvest.md,HV2
 huang2025,amino acids,target,free_aa,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
 huang2025,Autumn,source,autumn,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
+zhang2022-wt,"free amino acids, caffeine, polyphenols",target,free_aa,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
+zhang2022-wt,Autumn (Sep–Oct),source,autumn,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
 huang2025,caffeine,target,caffeine,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
 huang2025,Autumn,source,autumn,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
 yin2022,caffeine,target,caffeine,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
 yin2022,Autumn,source,autumn,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
+zhang2022-wt,"free amino acids, caffeine, polyphenols",target,caffeine,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
+zhang2022-wt,Autumn (Sep–Oct),source,autumn,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
 huang2025,polyphenols,target,polyphenols,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
 huang2025,Autumn,source,autumn,finding row + chain edge,Autumn,"Sichuan white tea from single buds, two cultivars; ""autumn"" was August, 33–35 °C",harvest.md,HV2
+zhang2022-wt,"free amino acids, caffeine, polyphenols",target,polyphenols,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
+zhang2022-wt,Autumn (Sep–Oct),source,autumn,finding row + chain edge,Autumn (Sep–Oct),"White peony and Shou Mei from one Fuding garden, 'Fudingdahaocha', 2019–2021",harvest.md,HV2
 huang2025,soluble sugar,target,leaf_sugars,finding row + chain edge,Autumn,white tea,harvest.md,HV2
 huang2025,Autumn,source,autumn,finding row + chain edge,Autumn,white tea,harvest.md,HV2
 yin2022,20 April → amino acids,target,free_aa,finding row + chain edge,24 March,"Xinyang Maojian green tea, 'Quntizhong', 1 bud + 1 leaf",harvest.md,HV3
@@ -412,9 +441,12 @@ aaqil2023,floral Group II / grassy Group I volatiles,target,glv,finding row + ch
 aaqil2023,Bud / b+1 / b+2 / b+3 / b+4 / b+5,source,coarse_plucking,finding row + chain edge,Bud / b+1 / b+2 / b+3 / b+4 / b+5,"Black tea, Kenyan data reproduced in a review",harvest.md,HV6
 paiva2020,Stems kept in the pluck,source,stem_inclusion,finding row + chain edge,,Azores (Gorreana),harvest.md,HV6
 paiva2020,Stems kept in the pluck,source,stem_inclusion,finding row + chain edge,,Azores (Gorreana),harvest.md,HV6
+huang2024-stem,Stems and caffeine,target,caffeine,finding row + chain edge,,"Large-leaf yellow tea, Huoshan",harvest.md,HV6
+zhang2022-stem,Stems and caffeine,target,caffeine,finding row + chain edge,,Lu'an Guapian,harvest.md,HV6
 paiva2020,Stems kept in the pluck,source,stem_inclusion,finding row + chain edge,,Azores (Gorreana),harvest.md,HV6
 aaqil2023,Caffeine (%),target,caffeine,finding row + chain edge,,,harvest.md,HV8
 long2024,"Decades-old vs hundreds vs ~1,000-yr trees, Lincang black tea",source,tree_age,finding row + chain edge,,,harvest.md,HV9
+fang2025-at,"Ancient trees (≥ 100 yr, var. sinensis) vs the cultivar 'Qiancha 1', white tea, Guizhou, July",source,tree_age,finding row + chain edge,,,harvest.md,HV9
 long2024,"Decades-old vs hundreds vs ~1,000-yr trees, Lincang black tea",source,tree_age,finding row + chain edge,,,harvest.md,HV9
 li2022-unprune,total amino acids,target,free_aa,finding row + chain edge,Unpruned (11 years) vs pruned (70–80 cm),"Two Pu'er plantations (planted 1980), both types side by side; 1 bud + 2 leaves; sun-dried green tea",harvest.md,HV10
 li2022-unprune,Unpruned (11 years) vs pruned (70–80 cm),source,pruning,finding row + chain edge,Unpruned (11 years) vs pruned (70–80 cm),"Two Pu'er plantations (planted 1980), both types side by side; 1 bud + 2 leaves; sun-dried green tea",harvest.md,HV10
@@ -428,8 +460,12 @@ shan2023,"total amino acids, green tea",target,free_aa,finding row + chain edge,
 shan2023,Withering,source,withering,finding row + chain edge,Withering,"Longjing, 75 → 65 % moisture",processing.md,PR1
 chen2020-wi,theanine,target,theanine,finding row + chain edge,Withering,"Black tea, fresh leaf vs withered",processing.md,PR1
 chen2020-wi,Withering,source,withering,finding row + chain edge,Withering,"Black tea, fresh leaf vs withered",processing.md,PR1
-shan2023,theanine,target,theanine,finding row + chain edge,Withering,Longjing green tea,processing.md,PR1
-shan2023,Withering,source,withering,finding row + chain edge,Withering,Longjing green tea,processing.md,PR1
+cheng2022-wrky,theanine,target,theanine,finding row + chain edge,Withering,"'Longjing 43', 25 °C, 65 % RH, dark",processing.md,PR1
+cheng2022-wrky,Withering,source,withering,finding row + chain edge,Withering,"'Longjing 43', 25 °C, 65 % RH, dark",processing.md,PR1
+wang2022-wo,theanine,target,theanine,finding row + chain edge,Withering,"Oolong leaves, solar vs indoor withering",processing.md,PR1
+wang2022-wo,Withering,source,withering,finding row + chain edge,Withering,"Oolong leaves, solar vs indoor withering",processing.md,PR1
+shan2023,theanine,target,theanine,finding row + chain edge,Withering,"Longjing green tea, short spread with little water loss",processing.md,PR1
+shan2023,Withering,source,withering,finding row + chain edge,Withering,"Longjing green tea, short spread with little water loss",processing.md,PR1
 ntezimana2021,catechins,target,total_catechins,finding row + chain edge,Withering,Black tea,processing.md,PR1
 ntezimana2021,Withering,source,withering,finding row + chain edge,Withering,Black tea,processing.md,PR1
 ntezimana2021,linalool,target,terpene_volatiles,finding row + chain edge,Withering,Black tea,processing.md,PR1
@@ -437,24 +473,28 @@ ntezimana2021,Withering,source,withering,finding row + chain edge,Withering,Blac
 wu2023-sw,Sun withering degree (black tea),source,withering,finding row + chain edge,,Sun-withered vs indoor,processing.md,PR1
 wu2022-wt,"linalool, geraniol",target,terpene_volatiles,finding row + chain edge,Sun vs indoor withering (white tea),,processing.md,PR2
 wu2022-wt,Sun vs indoor withering (white tea),source,sun_withering,finding row + chain edge,Sun vs indoor withering (white tea),,processing.md,PR2
-jiang2025,3 h) → tea polyphenols,target,polyphenols,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,Extra oxygen (0,source,oxidation,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,tea polyphenols,target,polyphenols,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,Extra oxygen (0 → 3 h),source,oxidation,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+deka2021,catechins,target,total_catechins,finding row + chain edge,CTC fermentation,"8 Assam cultivars, 30 °C, 95 % RH",processing.md,PR3
+deka2021,CTC fermentation,source,oxidation,finding row + chain edge,CTC fermentation,"8 Assam cultivars, 30 °C, 95 % RH",processing.md,PR3
 chen2023-ox,Catechin oxidation rate constants,target,total_catechins,finding row + chain edge,,Model fermentation,processing.md,PR3
 chen2023-ox,Catechin oxidation rate constants,source,oxidation,finding row + chain edge,,Model fermentation,processing.md,PR3
 zhu2022-fe,theaflavins,target,theaflavins,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
 zhu2022-fe,Fermentation time,source,oxidation,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
-jiang2025,"theaflavins, thearubigins, theabrownins",target,theaflavins,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,Extra oxygen (0,source,oxidation,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,"theaflavins, thearubigins, theabrownins",target,thearubigins,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,Extra oxygen (0,source,oxidation,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,"theaflavins, thearubigins, theabrownins",target,theaflavins,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,Extra oxygen (0 → 3 h),source,oxidation,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+deka2021,theaflavins,target,theaflavins,finding row + chain edge,CTC fermentation,"8 Assam cultivars, 30 °C, 95 % RH",processing.md,PR3
+deka2021,CTC fermentation,source,oxidation,finding row + chain edge,CTC fermentation,"8 Assam cultivars, 30 °C, 95 % RH",processing.md,PR3
+jiang2025,"theaflavins, thearubigins, theabrownins",target,thearubigins,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,Extra oxygen (0 → 3 h),source,oxidation,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
 zhu2022-fe,"thearubigins, theabrownins",target,thearubigins,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
 zhu2022-fe,Fermentation time,source,oxidation,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
 zhu2022-fe,"thearubigins, theabrownins",target,theabrownins,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
 zhu2022-fe,Fermentation time,source,oxidation,finding row + chain edge,Fermentation time,Yunnan Congou,processing.md,PR3
-jiang2025,"theaflavins, thearubigins, theabrownins",target,theabrownins,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,Extra oxygen (0,source,oxidation,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,free amino acids,target,free_aa,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,Extra oxygen (0,source,oxidation,finding row + chain edge,Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,"theaflavins, thearubigins, theabrownins",target,theabrownins,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,Extra oxygen (0 → 3 h),source,oxidation,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,free amino acids,target,free_aa,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,Extra oxygen (0 → 3 h),source,oxidation,finding row + chain edge,Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
 chen2020-wi,amino acids,target,free_aa,finding row + chain edge,Fermentation step,Black tea,processing.md,PR3
 chen2020-wi,Fermentation step,source,oxidation,finding row + chain edge,Fermentation step,Black tea,processing.md,PR3
 li2024-ft,30 °C → theaflavins,target,theaflavins,finding row + chain edge,20,Jinxuan black tea,processing.md,PR4
@@ -475,12 +515,18 @@ ma2017-ss,tea polyphenols,target,polyphenols,finding row + chain edge,Pile ferme
 ma2017-ss,Pile fermentation,source,pile_fermentation,finding row + chain edge,Pile fermentation,"Industrial ripe pu-erh, Yunnan",storage.md,ST1
 wang2023-pe,tea polyphenols,target,polyphenols,finding row + chain edge,Pile fermentation,"Ancient-tree maocha, Menghai factory, 4 turnings",storage.md,ST1
 wang2023-pe,Pile fermentation,source,pile_fermentation,finding row + chain edge,Pile fermentation,"Ancient-tree maocha, Menghai factory, 4 turnings",storage.md,ST1
+li2018-dark,"amino acids, sugars, polyphenols, flavonoids",target,polyphenols,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
+li2018-dark,"Primary dark tea, 12-h piling",source,pile_fermentation,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
 ma2017-ss,"EGCG, ECG",target,egcg,finding row + chain edge,Pile fermentation,as ma2017-ss,storage.md,ST1
 ma2017-ss,Pile fermentation,source,pile_fermentation,finding row + chain edge,Pile fermentation,as ma2017-ss,storage.md,ST1
 ma2017-ss,free amino acids,target,free_aa,finding row + chain edge,Pile fermentation,same; chen2026-rp,storage.md,ST1
 ma2017-ss,Pile fermentation,source,pile_fermentation,finding row + chain edge,Pile fermentation,same; chen2026-rp,storage.md,ST1
 chen2026-rp,free amino acids,target,free_aa,finding row + chain edge,Pile fermentation,same; chen2026-rp,storage.md,ST1
 chen2026-rp,Pile fermentation,source,pile_fermentation,finding row + chain edge,Pile fermentation,same; chen2026-rp,storage.md,ST1
+li2018-dark,"amino acids, sugars, polyphenols, flavonoids",target,free_aa,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
+li2018-dark,"Primary dark tea, 12-h piling",source,pile_fermentation,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
+li2018-dark,"amino acids, sugars, polyphenols, flavonoids",target,leaf_sugars,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
+li2018-dark,"Primary dark tea, 12-h piling",source,pile_fermentation,finding row + chain edge,"Primary dark tea, 12-h piling","Anhua, 1.1 m pile, ~28 °C",storage.md,ST1
 ma2026-fu,EGCG,target,egcg,finding row + chain edge,"""Flowering"" (Aspergillus cristatus growth in the brick)","10 Shaanxi factories, paired before and after",storage.md,ST3
 ma2026-fu,"""Flowering"" (Aspergillus cristatus growth in the brick)",source,fungal_flowering,finding row + chain edge,"""Flowering"" (Aspergillus cristatus growth in the brick)","10 Shaanxi factories, paired before and after",storage.md,ST3
 ma2026-fu,theanine,target,theanine,finding row + chain edge,"""Flowering"" (Aspergillus cristatus growth in the brick)","10 Shaanxi factories, paired before and after",storage.md,ST3
@@ -523,6 +569,54 @@ wu2025,Tea–forest intercropping (medium density),source,intercropping,finding 
 wu2025,Tea–forest intercropping (medium density),source,intercropping,finding row + chain edge,,,shade.md,S12
 chen2020,callose (seals stylet wounds),target,callose,finding row + chain edge,Nerolidol,"'Longjing 43' seedlings, 26 °C, 30 min exposure at 320–600 ng/h",bug-bitten.md,B11
 chen2020,Nerolidol,source,leafhopper_short,finding row + chain edge,Nerolidol,"'Longjing 43' seedlings, 26 °C, 30 min exposure at 320–600 ng/h",bug-bitten.md,B11
+yin2022-xm,rolling: volatiles,target,total_volatiles,finding row + chain edge,Fixing,"Roller and hot-air fixing, 200 °C, 120 s",tea-types.md,GREEN1
+yin2022-xm,Fixing,source,fixing,finding row + chain edge,Fixing,"Roller and hot-air fixing, 200 °C, 120 s",tea-types.md,GREEN1
+xue2023,umami amino acids,target,free_aa,finding row + chain edge,Fixing,Straight-shaped green tea,tea-types.md,GREEN1
+xue2023,Fixing,source,fixing,finding row + chain edge,Fixing,Straight-shaped green tea,tea-types.md,GREEN1
+gui2023-steam,Steaming: breadth of change,source,fixing,finding row + chain edge,,"Steamed green tea (Enshi), 40–50 s, steam at 3.8–4.0 MPa",tea-types.md,GREEN1
+li2023-six,EGCG loss by the defining step,target,egcg,finding row + chain edge,,"Six types from one cultivar (Mingke No.1), model routes",tea-types.md,SIX1
+li2024-tgy,→ theaflavins,target,theaflavins,finding row + chain edge,,Tieguanyin and Jinguanyin,tea-types.md,OOLONG1
+hu2023-jgy,→ theaflavins,target,theaflavins,finding row + chain edge,,Tieguanyin and Jinguanyin,tea-types.md,OOLONG1
+li2024-tgy,→ amino acids,target,free_aa,finding row + chain edge,,Tieguanyin and Jinguanyin,tea-types.md,OOLONG1
+hu2023-jgy,→ amino acids,target,free_aa,finding row + chain edge,,Tieguanyin and Jinguanyin,tea-types.md,OOLONG1
+hu2023-jgy,→ jasmonic acid (wound signal),target,ja,finding row + chain edge,,Jinguanyin,tea-types.md,OOLONG1
+lin2016-shake,floral volatiles,target,terpene_volatiles,finding row + chain edge,"Tossing phase, start",'Chin-Hsin-Dah-Pang',tea-types.md,OOLONG1
+lin2016-shake,"Tossing phase, start",source,tossing,finding row + chain edge,"Tossing phase, start",'Chin-Hsin-Dah-Pang',tea-types.md,OOLONG1
+zheng2022-wound,Why the leaf rests after tossing,source,tossing,finding row + chain edge,,"Tieguanyin, 11 time points over 220 min",tea-types.md,OOLONG1
+zheng2022-wound,Why the leaf rests after tossing,source,tossing,finding row + chain edge,,"Tieguanyin, 11 time points over 220 min",tea-types.md,OOLONG1
+hu2023-jgy,→ caffeine,target,caffeine,finding row + chain edge,,Jinguanyin,tea-types.md,OOLONG1
+fan2022-yl,catechins,target,total_catechins,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,Yellowing,source,yellowing,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,"flavonol glycosides, caffeine",target,flavonol_glycosides,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,Yellowing,source,yellowing,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,"flavonol glycosides, caffeine",target,caffeine,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,Yellowing,source,yellowing,finding row + chain edge,Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+wu2025-yt,chlorophyll,target,chlorophyll,finding row + chain edge,Sealed yellowing,Pingyang Huangtang,tea-types.md,YELLOW1
+wu2025-yt,Sealed yellowing,source,yellowing,finding row + chain edge,Sealed yellowing,Pingyang Huangtang,tea-types.md,YELLOW1
+liu2021-wuyi,theanine,target,theanine,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,theanine,target,theanine,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,total free amino acids,target,free_aa,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,theaflavins,target,theaflavins,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,catechins,target,total_catechins,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,catechins,target,total_catechins,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,"caffeine, thearubigins, theabrownins",target,caffeine,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+liu2021-wuyi,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,"caffeine, thearubigins, theabrownins",target,caffeine,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,Roasting,source,roasting,finding row + chain edge,Roasting,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,floral volatiles,target,terpene_volatiles,finding row + chain edge,Roasting,"same; Jin Xuan oolong, 120 °C for 6 h",tea-types.md,OOLONG2
+cao2021-roast,Roasting,source,roasting,finding row + chain edge,Roasting,"same; Jin Xuan oolong, 120 °C for 6 h",tea-types.md,OOLONG2
+sheibani2016,floral volatiles,target,terpene_volatiles,finding row + chain edge,Roasting,"same; Jin Xuan oolong, 120 °C for 6 h",tea-types.md,OOLONG2
+sheibani2016,Roasting,source,roasting,finding row + chain edge,Roasting,"same; Jin Xuan oolong, 120 °C for 6 h",tea-types.md,OOLONG2
+deka2021,caffeine,target,caffeine,finding row + chain edge,Withering,"8 Assam cultivars, CTC line",processing.md,PR1
+deka2021,Withering,source,withering,finding row + chain edge,Withering,"8 Assam cultivars, CTC line",processing.md,PR1
+deng2022-wt,flavonol glycosides,target,flavonol_glycosides,finding row + chain edge,White-tea withering,"Fuding Dahao, 25 → 38 °C",processing.md,PR1
+deng2022-wt,White-tea withering,source,withering,finding row + chain edge,White-tea withering,"Fuding Dahao, 25 → 38 °C",processing.md,PR1
 scott2020,whole volatile profile,target,total_volatiles,"alias only, unverified (no claim edge)",Density,"Potted 'Qing Xin Da Mao', Fujian, 4 days feeding, 0–1.14 insects/young leaf",bug-bitten.md,B1
 scott2020,sulcatone (citrus/musty),target,,"not a variable (data row, score or context)",Density,"Potted 'Qing Xin Da Mao', Fujian, 4 days feeding, 0–1.14 insects/young leaf",bug-bitten.md,B1
 scott2020,Linalool itself,unknown,terpene_volatiles,"alias only, unverified (no claim edge)",,"Potted 'Qing Xin Da Mao', Fujian, 4 days feeding, 0–1.14 insects/young leaf",bug-bitten.md,B1
@@ -558,7 +652,7 @@ feng2024,"Lu'an Guapian green tea, 3 cultivars",unknown,,"not a variable (data r
 li2022,"Enshi green tea, 5 cultivars",unknown,,"not a variable (data row, score or context)",,,cultivar.md,CV5
 he2023,"Oolong, 6 cultivars",unknown,,"not a variable (data row, score or context)",,,cultivar.md,CV5
 he2023,Oolong vs black vs green from the same leaves,unknown,,"not a variable (data row, score or context)",,,cultivar.md,CV5
-yue2023,"Wuyi rock tea, 16 cultivars, one tea master",unknown,,"not a variable (data row, score or context)",,,cultivar.md,CV5
+yue2023,"Wuyi rock tea, 16 cultivars, one tea master",unknown,tossing,"alias only, unverified (no claim edge)",,,cultivar.md,CV5
 sabhapondit2012,"29 Indian cultivars, one garden",unknown,,"not a variable (data row, score or context)",,,cultivar.md,CV5
 payne2025,simple reaction time,target,outcome:stimulant,"alias only, unverified (no claim edge)",Theanine + caffeine vs placebo,"Meta-analysis of RCTs, healthy adults; median 82 mg theanine + 89 mg caffeine",drinker.md,DRINK1
 payne2025,digit-vigilance accuracy / attention-switching accuracy,target,outcome:stimulant,"alias only, unverified (no claim edge)",Theanine + caffeine vs placebo,"Meta-analysis of RCTs, healthy adults; median 82 mg theanine + 89 mg caffeine",drinker.md,DRINK1
@@ -579,11 +673,11 @@ csupor2016,→ a 2–2.5 g cup (derived),unknown,,"not a variable (data row, sco
 dashwood2025,Ordinary 200 mL cup (3 g),unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK3
 unno2025,"Gyokuro, 10 g / 60 mL, 60 °C, 2 min",unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK3
 unno2025,"Superior sencha, 6 g / 170 mL, 70 °C, 1 min",unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK3
-unno2025,"Hojicha (roasted), 9 g / 390 mL",unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK3
+unno2025,"Hojicha (roasted), 9 g / 390 mL",unknown,roasting,"alias only, unverified (no claim edge)",,,drinker.md,DRINK3
 unno2025,Repeated infusions,unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK3
 unno2025,Gyokuro,unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK4
-(none),Sencha (superior / standard / deep-steamed),unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK4
-(none),Tamaryokucha (pan-fired / steamed),unknown,drying,"alias only, unverified (no claim edge)",,,drinker.md,DRINK4
+(none),Sencha (superior / standard / deep-steamed),unknown,fixing,"alias only, unverified (no claim edge)",,,drinker.md,DRINK4
+(none),Tamaryokucha (pan-fired / steamed),unknown,fixing,"alias only, unverified (no claim edge)",,,drinker.md,DRINK4
 (none),Hojicha,unknown,,"not a variable (data row, score or context)",,,drinker.md,DRINK4
 delimont2017,Black tea with a meal (150 mL),unknown,,"not a variable (data row, score or context)",,"10 women, iron-replete and -depleted",drinker.md,DRINK5
 (none),Black tea with a meal (300 mL),unknown,,"not a variable (data row, score or context)",,"10 women, iron-replete and -depleted",drinker.md,DRINK5
@@ -598,18 +692,23 @@ nanri2023,"ferritin, men",target,outcome:iron_absorption,"alias only, unverified
 nanri2023,"ferritin, premenopausal women",target,outcome:iron_absorption,"alias only, unverified (no claim edge)",Green tea ≥ 3 cups/day vs none,"10,435 Japanese adults, cross-sectional",drinker.md,DRINK6
 nanri2023,"iron deficiency, postmenopausal women",target,outcome:iron_absorption,"alias only, unverified (no claim edge)",Green tea ≥ 3 cups/day vs none,"10,435 Japanese adults, cross-sectional",drinker.md,DRINK6
 jorgenson2023,"EGCG in inflamed, iron-deficient rats",unknown,egcg,"alias only, unverified (no claim edge)",,32 rats,drinker.md,DRINK6
+ahmed2014a,Field spring drought vs monsoon crop,unknown,drought,"alias only, unverified (no claim edge)",,"Yunnan, 1,800 m, extreme drought of 2012",drought-heat.md,DR1
 ahmed2014b,Water level in the greenhouse,unknown,,"not a variable (data row, score or context)",,"6 weeks, 4–8 % vs 28–32 % soil moisture",drought-heat.md,DR1
 wang2016-dr,→ proline,unknown,,"not a variable (data row, score or context)",,"20 % PEG, 5 d",drought-heat.md,DR2
 wang2016-dr,Total flavonoids,unknown,,"not a variable (data row, score or context)",,,drought-heat.md,DR3
 liu2022-env,Glycosylated flavonoids and isoflavonoids,unknown,,"not a variable (data row, score or context)",,,drought-heat.md,DR3
+liu2024-md,"linalool oxides, nerol, perilla alcohol",target,terpene_volatiles,"alias only, unverified (no claim edge)","Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
+liu2024-md,sesquiterpenes,target,,"not a variable (data row, score or context)","Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
+liu2024-md,total volatile concentration,target,total_volatiles,"alias only, unverified (no claim edge)","Mild field drought (20 d without irrigation, soil water 55 %)",,drought-heat.md,DR4
 ahmed2019,"Most aroma compounds at 54 % of field capacity, fewest at 100 %",unknown,total_volatiles,"alias only, unverified (no claim edge)",,,drought-heat.md,DR4
 liu2022-env,"Dry weather enhances flavour and aroma (Kangra, Darjeeling, Sri Lanka, Yunnan)",unknown,drying,"alias only, unverified (no claim edge)",,,drought-heat.md,DR4
-ahmed2014a,Spring (dry) crop stronger aroma than monsoon crop (81 % of farmers),unknown,drying,"alias only, unverified (no claim edge)",,,drought-heat.md,DR4
+ahmed2014a,Spring (dry) crop stronger aroma than monsoon crop,unknown,drying,"alias only, unverified (no claim edge)",,,drought-heat.md,DR4
 decosta2007,"Shoot growth, extension",unknown,shoot_growth,"alias only, unverified (no claim edge)",,,drought-heat.md,DR5
 ahmed2014a,Yield vs quality trade-off,unknown,yield,"alias only, unverified (no claim edge)",,,drought-heat.md,DR5
 ahmed2014a,leaf growth,target,,"not a variable (data row, score or context)",Rain,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 ahmed2014a,"Leaf weight vs individual catechins, methylxanthines",unknown,total_catechins,"alias only, unverified (no claim edge)",,"Akha smallholders, Menghai, Yunnan, 1,787–1,810 m; 5-day sampling windows 8–25 May 2012; same temperature",drought-heat.md,DR6
 ahmed2014a,Monsoon vs spring farm price,unknown,,"not a variable (data row, score or context)",,Farmer survey,drought-heat.md,DR6
+ahmed2014b,"new leaves ↑, methylxanthines ↑, ECG ↓",target,caffeine,"alias only, unverified (no claim edge)",More water in the greenhouse,"2-year-old potted plants, 6 weeks",drought-heat.md,DR6
 boehm2016,+1 % later monsoon retreat,unknown,,"not a variable (data row, score or context)",,"15 provinces, 1980–2011, fixed-effects model",drought-heat.md,DR7
 boehm2016,−1 % solar radiation in the previous season,unknown,,"not a variable (data row, score or context)",,"15 provinces, 1980–2011, fixed-effects model",drought-heat.md,DR7
 sitienei2017,Kenya (Nandi East),unknown,,"not a variable (data row, score or context)",,1980s–2010s,drought-heat.md,DR7
@@ -622,6 +721,72 @@ huang2024,"Summer 2022 heatwave, Changsha",unknown,heat,"alias only, unverified 
 decosta2007,photosynthesis collapses; zero at 42 °C,target,photosynthesis,"alias only, unverified (no claim edge)",Heat > 37 °C,Literature,drought-heat.md,HT2
 ahmed2019,14 of 18 studies: phenolics fall from the spring flush to later seasons,unknown,bud_break,"alias only, unverified (no claim edge)",,,drought-heat.md,HT3
 zhang2020,Summer > spring > fall for caffeine and polyphenols (Mississippi),unknown,polyphenols,"alias only, unverified (no claim edge)",,,drought-heat.md,HT3
+shan2023,West Lake Longjing (西湖龙井 xīhú lóngjǐng) · green tea,unknown,,"not a variable (data row, score or context)",,"West Lake, Hangzhou, Zhejiang; Early-spring bud with 1–2 leaves",famous-teas.md,FAMOUS1
+yin2022-xm,Xinyang Maojian (信阳毛尖 xìnyáng máojiān) · green tea,unknown,,"not a variable (data row, score or context)",,"Xinyang, Henan, the northernmost Chinese green-tea area; Bud with one leaf",famous-teas.md,FAMOUS1
+feng2024,Lu'an Guapian (六安瓜片 lù'ān guāpiàn) · green tea,unknown,,"not a variable (data row, score or context)",,"Lu'an, Anhui; A single leaf, without bud",famous-teas.md,FAMOUS1
+su2019,Lu'an Guapian (六安瓜片 lù'ān guāpiàn) · green tea,unknown,,"not a variable (data row, score or context)",,"Lu'an, Anhui; A single leaf, without bud",famous-teas.md,FAMOUS1
+huang2024-tphk,Taiping Houkui (太平猴魁 tàipíng hóukuí) · green tea,unknown,,"not a variable (data row, score or context)",,"Huangshan area, Anhui; 'Shidacha 2' bud with two leaves",famous-teas.md,FAMOUS1
+zou2023-baked,Taiping Houkui (太平猴魁 tàipíng hóukuí) · green tea,unknown,,"not a variable (data row, score or context)",,"Huangshan area, Anhui; 'Shidacha 2' bud with two leaves",famous-teas.md,FAMOUS1
+zou2023-baked,Huangshan Maofeng (黄山毛峰 huángshān máofēng) · green tea,unknown,,"not a variable (data row, score or context)",,"Huangshan, Anhui",famous-teas.md,FAMOUS1
+lei2023-blc,Biluochun (碧螺春 bìluóchūn) · green tea,unknown,,"not a variable (data row, score or context)",,"Dongting Mountain, Suzhou, Jiangsu (also made in Taiwan); Local Dongting tea populations",famous-teas.md,FAMOUS1
+su2021-tw,Biluochun (碧螺春 bìluóchūn) · green tea,unknown,,"not a variable (data row, score or context)",,"Dongting Mountain, Suzhou, Jiangsu (also made in Taiwan); Local Dongting tea populations",famous-teas.md,FAMOUS1
+li2016-ab,Anji Bai Cha (安吉白茶 ānjí báichá) · green tea,unknown,,"not a variable (data row, score or context)",,"Anji, Zhejiang; Albino cultivar 'Baiye 1', shoots white in cool spring",famous-teas.md,FAMOUS1
+gui2023-steam,Enshi steamed green tea (恩施玉露 ēnshī yùlù (the region's steamed tea)) · green tea,unknown,fixing,"alias only, unverified (no claim edge)",,"Enshi, Hubei; Longjing 43, bud with two leaves",famous-teas.md,FAMOUS1
+unno2026-jp,Sencha (煎茶 sencha) · green tea,unknown,,"not a variable (data row, score or context)",,Japan; First to autumn flush,famous-teas.md,FAMOUS1
+unno2025,Sencha (煎茶 sencha) · green tea,unknown,,"not a variable (data row, score or context)",,Japan; First to autumn flush,famous-teas.md,FAMOUS1
+unno2026-jp,Gyokuro (玉露 gyokuro) · green tea,unknown,,"not a variable (data row, score or context)",,"Japan; First flush, shaded for at least 20 days",famous-teas.md,FAMOUS1
+unno2025,Gyokuro (玉露 gyokuro) · green tea,unknown,,"not a variable (data row, score or context)",,"Japan; First flush, shaded for at least 20 days",famous-teas.md,FAMOUS1
+unno2026-jp,Matcha (抹茶 matcha) · green tea,unknown,,"not a variable (data row, score or context)",,"Japan; First flush, shaded for more than 20 days (tencha)",famous-teas.md,FAMOUS1
+unno2025,Hojicha (ほうじ茶 hōjicha) · green tea,unknown,,"not a variable (data row, score or context)",,Japan,famous-teas.md,FAMOUS1
+wu2025-yt,Pingyang Huangtang (平阳黄汤 píngyáng huángtāng) · yellow tea,unknown,yellowing,"alias only, unverified (no claim edge)",,"Pingyang, Zhejiang; 'Pingyang Tezao'; better from 'Zhenong 801', 'Zhongcha 108', 'Jiukengzao'",famous-teas.md,FAMOUS2
+chen2020-wt,Silver Needle (白毫银针 báiháo yínzhēn) · white tea,unknown,,"not a variable (data row, score or context)",,"Fuding and Zhenghe, Fujian; Buds only",famous-teas.md,FAMOUS2
+chen2020-wt,White Peony (白牡丹 bái mǔdān) · white tea,unknown,,"not a variable (data row, score or context)",,"Fuding and Zhenghe, Fujian; Bud with one or two leaves",famous-teas.md,FAMOUS2
+chen2020-wt,Shoumei (寿眉 shòuméi) · white tea,unknown,,"not a variable (data row, score or context)",,"Fujian; More than two leaves, with or without bud",famous-teas.md,FAMOUS2
+zhou2025-wt,Shoumei (寿眉 shòuméi) · white tea,unknown,,"not a variable (data row, score or context)",,"Fujian; More than two leaves, with or without bud",famous-teas.md,FAMOUS2
+ma2022-wt,Yunnan white tea (云南白茶 yúnnán báichá) · white tea,unknown,,"not a variable (data row, score or context)",,Yunnan,famous-teas.md,FAMOUS2
+li2024-tgy,"Tieguanyin (铁观音 tiěguānyīn) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Anxi, Fujian; Tieguanyin cultivar",famous-teas.md,FAMOUS3
+li2022-dc,"Tieguanyin (铁观音 tiěguānyīn) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Anxi, Fujian; Tieguanyin cultivar",famous-teas.md,FAMOUS3
+cao2021-roast,"Tieguanyin (铁观音 tiěguānyīn) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Anxi, Fujian; Tieguanyin cultivar",famous-teas.md,FAMOUS3
+zheng2024-dc,"Phoenix Dancong (凤凰单丛 fènghuáng dāncóng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Fenghuang Mountain, Chaozhou, Guangdong; Single bushes selected from Fenghuang Shuixian",famous-teas.md,FAMOUS3
+li2020-dc,"Phoenix Dancong (凤凰单丛 fènghuáng dāncóng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Fenghuang Mountain, Chaozhou, Guangdong; Single bushes selected from Fenghuang Shuixian",famous-teas.md,FAMOUS3
+li2022-dc,"Phoenix Dancong (凤凰单丛 fènghuáng dāncóng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Fenghuang Mountain, Chaozhou, Guangdong; Single bushes selected from Fenghuang Shuixian",famous-teas.md,FAMOUS3
+kun2025-dc,"Phoenix Dancong (凤凰单丛 fènghuáng dāncóng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Fenghuang Mountain, Chaozhou, Guangdong; Single bushes selected from Fenghuang Shuixian",famous-teas.md,FAMOUS3
+zheng2024-dc,"Ya Shi Xiang (""Duck Shit Aroma"") (鸭屎香 yā shǐ xiāng) · oolong, light",unknown,outcome:floral,"alias only, unverified (no claim edge)",,"Fenghuang Mountain, Chaozhou, Guangdong; A Phoenix Dancong single-bush variety",famous-teas.md,FAMOUS3
+su2021-tw,"Oriental Beauty (东方美人 dōngfāng měirén) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Hsinchu and Miaoli, Taiwan; Leaves bitten by the tea green leafhopper",famous-teas.md,FAMOUS3
+kong2025-lh,"Oriental Beauty (东方美人 dōngfāng měirén) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Hsinchu and Miaoli, Taiwan; Leaves bitten by the tea green leafhopper",famous-teas.md,FAMOUS3
+scott2020,"Oriental Beauty (东方美人 dōngfāng měirén) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Hsinchu and Miaoli, Taiwan; Leaves bitten by the tea green leafhopper",famous-teas.md,FAMOUS3
+sheibani2016,"Oriental Beauty (东方美人 dōngfāng měirén) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Hsinchu and Miaoli, Taiwan; Leaves bitten by the tea green leafhopper",famous-teas.md,FAMOUS3
+su2021-tw,"Wenshan Baozhong (文山包种 wénshān bāozhǒng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Wenshan, New Taipei, Taiwan",famous-teas.md,FAMOUS3
+sheibani2016,"Wenshan Baozhong (文山包种 wénshān bāozhǒng) · oolong, light",unknown,,"not a variable (data row, score or context)",,"Wenshan, New Taipei, Taiwan",famous-teas.md,FAMOUS3
+su2021-tw,"Taiwan high-mountain oolong (高山茶 gāoshān chá) · oolong, light",unknown,excess_light,"alias only, unverified (no claim edge)",,"Alishan and other high gardens, Taiwan",famous-teas.md,FAMOUS3
+wang2023-dd,"Dong Ding (冻顶乌龙 dòngdǐng wūlóng) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Lugu, Nantou, Taiwan",famous-teas.md,FAMOUS3
+su2021-tw,"Dong Ding (冻顶乌龙 dòngdǐng wūlóng) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Lugu, Nantou, Taiwan",famous-teas.md,FAMOUS3
+sheibani2016,"Dong Ding (冻顶乌龙 dòngdǐng wūlóng) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Lugu, Nantou, Taiwan",famous-teas.md,FAMOUS3
+su2021-tw,"Red Oolong (红乌龙 hóng wūlóng) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Taitung, Taiwan",famous-teas.md,FAMOUS3
+li2022-dc,"Da Hong Pao (大红袍 dà hóng páo) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Dahongpao cultivar",famous-teas.md,FAMOUS3
+liu2021-wuyi,"Da Hong Pao (大红袍 dà hóng páo) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Dahongpao cultivar",famous-teas.md,FAMOUS3
+deng2026-rg,"Rougui (""Cinnamon"") (肉桂 ròuguì) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Rougui cultivar",famous-teas.md,FAMOUS3
+liu2021-wuyi,"Rougui (""Cinnamon"") (肉桂 ròuguì) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Rougui cultivar",famous-teas.md,FAMOUS3
+zhang2026,"Rougui (""Cinnamon"") (肉桂 ròuguì) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Rougui cultivar",famous-teas.md,FAMOUS3
+zheng2025-lc,"Laocong Shuixian (老丛水仙 lǎocóng shuǐxiān) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Old Shuixian bushes",famous-teas.md,FAMOUS3
+wu2024-rock,"Laocong Shuixian (老丛水仙 lǎocóng shuǐxiān) · oolong, roasted",unknown,roasting,"alias only, unverified (no claim edge)",,"Wuyi Mountains, Fujian; Old Shuixian bushes",famous-teas.md,FAMOUS3
+tao2022-keemun,Keemun (祁门红茶 qímén hóngchá) · black tea,unknown,,"not a variable (data row, score or context)",,"Qimen, Anhui",famous-teas.md,FAMOUS4
+niu2022-black,Keemun (祁门红茶 qímén hóngchá) · black tea,unknown,,"not a variable (data row, score or context)",,"Qimen, Anhui",famous-teas.md,FAMOUS4
+niu2022-black,Dianhong (滇红 diānhóng) · black tea,unknown,,"not a variable (data row, score or context)",,Yunnan,famous-teas.md,FAMOUS4
+zhu2022-fe,Dianhong (滇红 diānhóng) · black tea,unknown,,"not a variable (data row, score or context)",,Yunnan,famous-teas.md,FAMOUS4
+niu2022-black,Jin Jun Mei (金骏眉 jīn jùn méi) · black tea,unknown,,"not a variable (data row, score or context)",,"Wuyi Mountains, Fujian",famous-teas.md,FAMOUS4
+tian2025-smoke,Lapsang Souchong (正山小种 zhèngshān xiǎozhǒng) · black tea,unknown,,"not a variable (data row, score or context)",,"Tongmu village, Wuyi Mountains, Fujian",famous-teas.md,FAMOUS4
+deka2021,Assam CTC (Assam) · black tea,unknown,,"not a variable (data row, score or context)",,"Assam, India; Assam-type cultivars",famous-teas.md,FAMOUS4
+ma2026-fu,Fu brick (茯砖 fúzhuān) · dark tea,unknown,,"not a variable (data row, score or context)",,Anhua (Hunan) and Shaanxi,famous-teas.md,FAMOUS5
+liang2025-fu,Fu brick (茯砖 fúzhuān) · dark tea,unknown,,"not a variable (data row, score or context)",,Anhua (Hunan) and Shaanxi,famous-teas.md,FAMOUS5
+xia2026-ql,Qianliang (千两茶 qiānliǎng chá) · dark tea,unknown,,"not a variable (data row, score or context)",,"Anhua, Hunan",famous-teas.md,FAMOUS5
+ye2026-aroma,Liupao (六堡茶 liùbǎo chá) · dark tea,unknown,,"not a variable (data row, score or context)",,"Wuzhou, Guangxi",famous-teas.md,FAMOUS5
+ye2026-lp,Liupao (六堡茶 liùbǎo chá) · dark tea,unknown,,"not a variable (data row, score or context)",,"Wuzhou, Guangxi",famous-teas.md,FAMOUS5
+mao2026-np,Liupao (六堡茶 liùbǎo chá) · dark tea,unknown,,"not a variable (data row, score or context)",,"Wuzhou, Guangxi",famous-teas.md,FAMOUS5
+yang2022,"Ancient-tree pu-erh (古树普洱 gǔshù pǔ'ěr) · pu-erh, raw",unknown,tree_age,"alias only, unverified (no claim edge)",,Yunnan; Leaves from very old tea trees,famous-teas.md,FAMOUS5
+chen2024-age,"Ancient-tree pu-erh (古树普洱 gǔshù pǔ'ěr) · pu-erh, raw",unknown,tree_age,"alias only, unverified (no claim edge)",,Yunnan; Leaves from very old tea trees,famous-teas.md,FAMOUS5
+yue2022,"Ancient-tree pu-erh (古树普洱 gǔshù pǔ'ěr) · pu-erh, raw",unknown,tree_age,"alias only, unverified (no claim edge)",,Yunnan; Leaves from very old tea trees,famous-teas.md,FAMOUS5
+long2024,"Ancient-tree pu-erh (古树普洱 gǔshù pǔ'ěr) · pu-erh, raw",unknown,tree_age,"alias only, unverified (no claim edge)",,Yunnan; Leaves from very old tea trees,famous-teas.md,FAMOUS5
 decosta2007,Growth is very slow until normal leaves start,unknown,,"not a variable (data row, score or context)",,,flush-order.md,F1
 decosta2007,Shoots on a plucked bush go dormant after 3–4 leaves,unknown,plucking,"alias only, unverified (no claim edge)",,,flush-order.md,F1
 decosta2007,"Shoots after pruning make more leaves before dormancy (less competition, more hormones), but there are fewer of them",unknown,bud_break,"alias only, unverified (no claim edge)",,,flush-order.md,F1
@@ -638,7 +803,7 @@ decosta2007,Good growth range,unknown,,"not a variable (data row, score or conte
 decosta2007,Thermal time per leaf,unknown,,"not a variable (data row, score or context)",,—,flush-order.md,F3
 decosta2007,Thermal time per harvestable shoot,unknown,,"not a variable (data row, score or context)",,—,flush-order.md,F3
 decosta2007,Phyllochron (°C-days per leaf),unknown,,"not a variable (data row, score or context)",,Sri Lanka,flush-order.md,F3
-decosta2007,3 leaves + bud),target,,"not a variable (data row, score or context)",Shoot replacement cycle (bud release,Tanzania,flush-order.md,F3
+decosta2007,Shoot replacement cycle (bud release → 3 leaves + bud),unknown,,"not a variable (data row, score or context)",,Tanzania,flush-order.md,F3
 decosta2007,Air temperature > 26 °C,unknown,temperature,"alias only, unverified (no claim edge)",,Sri Lanka lowlands,flush-order.md,F3
 decosta2007,Dry season shoot length (3 leaves + bud),unknown,drying,"alias only, unverified (no claim edge)",,Tanzania,flush-order.md,F3
 decosta2007,Critical air dryness (VPD),unknown,,"not a variable (data row, score or context)",,—,flush-order.md,F3
@@ -647,6 +812,7 @@ hao2017,Winter dormancy occurs beyond ~16° latitude; lasts longer further from 
 decosta2007,Drought-tolerant clones make more dormant shoots (saves water),unknown,drought,"alias only, unverified (no claim edge)",,,flush-order.md,F4
 decosta2007,"Dormant shoot density high in lean months, low during rush crop",unknown,,"not a variable (data row, score or context)",,,flush-order.md,F4
 decosta2007,Cool periods: carbohydrates go to roots; warm periods: moved back to shoots,unknown,,"not a variable (data row, score or context)",,,flush-order.md,F4
+kimura2021,earlier budburst,target,,"not a variable (data row, score or context)",Warming,,flush-order.md,F4
 hao2017,Paradormancy,unknown,,"not a variable (data row, score or context)",,,flush-order.md,F5
 tang2023,Dormancy formation,unknown,bud_break,"alias only, unverified (no claim edge)",,,flush-order.md,F5
 hao2017,Endodormancy (deep),unknown,,"not a variable (data row, score or context)",,,flush-order.md,F5
@@ -656,7 +822,7 @@ tang2023,Early sprouting (S1),unknown,bud_break,"alias only, unverified (no clai
 tang2023,Fish-leaf stage (S3),unknown,,"not a variable (data row, score or context)",,,flush-order.md,F5
 tang2023,1 bud + 1 leaf (S5),unknown,,"not a variable (data row, score or context)",,,flush-order.md,F5
 tang2023,Before break: sugar reserves accumulate + moderate oxidative stress (H₂O₂),unknown,leaf_sugars,"alias only, unverified (no claim edge)",,,flush-order.md,F6
-tang2023,"zeatin (cytokinin), GA3, IAA, ABA all higher than in dormant buds; zeatin central; zeatin:ABA ratio matters",target,aba,"alias only, unverified (no claim edge)",Bud break,,flush-order.md,F6
+tang2023,"zeatin (cytokinin), GA3, IAA, ABA all higher than in dormant buds; zeatin central; zeatin:ABA ratio matters. ABA content rose although the ABA-signalling genes were switched down",target,aba,"alias only, unverified (no claim edge)",Bud break,,flush-order.md,F6
 hao2017,"Dormancy: callose plugs cell-to-cell channels (plasmodesmata); release reopens them (1,3-β-glucanase)",unknown,bud_break,"alias only, unverified (no claim edge)",,,flush-order.md,F6
 tang2023,Exogenous GA3 releases dormant tea buds,unknown,gibberellin,"alias only, unverified (no claim edge)",,,flush-order.md,F6
 tang2023,Early vs late cultivars in the same field,unknown,,"not a variable (data row, score or context)",,,flush-order.md,F7
@@ -711,8 +877,10 @@ cheng2023,Unacclimated leaves after −4 °C for 12 h,unknown,,"not a variable (
 cheng2023,Hardiness of var. sinensis vs var. assamica,unknown,var_assamica,"alias only, unverified (no claim edge)",,Literature,frost-cold.md,FR4
 wu2021,Normal growth range,unknown,,"not a variable (data row, score or context)",,"Shandong, northernmost Chinese tea region",frost-cold.md,FR4
 wu2021,60-year-old bushes surviving −14 °C (Mount Tai),unknown,,"not a variable (data row, score or context)",,"Winter (30 Dec) vs spring (30 Mar) on the same trees, so season is confounded",frost-cold.md,FR4
+samarina2020,"→ Ser, Leu, Val, Gly, Thr, Met",unknown,,"not a variable (data row, score or context)",,"0 to +2 °C for 7 d, two Caucasian cultivars",frost-cold.md,FR5
 liu2022-env,Cold pre-treatment of shoots enhances umami and sweet flavours of green and white tea,unknown,outcome:umami,"alias only, unverified (no claim edge)",,—,frost-cold.md,FR5
 zheng2016,Cold delays drought-induced leaf senescence,unknown,drought,"alias only, unverified (no claim edge)",,Growth chamber,frost-cold.md,FR5
+liu2025-cold,volatiles released during recovery,target,total_volatiles,"alias only, unverified (no claim edge)","Freezing (−5 °C, 2 h)","Potted plants; emission, not leaf content",frost-cold.md,FR5
 xu2021,Relative humidity,unknown,humidity,"alias only, unverified (no claim edge)",,,frost-cold.md,FR6
 xu2021,Wind,unknown,,"not a variable (data row, score or context)",,,frost-cold.md,FR6
 xu2021,Water bodies,unknown,,"not a variable (data row, score or context)",,,frost-cold.md,FR6
@@ -776,13 +944,14 @@ wang2022-hl,Laoshan green tea (relative %),unknown,,"not a variable (data row, s
 yin2022,Xinyang Maojian green tea (µg/L),unknown,,"not a variable (data row, score or context)",,,harvest.md,HV4
 huang2025,"Sichuan white tea (µg/L, OAV)",unknown,,"not a variable (data row, score or context)",,,harvest.md,HV4
 zheng2025,Tieguanyin oolong (266 products),unknown,,"not a variable (data row, score or context)",,,harvest.md,HV4
+zhang2022-wt,"Fuding white peony and Shou Mei (relative %, 3 years)",unknown,,"not a variable (data row, score or context)",,,harvest.md,HV4
 aaqil2023,theaflavins,target,theaflavins,"alias only, unverified (no claim edge)",Bud / b+1 / b+2 / b+3 / b+4 / b+5,"Black tea, Kenyan data reproduced in a review",harvest.md,HV6
 aaqil2023,crude fibre,target,,"not a variable (data row, score or context)",Bud / b+1 / b+2 / b+3 / b+4 / b+5,"Black tea, Kenyan data reproduced in a review",harvest.md,HV6
 liu2026-tender,Bud vs b+1 vs b+2 (green tea),unknown,,"not a variable (data row, score or context)",,"'Chuancha No. 2', same garden and process",harvest.md,HV6
 liu2026-tender,Sensory,unknown,,"not a variable (data row, score or context)",,5 panellists,harvest.md,HV6
 hu2026,b+1 vs b+2 (fresh leaf for black tea),unknown,,"not a variable (data row, score or context)",,Hainan Dayezhong,harvest.md,HV6
 wu2023-kucha,1st–4th leaf → stem,target,stem_inclusion,"alias only, unverified (no claim edge)",Bud,"Jianghua Kucha, var. assamica",harvest.md,HV6
-(none),Stems and caffeine,unknown,caffeine,"alias only, unverified (no claim edge)",,—,harvest.md,HV6
+paiva2020,Stems and caffeine,unknown,caffeine,"alias only, unverified (no claim edge)",,Azores (Gorreana),harvest.md,HV6
 zhou2024-mech,metabolites,target,,"not a variable (data row, score or context)",Non-selective machine vs hand picking,"185 light-scented Tieguanyin (132 hand, 53 machine; Honda Stroke 4 reciprocating cutter); same site, same 5 days in October; relative LC-MS",harvest.md,HV7
 zhou2024-mech,sensory grade,target,,"not a variable (data row, score or context)",Non-selective machine vs hand picking,certified panel,harvest.md,HV7
 zhou2024-mech,sensory markers,target,,"not a variable (data row, score or context)",Non-selective machine vs hand picking,—,harvest.md,HV7
@@ -849,8 +1018,8 @@ shan2023,e-tongue,target,,"not a variable (data row, score or context)",Green te
 shan2023,total score,target,,"not a variable (data row, score or context)",Green tea withering,"Longjing, 5 panelists",processing.md,PR1
 wu2022-wt,panel,target,,"not a variable (data row, score or context)",Sun vs indoor withering (white tea),,processing.md,PR2
 wu2023-sw,aroma and taste scores,target,outcome:floral,"alias only, unverified (no claim edge)",Sun-withered black tea,,processing.md,PR2
-jiang2025,liquor redness a* / lightness L*,target,,"not a variable (data row, score or context)",Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
-jiang2025,panel,target,,"not a variable (data row, score or context)",Extra oxygen (0,"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,liquor redness a* / lightness L*,target,,"not a variable (data row, score or context)",Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
+jiang2025,panel,target,,"not a variable (data row, score or context)",Extra oxygen (0 → 3 h),"Congou black tea, Fuyun 6, 32 °C",processing.md,PR3
 chen2023-ox,Flavonol glycoside rate constants,unknown,flavonol_glycosides,"alias only, unverified (no claim edge)",,Model fermentation,processing.md,PR3
 chen2023-ox,rate,target,,"not a variable (data row, score or context)",Oxygen concentration,Model fermentation,processing.md,PR3
 zhu2022-fe,35 °C vs 25–30 °C,unknown,,"not a variable (data row, score or context)",,Yunnan Congou,processing.md,PR4
@@ -860,8 +1029,8 @@ chen2020-wi,finished black tea: theanine,target,theanine,"alias only, unverified
 li2024-dr,colour and volatiles,target,total_volatiles,"alias only, unverified (no claim edge)",Green tea drying method,,processing.md,PR5
 xue2023,umami amino acids,target,free_aa,"alias only, unverified (no claim edge)",Fixing vs fresh leaf,,processing.md,PR6
 xue2023,total catechins,target,total_catechins,"alias only, unverified (no claim edge)",Fixing vs fresh leaf,,processing.md,PR6
-xue2023,Roller fixing,unknown,,"not a variable (data row, score or context)",,,processing.md,PR6
-xue2023,Light-wave fixing,unknown,,"not a variable (data row, score or context)",,,processing.md,PR6
+xue2023,Roller fixing,unknown,fixing,"alias only, unverified (no claim edge)",,,processing.md,PR6
+xue2023,Light-wave fixing,unknown,fixing,"alias only, unverified (no claim edge)",,,processing.md,PR6
 niu2025,more chlorophyll,target,chlorophyll,"alias only, unverified (no claim edge)",Shade,,shade.md,
 xiang2025,more chlorophyll,target,chlorophyll,"alias only, unverified (no claim edge)",Shade,,shade.md,
 xiang2021,more chlorophyll,target,chlorophyll,"alias only, unverified (no claim edge)",Shade,,shade.md,
@@ -898,6 +1067,7 @@ niu2025,amino acids,target,free_aa,"alias only, unverified (no claim edge)","Cle
 okano1996,light reaching overwintering leaves,target,,"not a variable (data row, score or context)",First-flush growth,"'Okumidori', Shizuoka, Apr 15 – May 18",shade.md,S11
 okano1996,overwintering-leaf max photosynthesis,target,old_leaf_share,"alias only, unverified (no claim edge)",First-flush growth,"'Okumidori', Shizuoka, Apr 15 – May 18",shade.md,S11
 okano1996,light saturation point,target,,"not a variable (data row, score or context)",First-flush growth,"'Okumidori', Shizuoka, Apr 15 – May 18",shade.md,S11
+wu2025,Higher altitude,unknown,altitude,"alias only, unverified (no claim edge)",,,shade.md,S12
 kanu2025,Shade on leafhoppers,unknown,shade,"alias only, unverified (no claim edge)",,,shade.md,S12
 ma2017-ss,"EGC, EC",target,simple_catechins,"alias only, unverified (no claim edge)",Pile fermentation,as ma2017-ss,storage.md,ST1
 ma2017-ss,gallic acid,target,,"not a variable (data row, score or context)",Pile fermentation,as ma2017-ss,storage.md,ST1
@@ -922,7 +1092,7 @@ liang2025-fu,"Pressed brick vs loose leaf, same raw batch",unknown,,"not a varia
 (none),Liquor,unknown,,"not a variable (data row, score or context)",,,storage.md,ST4
 ma2025-aa,Flavonol aglycones,unknown,flavonol_glycosides,"alias only, unverified (no claim edge)",,,storage.md,ST4
 zhou2025-wt,"White tea, 6-year vs new ('Qinghuan', Yunnan)",unknown,,"not a variable (data row, score or context)",,,storage.md,ST4
-wu2026-kj,"Kejia roasted green tea, 0 / 10 / 20 years",unknown,,"not a variable (data row, score or context)",,,storage.md,ST4
+wu2026-kj,"Kejia roasted green tea, 0 / 10 / 20 years",unknown,roasting,"alias only, unverified (no claim edge)",,,storage.md,ST4
 bo2026-9y,taste (QDA),target,,"not a variable (data row, score or context)",1,"One formula (""Laotongzhi 9978""), 5 vintages",storage.md,ST5
 zheng2026-ra,1980s (23 samples),target,,"not a variable (data row, score or context)",2 years,"Benchmark formulas, Guangdong and Xishuangbanna warehouses (22 °C, 70–75 % RH)",storage.md,ST5
 li2026-rs,"15 years, same batch (electronic tongue only)",target,,"not a variable (data row, score or context)",0,Yunnan Longrun loose tea,storage.md,ST5
@@ -936,6 +1106,86 @@ wang2022-cw,Compressed white tea (1–16 yr),unknown,,"not a variable (data row,
 zhou2025-wt,White tea (µg/kg),unknown,,"not a variable (data row, score or context)",,,storage.md,ST6
 xia2026-qa,Anhua Qianliang,unknown,,"not a variable (data row, score or context)",,,storage.md,ST6
 zhao2024-gt,12 months at −20 °C vs ~25 °C vs 40 °C,unknown,,"not a variable (data row, score or context)",,20 panellists,storage.md,ST7
+li2023-six,Defining step per type (leaf after this step closest to the finished tea),unknown,,"not a variable (data row, score or context)",,"Six types from one cultivar (Mingke No.1), model routes",tea-types.md,SIX1
+li2023-six,Simple catechins and gallic acid,unknown,simple_catechins,"alias only, unverified (no claim edge)",,"Six types from one cultivar (Mingke No.1), model routes",tea-types.md,SIX1
+li2023-six,Theanine and caffeine in the finished teas,unknown,theanine,"alias only, unverified (no claim edge)",,"Six types from one cultivar (Mingke No.1), model routes",tea-types.md,SIX1
+li2023-six,Panel descriptors,unknown,,"not a variable (data row, score or context)",,5 professional tasters,tea-types.md,SIX1
+deng2022-wt,spreading,target,,"not a variable (data row, score or context)",Fresh shoot,Fresh shoots in three studies,tea-types.md,GREEN1
+lin2016-shake,spreading,target,,"not a variable (data row, score or context)",Fresh shoot,Fresh shoots in three studies,tea-types.md,GREEN1
+deka2021,spreading,target,,"not a variable (data row, score or context)",Fresh shoot,Fresh shoots in three studies,tea-types.md,GREEN1
+yin2022-xm,fixing: wilted leaf,target,fixing,"alias only, unverified (no claim edge)",Spreading,"Xinyang Maojian, 4–6 h at ~20 °C, industrial line",tea-types.md,GREEN1
+li2023-six,EGCG,target,egcg,"alias only, unverified (no claim edge)",Fixing,"Model route, 280 °C for 4–5 min",tea-types.md,GREEN1
+yin2022-xm,drying: twisted leaf,target,drying,"alias only, unverified (no claim edge)",Rolling,Rolled 40 min,tea-types.md,GREEN1
+gui2023-steam,drying: twisted leaf,target,drying,"alias only, unverified (no claim edge)",Rolling,Rolled 40 min,tea-types.md,GREEN1
+yin2022-xm,green tea,target,,"not a variable (data row, score or context)",Shaping and drying,Rolled 40 min,tea-types.md,GREEN1
+gui2023-steam,green tea,target,,"not a variable (data row, score or context)",Shaping and drying,Rolled 40 min,tea-types.md,GREEN1
+shi2022-pan,aroma of the finished tea,target,outcome:floral,"alias only, unverified (no claim edge)",Fixing method,22 Chinese pan-fired teas vs 13 others,tea-types.md,GREEN1
+deng2022-wt,withering,target,withering,"alias only, unverified (no claim edge)",Fresh shoot,"Fuding Dahao, bud + 2 leaves",tea-types.md,WHITE1
+deng2022-wt,further withering,target,withering,"alias only, unverified (no claim edge)",Withering 12 h,"25 °C for 8 h, then 30 °C",tea-types.md,WHITE1
+deng2022-wt,drying: water,target,drying,"alias only, unverified (no claim edge)",Withering 30 h,38 °C for the last 6 h,tea-types.md,WHITE1
+deng2022-wt,flavonol glycosides,target,flavonol_glycosides,"alias only, unverified (no claim edge)",Withering 30 h,38 °C for the last 6 h,tea-types.md,WHITE1
+deng2022-wt,soluble sugars,target,leaf_sugars,"alias only, unverified (no claim edge)",Withering 30 h,38 °C for the last 6 h,tea-types.md,WHITE1
+li2023-six,EGCG,target,egcg,"alias only, unverified (no claim edge)",Withering 30 h,72 h at 25–28 °C,tea-types.md,WHITE1
+wu2022-wt,floral terpenes,target,terpene_volatiles,"alias only, unverified (no claim edge)",Sun vs indoor withering,Yunnan white tea,tea-types.md,WHITE1
+li2023-six,white tea,target,,"not a variable (data row, score or context)",Drying,"60 °C, 1.5 h",tea-types.md,WHITE1
+fan2022-yl,"yellowing: warm, moist leaf",target,yellowing,"alias only, unverified (no claim edge)",Rolling,"Zhenong 113, national standard GB/T 39592-2020",tea-types.md,YELLOW1
+fan2022-yl,free amino acids,target,free_aa,"alias only, unverified (no claim edge)",Yellowing,"0–13 h, 21 samples",tea-types.md,YELLOW1
+fan2022-yl,"umami taste, green-tea aroma",target,outcome:umami,"alias only, unverified (no claim edge)",Yellowing,Trained panel,tea-types.md,YELLOW1
+fan2022-yl,"sweet taste, sweet aroma",target,outcome:sweetness,"alias only, unverified (no claim edge)",Yellowing,Trained panel,tea-types.md,YELLOW1
+sun2024-gy,number of changed metabolites,target,,"not a variable (data row, score or context)",Yellowing,Yinghong No.9,tea-types.md,YELLOW1
+sun2024-gy,liquor colour,target,,"not a variable (data row, score or context)",Yellowing,Yinghong No.9,tea-types.md,YELLOW1
+fan2022-yl,yellow tea,target,yellowing,"alias only, unverified (no claim edge)",Drying,,tea-types.md,YELLOW1
+lin2016-shake,withering,target,withering,"alias only, unverified (no claim edge)",Fresh shoot,"Taiwan oolong, bud + 3 leaves",tea-types.md,OOLONG1
+li2024-tgy,tossing: soft leaf,target,tossing,"alias only, unverified (no claim edge)",Withering,"Anxi, Fujian",tea-types.md,OOLONG1
+hu2023-jgy,tossing: soft leaf,target,tossing,"alias only, unverified (no claim edge)",Withering,"Anxi, Fujian",tea-types.md,OOLONG1
+lin2016-shake,catechins,target,total_catechins,"alias only, unverified (no claim edge)",Each tossing,"3 batches, 2 cultivars",tea-types.md,OOLONG1
+lin2016-shake,end: catechins,target,total_catechins,"alias only, unverified (no claim edge)","Tossing phase, start","3 batches, 2 cultivars",tea-types.md,OOLONG1
+lin2016-shake,water,target,,"not a variable (data row, score or context)","Tossing phase, start","3 batches, 2 cultivars",tea-types.md,OOLONG1
+hu2023-jgy,→ free fatty acids,unknown,,"not a variable (data row, score or context)",,Jinguanyin,tea-types.md,OOLONG1
+hu2023-jgy,Where the change happens,unknown,,"not a variable (data row, score or context)",,Jinguanyin,tea-types.md,OOLONG1
+sheibani2016,fixing: oxidation degree,target,oxidation,"alias only, unverified (no claim edge)",Tossing,Taiwan styles (claim),tea-types.md,OOLONG1
+li2024-tgy,rolling: fixed leaf,target,fixing,"alias only, unverified (no claim edge)",Fixing,"270 °C, 3 min",tea-types.md,OOLONG1
+hu2023-jgy,rolling: fixed leaf,target,fixing,"alias only, unverified (no claim edge)",Fixing,"270 °C, 3 min",tea-types.md,OOLONG1
+li2024-tgy,light oolong,target,,"not a variable (data row, score or context)",Drying,65 °C,tea-types.md,OOLONG1
+hu2023-jgy,light oolong,target,,"not a variable (data row, score or context)",Drying,65 °C,tea-types.md,OOLONG1
+liu2021-wuyi,roasting,target,roasting,"alias only, unverified (no claim edge)",Dry oolong,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,roasting,target,roasting,"alias only, unverified (no claim edge)",Dry oolong,"Wuyi rock tea, 4 cultivars × 3 roast levels; Tieguanyin at 105 °C for 1/3/5 h, then 130 °C for 1 h",tea-types.md,OOLONG2
+cao2021-roast,roasted volatiles,target,total_volatiles,"alias only, unverified (no claim edge)",Roasting,Tieguanyin,tea-types.md,OOLONG2
+cao2021-roast,taste,target,,"not a variable (data row, score or context)",Roasting,Panels,tea-types.md,OOLONG2
+liu2021-wuyi,taste,target,,"not a variable (data row, score or context)",Roasting,Panels,tea-types.md,OOLONG2
+cao2021-roast,liquor colour,target,,"not a variable (data row, score or context)",Roasting,Panels,tea-types.md,OOLONG2
+liu2021-wuyi,liquor colour,target,,"not a variable (data row, score or context)",Roasting,Panels,tea-types.md,OOLONG2
+deka2021,withering,target,withering,"alias only, unverified (no claim edge)",Fresh shoot,8 Assam cultivars,tea-types.md,BLACK1
+deka2021,rolling: flaccid leaf,target,,"not a variable (data row, score or context)",Withering,CTC; Congou,tea-types.md,BLACK1
+ye2021-dry,rolling: flaccid leaf,target,,"not a variable (data row, score or context)",Withering,CTC; Congou,tea-types.md,BLACK1
+chen2020-wi,free amino acids,target,free_aa,"alias only, unverified (no claim edge)",Withering,Black tea,tea-types.md,BLACK1
+deka2021,caffeine,target,caffeine,"alias only, unverified (no claim edge)",Withering,8 cultivars,tea-types.md,BLACK1
+chen2020-wi,theanine,target,theanine,"alias only, unverified (no claim edge)",Withering,Black tea,tea-types.md,BLACK1
+deka2021,oxidation: ruptured leaf,target,oxidation,"alias only, unverified (no claim edge)",Rolling / CTC,Black tea,tea-types.md,BLACK1
+deka2021,drying: catechins,target,total_catechins,"alias only, unverified (no claim edge)",Oxidation,"60 min at 30 °C, 95 % RH",tea-types.md,BLACK1
+deka2021,total polyphenols,target,polyphenols,"alias only, unverified (no claim edge)",Oxidation,"60 min at 30 °C, 95 % RH",tea-types.md,BLACK1
+deka2021,theaflavins,target,theaflavins,"alias only, unverified (no claim edge)",Oxidation,CTC; Yunnan Congou,tea-types.md,BLACK1
+zhu2022-fe,theaflavins,target,theaflavins,"alias only, unverified (no claim edge)",Oxidation,CTC; Yunnan Congou,tea-types.md,BLACK1
+chen2020-wi,black tea,target,,"not a variable (data row, score or context)",Drying,Black tea,tea-types.md,BLACK1
+ye2021-dry,Drying method,unknown,drying,"alias only, unverified (no claim edge)",,Yihong Congou,tea-types.md,BLACK1
+li2018-dark,fixing,target,fixing,"alias only, unverified (no claim edge)",Fresh leaf,"Anhua, Hunan (standard DB43/T660-2011)",tea-types.md,DARK1
+li2018-dark,piling: rolled leaf,target,,"not a variable (data row, score or context)",Rolling,"Anhua, Hunan (standard DB43/T660-2011)",tea-types.md,DARK1
+li2018-dark,drying: amino acids,target,free_aa,"alias only, unverified (no claim edge)",Piling 12 h,"3 batches, 0–12 h",tea-types.md,DARK1
+li2018-dark,soluble sugars,target,leaf_sugars,"alias only, unverified (no claim edge)",Piling 12 h,"3 batches, 0–12 h",tea-types.md,DARK1
+li2018-dark,"tea polyphenols, flavonoids",target,polyphenols,"alias only, unverified (no claim edge)",Piling 12 h,"3 batches, 0–12 h",tea-types.md,DARK1
+li2018-dark,enzymes,target,,"not a variable (data row, score or context)",Piling 12 h,"3 batches, 0–12 h",tea-types.md,DARK1
+li2023-six,Piling in the six-type model,unknown,,"not a variable (data row, score or context)",,Model route,tea-types.md,DARK1
+li2018-dark,pressing,target,,"not a variable (data row, score or context)",Drying,,tea-types.md,DARK1
+chen2022-sun,sun drying: rolled leaf,target,drying,"alias only, unverified (no claim edge)",Rolling,"100 batches, Simao, Yunnan",tea-types.md,PUERH1
+chen2022-sun,maocha,target,,"not a variable (data row, score or context)",Sun drying,"100 batches, Simao, Yunnan",tea-types.md,PUERH1
+chen2022-sun,Sun drying as the defining step,unknown,drying,"alias only, unverified (no claim edge)",,Claim (citing Lv 2013),tea-types.md,PUERH1
+xu2025-raw,raw pu-erh,target,,"not a variable (data row, score or context)",Pressing and ageing,Vintages of one producer; warehouse samples,tea-types.md,PUERH1
+ma2025-aa,raw pu-erh,target,,"not a variable (data row, score or context)",Pressing and ageing,Vintages of one producer; warehouse samples,tea-types.md,PUERH1
+ma2017-ss,piling: re-wetted maocha,target,,"not a variable (data row, score or context)",Sun drying,Yunnan industrial piles,tea-types.md,PUERH2
+wang2023-pe,piling: re-wetted maocha,target,,"not a variable (data row, score or context)",Sun drying,Yunnan industrial piles,tea-types.md,PUERH2
+ma2017-ss,"drying: catechins, pigments",target,total_catechins,"alias only, unverified (no claim edge)",Piling,35–36 days,tea-types.md,PUERH2
+wang2023-pe,"drying: catechins, pigments",target,total_catechins,"alias only, unverified (no claim edge)",Piling,35–36 days,tea-types.md,PUERH2
+yang2025-pf,taste and colour,target,,"not a variable (data row, score or context)",Piling,60 days,tea-types.md,PUERH2
 ye2023,"4.74 → 5.32 → organic matter, CEC, microbial biomass C and N, respiration, bacteria, actinomycetes",target,,"not a variable (data row, score or context)",Rhizosphere pH 3.29,"Three adjacent Tieguanyin gardens, Anxi, Fujian",terroir.md,TE1
 zhang2025,new-leaf dry weight,target,drying,"alias only, unverified (no claim edge)",Soil pH,"Pots of cv. Yabukita on 5 Shizuoka tea soils, pH 3.4–5.6, no fertiliser",terroir.md,TE1
 zhang2025,bacterial diversity,target,,"not a variable (data row, score or context)",Soil pH,"Pots of cv. Yabukita on 5 Shizuoka tea soils, pH 3.4–5.6, no fertiliser",terroir.md,TE1
@@ -946,7 +1196,6 @@ vanleeuwen2018,Tea analogue in wine,unknown,,"not a variable (data row, score or
 su2019,"minor amino acids (Val, Leu, Ile, Phe)",target,free_aa,"alias only, unverified (no claim edge)",Higher (inner-mountain) vs lower (outer-mountain) Lu'an guapian,"73 samples, 11 villages, Anhui, April 2017; same processing standard",terroir.md,TE3
 hajiboland2017,shoot growth,target,shoot_growth,"alias only, unverified (no claim edge)",Altitude,Review,terroir.md,TE3
 hajiboland2017,Climate change and altitude,unknown,altitude,"alias only, unverified (no claim edge)",,Review,terroir.md,TE3
-(none),catechins,target,total_catechins,"alias only, unverified (no claim edge)",Altitude,—,terroir.md,TE3
 hajiboland2017,"lower pH, nutrient imbalance",target,,"not a variable (data row, score or context)",Continuous ammonium N,—,terroir.md,TE4
 arafat2020,"sprout length, 100-bud weight, Pn, chlorophyll",target,bud_break,"alias only, unverified (no claim edge)",15- and 30-year garden soils,"Same site, same management; Fujian",terroir.md,TE4
 arafat2020,"catechins in the soil (EGCG, EGC, ECG, C, EC)",target,total_catechins,"alias only, unverified (no claim edge)",Pruned leaf litter,"Same site, same management; Fujian",terroir.md,TE4

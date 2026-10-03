@@ -1,0 +1,632 @@
+<title>Tea Process Map</title>
+<meta name="description" content="How one leaf becomes green, white, yellow, oolong, black, dark and pu-erh tea: every route through the processing steps, and what each step hands to the next.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root {
+  --bg: #f1f4ef;
+  --surface: #fbfcf9;
+  --surface-2: #e8ede5;
+  --canvas: #fbfcf9;
+  --step: #f3f6f0;
+  --step-line: #c2ccbf;
+  --ink: #17221b;
+  --muted: #56655a;
+  --faint: #8a988d;
+  --line: #d3dbd0;
+  --accent: #284a78;
+  --accent-soft: #dfe6f2;
+  --pos: #357547;
+  --neg: #ad6225;
+  --conflict: #7456a3;
+  --zero: #8a988d;
+  --on-tea: #ffffff;
+  --focus: #284a78;
+  --t-green: #3f7f3b;
+  --t-white: #7a878e;
+  --t-yellow: #a98410;
+  --t-oolong: #23877c;
+  --t-oolong_roasted: #9a5a2a;
+  --t-black: #b03a2e;
+  --t-dark: #5c4636;
+  --t-raw_puerh: #677528;
+  --t-ripe_puerh: #7a3f62;
+  --font-display: "Spectral", "Iowan Old Style", Georgia, serif;
+  --font-ui: "IBM Plex Sans", "Segoe UI", system-ui, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1411;
+    --surface: #161d18;
+    --surface-2: #1d2620;
+    --canvas: #121814;
+    --step: #1b231d;
+    --step-line: #37443a;
+    --ink: #e2e9e1;
+    --muted: #a0aea3;
+    --faint: #6f7d72;
+    --line: #2a342d;
+    --accent: #93b2e2;
+    --accent-soft: #1f2a3b;
+    --pos: #62ad76;
+    --neg: #d8914c;
+    --conflict: #a98ad8;
+    --zero: #7d8b80;
+    --on-tea: #0f1411;
+    --focus: #93b2e2;
+    --t-green: #7cc070;
+    --t-white: #b6c2c8;
+    --t-yellow: #e0c14f;
+    --t-oolong: #56c2b5;
+    --t-oolong_roasted: #d99a5e;
+    --t-black: #ec7a6c;
+    --t-dark: #b89b82;
+    --t-raw_puerh: #b2c05d;
+    --t-ripe_puerh: #d38ab9;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1411;
+  --surface: #161d18;
+  --surface-2: #1d2620;
+  --canvas: #121814;
+  --step: #1b231d;
+  --step-line: #37443a;
+  --ink: #e2e9e1;
+  --muted: #a0aea3;
+  --faint: #6f7d72;
+  --line: #2a342d;
+  --accent: #93b2e2;
+  --accent-soft: #1f2a3b;
+  --pos: #62ad76;
+  --neg: #d8914c;
+  --conflict: #a98ad8;
+  --zero: #7d8b80;
+  --on-tea: #0f1411;
+  --focus: #93b2e2;
+  --t-green: #7cc070;
+  --t-white: #b6c2c8;
+  --t-yellow: #e0c14f;
+  --t-oolong: #56c2b5;
+  --t-oolong_roasted: #d99a5e;
+  --t-black: #ec7a6c;
+  --t-dark: #b89b82;
+  --t-raw_puerh: #b2c05d;
+  --t-ripe_puerh: #d38ab9;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.5 var(--font-ui);
+  padding-inline: clamp(16px, 2.6vw, 36px);
+  padding-block: 22px 48px;
+}
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: var(--accent); }
+.wrap { max-width: 1560px; margin-inline: auto; display: grid; gap: 16px; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+header.top { display: grid; gap: 6px; }
+.eyebrow { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 clamp(26px, 3.4vw, 38px)/1.1 var(--font-display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 em { font-style: italic; font-weight: 500; color: var(--t-oolong); }
+.lede { margin: 0; max-width: 92ch; color: var(--muted); font-size: 14.5px; }
+
+.teas { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.teas .lab { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.tchip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px 5px 8px; cursor: pointer; font-size: 13px; color: var(--ink); display: inline-flex; gap: 7px; align-items: center; }
+.tchip .sw { width: 12px; height: 12px; border-radius: 50%; background: var(--c); flex: none; }
+.tchip small { color: var(--faint); font-size: 11.5px; }
+.tchip:hover { border-color: var(--c, var(--muted)); }
+.tchip[aria-pressed="true"] { border-color: var(--c, var(--accent)); box-shadow: inset 0 0 0 1px var(--c, var(--accent)); background: var(--surface); font-weight: 600; }
+.tchip.all { padding-left: 12px; }
+
+.hint { margin: 0; color: var(--muted); font-size: 13px; }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); gap: 14px; align-items: start; }
+.canvas { position: relative; height: clamp(560px, 86vh, 1080px); background: var(--canvas); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+#cy { position: absolute; inset: 0; }
+.tools { position: absolute; top: 10px; right: 10px; display: grid; gap: 4px; z-index: 5; }
+.tools button { width: 34px; height: 34px; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; cursor: pointer; font: 500 16px/1 var(--font-ui); color: var(--ink); display: grid; place-items: center; padding: 0; }
+.tools button:hover { background: var(--surface-2); }
+.tools svg { width: 16px; height: 16px; }
+.tip { position: absolute; left: 0; top: 0; z-index: 6; pointer-events: none; max-width: 320px; background: var(--ink); color: var(--bg); font-size: 12.5px; line-height: 1.35; padding: 6px 9px; border-radius: 6px; box-shadow: 0 4px 14px rgb(0 0 0 / 0.18); }
+.tip small { display: block; opacity: 0.75; }
+.fail { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; color: var(--muted); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; align-content: start; max-height: clamp(560px, 86vh, 1080px); overflow: auto; min-width: 0; }
+@media (max-width: 1000px) {
+  .stage { grid-template-columns: minmax(0, 1fr); }
+  .canvas { height: clamp(460px, 76vh, 820px); }
+  .panel { max-height: none; }
+}
+.p-head { display: grid; gap: 4px; }
+.panel h2 { font: 600 21px/1.25 var(--font-display); margin: 0; text-wrap: balance; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+.panel h2 .zh { font: 400 15px/1.2 var(--font-ui); color: var(--muted); }
+.panel h3 { font: 600 11.5px/1.3 var(--font-ui); margin: 4px 0 0; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.p-text { margin: 0; font-size: 13.5px; }
+.p-note { margin: 0; color: var(--muted); font-size: 12.5px; }
+.kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; font-size: 13px; margin: 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.bar { height: 4px; border-radius: 2px; background: var(--c); }
+.lnk { border: 0; background: none; padding: 0; font: inherit; color: var(--accent); cursor: pointer; text-align: left; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent); text-underline-offset: 3px; }
+.back { justify-self: start; border: 0; background: none; padding: 0; color: var(--muted); cursor: pointer; font-size: 12.5px; }
+.back:hover { color: var(--ink); }
+
+ol.route { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+ol.route li { display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; }
+ol.route .rail { position: relative; }
+ol.route .rail::before { content: ""; position: absolute; left: 8px; top: 0; bottom: 0; width: 2px; background: var(--c); opacity: 0.55; }
+ol.route .rail::after { content: ""; position: absolute; left: 3px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--surface); border: 2px solid var(--c); }
+ol.route li:last-child .rail::before { bottom: auto; height: 12px; }
+ol.route .body { padding-bottom: 12px; display: grid; gap: 3px; min-width: 0; }
+ol.route .st { font-weight: 600; font-size: 13.5px; }
+ol.route .st button { font-weight: 600; }
+ol.route .ho { font-size: 13px; }
+ol.route .ho b { font-weight: 600; }
+ol.route .dt { font-size: 12.5px; color: var(--muted); }
+ol.route .src { font: 400 11.5px/1.4 var(--font-mono); color: var(--faint); overflow-wrap: anywhere; }
+.tier { font: 600 10.5px/1 var(--font-mono); padding: 2px 5px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); margin-left: 4px; }
+.tier.t-A { color: var(--ink); border-color: var(--muted); }
+
+.rows { display: grid; gap: 2px; }
+.row { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; align-items: start; padding: 5px 6px; border-radius: 6px; font-size: 13px; }
+.row:hover { background: var(--surface-2); }
+.row small { display: block; color: var(--muted); font-size: 12px; }
+.sg { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 4px; font: 600 13px/1 var(--font-mono); border: 1px solid var(--line); background: var(--surface); }
+.sg.pos { color: var(--pos); }
+.sg.neg { color: var(--neg); }
+.sg.mixed { color: var(--conflict); }
+.sg.zero { color: var(--zero); }
+.meta { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.cite { margin: 0; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.cites { display: grid; gap: 6px; }
+
+.glance-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table.glance { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 13px; }
+.glance th, .glance td { padding: 9px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.glance thead th { font-weight: 500; color: var(--muted); font-size: 12px; background: var(--surface); }
+.glance tbody tr { cursor: pointer; }
+.glance tbody tr:hover td { background: var(--surface-2); }
+.glance tbody tr[aria-selected="true"] td { background: color-mix(in srgb, var(--c) 10%, var(--surface)); }
+.glance .tname { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; white-space: nowrap; }
+.glance .tname .sw { width: 11px; height: 11px; border-radius: 50%; background: var(--c); }
+.glance .zh { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
+h2.sec { font: 600 22px/1.2 var(--font-display); margin: 6px 0 0; }
+.vchips { display: flex; flex-wrap: wrap; gap: 5px; }
+.vchip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 3px 10px; cursor: pointer; font-size: 12.5px; color: var(--ink); text-align: left; }
+.vchip:hover { border-color: var(--c, var(--muted)); }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { border: 1px solid var(--line); border-radius: 5px; padding: 3px 8px; font-size: 12.5px; background: var(--surface-2); color: var(--ink); text-decoration: none; cursor: pointer; }
+.tag:hover { border-color: var(--muted); }
+a.tag::after { content: " ↗"; color: var(--faint); }
+.glance td .vchips { gap: 4px; }
+.glance td .vchip { font-size: 12px; padding: 2px 8px; }
+footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line); padding-top: 12px; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow">Camellia sinensis · processing routes</span>
+    <h1>Six teas from <em>one leaf</em></h1>
+    <p class="lede" id="lede">Every tea type takes a different route through the same few steps. Pick a tea to follow its route; the label on each arrow says what that step hands on to the next.</p>
+  </header>
+
+  <div class="teas" id="teas" role="group" aria-label="Tea types"></div>
+  <p class="hint">Boxes are processing steps. Each coloured line is one tea's route; roasted oolong and ripe pu-erh branch off the light-oolong and raw pu-erh routes. Click a step to see what it does to the chemistry, or an arrow for the details and sources. When you pick a tea, its famous named teas hang below the map.</p>
+
+  <div class="stage">
+    <div class="canvas" id="canvas">
+      <div id="cy" role="img" aria-label="Directed graph of tea processing steps, from the fresh leaf at the top to the finished teas at the bottom"></div>
+      <div class="tools">
+        <button type="button" id="z-in" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" id="z-out" title="Zoom out" aria-label="Zoom out">−</button>
+        <button type="button" id="z-fit" title="Show everything" aria-label="Show everything"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite"></aside>
+  </div>
+
+  <h2 class="sec">What makes each tea</h2>
+  <div class="glance-wrap"><table class="glance" id="glance"></table></div>
+
+  <h2 class="sec">Famous teas</h2>
+  <p class="hint">Named teas matched to their type, with what makes each one special. Click a row to see it on the map.</p>
+  <div class="glance-wrap"><table class="glance" id="famous"></table></div>
+
+  <footer id="footer"></footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.34.3/cytoscape.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dagre@0.8.5/dist/dagre.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cytoscape-dagre@2.5.0/cytoscape-dagre.js"></script>
+<script>
+const D = /*DATA*/;
+
+const STEP = new Map(D.steps.map(s => [s.step_id, s]));
+const TEA = new Map(D.teas.map(t => [t.tea_id, t]));
+const TR = D.transitions.map((t, i) => ({...t, id: "t" + i, i}));
+const VAR = new Map(D.varieties.map(v => [v.variety_id, v]));
+const varietiesOf = tid => D.varieties.filter(v => v.tea_id === tid);
+const evidenceLink = id => D.links.evidence + "#" + id.replace(":", ".");
+const split = s => (s || "").split("|").filter(Boolean);
+const VERDICT = {up: ["↑", "pos", "raises"], down: ["↓", "neg", "lowers"], mixed: ["±", "mixed", "papers disagree"], hump: ["∩", "mixed", "peaks, then falls"], none: ["0", "zero", "no effect"]};
+const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const FONT = '"IBM Plex Sans", "Segoe UI", system-ui, "PingFang SC", "Noto Sans CJK SC", sans-serif';
+const KEY = /\b[a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?\b/g;
+const state = {tea: "oolong", sel: null};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+const nameOf = id => id.startsWith("tea:") ? TEA.get(id.slice(4))?.label : STEP.get(id)?.label;
+const teaVar = id => `var(--t-${id})`;
+
+/** Format an APA citation from the sources index: italics and a live DOI link. */
+function citeHTML(text) {
+  return esc(text)
+    .replace(/\*([^*]+)\*/g, "<i>$1</i>")
+    .replace(/https?:\/\/doi\.org\/[^\s<]+/g, u => `<a href="${u.replace(/\.$/, "")}" target="_blank" rel="noopener">${u}</a>`);
+}
+
+/** Read the theme tokens so the canvas follows light and dark mode. */
+function tokens() {
+  const cs = getComputedStyle(document.documentElement);
+  const g = k => cs.getPropertyValue(k).trim();
+  const tea = {};
+  for (const t of D.teas) tea[t.tea_id] = g(`--t-${t.tea_id}`);
+  return {canvas: g("--canvas"), step: g("--step"), stepLine: g("--step-line"), ink: g("--ink"), muted: g("--muted"),
+    faint: g("--faint"), onTea: g("--on-tea"), tea};
+}
+
+/** Graph elements: steps, finished teas, and one edge per route arrow. */
+function elements() {
+  const els = D.steps.map(s => ({group: "nodes", data: {id: s.step_id, label: s.label}, classes: s.step_id === "fresh_leaf" ? "step leaf" : "step"}));
+  for (const t of D.teas) els.push({group: "nodes", data: {id: "tea:" + t.tea_id, label: `${t.label}\n${t.chinese.split(" ")[0]}`, tea: t.tea_id}, classes: "tea"});
+  for (const t of TR) els.push({group: "edges", data: {id: t.id, source: t.from, target: t.to, tea: t.tea_id, label: t.handed_on}});
+  return els;
+}
+
+/** Cytoscape stylesheet built from the theme tokens. */
+function styles(T) {
+  return [
+    {selector: "node.step", style: {"shape": "round-rectangle", "width": 156, "height": 54, "background-color": T.step, "border-width": 1.2,
+      "border-color": T.stepLine, "label": "data(label)", "font-family": FONT, "font-size": 15, "font-weight": 500, "color": T.ink,
+      "text-valign": "center", "text-halign": "center", "text-wrap": "wrap", "text-max-width": 140, "line-height": 1.15, "overlay-opacity": 0}},
+    {selector: "node.leaf", style: {"shape": "ellipse", "width": 104, "height": 104, "border-width": 2, "border-color": T.tea.green, "font-weight": 600}},
+    {selector: "node.tea", style: {"shape": "round-rectangle", "width": 168, "height": 56, "background-color": e => T.tea[e.data("tea")],
+      "border-width": 0, "label": "data(label)", "font-family": FONT, "font-size": 14, "font-weight": 600, "color": T.onTea,
+      "text-valign": "center", "text-halign": "center", "text-wrap": "wrap", "text-max-width": 158, "line-height": 1.25, "overlay-opacity": 0}},
+    {selector: "edge", style: {"curve-style": "bezier", "control-point-step-size": 22, "width": 2.4, "line-color": e => T.tea[e.data("tea")],
+      "target-arrow-color": e => T.tea[e.data("tea")], "target-arrow-shape": "triangle", "arrow-scale": 0.9, "opacity": 0.85, "overlay-opacity": 0}},
+    {selector: "node.variety", style: {"shape": "round-rectangle", "width": 164, "height": 34, "background-color": T.canvas, "border-width": 2,
+      "border-color": e => T.tea[e.data("tea")], "label": "data(label)", "font-family": FONT, "font-size": 12.5, "font-weight": 500, "color": T.ink,
+      "text-valign": "center", "text-halign": "center", "text-wrap": "ellipsis", "text-max-width": 154, "overlay-opacity": 0}},
+    {selector: "edge.vlink", style: {"line-style": "dashed", "line-dash-pattern": [5, 4], "width": 1.6, "target-arrow-shape": "none", "opacity": 0.75}},
+    {selector: "edge.faded", style: {"opacity": 0.1}},
+    {selector: "node.faded", style: {"opacity": 0.35}},
+    {selector: "edge.on", style: {"width": 4.5, "opacity": 1, "z-index": 10, "label": "data(label)", "font-family": FONT, "font-size": 13,
+      "font-weight": 500, "color": T.ink, "text-rotation": "none", "text-wrap": "wrap", "text-max-width": 200,
+      "text-background-color": T.canvas, "text-background-opacity": 0.94, "text-background-padding": 3, "text-background-shape": "round-rectangle",
+      "text-margin-y": -1}},
+    {selector: "node.defining", style: {"border-width": 3.5, "border-color": e => T.tea[state.tea] || T.muted, "font-weight": 700}},
+    {selector: "node.sel", style: {"underlay-color": T.muted, "underlay-opacity": 0.22, "underlay-padding": 8}},
+    {selector: "edge.sel", style: {"width": 6.5}},
+  ];
+}
+
+const panel = document.getElementById("panel");
+const tip = document.getElementById("tip");
+let cy = null;
+
+/** Transitions of a tea's route, in order. */
+const routeOf = tid => (D.routes[tid] || []).map(i => TR[i]);
+
+/** Hang the selected tea's famous teas in a row below the map, linked to the tea's node. */
+function placeVarieties() {
+  cy.remove("node.variety");
+  const vs = state.tea ? varietiesOf(state.tea) : [];
+  if (!vs.length) return;
+  const bb = cy.nodes(".step, .tea").boundingBox();
+  const teaX = cy.getElementById("tea:" + state.tea).position("x");
+  const gap = 180, perRow = Math.max(1, Math.floor((bb.w + gap) / gap));
+  const els = [];
+  vs.forEach((v, k) => {
+    const row = Math.floor(k / perRow), n = Math.min(perRow, vs.length - row * perRow), width = (n - 1) * gap;
+    let start = teaX - width / 2;
+    start = Math.max(bb.x1 + 82, Math.min(start, bb.x2 - 82 - width));
+    els.push({group: "nodes", classes: "variety", position: {x: start + (k % perRow) * gap, y: bb.y2 + 96 + row * 58},
+      data: {id: "v:" + v.variety_id, label: v.name, tea: state.tea, variety: v.variety_id}});
+    els.push({group: "edges", classes: "vlink", data: {id: "ve:" + v.variety_id, source: "tea:" + state.tea, target: "v:" + v.variety_id, tea: state.tea}});
+  });
+  cy.add(els);
+}
+
+/** Highlight the selected tea's route (or all routes) on the canvas. */
+function paint() {
+  const T = tokens();
+  placeVarieties();
+  cy.batch(() => {
+    cy.elements().removeClass("faded on defining sel");
+    cy.edges().removeStyle("line-color target-arrow-color");
+    if (state.tea) {
+      const route = new Set(routeOf(state.tea).map(t => t.id));
+      const nodes = new Set();
+      routeOf(state.tea).forEach(t => { nodes.add(t.from); nodes.add(t.to); });
+      cy.edges().forEach(e => {
+        if (route.has(e.id())) {
+          e.addClass("on");
+          e.style({"line-color": T.tea[state.tea], "target-arrow-color": T.tea[state.tea]});
+        } else e.addClass("faded");
+      });
+      cy.nodes().forEach(n => { if (!nodes.has(n.id()) && !n.hasClass("variety")) n.addClass("faded"); });
+      cy.getElementById(TEA.get(state.tea).defining_step).addClass("defining");
+    }
+    if (state.sel?.type === "step") cy.getElementById(state.sel.id).addClass("sel");
+    if (state.sel?.type === "variety") cy.getElementById("v:" + state.sel.id).addClass("sel");
+    if (state.sel?.type === "edge") cy.getElementById(state.sel.id).addClass("sel");
+  });
+}
+
+/** One tea's route as a timeline of steps with what each step hands on. */
+function routeHTML(tid) {
+  const tea = TEA.get(tid);
+  const rows = routeOf(tid);
+  const items = rows.map((t, k) => `<li style="--c: ${teaVar(tid)}"><span class="rail" aria-hidden="true"></span><div class="body">
+      <div class="st"><button type="button" class="lnk" data-step="${esc(t.from)}">${esc(nameOf(t.from))}</button> → ${t.to.startsWith("tea:") ? esc(nameOf(t.to)) : `<button type="button" class="lnk" data-step="${esc(t.to)}">${esc(nameOf(t.to))}</button>`}</div>
+      <div class="ho"><b>${esc(t.handed_on)}.</b> ${esc(t.detail)}</div>
+      ${t.conditions ? `<div class="dt">${esc(t.conditions)}</div>` : ""}
+      <div class="src"><button type="button" class="lnk" data-edge="${t.id}">sources</button>: ${esc(t.source)}<span class="tier t-${esc(t.tier)}" title="Evidence tier">${esc(t.tier)}</span></div>
+    </div></li>`).join("");
+  return `<ol class="route">${items}</ol>`;
+}
+
+/** Tea panel: what is special, the route, and where it lives in the notes. */
+function teaHTML(tid) {
+  const t = TEA.get(tid);
+  const via = t.via ? `<p class="p-note">Follows the ${esc(TEA.get(t.via).label.toLowerCase())} route up to ${esc(nameOf(t.branch_at).toLowerCase())}, then branches off.</p>` : "";
+  return `<div class="p-head" style="--c: ${teaVar(tid)}"><div class="bar"></div><span class="eyebrow">Tea</span>
+      <h2>${esc(t.label)} <span class="zh">${esc(t.chinese)}</span></h2></div>
+    <p class="p-text">${esc(t.special)}</p>
+    <dl class="kv">
+      <dt>Oxidation</dt><dd>${esc(t.oxidation)}</dd>
+      <dt>Defining step</dt><dd><button type="button" class="lnk" data-step="${esc(t.defining_step)}">${esc(nameOf(t.defining_step))}</button></dd>
+      <dt>In the cup</dt><dd>${esc(t.cup)}</dd>
+      <dt>Examples</dt><dd>${esc(t.examples)}</dd>
+      <dt>Notes</dt><dd><span class="mono">tea-types.md · ${esc(t.chain)}</span></dd>
+    </dl>
+    ${via}
+    ${varietiesOf(tid).length ? `<h3>Famous teas of this type</h3><div class="vchips" style="--c: ${teaVar(tid)}">${varietiesOf(tid).map(v => `<button type="button" class="vchip" data-variety="${esc(v.variety_id)}">${esc(v.name)}</button>`).join("")}</div>` : ""}
+    <h3>The route, step by step</h3>
+    ${routeHTML(tid)}`;
+}
+
+/** Famous-tea panel: what is special, the steps and evidence-graph nodes behind it, and the sources. */
+function varietyHTML(vid) {
+  const v = VAR.get(vid);
+  const t = TEA.get(v.tea_id);
+  const steps = split(v.steps).map(s => `<button type="button" class="tag" data-step="${esc(s)}">${esc(nameOf(s))}</button>`).join("");
+  const nodes = [...split(v.levers), ...split(v.compounds)].map(n => `<a class="tag" href="${esc(evidenceLink(n))}" target="_blank" rel="noopener">${esc(D.nodeLabels[n] || n)}</a>`).join("");
+  const keys = [...new Set(v.source.match(KEY) || [])].filter(k => D.docs[k]);
+  return `<button type="button" class="back" data-back>← ${esc(t.label)}</button>
+    <div class="p-head" style="--c: ${teaVar(v.tea_id)}"><div class="bar"></div><span class="eyebrow">Famous tea · <button type="button" class="lnk" data-tea="${esc(v.tea_id)}">${esc(t.label)}</button></span>
+      <h2>${esc(v.name)} <span class="zh">${esc(v.local_name)}</span></h2></div>
+    <p class="p-text">${esc(v.special)}.</p>
+    <dl class="kv"><dt>Origin</dt><dd>${esc(v.origin)}</dd>${v.leaf ? `<dt>Leaf</dt><dd>${esc(v.leaf)}</dd>` : ""}<dt>Measured</dt><dd>${esc(v.detail)}</dd><dt>Tier</dt><dd>${esc(v.tier)}</dd></dl>
+    ${steps ? `<h3>Steps that make it special</h3><div class="tags">${steps}</div>` : ""}
+    ${nodes ? `<h3>Levers and compounds in the evidence map</h3><div class="tags">${nodes}</div>` : ""}
+    <h3>Sources</h3><p class="p-note mono">${esc(v.source)}</p>
+    ${keys.length ? `<div class="cites">${keys.map(k => `<p class="cite"><b class="mono">${esc(k)}</b> ${citeHTML(D.docs[k].cite)}</p>`).join("")}</div>` : ""}`;
+}
+
+/** Step panel: what happens, which teas use it and how, and what it does to the chemistry. */
+function stepHTML(sid) {
+  const s = STEP.get(sid);
+  const into = TR.filter(t => t.to === sid);
+  const users = [...new Set(D.teas.filter(t => routeOf(t.tea_id).some(r => r.from === sid || r.to === sid)).map(t => t.tea_id))];
+  const defining = D.teas.filter(t => t.defining_step === sid);
+  const ev = D.evidence[sid] || [];
+  const usage = into.map(t => `<div class="row"><span class="sg" style="color: ${teaVar(t.tea_id)}">●</span><div>${esc(TEA.get(t.tea_id).label)}: <b>${esc(t.handed_on)}</b>${t.conditions ? `<small>${esc(t.conditions)}</small>` : ""}</div><span class="meta"></span></div>`).join("");
+  const evRows = ev.map(r => {
+    const [g, cls, text] = VERDICT[r.verdict] || VERDICT.none;
+    return `<div class="row"><span class="sg ${cls}" title="${esc(text)}">${g}</span><div>${esc(r.label)}<small>${esc(r.basis)}</small></div><span class="meta">${r.docs.length} ${r.docs.length === 1 ? "paper" : "papers"}<span class="tier t-${esc(r.tier)}">${esc(r.tier)}</span></span></div>`;
+  }).join("");
+  return `<button type="button" class="back" data-back>← ${esc(TEA.get(state.tea)?.label ?? "Overview")}</button>
+    <div class="p-head"><span class="eyebrow">Step</span><h2>${esc(s.label)}</h2></div>
+    <p class="p-text">${esc(s.what_happens)}</p>
+    <dl class="kv"><dt>Typical</dt><dd>${esc(s.typical_conditions)}</dd>
+      ${defining.length ? `<dt>Defines</dt><dd>${defining.map(t => `<button type="button" class="lnk" data-tea="${t.tea_id}">${esc(t.label)}</button>`).join(", ")}</dd>` : ""}
+      <dt>Used by</dt><dd>${users.map(id => `<button type="button" class="lnk" data-tea="${id}">${esc(TEA.get(id).label)}</button>`).join(", ")}</dd></dl>
+    ${usage ? `<h3>What each tea brings into this step</h3><div class="rows">${usage}</div>` : ""}
+    ${D.varieties.some(v => split(v.steps).includes(sid)) ? `<h3>Famous teas this step shapes</h3><div class="vchips">${D.varieties.filter(v => split(v.steps).includes(sid)).map(v => `<button type="button" class="vchip" style="--c: ${teaVar(v.tea_id)}" data-variety="${esc(v.variety_id)}">${esc(v.name)}</button>`).join("")}</div>` : ""}
+    ${ev.length ? `<h3>What the step does to the chemistry</h3><p class="p-note">From the evidence graph: one row per compound, all papers pooled.</p><div class="rows">${evRows}</div>` : ""}`;
+}
+
+/** Arrow panel: one transition with its sources. */
+function edgeHTML(eid) {
+  const t = TR.find(x => x.id === eid);
+  const keys = [...new Set(t.source.match(KEY) || [])].filter(k => D.docs[k]);
+  return `<button type="button" class="back" data-back>← ${esc(TEA.get(state.tea)?.label ?? "Overview")}</button>
+    <div class="p-head" style="--c: ${teaVar(t.tea_id)}"><div class="bar"></div><span class="eyebrow">${esc(TEA.get(t.tea_id).label)} · arrow ${esc(t.order)}</span>
+      <h2>${esc(nameOf(t.from))} → ${esc(nameOf(t.to))}</h2></div>
+    <p class="p-text"><b>${esc(t.handed_on)}.</b> ${esc(t.detail)}</p>
+    <dl class="kv">${t.conditions ? `<dt>Conditions</dt><dd>${esc(t.conditions)}</dd>` : ""}<dt>Source</dt><dd class="mono">${esc(t.source)}</dd><dt>Tier</dt><dd>${esc(t.tier)}</dd></dl>
+    ${keys.length ? `<h3>Papers</h3><div class="cites">${keys.map(k => `<p class="cite"><b class="mono">${esc(k)}</b> ${citeHTML(D.docs[k].cite)}</p>`).join("")}</div>` : ""}`;
+}
+
+/** Overview panel when no tea is selected. */
+function overviewHTML() {
+  return `<div class="p-head"><span class="eyebrow">All routes</span><h2>Nine teas, thirteen steps</h2></div>
+    <p class="p-text">What separates the types is the order of three events: cell damage, oxidation by the leaf's own enzymes, and fixing, the heat that kills those enzymes. Green and yellow tea are fixed first; oolong is bruised and partly oxidised before fixing; black tea is fully oxidised and never fixed; white tea is neither rolled nor fixed; dark tea and ripe pu-erh are fixed, then handed to microbes.</p>
+    <p class="p-note">Pick a tea above, or a row in the table below the map.</p>`;
+}
+
+/** Render the side panel for the current selection. */
+function renderPanel() {
+  const sel = state.sel;
+  panel.innerHTML = sel?.type === "step" ? stepHTML(sel.id) : sel?.type === "edge" ? edgeHTML(sel.id) : sel?.type === "variety" ? varietyHTML(sel.id) : state.tea ? teaHTML(state.tea) : overviewHTML();
+  panel.scrollTop = 0;
+}
+
+/** Render the tea chips. */
+function renderChips() {
+  document.getElementById("teas").innerHTML = `<span class="lab">Follow</span>`
+    + D.teas.map(t => `<button type="button" class="tchip" style="--c: ${teaVar(t.tea_id)}" data-tea="${t.tea_id}" aria-pressed="${state.tea === t.tea_id}"><span class="sw"></span>${esc(t.label)} <small>${esc(t.chinese.split(" ")[0])}</small></button>`).join("")
+    + `<button type="button" class="tchip all" data-tea="" aria-pressed="${!state.tea}">All routes</button>`;
+}
+
+/** Render the at-a-glance table of all teas. */
+function renderGlance() {
+  const rows = D.teas.map(t => `<tr data-tea="${t.tea_id}" style="--c: ${teaVar(t.tea_id)}" aria-selected="${state.tea === t.tea_id}">
+      <th scope="row"><span class="tname"><span class="sw"></span>${esc(t.label)}</span><span class="zh">${esc(t.chinese)}</span></th>
+      <td>${esc(nameOf(t.defining_step))}</td><td>${esc(t.oxidation)}</td><td>${esc(t.special)}</td><td>${esc(t.cup)}</td>
+      <td><div class="vchips">${varietiesOf(t.tea_id).map(v => `<button type="button" class="vchip" data-variety="${esc(v.variety_id)}">${esc(v.name)}</button>`).join("")}</div></td></tr>`).join("");
+  document.getElementById("glance").innerHTML = `<thead><tr><th scope="col">Tea</th><th scope="col">Defining step</th><th scope="col">Oxidation</th><th scope="col">What is special</th><th scope="col">In the cup</th><th scope="col">Famous teas</th></tr></thead><tbody>${rows}</tbody>`;
+}
+
+/** Render the list of famous teas, grouped by type in route order. */
+function renderFamous() {
+  const rows = D.teas.flatMap(t => varietiesOf(t.tea_id).map(v => `<tr data-variety="${esc(v.variety_id)}" style="--c: ${teaVar(t.tea_id)}" aria-selected="${state.sel?.type === "variety" && state.sel.id === v.variety_id}">
+      <th scope="row"><span class="tname"><span class="sw"></span>${esc(v.name)}</span><span class="zh">${esc(v.local_name)}</span></th>
+      <td>${esc(t.label)}</td><td>${esc(v.origin)}</td><td>${esc(v.special)}</td><td>${split(v.steps).map(s => esc(nameOf(s))).join(", ")}</td></tr>`)).join("");
+  document.getElementById("famous").innerHTML = `<thead><tr><th scope="col">Tea</th><th scope="col">Type</th><th scope="col">Origin</th><th scope="col">What makes it special</th><th scope="col">Steps behind it</th></tr></thead><tbody>${rows}</tbody>`;
+}
+
+/** Select a famous tea: follow its type's route, hang its siblings below the map and open its panel. */
+function pickVariety(vid, scroll = false) {
+  const v = VAR.get(vid);
+  if (!v) return;
+  state.tea = v.tea_id;
+  state.sel = {type: "variety", id: vid};
+  renderChips();
+  renderGlance();
+  renderFamous();
+  paint();
+  renderPanel();
+  try { history.replaceState(null, "", "#v." + vid); } catch (err) {}
+  fitTo(cy.elements().not(".faded"));
+  if (scroll) document.getElementById("canvas").scrollIntoView({behavior: REDUCED ? "auto" : "smooth", block: "center"});
+}
+
+/** Select a tea (or all routes) and refresh everything. */
+function pickTea(tid, focusIt = true) {
+  state.tea = tid || null;
+  state.sel = null;
+  renderChips();
+  renderGlance();
+  renderFamous();
+  paint();
+  renderPanel();
+  try { if (tid) history.replaceState(null, "", "#" + tid); } catch (err) {}
+  if (focusIt) fitTo(state.tea ? cy.elements().not(".faded") : cy.elements());
+}
+
+/** Pan and zoom to a set of elements. */
+function fitTo(eles) {
+  cy.stop();
+  cy.animate({fit: {eles, padding: 30}, duration: REDUCED ? 0 : 350, easing: "ease-in-out-cubic"});
+}
+
+/** Wire up chips, table, panel, canvas and zoom buttons. */
+function wire() {
+  document.getElementById("teas").addEventListener("click", e => {
+    const b = e.target.closest("[data-tea]");
+    if (b) pickTea(b.dataset.tea);
+  });
+  document.getElementById("famous").addEventListener("click", e => {
+    const r = e.target.closest("tr[data-variety]");
+    if (r) pickVariety(r.dataset.variety, true);
+  });
+  document.getElementById("glance").addEventListener("click", e => {
+    const vb = e.target.closest("[data-variety]");
+    if (vb) return pickVariety(vb.dataset.variety, true);
+    const r = e.target.closest("tr[data-tea]");
+    if (!r) return;
+    pickTea(r.dataset.tea);
+    document.getElementById("canvas").scrollIntoView({behavior: REDUCED ? "auto" : "smooth", block: "center"});
+  });
+  panel.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.step) { state.sel = {type: "step", id: b.dataset.step}; paint(); renderPanel(); }
+    else if (b.dataset.edge) { state.sel = {type: "edge", id: b.dataset.edge}; paint(); renderPanel(); }
+    else if (b.dataset.variety) pickVariety(b.dataset.variety);
+    else if (b.dataset.tea) pickTea(b.dataset.tea);
+    else if ("back" in b.dataset) { state.sel = null; paint(); renderPanel(); }
+  });
+  cy.on("tap", e => {
+    const t = e.target;
+    if (t === cy) { state.sel = null; paint(); renderPanel(); return; }
+    if (t.isNode()) {
+      if (t.hasClass("tea")) return pickTea(t.data("tea"), false);
+      if (t.hasClass("variety")) { state.sel = {type: "variety", id: t.data("variety")}; renderFamous(); paint(); renderPanel(); return; }
+      state.sel = {type: "step", id: t.id()};
+    } else {
+      if (t.hasClass("vlink")) return;
+      state.sel = {type: "edge", id: t.id()};
+      if (state.tea && !routeOf(state.tea).some(r => r.id === t.id())) { state.tea = t.data("tea"); renderChips(); renderGlance(); }
+    }
+    paint();
+    renderPanel();
+  });
+  cy.on("mouseover", e => {
+    const t = e.target;
+    if (t === cy || !e.renderedPosition) return;
+    let html;
+    if (t.isNode() && t.hasClass("variety")) { const v = VAR.get(t.data("variety")); html = `${esc(v.name)}<small>${esc(v.special)}</small>`; }
+    else if (t.isNode()) html = t.hasClass("tea") ? `${esc(TEA.get(t.data("tea")).label)}<small>${esc(TEA.get(t.data("tea")).oxidation)}</small>` : `${esc(STEP.get(t.id()).label)}<small>${esc(STEP.get(t.id()).typical_conditions)}</small>`;
+    else if (t.hasClass("vlink")) return;
+    else { const tr = TR.find(x => x.id === t.id()); html = `${esc(TEA.get(tr.tea_id).label)}: ${esc(nameOf(tr.from))} → ${esc(nameOf(tr.to))}<small>${esc(tr.handed_on)}</small>`; }
+    tip.innerHTML = html;
+    tip.hidden = false;
+    const x = Math.max(8, Math.min(e.renderedPosition.x + 14, cy.width() - tip.offsetWidth - 8));
+    const y = e.renderedPosition.y - tip.offsetHeight - 12 < 8 ? e.renderedPosition.y + 16 : e.renderedPosition.y - tip.offsetHeight - 12;
+    tip.style.transform = `translate(${x}px, ${y}px)`;
+  });
+  cy.on("mouseout pan zoom", () => { tip.hidden = true; });
+  const zoomBy = f => { cy.stop(); cy.animate({zoom: {level: Math.min(cy.maxZoom(), Math.max(cy.minZoom(), cy.zoom() * f)), renderedPosition: {x: cy.width() / 2, y: cy.height() / 2}}, duration: REDUCED ? 0 : 200}); };
+  document.getElementById("z-in").addEventListener("click", () => zoomBy(1.3));
+  document.getElementById("z-out").addEventListener("click", () => zoomBy(1 / 1.3));
+  document.getElementById("z-fit").addEventListener("click", () => fitTo(cy.elements()));
+  const restyle = () => { cy.style(styles(tokens())); paint(); };
+  matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", restyle);
+  new MutationObserver(restyle).observe(document.documentElement, {attributes: true, attributeFilter: ["data-theme"]});
+  document.fonts?.ready.then(() => cy.style().update());
+}
+
+/** Fill in the lede links and the footer. */
+function renderText() {
+  document.getElementById("lede").innerHTML += ` The chemistry behind each step is in the <a href="${D.links.evidence}" target="_blank" rel="noopener">evidence map</a>; what reaches the cup is in the <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a>.`;
+  document.getElementById("footer").textContent = `Built ${D.built} from connections/process (steps.csv, teas.csv, transitions.csv, varieties.csv) and the evidence graph; ${D.steps.length} steps, ${D.teas.length} teas, ${D.transitions.length} arrows, ${D.varieties.length} famous teas, ${Object.keys(D.docs).length} papers. Drawn with Cytoscape.js and the dagre layout.`;
+}
+
+const hash = decodeURIComponent(location.hash.slice(1));
+if (TEA.has(hash)) state.tea = hash;
+if (hash.startsWith("v.") && VAR.has(hash.slice(2))) { state.tea = VAR.get(hash.slice(2)).tea_id; state.sel = {type: "variety", id: hash.slice(2)}; }
+renderText();
+renderChips();
+renderGlance();
+renderFamous();
+if (typeof cytoscape === "undefined") {
+  document.getElementById("canvas").insertAdjacentHTML("beforeend", `<p class="fail">The graph library did not load. Check the connection and reload the page.</p>`);
+  renderPanel();
+} else {
+  cy = cytoscape({container: document.getElementById("cy"), elements: elements(), style: styles(tokens()), minZoom: 0.2, maxZoom: 2.5,
+    boxSelectionEnabled: false, autounselectify: true,
+    layout: {name: typeof cytoscapeDagre === "undefined" ? "breadthfirst" : "dagre", rankDir: "TB", nodeSep: 40, rankSep: 62, edgeSep: 20, directed: true, padding: 24, fit: true}});
+  wire();
+  paint();
+  renderPanel();
+  if (state.tea) fitTo(cy.elements().not(".faded"));
+}
+</script>

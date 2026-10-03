@@ -343,3 +343,82 @@ The evidence graph is drawn as an explorable network: https://claude.ai/artifact
 - **When adding a theme.** List the new theme file under its topic in `topics.csv`, and give every new node a `topic`. `build_graph.py` stops otherwise, and suggests a topic from the node's claims.
 - **Chain ids renamed.** drinker.md used DR1–DR6, the same ids as drought-heat.md. It now uses DRINK1–DRINK6 (also in README cross-link 18 and section 16 above). `export_findings.py` accepts longer prefixes and stops if two theme files share a chain id. Graph nodes and edges were unchanged by the rename.
 - **Audit output is now stable.** Cycles are listed rotated to their smallest node and sorted, so reruns give identical files. The Before column only appears when the audit is given the pre-restructure snapshot (`audit_graph.py BEFORE_DIR`). That snapshot lives in a session scratchpad, not in the repo.
+
+## 17. Session 4: Tea types, the processing route of each type (2026-09-30)
+
+Follow-up to Processing: "curate the processing steps for tea, e.g. what is special about oolong", as a graph whose arrows describe what each step hands to the next.
+- **Sources.** 17 new open-access papers (index section 16, via Europe PMC; log `search-log/2026-09-30_tea-types_epmc.json`), all as JATS XML. li2023-six (section 13) anchors the six-type comparison; pile fermentation and ageing reuse section 14. Notes are in reading-notes.md under "Tea types".
+- **Theme file** `connections/tea-types.md`, with chains SIX1, GREEN1, WHITE1, YELLOW1, OOLONG1, OOLONG2 (roasting), BLACK1, DARK1, PUERH1 and PUERH2. Each row is a transition: what the next step receives, with magnitude, conditions, source and tier. Chain ids are meaningful words; `export_findings.py` accepts any capital prefix and stops on duplicates.
+- **What is special about each type.**
+  - Oolong is bruised on purpose. Three or four tossing-and-rest rounds (6–18 h) cut EGC by 32 % and EGCG by 15 %, peak the theaflavins, raise jasmonic acid ×10.7, and release nerolidol, indole and farnesene about 40 min after each tossing. Oxidation is about 10–60 % by style, and then the leaf is fixed.
+  - Roasting oolong costs 52–81 % of the theanine and gives roasted, sweet notes.
+  - Green tea: fixing drives off 76 % of the volatiles and raises umami amino acids by 31–72 %.
+  - White tea: 30–72 h of withering, never fixed or rolled.
+  - Yellow tea: 10–13 h of damp heat after rolling; sweetness peaks at about 10 h.
+  - Black tea: catechins −96 %.
+  - Dark tea: 12 h of piling; microbes supply new enzymes.
+  - Raw and ripe pu-erh: sun-dried maocha, then years of ageing, or 30–60 days of wet piling.
+- **Matrix.**
+  - New processing drivers `fixing` (FIX), `tossing` (TOSS), `yellowing` (YELLOW) and `roasting` (ROAST), with 24 edges.
+  - New edges withering → caffeine, withering → flavonol glycosides, oxidation → EGCG and pile fermentation → flavonol glycosides.
+  - Updated edges oxidation → total catechins (now tier A), oxidation → theaflavins, and pile fermentation → amino acids, polyphenols and sugars (with deka2021 and li2018-dark).
+  - Rows for these were added to processing.md PR1/PR3 and storage.md ST1, so every edge's chain has its finding row.
+- **Graph.** 137 nodes, 612 claims, 138 papers. topics.csv lists tea-types.md under Processing. One hand-set hump sign was added in claim_overrides.csv (oxidation → theaflavins, deka2021). The cycles are unchanged (30).
+- **Process graph** in `connections/process/` (steps, teas, transitions; see its README). Built by `python3 scripts/build_process_map.py`, published at https://claude.ai/artifact/QzCHzwPY4gaDtbhUGQhkK7 (version 1). It is kept apart from the evidence graph because its arrows mean "comes next", not "causes".
+- **Republished.** Report version 13, evidence map version 3, stats page version 3.
+- **Known conflict.** Tasting panels say roasting raises sweet aftertaste. The derived cup score gives −0.25 for sweetness, because the sweet amino acids are destroyed and the compound weights do not cover roast products.
+- **Not yet in the matrix.** Rolling and sun drying have no chemistry-level evidence of their own in these sources, so they exist only in the process graph.
+
+## 18. Session 4: Famous teas matched to their type (2026-09-30)
+
+Request: add the famous teas ("duck shit and so on") as a list matched to their tea type, with what is special about each.
+- **Sources.** 22 new open-access papers (index section 17; logs `search-log/2026-09-30_famous-teas_epmc.json` and `_2.json`), with notes in reading-notes.md under "Famous teas". Teas covered by earlier themes reuse their sources. No open-access study was found for Junshan Yinzhen, Huoshan Huangya, Mengding Huangya or Darjeeling.
+- **Theme file** `connections/famous-teas.md`, with chains FAMOUS1 (green), FAMOUS2 (yellow and white), FAMOUS3 (oolong), FAMOUS4 (black) and FAMOUS5 (dark and pu-erh). There are 37 teas, one table row each: what is special, magnitude, origin and leaf, source. topics.csv lists it under Processing.
+- **Data** `connections/process/varieties.csv`, one row per famous tea: type (tea_id), origin, leaf, special, detail, steps, levers, compounds, source, tier. The famous-teas.md tables were generated from it once; keep the two in step by hand.
+- **Ya Shi Xiang ("Duck Shit Aroma")** is a Phoenix Dancong single-bush variety. The name is literal, but its top volatile is hotrienol (22.8 %), the Oriental Beauty honey compound, and ketones make up 36 % of its aroma (zheng2024-dc). The paper places it in two different aroma families; this is logged as a conflict.
+- **What sets famous teas apart:** the leaf (Tieguanyin, Dancong, Rougui, Anji Bai Cha), the place (Taiping Houkui, Lu'an Guapian, Wuyi vs Huizhou), the field (shade: gyokuro and matcha; leafhoppers: Oriental Beauty; old bushes: Laocong Shuixian, ancient-tree pu-erh), or a process twist (Longjing pressed flat, Lapsang smoked over pine, Fu brick's golden-flower mould, roasting of Wuyi and Dong Ding).
+- **Matrix.** One change: yellowing → chlorophyll is now measured (wu2025-yt, tier B, marker ~) instead of a cited claim. sun2024-gy's part stays a cited claim through claim_overrides.csv.
+- **Process map version 2** (https://claude.ai/artifact/QzCHzwPY4gaDtbhUGQhkK7):
+  - Picking a tea hangs its famous teas below the map.
+  - Each famous tea has a panel with what is special, the measurements, its steps, links into the evidence map, and citations.
+  - The at-a-glance table gains a "Famous teas" column, and a full "Famous teas" table sits below it.
+  - Deep links: `#oolong` for a tea, `#v.ya_shi_xiang` for a famous tea.
+  - Step boxes were made taller so two-line labels fit.
+- **Republished.** Report version 14, evidence map version 4, stats page version 4.
+
+## 19. Session 4: Conflict review of the evidence graph (2026-09-30 to 10-01)
+
+Request: check the written-out conflicts in the graph, find sources where needed, and correct them.
+- **What a conflict is.** A node pair in `connections/graph/contradictions.csv` whose papers disagree in sign. There were 34; after the review there are 38: 2 disappeared through corrections, and 6 new ones appeared because the new papers added data to neighbouring edges (altitude → EGCG, amino acids, theanine; autumn → caffeine, polyphenols; drought → green-leaf volatiles).
+- **Verdicts.** `connections/graph/conflict_review.csv` (hand-edited) gives each pair a verdict, its leaning, the reason with magnitudes, and what changed. `build_graph.py` merges it into contradictions.csv and writes `connections/graph/conflicts.md`. Current count: 1 resolved, 3 leaning, 11 range, 16 context, 5 weak, 2 genuine, plus 2 removed.
+  - Resolved, leaning and removed pairs have lost their ±, so the cup model now scores them.
+  - Range, context, weak and genuine pairs keep ±, so they score 0; the value beside the ± is only the leaning.
+  - The build checks that verdict and marker agree. It also stops on stale or re-contradicting rows, and lists pairs that have no verdict yet.
+- **Data errors fixed.**
+  - The two Ahmed 2014 papers had each been entered on both the drought edges and, as mirror images, the rain-after-drought edges. ahmed2014a (field, spring drought vs monsoon) now sits only on rain after drought; ahmed2014b (greenhouse water level) only on drought. Rain after drought → caffeine is now −0.75.
+  - tang2023 measured more ABA *content* in bursting buds while ABA signalling was switched off, so it is recorded as "no effect" on ABA → bud break (now −0.5 ?).
+  - sabhapondit2012 only cites older work on flavonol glycosides in Assam type, so it was taken off that edge; yu2020 measured ×2.5–9.
+- **New evidence (14 open-access papers, index section 18, notes under "Conflict review").**
+  - Altitude: chen2014-alt (Taiwan oolong 170–1,600 m: catechins −50 %, EGCG −65 %), ren2025-alt (Fenghuang; mid-altitude peak; theanine −58 % at the top, tied to soil K), chen2026-lsy (Lushan, two picks). Altitude → catechins is now −0.5 (leaning) and altitude → caffeine −0.5 (tier A).
+  - Temperature: zhang2014-sh separates temperature from light. Warmer leaves at equal light have 4–12 % fewer catechins, so temperature → catechins is −0.25 (leaning) and the summer catechin rise is attributed to light.
+  - Withering: cheng2022-wrky shows water loss breaks theanine down (−54 % in 24 h, none in shoots kept in water); wang2022-wo adds solar withering. Withering → theanine leans −0.5, still ±, because the short green-tea spread raises it.
+  - Stems: huang2024-stem and zhang2022-stem make stems about half as rich in caffeine as leaves, so keeping stems → caffeine is −0.25 (leaning); paiva2020 stands alone.
+  - Mild drought aroma: liu2024-md finds linalool −5 to −50 %, green notes ↓ and linalool oxides ↑, against the review claims.
+  - Autumn: zhang2022-wt shows Sep–Oct white tea has less caffeine and polyphenols than spring tea, while huang2025's August "autumn" has more.
+  - Tree age: fang2025-at (+9 % caffeine, genotype confounded).
+  - Cold: samarina2020 (amino acids ×3–5 under chilling), wang2025-th (review: cold lowers theanine), liu2025-cold (a freeze raises terpene emission; context only).
+  - kimura2021 was added to temperature → bud break as a model.
+- **Search gaps.** No new open-access study for summer vs spring caffeine, measured theanine under chilling, or Assam vs China type EGCG in one design. konwar2025 was downloaded and dropped (ranges only).
+- **Theme files updated.** drought-heat (DR1, DR4 with a new magnitude column, DR6, HT3), terroir (TE3 rewritten), processing (PR1), harvest (HV2, HV4, HV6, HV9), frost-cold (FR5, FR7), flush-order (F4, F6), plus the conflict tables of cultivar, storage, fungal-disease, drinker and README. Each conflict row now names its verdict in bold.
+- **Pipeline fixes.**
+  - Findings like "Altitude (170 → 1,600 m) → …" and "Extra oxygen (0 → 3 h) → …" were split at the arrow inside the parentheses. `export_findings.py` and `build_graph.py` now split at the first arrow outside parentheses, which corrected six claim contrasts.
+  - Review claims on the touched edges carry the evidence type "review or cited claim" in claim_overrides.csv, so they are capped at tier C.
+- **Downstream.** 33 cells of the relevance matrix changed. Examples:
+  - Altitude: astringency 0 → −0.5 and bitterness −0.5 → −0.75; umami +0.5 → 0, because altitude → amino acids is now disputed.
+  - Autumn bitterness: +0.75 → +0.25 ±.
+  - Stems: bitterness −0.25.
+  - In the audit, driver → outcome pairs whose paths disagree in sign fell from 339 to 335.
+- **Pages.**
+  - The stats page lists every disagreement with its verdict and reason, and has verdict bars that filter the list.
+  - The evidence map shows the verdict and reason in the link panel and in the "only where papers disagree" list.
+  - Republished: report version 15, stats version 5, evidence map version 5, process map version 3.

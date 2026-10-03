@@ -1,0 +1,516 @@
+{
+ "altitude": [
+  {
+   "doi": "10.3390/plants14111642",
+   "pmcid": "PMC12157788",
+   "title": "Effects of Altitude on Tea Composition: Dual Regulation by Soil Physicochemical Properties and Microbial Communities.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.103328",
+   "pmcid": "PMC12807841",
+   "title": "Altitude and picking period affect the quality of Lushan Yunwu tea: Insights from sensory and metabolomic analysis.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.jfda.2013.12.001",
+   "pmcid": "PMC9354868",
+   "title": "Catechin content and the degree of its galloylation in oolong tea are inversely correlated with cultivation altitude.",
+   "year": "2014",
+   "lic": "cc by-nc-nd",
+   "cites": 58,
+   "venue": "Journal of food and drug analysis"
+  },
+  {
+   "doi": "10.1016/j.jfda.2014.07.007",
+   "pmcid": "PMC9351740",
+   "title": "Significant elevation of antiviral activity of strictinin from Pu'er tea after thermal degradation to ellagic acid and gallic acid.",
+   "year": "2015",
+   "lic": "cc by-nc-nd",
+   "cites": 30,
+   "venue": "Journal of food and drug analysis"
+  }
+ ],
+ "season_caffeine": [],
+ "temp_quality": [
+  {
+   "doi": "10.3389/fpls.2018.01016",
+   "pmcid": "PMC6066615",
+   "title": "Brassinosteroids Attenuate Moderate High Temperature-Caused Decline in Tea Quality by Enhancing Theanine Biosynthesis in <i>Camellia sinensis</i> L.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 42,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41438-018-0070-x",
+   "pmcid": "PMC6165846",
+   "title": "Differentially expressed protein and gene analysis revealed the effects of temperature on changes in ascorbic acid metabolism in harvested tea leaves.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 31,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1371/journal.pone.0112572",
+   "pmcid": "PMC4229221",
+   "title": "Metabolomic analysis using ultra-performance liquid chromatography-quadrupole-time of flight mass spectrometry (UPLC-Q-TOF MS) uncovers the effects of light intensity and temperature under shading treatments on the metabolites in tea.",
+   "year": "2014",
+   "lic": "cc by",
+   "cites": 71,
+   "venue": "PloS one"
+  }
+ ],
+ "cold_theanine": [
+  {
+   "doi": "10.3390/foods14183159",
+   "pmcid": "PMC12468994",
+   "title": "Enhancing Summer Tea Quality Through Integrated Shaking, Freezing, and Rolling Processing.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.104250",
+   "pmcid": "PMC13450637",
+   "title": "Chemical analysis of ultrasonic-assisted treatment on improving cold-brewed green tea extraction efficiency and quality formation.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2023.e16613",
+   "pmcid": "PMC10248097",
+   "title": "Protective effects of Liupao tea against high-fat diet/cold exposure-induced irritable bowel syndrome in rats.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 13,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.3390/ijms24031907",
+   "pmcid": "PMC9916234",
+   "title": "Integrated Metabolomic and Transcriptomic Analysis Reveals That Amino Acid Biosynthesis May Determine Differences in Cold-Tolerant and Cold-Sensitive Tea Cultivars.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 21,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.7717/peerj.9787",
+   "pmcid": "PMC7457925",
+   "title": "Physiological, biochemical and genetic responses of Caucasian tea (<i>Camellia sinensis</i> (L.) Kuntze) genotypes under cold and frost stress.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "PeerJ"
+  }
+ ],
+ "cold_volatiles": [
+  {
+   "doi": "10.1002/fsn3.4249",
+   "pmcid": "PMC11561774",
+   "title": "Dynamic changes and interaction between different aroma types during low-temperature roasting of bud green tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.104250",
+   "pmcid": "PMC13450637",
+   "title": "Chemical analysis of ultrasonic-assisted treatment on improving cold-brewed green tea extraction efficiency and quality formation.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1111/pbi.14598",
+   "pmcid": "PMC12018821",
+   "title": "Divergent MYB paralogs determine spatial distribution of linalool mediated by JA and DNA demethylation participating in aroma formation and cold tolerance of tea plants.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 19,
+   "venue": "Plant biotechnology journal"
+  },
+  {
+   "doi": "10.1111/pbi.70346",
+   "pmcid": "PMC12665057",
+   "title": "Cold Stress-Induced (Z)-3-Hexenol and Thymol Enhance Cold Tolerance of Tea Plants by Activating Ca&lt;sup&gt;2+&lt;/sup&gt; Signalling.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Plant biotechnology journal"
+  },
+  {
+   "doi": "10.1093/plcell/koae268",
+   "pmcid": "PMC11663605",
+   "title": "Evolution and functional divergence of glycosyltransferase genes shaped the quality and cold tolerance of tea plants.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 24,
+   "venue": "The Plant cell"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1546618",
+   "pmcid": "PMC12092219",
+   "title": "Effect of chitosan edible coating containing anthocyanins and tea polyphenols on cold storage of chilled pork.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods14071160",
+   "pmcid": "PMC11988927",
+   "title": "Gelatin-Tea Tree Essential Oil Coating Improves the Quality, Flavor, and Micromolecular Metabolites of Squid (&lt;i&gt;Illex argentinus&lt;/i&gt;) Muscle During Cold Storage.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1145609",
+   "pmcid": "PMC9971632",
+   "title": "Recent progress and perspectives on physiological and molecular mechanisms underlying cold tolerance of tea plants.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 24,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41438-021-00529-8",
+   "pmcid": "PMC8087716",
+   "title": "Chromatin accessibility and translational landscapes of tea plants under chilling stress.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 42,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1371/journal.pone.0125031",
+   "pmcid": "PMC4406609",
+   "title": "Integrated RNA-Seq and sRNA-Seq Analysis Identifies Chilling and Freezing Responsive Key Molecular Players and Pathways in Tea Plant (Camellia sinensis).",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 62,
+   "venue": "PloS one"
+  }
+ ],
+ "wither_theanine": [
+  {
+   "doi": "10.3390/foods15162896",
+   "pmcid": "PMC13512699",
+   "title": "Integrative Multi-Omics Elucidates the Molecular Mechanisms Underlying Sweet-Mellow Taste Formation During Withering of Niangniang Tea (Large-Leaf Yellow Tea).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1093/hr/uhac025",
+   "pmcid": "PMC9055099",
+   "title": "Transcription factor CsWRKY40 regulates L-theanine hydrolysis by activating the &lt;i&gt;CsPDX2.1&lt;/i&gt; promoter in tea leaves during withering.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 27,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.3390/foods11223601",
+   "pmcid": "PMC9689020",
+   "title": "The Impact of Different Withering Approaches on the Metabolism of Flavor Compounds in Oolong Tea Leaves.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1104926",
+   "pmcid": "PMC10043258",
+   "title": "Analyzing the influence of withering degree on the dynamic changes in non-volatile metabolites and sensory quality of Longjing green tea by non-targeted metabolomics.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 28,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/plants9020204",
+   "pmcid": "PMC7076645",
+   "title": "Transcriptome and Phytochemical Analysis Reveals the Alteration of Plant Hormones, Characteristic Metabolites, and Related Gene Expression in Tea (<i>Camellia sinensis</i> L.) Leaves During Withering.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "tree_age": [
+  {
+   "doi": "10.3389/fpls.2026.1868147",
+   "pmcid": "PMC13317480",
+   "title": "Climate change reshapes habitat suitability of ancient tea trees in Yunnan: insights from an optimized MaxEnt model.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1016/j.ultsonch.2026.108005",
+   "pmcid": "PMC13524502",
+   "title": "Ultrasound-assisted extraction of novel ancient tea polysaccharide NATP-60a: Process optimization, structural characterization, and mechanism of alleviating DSS-induced colitis in mice.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Ultrasonics sonochemistry"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1797648",
+   "pmcid": "PMC13149383",
+   "title": "The soil microbiome and metabolome in concert shape the flavor profile of ancient tea plants from Laowu mountain region.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2025.1701011",
+   "pmcid": "PMC12640977",
+   "title": "Determining the influence of tree age on tea quality-related metabolites in &lt;i&gt;Camellia tachangensis&lt;/i&gt; var. remotiserrata by integrating metabolomic and transcriptomic analyses.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/foods14142510",
+   "pmcid": "PMC12294966",
+   "title": "Dynamic Changes in Sensory Quality and Chemical Components of Bingdao Ancient Tree Tea During Multiple Brewing.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/plants14091339",
+   "pmcid": "PMC12073577",
+   "title": "Impact of Fresh Leaf Elements on Flavor Components and Aroma Quality in Ancient Dancong Tea Gardens Across Varying Altitudes.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13030473",
+   "pmcid": "PMC10855849",
+   "title": "Effects of Geographical Origin and Tree Age on the Stable Isotopes and Multi-Elements of Pu-erh Tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102408",
+   "pmcid": "PMC12013395",
+   "title": "Characterizing flavor determinants and \u03b1-glucosidase inhibitory components in ancient tea plants and '&lt;i&gt;Qiancha 1&lt;/i&gt;' white teas.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 2,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101190",
+   "pmcid": "PMC10864201",
+   "title": "The effects of tea plant age on the color, taste, and chemical characteristics of Yunnan Congou black tea by multi-spectral omics insight.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 9,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102278",
+   "pmcid": "PMC11880732",
+   "title": "An integrated flavoromics and chemometric analysis of the characteristic flavor, chemical basis and flavor wheel of ancient plant ripened pu-erh tea.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/plants12173061",
+   "pmcid": "PMC10490072",
+   "title": "Companion Plants of Tea: From Ancient to Terrace to Forest.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1002/fsn3.4346",
+   "pmcid": "PMC11521711",
+   "title": "Exploring the ancient roots and modern global brews of tea and herbal beverages: A comprehensive review of origins, types, health benefits, market dynamics, and future trends.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.101003",
+   "pmcid": "PMC10739768",
+   "title": "Changes in sensory characteristics, chemical composition and microbial succession during fermentation of ancient plants Pu-erh tea.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.pld.2023.06.002",
+   "pmcid": "PMC11128837",
+   "title": "Genetic analyses of ancient tea trees provide insights into the breeding history and dissemination of Chinese Assam tea (<i>Camellia sinensis</i> var. <i>assamica</i>).",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 17,
+   "venue": "Plant diversity"
+  },
+  {
+   "doi": "10.1371/journal.pone.0283189",
+   "pmcid": "PMC10112783",
+   "title": "Genetic diversity of the wild ancient tea tree (Camellia taliensis) populations at different altitudes in Qianjiazhai.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "PloS one"
+  }
+ ],
+ "assamica": [
+  {
+   "doi": "10.3390/antiox15040497",
+   "pmcid": "PMC13113304",
+   "title": "Catechin and Phenolic Profiles of Fermented Miang (&lt;i&gt;Camellia sinensis&lt;/i&gt; var. &lt;i&gt;assamica&lt;/i&gt;) and Their Application as Natural Antioxidants in Cosmetic Formulations.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12870-025-06889-w",
+   "pmcid": "PMC12257767",
+   "title": "Genome wide association analysis of flavour related metabolites in tea germplasm [Camellia sinensis (L.) Kuntze] from Assam using a genotyping by sequencing strategy.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.1038/s41598-024-52781-2",
+   "pmcid": "PMC10817888",
+   "title": "Recent insights into catechins-rich Assam tea extract for photoaging and senescent ageing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1155/2024/5772961",
+   "pmcid": "PMC11540878",
+   "title": "Effect of Ultrasound-Assisted Extraction and Drying Methods on Bioactive Compounds, Phenolic Composition, and Antioxidant Activity of Assam Tea Cultivar (&lt;i&gt;Camellia sinensis&lt;/i&gt; var. &lt;i&gt;assamica&lt;/i&gt;) Cultivated in Thailand.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Advances in pharmacological and pharmaceutical sciences"
+  },
+  {
+   "doi": "10.3390/life14111515",
+   "pmcid": "PMC11595819",
+   "title": "Pharmacological Activity of Cha-Miang (<i>Camellia sinensis</i> var. <i>assamica</i>) in High Fat Diet-Induced Insulin-Resistant Rats.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Life (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1002/fsn3.2285",
+   "pmcid": "PMC8194912",
+   "title": "Validated HPTLC and antioxidant activities for quality control of catechin in a fermented tea (<i>Camellia sinensis</i> var. assamica).",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.3389/fmicb.2022.911226",
+   "pmcid": "PMC9169052",
+   "title": "Effects of Lightning on Rhizosphere Soil Properties, Bacterial Communities, and Active Components of <i>Camellia sinensis</i> var. <i>assamica</i>.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3389/fpls.2021.606962",
+   "pmcid": "PMC7973281",
+   "title": "Metabolic Profiling and Gene Expression Analyses of Purple-Leaf Formation in Tea Cultivars (<i>Camellia sinensis</i> var. <i>sinensis</i> and var. <i>assamica</i>).",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 21,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "stem_caffeine": [
+  {
+   "doi": "10.1016/j.fochx.2024.101794",
+   "pmcid": "PMC11406333",
+   "title": "Effect of tea stems on the quality formation of large-leaf yellow tea: Sensomics and flavoromics approaches.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11152357",
+   "pmcid": "PMC9368606",
+   "title": "Exploring the Quality and Application Potential of the Remaining Tea Stems after the Postharvest Tea Leaves: The Example of Lu'an Guapian Tea (<i>Camellia sinensis</i> L.).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "drought_volatiles": [
+  {
+   "doi": "10.1038/s41538-026-00902-8",
+   "pmcid": "PMC13500812",
+   "title": "Optimizing dehydration ratio and rate during the withering process enhances aroma quality of oolong tea.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/foods13213412",
+   "pmcid": "PMC11544960",
+   "title": "Impact of Mild Field Drought on the Aroma Profile and Metabolic Pathways of Fresh Tea (&lt;i&gt;Camellia sinensis&lt;/i&gt;) Leaves Using HS-GC-IMS and HS-SPME-GC-MS.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41438-021-00704-x",
+   "pmcid": "PMC8593122",
+   "title": "Amplification of early drought responses caused by volatile cues emitted from neighboring plants.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 33,
+   "venue": "Horticulture research"
+  }
+ ]
+}

@@ -58,6 +58,8 @@ A pair whose every claim has sign 0 ("no effect") is kept as evidence of absence
 
 `contradictions.csv` has two levels. **Node pair**: documents disagree about the same contrast. **Variable (by range / level)**: different ranges or levels of one variable act in different directions, e.g. irradiance → EGCG is + below ambient and − above the optimum. This is a hump, not a contradiction.
 
+**Conflict review.** Every node-pair contradiction has a verdict in `conflict_review.csv`, merged into `contradictions.csv` and written out as [conflicts.md](conflicts.md): **resolved** (a misread or misplaced claim, corrected), **leaning** (the weight of evidence points one way), **range** (the sign depends on dose, time or level), **context** (on the setting), **weak** (one side is only a claim, genes or a model) or **genuine** (unexplained). Rows marked **removed** keep the pairs whose conflict a data correction took away. The build ties the verdict to the matrix marker: resolved, leaning and removed pairs must have lost their ±, so the cup model uses their value; the other four must keep it, so the cup model scores them 0 and the value beside the ± is only the leaning. The build stops if a reviewed pair no longer disagrees, if a removed pair disagrees again or if a verdict and marker do not match; it lists contradicting pairs that have no verdict yet.
+
 ## Files
 
 | File | What it is | Edited by hand? |
@@ -67,8 +69,10 @@ A pair whose every claim has sign 0 ("no effect") is kept as evidence of absence
 | `topics.csv` | The topics of `Notes.md` in their order, plus the shared layers; each topic's theme files. The build stops if a node has no known topic or a theme file is not listed | **Yes** |
 | `structure.csv` | part_of, precursor_of and implies edges with source and tier | **Yes** |
 | `retarget.csv` | Rules applied to matrix edges: retype as association, move to an atomic outcome, or drop an identity | **Yes** |
-| `claim_overrides.csv` | Hand-checked sign for each document on disputed edges | **Yes** |
+| `claim_overrides.csv` | Hand-checked sign for each document on disputed edges; also the evidence type of review claims on those edges (so they are capped at tier C) | **Yes** |
+| `conflict_review.csv` | One verdict per contradicting node pair: verdict, leaning, why (with magnitudes) and what the review changed | **Yes** |
 | `nodes.csv`, `edges.csv`, `label_map.csv`, `contradictions.csv`, `tea.graphml` | Generated | No |
+| `conflicts.md` | The contradicting pairs grouped by verdict, with each paper's direction | Generated |
 | `audit.md` | Node quality, connectivity metrics and every cycle graded by its weakest link | Generated |
 | `stats.html` | Interactive statistics page, published at https://claude.ai/artifact/GTVVuw2df5kmQaRrvqR2x5 (template: `scripts/graph_stats_template.html`) | Generated |
 | `map.html` | Explorable network, boxed by topic, published at https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh (template: `scripts/graph_map_template.html`) | Generated |

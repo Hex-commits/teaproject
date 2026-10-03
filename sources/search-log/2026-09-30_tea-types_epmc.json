@@ -1,0 +1,986 @@
+{
+ "oolong_proc": [
+  {
+   "doi": "10.1038/s41598-026-40349-1",
+   "pmcid": "PMC13057250",
+   "title": "Shaking and withering intensity from oolong tea processing alters the chemical and sensory quality of tobacco.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/plants15142125",
+   "pmcid": "PMC13414789",
+   "title": "Effects of Optimized Key Processing Parameters on Macro-Compositions and Volatile Organic Compounds in High-Altitude Oolong Tea (&lt;i&gt;Camellia sinensis&lt;/i&gt; (L.) O. Kuntze).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101729",
+   "pmcid": "PMC11381817",
+   "title": "Insights into \"Yin Rhyme\": Analysis of nonvolatile components in Tieguanyin oolong tea during the manufacturing process.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods13111708",
+   "pmcid": "PMC11171755",
+   "title": "Online System for Monitoring the Degree of Fermentation of Oolong Tea Using Integrated Visible-Near-Infrared Spectroscopy and Image-Processing Technologies.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13111721",
+   "pmcid": "PMC11171579",
+   "title": "A Gas Sensors Detection System for Real-Time Monitoring of Changes in Volatile Organic Compounds during Oolong Tea Processing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 21,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12234334",
+   "pmcid": "PMC10706478",
+   "title": "Optimizing Processing Techniques of Oolong Tea Balancing between High Retention of Catechins and Sensory Quality.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/plants13091249",
+   "pmcid": "PMC11085110",
+   "title": "Metabolite Profiling Reveals the Dynamic Changes in Non-Volatiles and Volatiles during the Enzymatic-Catalyzed Processing of Aijiao Oolong Tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100730",
+   "pmcid": "PMC10314214",
+   "title": "The aroma characteristics of oolong tea are jointly determined by processing mode and tea cultivars.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 20,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1283960",
+   "pmcid": "PMC10751955",
+   "title": "Widely targeted metabolomics analysis reveals the formation of nonvolatile flavor qualities during oolong tea manufacturing: a case study of Jinguanyin.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fpls.2021.788469",
+   "pmcid": "PMC8829136",
+   "title": "Architecture and Dynamics of the Wounding-Induced Gene Regulatory Network During the Oolong Tea Manufacturing Process (<i>Camellia sinensis</i>).",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/mi12010093",
+   "pmcid": "PMC7829750",
+   "title": "Utilization of a Gas-Sensing System to Discriminate Smell and to Monitor Fermentation during the Manufacture of Oolong Tea Leaves.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Micromachines"
+  },
+  {
+   "doi": "10.3390/foods11182880",
+   "pmcid": "PMC9498329",
+   "title": "Study on the Suitability of Tea Cultivars for Processing Oolong Tea from the Perspective of Aroma Based on Olfactory Sensory, Electronic Nose, and GC-MS Data Correlation Analysis.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 30,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2019.00781",
+   "pmcid": "PMC6587438",
+   "title": "Methyl Jasmonate-Induced Changes of Flavor Profiles During the Processing of Green, Oolong, and Black Tea.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 36,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1002/fsn3.307",
+   "pmcid": "PMC4867765",
+   "title": "Changes in flavor volatile composition of oolong tea after panning during tea processing.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 31,
+   "venue": "Food science & nutrition"
+  }
+ ],
+ "oolong_turn": [
+  {
+   "doi": "10.1038/s41598-026-40349-1",
+   "pmcid": "PMC13057250",
+   "title": "Shaking and withering intensity from oolong tea processing alters the chemical and sensory quality of tobacco.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1038/s41598-025-32474-0",
+   "pmcid": "PMC12824320",
+   "title": "Optimization of centrifugal fan for oolong tea shaking machine based on Kriging model and multi-objective particle swarm algorithm.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.7717/peerj.13453",
+   "pmcid": "PMC9202550",
+   "title": "Effects of turning over intensity on fatty acid metabolites in postharvest leaves of Tieguanyin oolong tea (<i>Camellia sinensis</i>).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "PeerJ"
+  },
+  {
+   "doi": "10.1016/j.jfda.2016.01.011",
+   "pmcid": "PMC9336668",
+   "title": "Effect of shaking process on correlations between catechins and volatiles in oolong tea.",
+   "year": "2016",
+   "lic": "cc by-nc-nd",
+   "cites": 38,
+   "venue": "Journal of food and drug analysis"
+  }
+ ],
+ "oolong_roast": [
+  {
+   "doi": "10.1016/j.fochx.2021.100178",
+   "pmcid": "PMC8651997",
+   "title": "Sensory and chemical characteristics of <i>Tieguanyin</i> oolong tea after roasting.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 38,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2022.881865",
+   "pmcid": "PMC9150783",
+   "title": "Effects of the Baking Process on the Chemical Composition, Sensory Quality, and Bioactivity of <i>Tieguanyin</i> Oolong Tea.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.jfda.2017.07.015",
+   "pmcid": "PMC9322233",
+   "title": "Relative content of gallic acid over 5-galloylquinic acid as an index for the baking intensity of oolong teas.",
+   "year": "2018",
+   "lic": "cc by-nc-nd",
+   "cites": 6,
+   "venue": "Journal of food and drug analysis"
+  }
+ ],
+ "wuyi": [
+  {
+   "doi": "10.1039/d5ra08177g",
+   "pmcid": "PMC12780732",
+   "title": "Detection of polyphenols-to-amino acids ratio in Wuyi Rock Tea &lt;i&gt;via&lt;/i&gt; CARS-PLSR processing of near infrared spectroscopy.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "RSC advances"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1938406",
+   "pmcid": "PMC13561936",
+   "title": "Roasting-driven flavor reconstruction in Wuyi Rougui tea: a dual mechanism of pectin-mediated thickening and metabolite remodeling.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41538-026-00928-y",
+   "pmcid": "PMC13309550",
+   "title": "Publisher Correction: Deep learning enable precision authentication of seasonal and processing signatures in tieguanyin tea.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/foods15162816",
+   "pmcid": "PMC13512566",
+   "title": "Evolution of Characteristic Aroma During Processing of Space-Induced Mutant Dahongpao Tea and the Preliminary Exploration of Its Olfactory Perception.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41538-026-00837-0",
+   "pmcid": "PMC13161360",
+   "title": "Deep learning enable precision authentication of seasonal and processing signatures in tieguanyin tea.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/molecules27103264",
+   "pmcid": "PMC9147623",
+   "title": "Directed Accumulation of Nitrogen Metabolites through Processing Endows Wuyi Rock Tea with Singular Qualities.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101729",
+   "pmcid": "PMC11381817",
+   "title": "Insights into \"Yin Rhyme\": Analysis of nonvolatile components in Tieguanyin oolong tea during the manufacturing process.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1039/d0ra09703a",
+   "pmcid": "PMC8696517",
+   "title": "Chemical characterization of Wuyi rock tea with different roasting degrees and their discrimination based on volatile profiles.",
+   "year": "2021",
+   "lic": "cc by-nc",
+   "cites": 29,
+   "venue": "RSC advances"
+  },
+  {
+   "doi": "10.3390/foods13091373",
+   "pmcid": "PMC11083133",
+   "title": "Key Factors of Quality Formation in Wuyi Black Tea during Processing Timing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2021.100178",
+   "pmcid": "PMC8651997",
+   "title": "Sensory and chemical characteristics of <i>Tieguanyin</i> oolong tea after roasting.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 38,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11111563",
+   "pmcid": "PMC9180273",
+   "title": "Variations in Fatty Acids Affected Their Derivative Volatiles during Tieguanyin Tea Processing.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "white_wither": [
+  {
+   "doi": "10.1038/s41598-026-57739-0",
+   "pmcid": "PMC13521896",
+   "title": "Deep learning model for real time moisture content detection and prediction in white tea withering using near infrared spectroscopy.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/foods15050836",
+   "pmcid": "PMC12984552",
+   "title": "Taste Modulation of White Tea by Red/Blue-LED-Assisted Withering Revealed via Non-Volatile Metabolomics.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.104107",
+   "pmcid": "PMC13315889",
+   "title": "Red-blue monochromatic and composite light withering modulates flavor and aroma profiles of white tea: A combined GC-IMS, &lt;i&gt;E&lt;/i&gt;-nose, HPLC and sensory analysis.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods11162502",
+   "pmcid": "PMC9407123",
+   "title": "Effects of Three Different Withering Treatments on the Aroma of White Tea.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 52,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ijms24010202",
+   "pmcid": "PMC9820808",
+   "title": "Identification, Characterization and Expression Profiling of the RS Gene Family during the Withering Process of White Tea in the Tea Plant (<i>Camellia sinensis</i>) Reveal the Transcriptional Regulation of <i>CsRS8</i>.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "International journal of molecular sciences"
+  }
+ ],
+ "white_proc": [
+  {
+   "doi": "10.1016/j.fochx.2025.103347",
+   "pmcid": "PMC12719175",
+   "title": "Characterization of volatiles in tea leaf cuticular wax during white tea processing across distinct climatic regions.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101139",
+   "pmcid": "PMC10831598",
+   "title": "Study on the dynamic change of volatile components of white tea in the pile-up processing based on sensory evaluation and ATD-GC-MS Technology.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11091226",
+   "pmcid": "PMC9103810",
+   "title": "Metabolomics Combined with Proteomics Provide a Novel Interpretation of the Changes in Flavonoid Glycosides during White Tea Processing.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/antiox10020183",
+   "pmcid": "PMC7912137",
+   "title": "Comparative Analysis of the Polyphenols, Caffeine, and Antioxidant Activities of Green Tea, White Tea, and Flowers from Azorean <i>Camellia sinensis</i> Varieties Affected by Different Harvested and Processing Conditions.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  }
+ ],
+ "yellow_ing": [
+  {
+   "doi": "10.3390/foods13203283",
+   "pmcid": "PMC11506851",
+   "title": "The Effect of Temperature and Humidity on Yellow Tea Volatile Compounds during Yellowing Process.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules27030940",
+   "pmcid": "PMC8839223",
+   "title": "Effect of Yellowing Duration on the Chemical Profile of Yellow Tea and the Associations with Sensory Traits.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 27,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1002/fsn3.1036",
+   "pmcid": "PMC6526664",
+   "title": "Effect of yellowing time on bioactive compounds in yellow tea and their antiproliferative capacity in HepG2 cells.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Food science & nutrition"
+  }
+ ],
+ "yellow_proc": [
+  {
+   "doi": "10.3390/ijms27188313",
+   "pmcid": "PMC13607424",
+   "title": "How Do Green-Leaf and Yellow Tea Cultivars Influence Black Tea Flavor? Insights from Metabolomic Analysis with Ninghong Tea-Processing Technologies.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102628",
+   "pmcid": "PMC12177150",
+   "title": "Dynamic changes in aroma of large-leaf yellow tea during the whole processing at an industrial scale: From fresh leaf to finished tea.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 6,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102507",
+   "pmcid": "PMC12131246",
+   "title": "Characterization of the changes of aroma profiles in large-leaf yellow tea during processing using GC-MS and electronic nose analysis.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101342",
+   "pmcid": "PMC11043817",
+   "title": "Study on flavor quality formation in green and yellow tea processing by means of UPLC-MS approach.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 6,
+   "venue": "Food chemistry: X"
+  }
+ ],
+ "green_dyn": [
+  {
+   "doi": "10.3390/foods12071551",
+   "pmcid": "PMC10094149",
+   "title": "Dynamic Changes in Non-Volatile Components during Steamed Green Tea Manufacturing Based on Widely Targeted Metabolomic Analysis.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11172682",
+   "pmcid": "PMC9455817",
+   "title": "Dynamic Changes of Volatile Compounds during the Xinyang Maojian Green Tea Manufacturing at an Industrial Scale.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 24,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "green_fix": [
+  {
+   "doi": "10.3389/fnut.2026.1886403",
+   "pmcid": "PMC13447350",
+   "title": "Impacts of fixation processing workflows on the volatile and non-volatile metabolomic profiles of Gougunao green tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1038/s41538-025-00628-z",
+   "pmcid": "PMC12722236",
+   "title": "Metabolomics and sensomics reveal non-volatile flavor dynamics in summer-autumn steamed green tea flakes processing.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 4,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.1016/j.crfs.2025.101037",
+   "pmcid": "PMC11981776",
+   "title": "Non-volatile and volatile metabolite analyses and objective quantitative technique reveal the effect of fixation methods on the flavor quality and metabolites of green tea.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 9,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.1016/j.crfs.2022.06.012",
+   "pmcid": "PMC9287605",
+   "title": "Characterisation of the volatile compounds profile of Chinese pan-fried green tea in comparison with baked green tea, steamed green tea, and sun-dried green tea using approaches of molecular sensory science.",
+   "year": "2022",
+   "lic": "cc by-nc-nd",
+   "cites": 32,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.3390/foods12071551",
+   "pmcid": "PMC10094149",
+   "title": "Dynamic Changes in Non-Volatile Components during Steamed Green Tea Manufacturing Based on Widely Targeted Metabolomic Analysis.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100844",
+   "pmcid": "PMC10534162",
+   "title": "Effects of electromagnetic roller-hot-air-steam triple-coupled fixation on reducing the bitterness and astringency and improving the flavor quality of green tea.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11182928",
+   "pmcid": "PMC9498461",
+   "title": "A Rapid Prediction Method of Moisture Content for Green Tea Fixation Based on WOA-Elman.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100943",
+   "pmcid": "PMC10740047",
+   "title": "Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11060865",
+   "pmcid": "PMC8951510",
+   "title": "Delving into the Biotransformation Characteristics and Mechanism of Steamed Green Tea Fermented by <i>Aspergillus niger</i> PW-2 Based on Metabolomic and Proteomic Approaches.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "black_roll": [
+  {
+   "doi": "10.3390/foods14213723",
+   "pmcid": "PMC12607975",
+   "title": "Non-Destructive Sensing of Tea Pigments in Black Tea Rolling Process.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods14162829",
+   "pmcid": "PMC12385194",
+   "title": "Rapid and Quantitative Prediction of Tea Pigments Content During the Rolling of Black Tea by Multi-Source Information Fusion and System Analysis Methods.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13233718",
+   "pmcid": "PMC11640461",
+   "title": "Research on Rapid Detection Methods of Tea Pigments Content During Rolling of Black Tea Based on Machine Vision Technology.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13020325",
+   "pmcid": "PMC10815122",
+   "title": "Non-Targeted Metabolomics Reveals the Effects of Different Rolling Methods on Black Tea Quality.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12193702",
+   "pmcid": "PMC10572315",
+   "title": "Re-Rolling Treatment in the Fermentation Process Improves the Aroma Quality of Black Tea.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101143",
+   "pmcid": "PMC10837478",
+   "title": "Re-rolling treatment in the fermentation process improves the taste and liquor color qualities of black tea.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 8,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100989",
+   "pmcid": "PMC10740076",
+   "title": "The influence of rolling pressure on the changes in non-volatile compounds and sensory quality of congou black tea: The combination of metabolomics, E-tongue, and chromatic differences analyses.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1039/d0ra09529j",
+   "pmcid": "PMC8695946",
+   "title": "Changes in major catechins, caffeine, and antioxidant activity during CTC processing of black tea from North East India.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 33,
+   "venue": "RSC advances"
+  }
+ ],
+ "black_dyn": [
+  {
+   "doi": "10.3390/foods13203243",
+   "pmcid": "PMC11507447",
+   "title": "Dynamic Changes in Aroma Compounds during Processing of Flat Black Tea: Combined GC-MS with Proteomic Analysis.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101432",
+   "pmcid": "PMC11101678",
+   "title": "Volatolomics-assisted characterization of the key odorants in green off-flavor black tea and their dynamic changes during processing.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 13,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods13193108",
+   "pmcid": "PMC11475071",
+   "title": "Dynamic Change of Volatile Fatty Acid Derivatives (VFADs) and Their Related Genes Analysis during Innovative Black Tea Processing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13050728",
+   "pmcid": "PMC10930892",
+   "title": "Uncovering the Dynamic Alterations of Volatile Components in Sweet and Floral Aroma Black Tea during Processing.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101155",
+   "pmcid": "PMC10869310",
+   "title": "Analysis of aroma precursors in Jinmudan fresh tea leaves and dynamic change of fatty acid volatile during black tea processing.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 13,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods11091266",
+   "pmcid": "PMC9103538",
+   "title": "Determination of Five Phthalate Esters in Tea and Their Dynamic Characteristics during Black Tea Processing.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules26216739",
+   "pmcid": "PMC8587435",
+   "title": "Metabolomics Provides A Novel Interpretation of the Changes in Main Compounds during Black Tea Processing through Different Drying Methods.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1039/d0ra09529j",
+   "pmcid": "PMC8695946",
+   "title": "Changes in major catechins, caffeine, and antioxidant activity during CTC processing of black tea from North East India.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 33,
+   "venue": "RSC advances"
+  },
+  {
+   "doi": "10.3389/fpls.2019.00781",
+   "pmcid": "PMC6587438",
+   "title": "Methyl Jasmonate-Induced Changes of Flavor Profiles During the Processing of Green, Oolong, and Black Tea.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 36,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "dark_proc": [
+  {
+   "doi": "10.1016/j.fochx.2026.104390",
+   "pmcid": "PMC13563591",
+   "title": "Pile-fermentation and golden-flower fermentation reshape tea polysaccharides in Tibetan dark tea: structural characteristics and lipid-modulating effects in &lt;i&gt;Caenorhabditis elegans&lt;/i&gt;.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods15111980",
+   "pmcid": "PMC13256834",
+   "title": "Study on the Functional, Physiological, and Sensory Properties of Coffee Leaf Dark Tea Processed Using the Pile Fermentation Method of Pu-Erh Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods15020212",
+   "pmcid": "PMC12840366",
+   "title": "Multidimensional Analysis Reveals the Flavor Quality Formation Mechanism During the Primary Pile Fermentation of Dark Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.jare.2025.02.039",
+   "pmcid": "PMC12684949",
+   "title": "Reshaped local microbiology metabolism by raw tea according to pile fermentation in the dark tea.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 11,
+   "venue": "Journal of advanced research"
+  },
+  {
+   "doi": "10.3390/foods14040670",
+   "pmcid": "PMC11854364",
+   "title": "Effects of Pile-Fermentation Duration on the Taste Quality of Single-Cultivar Large-Leaf Dark Tea: Insights from Metabolomics and Microbiomics.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fmicb.2024.1439133",
+   "pmcid": "PMC11402737",
+   "title": "Insights into the airborne microorganisms in a Sichuan south-road dark tea pile fermentation plant during production.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3389/fmicb.2021.706714",
+   "pmcid": "PMC8375752",
+   "title": "Analysis of the Fungal Diversity and Community Structure in Sichuan Dark Tea During Pile-Fermentation.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 23,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3389/fmicb.2022.930477",
+   "pmcid": "PMC9272892",
+   "title": "Microbial Community Analysis in Sichuan South-road Dark Tea Piled Center at Pile-Fermentation Metaphase and Insight Into Organoleptic Quality Development Mediated by <i>Aspergillus niger</i> M10.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3389/fmicb.2018.01509",
+   "pmcid": "PMC6048958",
+   "title": "Biochemical Components Associated With Microbial Community Shift During the Pile-Fermentation of Primary Dark Tea.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 72,
+   "venue": "Frontiers in microbiology"
+  }
+ ],
+ "puerh_proc": [
+  {
+   "doi": "10.3390/foods14162848",
+   "pmcid": "PMC12385689",
+   "title": "Effects of Region, Processing, and Their Interaction on the Elemental Profiles of Pu-Erh Tea.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1371/journal.pone.0321409",
+   "pmcid": "PMC11952237",
+   "title": "Correction: Detection and recognition of foreign objects in Pu-erh Sun-dried green tea using an improved YOLOv8 based on deep learning.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1371/journal.pone.0312112",
+   "pmcid": "PMC11709275",
+   "title": "Detection and recognition of foreign objects in Pu-erh Sun-dried green tea using an improved YOLOv8 based on deep learning.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100774",
+   "pmcid": "PMC10534103",
+   "title": "Metabolites profiling reveals the dynamic changes of non-volatiles in Pu-erh during Ganpu tea processing.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods12244512",
+   "pmcid": "PMC10742727",
+   "title": "The Characteristic Aroma Compounds of GABA Sun-Dried Green Tea and Raw Pu-Erh Tea Determined by Headspace Solid-Phase Microextraction Gas Chromatography-Mass Spectrometry and Relative Odor Activity Value.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 13,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1002/fsn3.2699",
+   "pmcid": "PMC9007301",
+   "title": "Moisture contents and product quality prediction of Pu-erh tea in sun-drying process with image information and environmental parameters.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.1186/s13065-016-0159-y",
+   "pmcid": "PMC4785618",
+   "title": "Comparative analysis of volatiles difference of Yunnan sun-dried Pu-erh green tea from different tea mountains: Jingmai and Wuliang mountain by chemical fingerprint similarity combined with principal component analysis and cluster analysis.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "Chemistry Central journal"
+  },
+  {
+   "doi": "10.1002/fsn3.1789",
+   "pmcid": "PMC7500756",
+   "title": "Nonstereoselective dissipation of sulfoxaflor in different Puer tea processing.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.1002/fsn3.2901",
+   "pmcid": "PMC9469841",
+   "title": "Enantioselectivity and residue analysis of cycloxaprid and its metabolite in the pile and fermentation processing of Puer tea by ultraperformance liquid chromatography-high-resolution mass spectrometry.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Food science & nutrition"
+  }
+ ],
+ "six_types": [
+  {
+   "doi": "10.3390/foods15101822",
+   "pmcid": "PMC13205426",
+   "title": "Comparative Analysis of Total Phenols, Total Flavonoids, Antioxidant Capacity, and Xanthine Oxidase Inhibition in Six Types of Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.5152/eurasianjmed.2025.24589",
+   "pmcid": "PMC12036367",
+   "title": "The Immediate Effects of Different Types of Tea Consumption on Ocular Biometric and Specular Microscopic Parameters in Healthy Subjects.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "The Eurasian journal of medicine"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101596",
+   "pmcid": "PMC11261299",
+   "title": "Biochemical insights into tea foam: A comparative study across six categories.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods13050742",
+   "pmcid": "PMC10931209",
+   "title": "Do You Know What You Drink? Comparative Research on the Contents of Radioisotopes and Heavy Metals in Different Types of Tea from Various Parts of the World.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/nu15020403",
+   "pmcid": "PMC9865679",
+   "title": "Association between Different Types of Tea Consumption and Risk of Gynecologic Cancer: A Meta-Analysis of Cohort Studies.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/foods12051091",
+   "pmcid": "PMC10001202",
+   "title": "Preparation, Identification and Preliminary Application of the Fenvalerate Monoclonal Antibody in Six Kinds of Dark Tea.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100731",
+   "pmcid": "PMC10314197",
+   "title": "Study on taste quality formation and leaf conducting tissue changes in six types of tea during their manufacturing processes.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/toxins14030169",
+   "pmcid": "PMC8951691",
+   "title": "Development of a Novel UPLC-MS/MS Method for the Simultaneous Determination of 16 Mycotoxins in Different Tea Categories.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Toxins"
+  },
+  {
+   "doi": "10.3389/fnut.2022.848918",
+   "pmcid": "PMC9169692",
+   "title": "Six Types of Tea Reduce Acute Alcoholism in Mice by Enhancing Ethanol Metabolism, Suppressing Oxidative Stress and Inflammation.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/antiox10101513",
+   "pmcid": "PMC8533055",
+   "title": "Inhibitory Effects of Six Types of Tea on Aging and High-Fat Diet-Related Amyloid Formation Activities.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  }
+ ]
+}

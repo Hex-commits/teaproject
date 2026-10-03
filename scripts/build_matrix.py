@@ -159,7 +159,7 @@ Changes in absolute units (e.g. °C of leaf temperature) are scored by judgement
 | (none) | Size reported in the source | Rule above |
 | **~** | Significant, but the size is only in a figure | Placed at ±0.5 |
 | **?** | Claim in a review, no data in that paper | From the review's wording: "slight" 0.25, plain 0.5, "much / sharply" 0.75 |
-| **±** | Sources disagree | Scored 0; see provenance |
+| **±** | Sources disagree | Scored 0 downstream; a value beside the ± is the side the evidence leans to (verdicts in `connections/graph/conflicts.md`) |
 
 Evidence tiers (A–D) are defined in `connections/README.md`.
 """

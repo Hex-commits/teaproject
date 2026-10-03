@@ -101,25 +101,25 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 
 <div style="overflow-x:auto">
 
-| Outcome ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-LONG | LH-DAYS | JA | ABA | DREB17 | ELICIT | GROW-HORM | AROMA | HEAT | CHILL | HUMID | MONSOON | ALT | SUN-HRS | LEAF-WET | WARM-LONG | WATER | SOIL-PH | SOIL-FERT | MONOCROP | ASSAMICA | ALBINO | PURPLE | NO-CAF | N-FERT | PLK-INT | INTERCROP | LEGUME | ORG-FERT | REMOVAL | SUMMER | AUTUMN | LATE-SPR | COARSE | STEMS | MACHINE | WITHER | SUN-WITHER | OXID | FERM-TEMP | DRYING | PILE-FERM | FLOWERING | AGE-RAW | AGE-RIPE | SHELF | STORE-T | ALK-W | HARD-W | IRON-W | LEAF-AGE | CHL | PHOTOSYN | FROST | TREE-AGE | AMINO | CATECHIN | FLAV-GLY | ALKALOID | DEFENCE | ANTHRAC | GREY-BLT | SHOOT-DIS | GROWTH |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Bitterness** | -0.25~* | -0.5? | +0.5~ | +0.5~ | -0.5~± |  |  |  |  |  |  |  | 0?* |  |  | -0.5?± |  |  | 0± | -0.25~±* | 0± | -0.25? | -0.25~ | +0.75?± | -0.5~±* |  | -1± | -0.25? | -0.25 | +0.5 | -0.5 | -0.5~ | +0.75? | +0.75~± | +0.75 | +0.5 | -0.75 | 0± | -0.75 | -0.25 |  | -0.75~ | -0.5 |  | -1± | -0.5 | -0.5~ | -0.75 | -0.5 | -0.25~ | -0.75?± | -0.75 |  | -0.5? | +0.25? | +0.5 | +0.25? | -0.25± |  |  |  |  | -0.25? | -0.25~±* | +0.5* | -0.75? |  |
-| **Astringency (drying / puckering)** | -1~ | -0.5 | +0.75~ | +0.75~ | -0.5~ |  |  |  |  |  |  |  | 0?* |  |  | 0?± |  |  | 0± | -0.5~±* | -0.25~± | -0.25 | -0.25~ | +1± | -0.25~±* |  | 0 | -0.5? | 0 | +0.5* | -0.25 | -0.25~ | +0.75? | +0.75~± | +0.5 | +0.5 | -0.25 | -0.25± | -1 | -0.25 |  | -1?± | -0.75?± | +0.25 | -0.75?±* | -0.5 | -0.5? | -0.75 | -0.75 | -0.25~ | -1± | -1 |  | -0.5? | +0.5? | +0.75 | +0.5? | -0.5± |  |  |  |  | -0.25?* | 0~±* | -0.25* | -0.5* |  |
-| **Umami / brothy freshness** | +0.75? |  |  | -1? |  |  |  |  |  |  |  | -0.5? | +0.5~± |  |  | +0.5? |  |  | -0.5? | +0.75? | +0.5~ | +0.5 | -0.75? | -0.5 | +1? |  |  | +0.5? |  | +1 | +0.5 | +0.5~ | -0.75? | -0.75? | -0.5± | -0.75? | -0.25 | +1? | -0.5? | +0.25?± |  | 0 |  | -1? | -1 | -1? | -0.75 | -0.5 |  |  |  |  |  | -0.5? | -1? |  | -0.75? | 0?± |  |  |  |  |  |  |  | -1? |  |
-| **Sweetness** | +0.25? |  |  | -0.25? |  |  |  |  |  |  |  | -0.25? | +0.25?± |  |  | 0? |  |  | -0.25? | +0.25? |  |  | -0.25? | 0? | +0.25? |  |  | +0.25? |  |  |  |  | -0.25? | -0.25? | -0.25?± | -0.25? |  | +0.25? | -0.25? | 0?± |  |  |  | -0.25? | 0?± | -0.25? |  |  |  |  |  |  |  | -0.25? | -0.25? |  |  | 0?± |  |  |  |  |  |  |  | -0.25? |  |
-| **Floral aroma** | +0.25? |  |  | +0.25? | +1? | +0.25? |  |  | +0.25? |  |  |  | 0± |  |  | +0.75 |  |  |  | 0± | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5± |  | -0.5 |  |  | +0.5± | +0.25 |  |  |  |  |  | -0.75 |  |  |  | 0?± | 0?± | 0?± | -0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |
-| **Honey / fruity note** |  |  |  |  | +0.5? |  |  |  |  |  | +0.5? |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Grassy / fresh-green aroma** |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0?± |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0?± | 0?± | -0.5?± | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |
-| **Aged / woody / stale aroma** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +1 | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Green colour of the leaf** | +0.5~ | -0.5~ | -0.25? |  |  |  |  |  |  |  |  | -0.5 | -0.25? |  |  |  |  |  |  | +0.5~ |  |  |  |  | -1 | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |
-| **Green-yellow infusion (not brown)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  | -0.75~ |  |  |  | -1 | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Clarity of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Brightness of a black-tea liquor** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75~± | -0.5~±* |  | -0.75± |  | -0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25?* |  |  |  |  |
-| **Alertness and attention (caffeine kick)** | +0.5~± |  |  | 0~± |  |  |  |  |  |  |  | 0± | 0± |  |  | -0.5?± |  |  | 0?± | 0± | 0± |  | 0~± | 0± | -0.5± |  | -1 | 0?± | -0.25 |  | -0.5 | -0.5~ | +0.5?± | 0± | +0.5± | +0.25± | -0.75 | 0± | 0~± | 0± |  |  |  | 0± | 0± | 0± | 0 | -0.25 |  |  | 0± |  |  | -0.5~± | 0± |  |  | 0± |  |  |  |  |  | 0± | +1 | -0.5± |  |
-| **Calm / stress relief** | 0? | 0? | -0.25? | -0.25? | +0.25? |  |  |  |  |  |  | -0.25? | 0?± |  |  | 0? |  |  | -0.25?± | +0.25?± | 0?± | +0.25? | -0.25? | -0.25?± | +0.5?± |  | +0.25? | +0.25? | 0? |  | +0.25? | +0.25? | -0.25? | -0.25?± | -0.25?± | -0.25? | +0.25? | +0.25?± | -0.25? | 0?± |  |  |  | -0.25? | +0.25?± | 0? | +0.25? | +0.25? |  |  | +0.25?± | +0.25? |  | 0? | -0.25? | -0.25? |  | +0.25?± |  |  |  |  | +0.25? | +0.25?± | -0.5? | +0.25? |  |
-| **Iron absorbed from a meal** | +0.75~± | +0.25± | -0.25~± | -0.25~± | +0.5~ |  |  |  |  |  |  |  | +0.25?± |  |  | 0± |  |  | 0± | -0.25~±* | 0± |  | +0.5~ | -0.5± | +0.75± |  |  | +0.5? |  | -0.5± | +0.25 |  | -0.25?± | -0.75~± | -0.5 |  | +0.25 |  | +0.5± | +0.25± |  | +0.25~±* | +0.75~± |  | +1± | +0.25 | 0~* | -0.25~* | +0.5± | +0.25~± | +0.5± | +0.5± |  | +0.25?± | -0.25?± |  | -0.5? |  |  |  |  |  | -0.5? |  |  | +0.25± |  |
-| **Yield** |  |  |  | -0.5 |  |  | 0± | -0.25 |  | +0.25~ |  |  |  |  | -0.25 | -0.75? | +0.5 |  | +0.75~ | +1? | 0± |  | -0.5~ |  |  |  |  |  | +1 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |  |  |  |  |  | -0.75 |  | -0.75 | +0.25 |
-| **Pest & disease pressure** | 0?* |  | -0.5? | -0.75? | 0± |  |  |  | -1? |  |  | -1~ | +0.25? | +1? |  | +0.75? | -1 | +1 | +1~ | 0± | +0.25? | +0.25? | 0?* | -0.25? | +0.5? |  |  | +0.75? | -0.5? | +0.25?* | +0.25? | +0.25? | -0.5?* | -0.5? | -0.5? | -0.25? | -0.25? | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.25? | -0.5? |  | -0.5? | 0?± | +0.5? | -0.5~ | -0.5~ | -0.5~ | -0.5? | +0.75?* | +1 | +0.75?* |  |
+| Outcome ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-LONG | LH-DAYS | JA | ABA | DREB17 | ELICIT | GROW-HORM | AROMA | HEAT | CHILL | HUMID | MONSOON | ALT | SUN-HRS | LEAF-WET | WARM-LONG | WATER | SOIL-PH | SOIL-FERT | MONOCROP | ASSAMICA | ALBINO | PURPLE | NO-CAF | N-FERT | PLK-INT | INTERCROP | LEGUME | ORG-FERT | REMOVAL | SUMMER | AUTUMN | LATE-SPR | COARSE | STEMS | MACHINE | WITHER | SUN-WITHER | OXID | FERM-TEMP | DRYING | FIX | TOSS | YELLOW | ROAST | PILE-FERM | FLOWERING | AGE-RAW | AGE-RIPE | SHELF | STORE-T | ALK-W | HARD-W | IRON-W | LEAF-AGE | CHL | PHOTOSYN | FROST | TREE-AGE | AMINO | CATECHIN | FLAV-GLY | ALKALOID | DEFENCE | ANTHRAC | GREY-BLT | SHOOT-DIS | GROWTH |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Bitterness** | -0.25~* | -0.5? | +0.5~ | +0.5~ | -0.5~± |  |  |  |  |  |  |  | 0?* |  |  | -0.75± |  |  | -0.25± | 0±* | 0± | -0.25? | -0.25~ | +0.75?± | -0.5~±* |  | -1± | -0.25? | -0.25 | +0.5 | -0.5 | -0.5~ | +0.75? | +0.75~± | +0.25± | +0.5 | -0.75 | -0.25 | -0.75 | 0~* |  | -0.75 | -0.5 |  | 0 | -0.25? | -0.5~ | -0.25 | -1± | -0.5 | -0.5~ | -0.75 | -0.5 | -0.25~ | -0.75?± | -0.75 |  | -0.5? | +0.25? | +0.5 | +0.25? | -0.25± |  |  |  |  | -0.25? | -0.25~±* | +0.5* | -0.75? |  |
+| **Astringency (drying / puckering)** | -1~ | -0.5 | +0.75~ | +0.75~ | -0.5~ |  |  |  |  |  |  |  | 0?* |  |  | -0.5± |  |  | -0.25± | -0.25~±* | -0.25~± | -0.25 | -0.25~ | +1± | -0.25~±* |  | 0 | -0.5? | 0 | +0.5* | -0.25 | -0.25~ | +0.75? | +0.75~± | +0.25± | +0.5 | -0.25 | -0.25 | -1 | -0.75~ |  | -1?± | -0.75?± | +0.25 | -0.25 | -0.25?* | -0.75~ | -0.25? | -0.75?±* | -0.5 | -0.5? | -0.75 | -0.75 | -0.25~ | -1± | -1 |  | -0.5? | +0.5? | +0.75 | +0.5? | -0.5± |  |  |  |  | -0.25?* | 0~±* | -0.25* | -0.5* |  |
+| **Umami / brothy freshness** | +0.75? |  |  | -1? |  |  |  |  |  |  |  | -0.5? | +0.25?± |  |  | 0?± |  |  | -0.5? | +0.75? | +0.5~ | +0.5 | -0.75? | -0.5 | +1? |  |  | +0.5? |  | +1 | +0.5 | +0.5~ | -0.75? | -0.75? | -0.75?± | -0.75? | -0.25 | +1? | -0.5? | +0.25?±* |  | 0 |  | -1? | +0.5 | +0.5~ |  | -1? | -1 | -1? | -0.75 | -0.5 |  |  |  |  |  | -0.5? | -1? |  | -0.75? | 0?± |  |  |  |  |  |  |  | -1? |  |
+| **Sweetness** | +0.25? |  |  | -0.25? |  |  |  |  |  |  |  | -0.25? | +0.25?± |  |  | 0?± |  |  | -0.25? | +0.25? |  |  | -0.25? | 0? | +0.25? |  |  | +0.25? |  |  |  |  | -0.25? | -0.25? | -0.25?± | -0.25? |  | +0.25? | -0.25? | -0.25?± |  |  |  | -0.25? |  |  |  | -0.25? | 0?± | -0.25? |  |  |  |  |  |  |  | -0.25? | -0.25? |  |  | 0?± |  |  |  |  |  |  |  | -0.25? |  |
+| **Floral aroma** | +0.25? |  |  | +0.25? | +1? | +0.25? |  |  | +0.25? |  |  |  | 0± |  |  | +0.75 |  |  |  | +0.25± | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5± |  | -0.5 |  |  | +0.5± | +0.25 |  |  |  | -1? | +0.5? |  | -0.75? |  |  | -0.75 |  |  |  | 0?± | 0?± | 0?± | -0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |
+| **Honey / fruity note** |  |  |  |  | +0.5? |  |  |  |  |  | +0.5? |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Grassy / fresh-green aroma** |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25± |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0?± |  | +0.25 |  |  |  |  |  |  |  | -0.25? |  |  |  |  |  |  |  |  |  | 0?± | 0?± | -0.5?± | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |
+| **Aged / woody / stale aroma** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +1 | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Green colour of the leaf** | +0.5~ | -0.5~ | -0.25? |  |  |  |  |  |  |  |  | -0.5 | -0.25? |  |  |  |  |  |  | +0.5~ |  |  |  |  | -1 | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |
+| **Green-yellow infusion (not brown)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 | -1 |  | -0.75~ |  |  |  | -1 | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Clarity of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Brightness of a black-tea liquor** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75~± | -0.5~±* |  |  | +0.5~ |  | -0.5 | -0.75± |  | -0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25?* |  |  |  |  |
+| **Alertness and attention (caffeine kick)** | +0.5~± |  |  | 0~± |  |  |  |  |  |  |  | 0± | 0± |  |  | -0.5± |  |  | -0.25± | 0± | 0± |  | 0~± | 0± | -0.5± |  | -1 | 0?± | -0.25 |  | -0.5 | -0.5~ | +0.5?± | 0± | +0.25± | +0.25± | -0.75 | -0.25± | 0~± | +0.25± |  |  |  | 0± |  | 0 | -0.25~ | 0± | 0± | 0± | 0 | -0.25 |  |  | 0± |  |  | -0.5~± | 0± |  |  | 0± |  |  |  |  |  | 0± | +1 | -0.5± |  |
+| **Calm / stress relief** | 0? | 0? | -0.25? | -0.25? | +0.25? |  |  |  |  |  |  | -0.25? | 0?± |  |  | 0?± |  |  | 0?± | +0.25?± | 0?± | +0.25? | -0.25? | -0.25?± | +0.5?± |  | +0.25? | +0.25? | 0? |  | +0.25? | +0.25? | -0.25? | -0.25?± | -0.25?± | -0.25? | +0.25? | +0.25? | -0.25? | -0.25?± |  | +0.25? |  | -0.25? | 0? | 0? | 0? | -0.25? | +0.25?± | 0? | +0.25? | +0.25? |  |  | +0.25?± | +0.25? |  | 0? | -0.25? | -0.25? |  | +0.25?± |  |  |  |  | +0.25? | +0.25?± | -0.5? | +0.25? |  |
+| **Iron absorbed from a meal** | +0.75~± | +0.25± | -0.25~± | -0.25~± | +0.5~ |  |  |  |  |  |  |  | +0.25?± |  |  | +0.25± |  |  | +0.25± | -0.25±* | 0± |  | +0.5~ | -0.5± | +0.75± |  |  | +0.5? |  | -0.5± | +0.25 |  | -0.25?± | -0.75~± | -0.25± |  | +0.25 |  | +0.5± | +0.25± |  | +0.25~±* | +0.75~± |  |  |  | +0.25~± | +0.25± | +1± | +0.25 | 0~* | -0.25~* | +0.5± | +0.25~± | +0.5± | +0.5± |  | +0.25?± | -0.25?± |  | -0.5? |  |  |  |  |  | -0.5? |  |  | +0.25± |  |
+| **Yield** |  |  |  | -0.5 |  |  | -0.25? | -0.25 |  | +0.25~ |  |  |  |  | -0.25 | -0.75? | +0.5 |  | +0.75~ | +1? | 0± |  | -0.5~ |  |  |  |  |  | +1 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75? |  |  |  |  |  |  | -0.75 |  | -0.75 | +0.25 |
+| **Pest & disease pressure** | 0?* |  | -0.5? | -0.75? | 0± |  |  |  | -1? |  |  | -1~ | +0.25? | +1? |  | +0.5?± | -1 | +1 | +1~ | 0± | +0.25? | +0.25? | 0?* | -0.25? | +0.5? |  |  | +0.75? | -0.5? | +0.25?* | +0.25? | +0.25? | -0.5?* | -0.5? | -0.25?± | -0.25? | -0.25? | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.25? | -0.5? |  | -0.5? | 0?± | +0.5? | -0.5~ | -0.5~ | -0.5~ | -0.5? | +0.75?* | +1 | +0.75?* |  |
 
 </div>
 
@@ -131,20 +131,20 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 - **Leafhopper feeding (~3 weeks)**: somewhat more bitterness~; clearly more astringency (drying / puckering)~; much less umami / brothy freshness?; slightly less sweetness?; slightly more floral aroma?; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?; slightly less iron absorbed from a meal~±; somewhat less yield; clearly less pest & disease pressure?.
 - **Leafhopper feeding & visible damage (days)**: somewhat less bitterness~±; somewhat less astringency (drying / puckering)~; much more floral aroma?; somewhat more honey / fruity note?; slightly more grassy / fresh-green aroma; slightly more calm / stress relief?; somewhat more iron absorbed from a meal~; pest & disease pressure: sources disagree.
 - **Jasmonic acid**: slightly more floral aroma?.
-- **Abscisic acid**: yield: sources disagree.
+- **Abscisic acid**: slightly less yield?.
 - **CsDREB17 expression**: slightly less yield.
 - **Defence elicitors (wounding; (E)-nerolidol vapour)**: slightly more floral aroma?; much less pest & disease pressure?.
 - **Growth hormones (zeatin; gibberellin)**: slightly more yield~.
 - **Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors)**: somewhat more honey / fruity note?.
 - **Heat stress (> 35 °C)**: somewhat less umami / brothy freshness?; slightly less sweetness?; somewhat less green colour of the leaf; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?; much less pest & disease pressure~.
-- **Chilling / cold acclimation (about 0–10 °C, no ice)**: bitterness roughly unchanged (opposing effects cancel); astringency (drying / puckering) roughly unchanged (opposing effects cancel); somewhat more umami / brothy freshness~±; slightly more sweetness?±; floral aroma: sources disagree; slightly less green colour of the leaf?; alertness and attention (caffeine kick): sources disagree; calm / stress relief: sources disagree; slightly more iron absorbed from a meal?±; slightly more pest & disease pressure?.
+- **Chilling / cold acclimation (about 0–10 °C, no ice)**: bitterness roughly unchanged (opposing effects cancel); astringency (drying / puckering) roughly unchanged (opposing effects cancel); slightly more umami / brothy freshness?±; slightly more sweetness?±; floral aroma: sources disagree; slightly less green colour of the leaf?; alertness and attention (caffeine kick): sources disagree; calm / stress relief: sources disagree; slightly more iron absorbed from a meal?±; slightly more pest & disease pressure?.
 - **Relative humidity (higher)**: much more pest & disease pressure?.
 - **Heavy / prolonged monsoon rain (season total, late retreat)**: slightly less yield.
-- **Altitude (higher)**: somewhat less bitterness?±; astringency (drying / puckering): sources disagree; somewhat more umami / brothy freshness?; clearly more floral aroma; clearly more honey / fruity note; somewhat less alertness and attention (caffeine kick)?±; iron absorbed from a meal: sources disagree; clearly less yield?; clearly more pest & disease pressure?.
+- **Altitude (higher)**: clearly less bitterness±; somewhat less astringency (drying / puckering)±; umami / brothy freshness: sources disagree; sweetness: sources disagree; clearly more floral aroma; clearly more honey / fruity note; somewhat less alertness and attention (caffeine kick)±; calm / stress relief: sources disagree; slightly more iron absorbed from a meal±; clearly less yield?; somewhat more pest & disease pressure?±.
 - **Sunshine hours (more; less cloud)**: somewhat more yield; much less pest & disease pressure.
 - **Leaf wetness duration (longer)**: much more pest & disease pressure.
-- **Warm temperature & long days (growing season; within ~12–30 °C)**: bitterness: sources disagree; astringency (drying / puckering): sources disagree; somewhat less umami / brothy freshness?; slightly less sweetness?; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?±; iron absorbed from a meal: sources disagree; clearly more yield~; much more pest & disease pressure~.
-- **Water supply (more; drought = less)**: slightly less bitterness~± (mixed); somewhat less astringency (drying / puckering)~± (mixed); clearly more umami / brothy freshness?; slightly more sweetness?; floral aroma: sources disagree; somewhat less grassy / fresh-green aroma?; somewhat more green colour of the leaf~; alertness and attention (caffeine kick): sources disagree; slightly more calm / stress relief?±; slightly less iron absorbed from a meal~± (mixed); much more yield?; pest & disease pressure: sources disagree.
+- **Warm temperature & long days (growing season; within ~12–30 °C)**: slightly less bitterness±; slightly less astringency (drying / puckering)±; somewhat less umami / brothy freshness?; slightly less sweetness?; slightly less alertness and attention (caffeine kick)±; calm / stress relief: sources disagree; slightly more iron absorbed from a meal±; clearly more yield~; much more pest & disease pressure~.
+- **Water supply (more; drought = less)**: bitterness roughly unchanged (opposing effects cancel); slightly less astringency (drying / puckering)~± (mixed); clearly more umami / brothy freshness?; slightly more sweetness?; slightly more floral aroma±; slightly more grassy / fresh-green aroma±; somewhat more green colour of the leaf~; alertness and attention (caffeine kick): sources disagree; slightly more calm / stress relief?±; slightly less iron absorbed from a meal± (mixed); much more yield?; pest & disease pressure: sources disagree.
 - **Soil pH (higher; tea range ~3.3–6.5)**: bitterness: sources disagree; slightly less astringency (drying / puckering)~±; somewhat more umami / brothy freshness~; somewhat more floral aroma?; alertness and attention (caffeine kick): sources disagree; calm / stress relief: sources disagree; iron absorbed from a meal: sources disagree; yield: sources disagree; slightly more pest & disease pressure?.
 - **Soil fertility (organic matter, available N and P)**: slightly less bitterness?; slightly less astringency (drying / puckering); somewhat more umami / brothy freshness; slightly more calm / stress relief?; slightly more pest & disease pressure?.
 - **Years of continuous tea monoculture (soil sickness)**: slightly less bitterness~; slightly less astringency (drying / puckering)~; clearly less umami / brothy freshness?; slightly less sweetness?; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?; somewhat more iron absorbed from a meal~; somewhat less yield~; pest & disease pressure roughly unchanged (opposing effects cancel).
@@ -159,16 +159,20 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 - **Organic instead of chemical fertiliser (long-term)**: somewhat less bitterness~; slightly less astringency (drying / puckering)~; somewhat more umami / brothy freshness~; somewhat less alertness and attention (caffeine kick)~; slightly more calm / stress relief?; slightly more pest & disease pressure?.
 - **Shoot removal (plucking; pruning)**: clearly more bitterness?; clearly more astringency (drying / puckering)?; clearly less umami / brothy freshness?; slightly less sweetness?; somewhat more alertness and attention (caffeine kick)?±; slightly less calm / stress relief?; slightly less iron absorbed from a meal?±; somewhat more yield?; somewhat less pest & disease pressure? (mixed).
 - **Summer harvest (vs spring)**: clearly more bitterness~±; clearly more astringency (drying / puckering)~±; clearly less umami / brothy freshness?; slightly less sweetness?; somewhat less floral aroma~; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?±; clearly less iron absorbed from a meal~±; somewhat less pest & disease pressure?.
-- **Autumn harvest (vs spring)**: clearly more bitterness; somewhat more astringency (drying / puckering); somewhat less umami / brothy freshness±; slightly less sweetness?±; somewhat less floral aroma±; honey / fruity note: sources disagree; grassy / fresh-green aroma: sources disagree; somewhat more alertness and attention (caffeine kick)±; slightly less calm / stress relief?±; somewhat less iron absorbed from a meal; somewhat less pest & disease pressure?.
+- **Autumn harvest (vs spring)**: slightly more bitterness±; slightly more astringency (drying / puckering)±; clearly less umami / brothy freshness?±; slightly less sweetness?±; somewhat less floral aroma±; honey / fruity note: sources disagree; grassy / fresh-green aroma: sources disagree; slightly more alertness and attention (caffeine kick)±; slightly less calm / stress relief?±; slightly less iron absorbed from a meal±; slightly less pest & disease pressure?±.
 - **Later pick within the spring flush (weeks after the first pluck)**: somewhat more bitterness; somewhat more astringency (drying / puckering); clearly less umami / brothy freshness?; slightly less sweetness?; slightly more alertness and attention (caffeine kick)±; slightly less calm / stress relief?; slightly less pest & disease pressure?.
 - **Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2)**: clearly less bitterness; slightly less astringency (drying / puckering); slightly less umami / brothy freshness; somewhat less floral aroma; slightly more grassy / fresh-green aroma; clearly less alertness and attention (caffeine kick); slightly more calm / stress relief?; slightly more iron absorbed from a meal; slightly less pest & disease pressure?.
-- **Stems (internodes) kept in the plucked leaf**: bitterness: sources disagree; slightly less astringency (drying / puckering)±; much more umami / brothy freshness?; slightly more sweetness?; alertness and attention (caffeine kick): sources disagree; slightly more calm / stress relief?±; somewhat more pest & disease pressure?.
+- **Stems (internodes) kept in the plucked leaf**: slightly less bitterness; slightly less astringency (drying / puckering); much more umami / brothy freshness?; slightly more sweetness?; slightly less alertness and attention (caffeine kick)±; slightly more calm / stress relief?; somewhat more pest & disease pressure?.
 - **Machine harvesting (non-selective cutter) instead of hand plucking**: clearly less bitterness; much less astringency (drying / puckering); somewhat less umami / brothy freshness?; slightly less sweetness?; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?; somewhat more iron absorbed from a meal±.
-- **Withering degree / time (more moisture loss)**: slightly less bitterness; slightly less astringency (drying / puckering); slightly more umami / brothy freshness?±; sweetness: sources disagree; somewhat more floral aroma±; alertness and attention (caffeine kick): sources disagree; calm / stress relief: sources disagree; slightly more iron absorbed from a meal±.
+- **Withering degree / time (more moisture loss)**: bitterness roughly unchanged (opposing effects cancel); clearly less astringency (drying / puckering)~; slightly more umami / brothy freshness?± (mixed); slightly less sweetness?±; somewhat more floral aroma±; slightly more alertness and attention (caffeine kick)±; slightly less calm / stress relief?±; slightly more iron absorbed from a meal±.
 - **Sun or light withering (vs indoor)**: slightly more floral aroma.
-- **Oxidation extent in black-tea fermentation (longer, more oxygen)**: clearly less bitterness~; much less astringency (drying / puckering)?±; clearly less brightness of a black-tea liquor~±; slightly more iron absorbed from a meal~± (mixed).
+- **Oxidation extent in black-tea fermentation (longer, more oxygen)**: clearly less bitterness; much less astringency (drying / puckering)?±; clearly less brightness of a black-tea liquor~±; slightly more calm / stress relief?; slightly more iron absorbed from a meal~± (mixed).
 - **Fermentation temperature (higher, ~20–35 °C)**: somewhat less bitterness; clearly less astringency (drying / puckering)?±; somewhat less brightness of a black-tea liquor~± (mixed); clearly more iron absorbed from a meal~±.
 - **Drying / firing (black tea)**: slightly more astringency (drying / puckering); much less umami / brothy freshness?; slightly less sweetness?; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?.
+- **Fixing (kill-green: pan, drum or steam heat)**: slightly less astringency (drying / puckering); somewhat more umami / brothy freshness; much less floral aroma?; slightly less grassy / fresh-green aroma?.
+- **Tossing and resting (oolong zuoqing)**: slightly less bitterness?; slightly less astringency (drying / puckering)? (mixed); somewhat more umami / brothy freshness~; somewhat more floral aroma?; somewhat more brightness of a black-tea liquor~.
+- **Yellowing (menhuang: damp-heat heaping of yellow tea)**: somewhat less bitterness~; clearly less astringency (drying / puckering)~; somewhat less green colour of the leaf~; slightly less alertness and attention (caffeine kick)~; slightly more iron absorbed from a meal~±.
+- **Roasting (oolong re-firing over charcoal or in an oven)**: slightly less bitterness; slightly less astringency (drying / puckering)?; much less umami / brothy freshness?; slightly less sweetness?; clearly less floral aroma?; somewhat less green-yellow infusion (not brown); somewhat less brightness of a black-tea liquor; alertness and attention (caffeine kick): sources disagree; slightly less calm / stress relief?; slightly more iron absorbed from a meal±.
 - **Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days)**: much less bitterness±; clearly less astringency (drying / puckering)?± (mixed); much less umami / brothy freshness; sweetness: sources disagree; much more aged / woody / stale aroma; much less green-yellow infusion (not brown); clearly less brightness of a black-tea liquor±; alertness and attention (caffeine kick): sources disagree; slightly more calm / stress relief?±; much more iron absorbed from a meal±.
 - **Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum)**: somewhat less bitterness; somewhat less astringency (drying / puckering); much less umami / brothy freshness?; slightly less sweetness?; alertness and attention (caffeine kick): sources disagree; slightly more iron absorbed from a meal.
 - **Years of storage: raw pu-erh, white and other unfermented teas**: somewhat less bitterness~; somewhat less astringency (drying / puckering)?; clearly less umami / brothy freshness; clearly less floral aroma; much more aged / woody / stale aroma; clearly less green-yellow infusion (not brown)~; somewhat less brightness of a black-tea liquor~; slightly more calm / stress relief?; iron absorbed from a meal roughly unchanged (opposing effects cancel).
@@ -237,7 +241,7 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | LH-DAYS → Iron absorbed from a meal | +0.5~ | DAMAGE → Total polyphenols -0.5~ × -1 |
 | LH-DAYS → Pest & disease pressure | 0± | DAMAGE → Total polyphenols -0.5~ × -0.5?; LH-SHORT → Callose +0.5~ × -0.5? |
 | JA → Floral aroma | +0.25? | JA → α-farnesene +0.5~ × +0.25? |
-| ABA → Yield | 0± | ABA → Bud break / active flushing (opposite of dormancy) 0± × +0.5 |
+| ABA → Yield | -0.25? | ABA → Bud break / active flushing (opposite of dormancy) -0.5? × +0.5 |
 | DREB17 → Yield | -0.25 | DREB17 → Bud break / active flushing (opposite of dormancy) -0.5 × +0.5 |
 | ELICIT → Floral aroma | +0.25? | WOUND → α-farnesene +0.5~ × +0.25? |
 | ELICIT → Pest & disease pressure | -1? | NEROL → Callose +0.75 × -0.5?; NEROL → Lignin +0.5 × -0.25?; NEROL → Leafhopper pressure (population / feeding / survival) -0.75 × +1; NEROL → Anthracnose / brown blight infection (Colletotrichum; mature leaves) -0.75 × +1 |
@@ -251,49 +255,49 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | HEAT → Pest & disease pressure | -1~ | HEAT → Leafhopper pressure (population / feeding / survival) -1 × +1; HEAT → Anthracnose / brown blight infection (Colletotrichum; mature leaves) -1~ × +1; HEAT → Blister blight infection (Exobasidium vexans; young shoot, field) -1 × +1 |
 | CHILL → Bitterness | 0?* | CHILL → Total catechins -0.5? × +0.5; CHILL → Flavonol glycosides +0.5? × +0.5 |
 | CHILL → Astringency (drying / puckering) | 0?* | CHILL → Free amino acids (total) +0.5~ × -0.25; CHILL → Total catechins -0.5? × +0.75; CHILL → Flavonol glycosides +0.5? × +1 |
-| CHILL → Umami / brothy freshness | +0.5~± | CHILL → Free amino acids (total) +0.5~ × +1; CHILL → Theanine 0± × +0.75? |
-| CHILL → Sweetness | +0.25?± | CHILL → Soluble sugars in the plucked shoot +1 × +0.25?; CHILL → Theanine 0± × +0.25? |
+| CHILL → Umami / brothy freshness | +0.25?± | CHILL → Free amino acids (total) +0.5~ × +1; CHILL → Theanine -0.25± × +0.75? |
+| CHILL → Sweetness | +0.25?± | CHILL → Soluble sugars in the plucked shoot +1 × +0.25?; CHILL → Theanine -0.25± × +0.25? |
 | CHILL → Floral aroma | 0± | CHILL → Terpene volatiles (floral / woody) 0± × +1 |
 | CHILL → Green colour of the leaf | -0.25? | CHILL → Anthocyanins +0.5? × -0.5? |
-| CHILL → Alertness and attention (caffeine kick) | 0± | CHILL → Theanine 0± × +0± |
-| CHILL → Calm / stress relief | 0?± | CHILL → Theanine 0± × +0.25? |
+| CHILL → Alertness and attention (caffeine kick) | 0± | CHILL → Theanine -0.25± × +0± |
+| CHILL → Calm / stress relief | 0?± | CHILL → Theanine -0.25± × +0.25? |
 | CHILL → Iron absorbed from a meal | +0.25?± | CHILL → Total catechins -0.5? × -0.5± |
 | CHILL → Pest & disease pressure | +0.25? | CHILL → Free amino acids (total) +0.5~ × +0.5? |
 | HUMID → Pest & disease pressure | +1? | HUMID → Leafhopper pressure (population / feeding / survival) +0.5? × +1; HUMID → Anthracnose / brown blight infection (Colletotrichum; mature leaves) +0.5? × +1; HUMID → Blister blight infection (Exobasidium vexans; young shoot, field) +1 × +1 |
 | MONSOON → Yield | -0.25 | MONSOON → Yield -0.25 × +1 |
-| ALT → Bitterness | -0.5?± | ALT → Total catechins 0± × +0.5; ALT → Caffeine -0.5? × +1; ALT → EGCG +0.25 × +0.5 |
-| ALT → Astringency (drying / puckering) | 0?± | ALT → Free amino acids (total) +0.5? × -0.25; ALT → Total catechins 0± × +0.75; ALT → Caffeine -0.5? × +0; ALT → EGCG +0.25 × +0.75 |
-| ALT → Umami / brothy freshness | +0.5? | ALT → Free amino acids (total) +0.5? × +1; ALT → Theanine 0 × +0.75? |
-| ALT → Sweetness | 0? | ALT → Theanine 0 × +0.25? |
+| ALT → Bitterness | -0.75± | ALT → Total catechins -0.5 × +0.5; ALT → Caffeine -0.5 × +1; ALT → EGCG -0.25± × +0.5 |
+| ALT → Astringency (drying / puckering) | -0.5± | ALT → Free amino acids (total) +0.25± × -0.25; ALT → Total catechins -0.5 × +0.75; ALT → Caffeine -0.5 × +0; ALT → EGCG -0.25± × +0.75 |
+| ALT → Umami / brothy freshness | 0?± | ALT → Free amino acids (total) +0.25± × +1; ALT → Theanine -0.25± × +0.75? |
+| ALT → Sweetness | 0?± | ALT → Theanine -0.25± × +0.25? |
 | ALT → Floral aroma | +0.75 | ALT → Terpene volatiles (floral / woody) +0.75 × +1 |
 | ALT → Honey / fruity note | +0.75 | ALT → Hotrienol (formed in processing) +1 × +0.75 |
-| ALT → Alertness and attention (caffeine kick) | -0.5?± | ALT → Caffeine -0.5? × +1; ALT → Theanine 0 × +0± |
-| ALT → Calm / stress relief | 0? | ALT → Caffeine -0.5? × -0.25?; ALT → EGCG +0.25 × -0.25?; ALT → Theanine 0 × +0.25? |
-| ALT → Iron absorbed from a meal | 0± | ALT → Total catechins 0± × -0.5± |
+| ALT → Alertness and attention (caffeine kick) | -0.5± | ALT → Caffeine -0.5 × +1; ALT → Theanine -0.25± × +0± |
+| ALT → Calm / stress relief | 0?± | ALT → Caffeine -0.5 × -0.25?; ALT → EGCG -0.25± × -0.25?; ALT → Theanine -0.25± × +0.25? |
+| ALT → Iron absorbed from a meal | +0.25± | ALT → Total catechins -0.5 × -0.5± |
 | ALT → Yield | -0.75? | ALT → Shoot growth (rate / weight) -0.5? × +1; ALT → Yield -0.5? × +1 |
-| ALT → Pest & disease pressure | +0.75? | ALT → Free amino acids (total) +0.5? × +0.5?; ALT → Blister blight infection (Exobasidium vexans; young shoot, field) +0.5? × +1 |
+| ALT → Pest & disease pressure | +0.5?± | ALT → Free amino acids (total) +0.25± × +0.5?; ALT → Blister blight infection (Exobasidium vexans; young shoot, field) +0.5? × +1 |
 | SUN-HRS → Yield | +0.5 | SUN-HRS → Yield +0.5 × +1 |
 | SUN-HRS → Pest & disease pressure | -1 | SUN-HRS → Blister blight infection (Exobasidium vexans; young shoot, field) -1 × +1 |
 | LEAF-WET → Pest & disease pressure | +1 | LEAF-WET → Blister blight infection (Exobasidium vexans; young shoot, field) +1 × +1 |
-| WARM-LONG → Bitterness | 0± | TEMP → Total catechins 0± × +0.5; TEMP → Caffeine 0± × +1 |
-| WARM-LONG → Astringency (drying / puckering) | 0± | TEMP → Total catechins 0± × +0.75; TEMP → Caffeine 0± × +0 |
+| WARM-LONG → Bitterness | -0.25± | TEMP → Total catechins -0.25 × +0.5; TEMP → Caffeine -0.25± × +1 |
+| WARM-LONG → Astringency (drying / puckering) | -0.25± | TEMP → Total catechins -0.25 × +0.75; TEMP → Caffeine -0.25± × +0 |
 | WARM-LONG → Umami / brothy freshness | -0.5? | TEMP → Theanine -0.5? × +0.75? |
 | WARM-LONG → Sweetness | -0.25? | TEMP → Theanine -0.5? × +0.25? |
-| WARM-LONG → Alertness and attention (caffeine kick) | 0?± | TEMP → Caffeine 0± × +1; TEMP → Theanine -0.5? × +0± |
-| WARM-LONG → Calm / stress relief | -0.25?± | TEMP → Caffeine 0± × -0.25?; TEMP → Theanine -0.5? × +0.25? |
-| WARM-LONG → Iron absorbed from a meal | 0± | TEMP → Total catechins 0± × -0.5± |
+| WARM-LONG → Alertness and attention (caffeine kick) | -0.25± | TEMP → Caffeine -0.25± × +1; TEMP → Theanine -0.5? × +0± |
+| WARM-LONG → Calm / stress relief | 0?± | TEMP → Caffeine -0.25± × -0.25?; TEMP → Theanine -0.5? × +0.25? |
+| WARM-LONG → Iron absorbed from a meal | +0.25± | TEMP → Total catechins -0.25 × -0.5± |
 | WARM-LONG → Yield | +0.75~ | TEMP → Shoot growth (rate / weight) +0.75 × +1; TEMP → Bud break / active flushing (opposite of dormancy) +0.5~ × +0.5; SHORT-DAY (inverted) → Bud break / active flushing (opposite of dormancy) -0.5~ × +0.5; SHORT-DAY (inverted) → Shoot growth (rate / weight) -0.5~ × +1 |
 | WARM-LONG → Pest & disease pressure | +1~ | TEMP → Leafhopper pressure (population / feeding / survival) +1 × +1; TEMP → Anthracnose / brown blight infection (Colletotrichum; mature leaves) +0.5~ × +1 |
-| WATER → Bitterness | -0.25~±* | DROUGHT (inverted) → Total catechins 0± × +0.5; DROUGHT (inverted) → Caffeine 0± × +1; DROUGHT (inverted) → Flavonol glycosides +0.5~ × +0.5; DROUGHT (inverted) → EGCG 0± × +0.5; DROUGHT (inverted) → Total polyphenols 0± × +0.5; RAIN → Total catechins -0.75 × +0.5; RAIN → Caffeine 0± × +1; RAIN → Total polyphenols +0.5~ × +0.5 |
-| WATER → Astringency (drying / puckering) | -0.5~±* | DROUGHT (inverted) → Total catechins 0± × +0.75; DROUGHT (inverted) → Caffeine 0± × +0; DROUGHT (inverted) → Flavonol glycosides +0.5~ × +1; DROUGHT (inverted) → EGCG 0± × +0.75; DROUGHT (inverted) → Free amino acids (total) -0.5~ × -0.25; DROUGHT (inverted) → Total polyphenols 0± × +0.75; RAIN → Total catechins -0.75 × +0.75; RAIN → Caffeine 0± × +0; RAIN → Total polyphenols +0.5~ × +0.75 |
+| WATER → Bitterness | 0±* | DROUGHT (inverted) → Total catechins -0.5± × +0.5; DROUGHT (inverted) → Caffeine -0.5± × +1; DROUGHT (inverted) → Flavonol glycosides +0.5~ × +0.5; DROUGHT (inverted) → EGCG -0.5± × +0.5; DROUGHT (inverted) → Total polyphenols 0± × +0.5; RAIN → Total catechins -0.75 × +0.5; RAIN → Caffeine -0.75 × +1; RAIN → Total polyphenols +0.5~ × +0.5 |
+| WATER → Astringency (drying / puckering) | -0.25~±* | DROUGHT (inverted) → Total catechins -0.5± × +0.75; DROUGHT (inverted) → Caffeine -0.5± × +0; DROUGHT (inverted) → Flavonol glycosides +0.5~ × +1; DROUGHT (inverted) → EGCG -0.5± × +0.75; DROUGHT (inverted) → Free amino acids (total) -0.5~ × -0.25; DROUGHT (inverted) → Total polyphenols 0± × +0.75; RAIN → Total catechins -0.75 × +0.75; RAIN → Caffeine -0.75 × +0; RAIN → Total polyphenols +0.5~ × +0.75 |
 | WATER → Umami / brothy freshness | +0.75? | DROUGHT (inverted) → Theanine -0.5 × +0.75?; DROUGHT (inverted) → Free amino acids (total) -0.5~ × +1 |
 | WATER → Sweetness | +0.25? | DROUGHT (inverted) → Theanine -0.5 × +0.25? |
-| WATER → Floral aroma | 0± | DROUGHT (inverted) → Terpene volatiles (floral / woody) 0± × +1 |
-| WATER → Grassy / fresh-green aroma | -0.5? | DROUGHT (inverted) → Green-leaf volatiles (grassy) +0.5? × +0.75 |
+| WATER → Floral aroma | +0.25± | DROUGHT (inverted) → Terpene volatiles (floral / woody) -0.25± × +1 |
+| WATER → Grassy / fresh-green aroma | +0.25± | DROUGHT (inverted) → Green-leaf volatiles (grassy) -0.25± × +0.75 |
 | WATER → Green colour of the leaf | +0.5~ | DROUGHT (inverted) → Chlorophyll content -0.5~ × +1 |
-| WATER → Alertness and attention (caffeine kick) | 0± | DROUGHT (inverted) → Theanine -0.5 × +0±; DROUGHT (inverted) → Caffeine 0± × +1; RAIN → Caffeine 0± × +1 |
-| WATER → Calm / stress relief | +0.25?± | DROUGHT (inverted) → Theanine -0.5 × +0.25?; DROUGHT (inverted) → Caffeine 0± × -0.25?; DROUGHT (inverted) → EGCG 0± × -0.25?; RAIN → Caffeine 0± × -0.25? |
-| WATER → Iron absorbed from a meal | -0.25~±* | DROUGHT (inverted) → Total catechins 0± × -0.5±; DROUGHT (inverted) → Total polyphenols 0± × -1; RAIN → Total catechins -0.75 × -0.5±; RAIN → Total polyphenols +0.5~ × -1 |
+| WATER → Alertness and attention (caffeine kick) | 0± | DROUGHT (inverted) → Theanine -0.5 × +0±; DROUGHT (inverted) → Caffeine -0.5± × +1; RAIN → Caffeine -0.75 × +1 |
+| WATER → Calm / stress relief | +0.25?± | DROUGHT (inverted) → Theanine -0.5 × +0.25?; DROUGHT (inverted) → Caffeine -0.5± × -0.25?; DROUGHT (inverted) → EGCG -0.5± × -0.25?; RAIN → Caffeine -0.75 × -0.25? |
+| WATER → Iron absorbed from a meal | -0.25±* | DROUGHT (inverted) → Total catechins -0.5± × -0.5±; DROUGHT (inverted) → Total polyphenols 0± × -1; RAIN → Total catechins -0.75 × -0.5±; RAIN → Total polyphenols +0.5~ × -1 |
 | WATER → Yield | +1? | DROUGHT (inverted) → Shoot growth (rate / weight) -1 × +1; DROUGHT (inverted) → Bud break / active flushing (opposite of dormancy) -0.5? × +0.5; DROUGHT (inverted) → Yield -0.5 × +1; RAIN → Bud break / active flushing (opposite of dormancy) +0.5? × +0.5; RAIN → Shoot growth (rate / weight) +0.75 × +1 |
 | WATER → Pest & disease pressure | 0± | DROUGHT (inverted) → Free amino acids (total) -0.5~ × +0.5?; DROUGHT (inverted) → Total polyphenols 0± × -0.5?; DROUGHT (inverted) → Lignin +0.5~ × -0.25?; RAIN → Total polyphenols +0.5~ × -0.5? |
 | SOIL-PH → Bitterness | 0± | SOIL-PH → Total catechins 0± × +0.5; SOIL-PH → Caffeine 0± × +1 |
@@ -319,8 +323,8 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | MONOCROP → Iron absorbed from a meal | +0.5~ | MONOCROP → Total polyphenols -0.5~ × -1 |
 | MONOCROP → Yield | -0.5~ | MONOCROP → Shoot growth (rate / weight) -0.5~ × +1 |
 | MONOCROP → Pest & disease pressure | 0?* | MONOCROP → Free amino acids (total) -0.5~ × +0.5?; MONOCROP → Total polyphenols -0.5~ × -0.5? |
-| ASSAMICA → Bitterness | +0.75?± | ASSAMICA → Total catechins +0.75 × +0.5; ASSAMICA → EGCG +0.5± × +0.5; ASSAMICA → Non-galloylated catechins (C / EC / EGC) +0.5± × +0.25?; ASSAMICA → Flavonol glycosides +0.75± × +0.5; ASSAMICA → Caffeine 0 × +1; ASSAMICA → Theobromine +0.5~ × +0± |
-| ASSAMICA → Astringency (drying / puckering) | +1± | ASSAMICA → Total catechins +0.75 × +0.75; ASSAMICA → EGCG +0.5± × +0.75; ASSAMICA → Non-galloylated catechins (C / EC / EGC) +0.5± × +0.25; ASSAMICA → Flavonol glycosides +0.75± × +1; ASSAMICA → Caffeine 0 × +0; ASSAMICA → Free amino acids (total) -0.5 × -0.25 |
+| ASSAMICA → Bitterness | +0.75?± | ASSAMICA → Total catechins +0.75 × +0.5; ASSAMICA → EGCG +0.5± × +0.5; ASSAMICA → Non-galloylated catechins (C / EC / EGC) +0.5± × +0.25?; ASSAMICA → Flavonol glycosides +0.75 × +0.5; ASSAMICA → Caffeine 0 × +1; ASSAMICA → Theobromine +0.5~ × +0± |
+| ASSAMICA → Astringency (drying / puckering) | +1± | ASSAMICA → Total catechins +0.75 × +0.75; ASSAMICA → EGCG +0.5± × +0.75; ASSAMICA → Non-galloylated catechins (C / EC / EGC) +0.5± × +0.25; ASSAMICA → Flavonol glycosides +0.75 × +1; ASSAMICA → Caffeine 0 × +0; ASSAMICA → Free amino acids (total) -0.5 × -0.25 |
 | ASSAMICA → Umami / brothy freshness | -0.5 | ASSAMICA → Theanine 0 × +0.75?; ASSAMICA → Free amino acids (total) -0.5 × +1 |
 | ASSAMICA → Sweetness | 0? | ASSAMICA → Theanine 0 × +0.25? |
 | ASSAMICA → Alertness and attention (caffeine kick) | 0± | ASSAMICA → Caffeine 0 × +1; ASSAMICA → Theanine 0 × +0± |
@@ -392,17 +396,17 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | SUMMER → Calm / stress relief | -0.25?± | SUMMER → Theanine -0.75 × +0.25?; SUMMER → EGCG +0.75 × -0.25?; SUMMER → Caffeine 0± × -0.25? |
 | SUMMER → Iron absorbed from a meal | -0.75~± | SUMMER → Total catechins +0.5 × -0.5±; SUMMER → Total polyphenols +0.5~ × -1 |
 | SUMMER → Pest & disease pressure | -0.5? | SUMMER → Free amino acids (total) -0.5 × +0.5?; SUMMER → Total polyphenols +0.5~ × -0.5? |
-| AUTUMN → Bitterness | +0.75 | AUTUMN → Caffeine +0.5 × +1; AUTUMN → Total polyphenols +0.5 × +0.5 |
-| AUTUMN → Astringency (drying / puckering) | +0.5 | AUTUMN → Free amino acids (total) -0.5 × -0.25; AUTUMN → Caffeine +0.5 × +0; AUTUMN → Total polyphenols +0.5 × +0.75 |
-| AUTUMN → Umami / brothy freshness | -0.5± | AUTUMN → Theanine 0± × +0.75?; AUTUMN → Free amino acids (total) -0.5 × +1 |
-| AUTUMN → Sweetness | -0.25?± | AUTUMN → Theanine 0± × +0.25?; AUTUMN → Soluble sugars in the plucked shoot -0.5 × +0.25? |
+| AUTUMN → Bitterness | +0.25± | AUTUMN → Caffeine +0.25± × +1; AUTUMN → Total polyphenols +0.25± × +0.5 |
+| AUTUMN → Astringency (drying / puckering) | +0.25± | AUTUMN → Free amino acids (total) -0.5 × -0.25; AUTUMN → Caffeine +0.25± × +0; AUTUMN → Total polyphenols +0.25± × +0.75 |
+| AUTUMN → Umami / brothy freshness | -0.75?± | AUTUMN → Theanine -0.5± × +0.75?; AUTUMN → Free amino acids (total) -0.5 × +1 |
+| AUTUMN → Sweetness | -0.25?± | AUTUMN → Theanine -0.5± × +0.25?; AUTUMN → Soluble sugars in the plucked shoot -0.5 × +0.25? |
 | AUTUMN → Floral aroma | -0.5± | AUTUMN → Terpene volatiles (floral / woody) -0.5 × +1; AUTUMN → Total volatiles (overall aroma load) 0± × +0.25? |
 | AUTUMN → Honey / fruity note | 0± | AUTUMN → Hotrienol (formed in processing) 0± × +0.75 |
 | AUTUMN → Grassy / fresh-green aroma | 0?± | AUTUMN → Total volatiles (overall aroma load) 0± × +0.25? |
-| AUTUMN → Alertness and attention (caffeine kick) | +0.5± | AUTUMN → Theanine 0± × +0±; AUTUMN → Caffeine +0.5 × +1 |
-| AUTUMN → Calm / stress relief | -0.25?± | AUTUMN → Theanine 0± × +0.25?; AUTUMN → Caffeine +0.5 × -0.25? |
-| AUTUMN → Iron absorbed from a meal | -0.5 | AUTUMN → Total polyphenols +0.5 × -1 |
-| AUTUMN → Pest & disease pressure | -0.5? | AUTUMN → Free amino acids (total) -0.5 × +0.5?; AUTUMN → Total polyphenols +0.5 × -0.5? |
+| AUTUMN → Alertness and attention (caffeine kick) | +0.25± | AUTUMN → Theanine -0.5± × +0±; AUTUMN → Caffeine +0.25± × +1 |
+| AUTUMN → Calm / stress relief | -0.25?± | AUTUMN → Theanine -0.5± × +0.25?; AUTUMN → Caffeine +0.25± × -0.25? |
+| AUTUMN → Iron absorbed from a meal | -0.25± | AUTUMN → Total polyphenols +0.25± × -1 |
+| AUTUMN → Pest & disease pressure | -0.25?± | AUTUMN → Free amino acids (total) -0.5 × +0.5?; AUTUMN → Total polyphenols +0.25± × -0.5? |
 | LATE-SPR → Bitterness | +0.5 | LATE-SPR → EGCG +0.75 × +0.5; LATE-SPR → Caffeine +0.25 × +1 |
 | LATE-SPR → Astringency (drying / puckering) | +0.5 | LATE-SPR → Free amino acids (total) -0.5 × -0.25; LATE-SPR → EGCG +0.75 × +0.75; LATE-SPR → Caffeine +0.25 × +0 |
 | LATE-SPR → Umami / brothy freshness | -0.75? | LATE-SPR → Free amino acids (total) -0.5 × +1; LATE-SPR → Theanine -0.5~ × +0.75? |
@@ -419,12 +423,12 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | COARSE → Calm / stress relief | +0.25? | COARSE → Caffeine -0.75 × -0.25? |
 | COARSE → Iron absorbed from a meal | +0.25 | COARSE → Total polyphenols -0.25 × -1 |
 | COARSE → Pest & disease pressure | -0.25? | COARSE → Leaf thickness / toughness +0.75 × -0.5?; COARSE → Free amino acids (total) -0.25 × +0.5?; COARSE → Total polyphenols -0.25 × -0.5? |
-| STEMS → Bitterness | 0± | STEMS → Caffeine 0± × +1 |
-| STEMS → Astringency (drying / puckering) | -0.25± | STEMS → Free amino acids (total) +0.75 × -0.25; STEMS → Caffeine 0± × +0 |
+| STEMS → Bitterness | -0.25 | STEMS → Caffeine -0.25 × +1 |
+| STEMS → Astringency (drying / puckering) | -0.25 | STEMS → Free amino acids (total) +0.75 × -0.25; STEMS → Caffeine -0.25 × +0 |
 | STEMS → Umami / brothy freshness | +1? | STEMS → Theanine +1 × +0.75?; STEMS → Free amino acids (total) +0.75 × +1 |
 | STEMS → Sweetness | +0.25? | STEMS → Theanine +1 × +0.25? |
-| STEMS → Alertness and attention (caffeine kick) | 0± | STEMS → Theanine +1 × +0±; STEMS → Caffeine 0± × +1 |
-| STEMS → Calm / stress relief | +0.25?± | STEMS → Theanine +1 × +0.25?; STEMS → Caffeine 0± × -0.25? |
+| STEMS → Alertness and attention (caffeine kick) | -0.25± | STEMS → Theanine +1 × +0±; STEMS → Caffeine -0.25 × +1 |
+| STEMS → Calm / stress relief | +0.25? | STEMS → Theanine +1 × +0.25?; STEMS → Caffeine -0.25 × -0.25? |
 | STEMS → Pest & disease pressure | +0.5? | STEMS → Free amino acids (total) +0.75 × +0.5? |
 | MACHINE → Bitterness | -0.75 | MACHINE → Total catechins -1 × +0.5; MACHINE → Flavonol glycosides -0.75 × +0.5 |
 | MACHINE → Astringency (drying / puckering) | -1 | MACHINE → Total catechins -1 × +0.75; MACHINE → Flavonol glycosides -0.75 × +1 |
@@ -433,20 +437,21 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | MACHINE → Alertness and attention (caffeine kick) | 0~± | MACHINE → Theanine -0.5~ × +0± |
 | MACHINE → Calm / stress relief | -0.25? | MACHINE → Theanine -0.5~ × +0.25? |
 | MACHINE → Iron absorbed from a meal | +0.5± | MACHINE → Total catechins -1 × -0.5± |
-| WITHER → Bitterness | -0.25 | WITHER → Total catechins -0.25 × +0.5 |
-| WITHER → Astringency (drying / puckering) | -0.25 | WITHER → Free amino acids (total) +0.5 × -0.25; WITHER → Total catechins -0.25 × +0.75 |
-| WITHER → Umami / brothy freshness | +0.25?± | WITHER → Free amino acids (total) +0.5 × +1; WITHER → Theanine -0.25± × +0.75? |
-| WITHER → Sweetness | 0?± | WITHER → Theanine -0.25± × +0.25? |
+| WITHER → Bitterness | 0~* | WITHER → Total catechins -0.25 × +0.5; WITHER → Caffeine +0.25 × +1; WITHER → Flavonol glycosides -0.5~ × +0.5 |
+| WITHER → Astringency (drying / puckering) | -0.75~ | WITHER → Free amino acids (total) +0.5 × -0.25; WITHER → Total catechins -0.25 × +0.75; WITHER → Caffeine +0.25 × +0; WITHER → Flavonol glycosides -0.5~ × +1 |
+| WITHER → Umami / brothy freshness | +0.25?±* | WITHER → Free amino acids (total) +0.5 × +1; WITHER → Theanine -0.5± × +0.75? |
+| WITHER → Sweetness | -0.25?± | WITHER → Theanine -0.5± × +0.25? |
 | WITHER → Floral aroma | +0.5± | WITHER → Terpene volatiles (floral / woody) +0.5± × +1 |
-| WITHER → Alertness and attention (caffeine kick) | 0± | WITHER → Theanine -0.25± × +0± |
-| WITHER → Calm / stress relief | 0?± | WITHER → Theanine -0.25± × +0.25? |
+| WITHER → Alertness and attention (caffeine kick) | +0.25± | WITHER → Theanine -0.5± × +0±; WITHER → Caffeine +0.25 × +1 |
+| WITHER → Calm / stress relief | -0.25?± | WITHER → Theanine -0.5± × +0.25?; WITHER → Caffeine +0.25 × -0.25? |
 | WITHER → Iron absorbed from a meal | +0.25± | WITHER → Total catechins -0.25 × -0.5± |
 | SUN-WITHER → Floral aroma | +0.25 | SUN-WITHER → Terpene volatiles (floral / woody) +0.25 × +1 |
-| OXID → Bitterness | -0.75~ | OXID → Total polyphenols -0.75 × +0.5; OXID → Total catechins -1~ × +0.5; OXID → Flavonol glycosides -0.25 × +0.5 |
-| OXID → Astringency (drying / puckering) | -1?± | OXID → Total polyphenols -0.75 × +0.75; OXID → Total catechins -1~ × +0.75; OXID → Flavonol glycosides -0.25 × +1; OXID → Theaflavins (orange, 'bright' black-tea pigment) 0± × +0.5?; OXID → Theabrownins (dark brown polymers) +0.75~ × -0.25?; OXID → Free amino acids (total) 0 × -0.25 |
+| OXID → Bitterness | -0.75 | OXID → Total polyphenols -0.75 × +0.5; OXID → Total catechins -1 × +0.5; OXID → Flavonol glycosides -0.25 × +0.5; OXID → EGCG -1 × +0.5 |
+| OXID → Astringency (drying / puckering) | -1?± | OXID → Total polyphenols -0.75 × +0.75; OXID → Total catechins -1 × +0.75; OXID → Flavonol glycosides -0.25 × +1; OXID → Theaflavins (orange, 'bright' black-tea pigment) 0± × +0.5?; OXID → Theabrownins (dark brown polymers) +0.75~ × -0.25?; OXID → Free amino acids (total) 0 × -0.25; OXID → EGCG -1 × +0.75 |
 | OXID → Umami / brothy freshness | 0 | OXID → Free amino acids (total) 0 × +1 |
 | OXID → Brightness of a black-tea liquor | -0.75~± | OXID → Theaflavins (orange, 'bright' black-tea pigment) 0± × +0.75; OXID → Thearubigins (red-brown black-tea pigment) +0.75~ × -0.5~; OXID → Theabrownins (dark brown polymers) +0.75~ × -0.75 |
-| OXID → Iron absorbed from a meal | +0.25~±* | OXID → Total polyphenols -0.75 × -1; OXID → Total catechins -1~ × -0.5±; OXID → Thearubigins (red-brown black-tea pigment) +0.75~ × -1~ |
+| OXID → Calm / stress relief | +0.25? | OXID → EGCG -1 × -0.25? |
+| OXID → Iron absorbed from a meal | +0.25~±* | OXID → Total polyphenols -0.75 × -1; OXID → Total catechins -1 × -0.5±; OXID → Thearubigins (red-brown black-tea pigment) +0.75~ × -1~ |
 | FERM-TEMP → Bitterness | -0.5 | FERM-TEMP → Total polyphenols -0.5 × +0.5; FERM-TEMP → Total catechins -0.75 × +0.5 |
 | FERM-TEMP → Astringency (drying / puckering) | -0.75?± | FERM-TEMP → Theaflavins (orange, 'bright' black-tea pigment) -1 × +0.5?; FERM-TEMP → Theabrownins (dark brown polymers) 0± × -0.25?; FERM-TEMP → Total polyphenols -0.5 × +0.75; FERM-TEMP → Total catechins -0.75 × +0.75 |
 | FERM-TEMP → Brightness of a black-tea liquor | -0.5~±* | FERM-TEMP → Theaflavins (orange, 'bright' black-tea pigment) -1 × +0.75; FERM-TEMP → Thearubigins (red-brown black-tea pigment) -0.5 × -0.5~; FERM-TEMP → Theabrownins (dark brown polymers) 0± × -0.75 |
@@ -456,8 +461,37 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | DRYING → Sweetness | -0.25? | DRYING → Theanine -0.75 × +0.25? |
 | DRYING → Alertness and attention (caffeine kick) | 0± | DRYING → Theanine -0.75 × +0± |
 | DRYING → Calm / stress relief | -0.25? | DRYING → Theanine -0.75 × +0.25? |
-| PILE-FERM → Bitterness | -1± | PILE-FERM → Total polyphenols -1 × +0.5; PILE-FERM → EGCG -1 × +0.5; PILE-FERM → Total catechins -1 × +0.5; PILE-FERM → Caffeine 0± × +1 |
-| PILE-FERM → Astringency (drying / puckering) | -0.75?±* | PILE-FERM → Total polyphenols -1 × +0.75; PILE-FERM → EGCG -1 × +0.75; PILE-FERM → Total catechins -1 × +0.75; PILE-FERM → Free amino acids (total) -1 × -0.25; PILE-FERM → Caffeine 0± × +0; PILE-FERM → Theabrownins (dark brown polymers) +1 × -0.25?; PILE-FERM → Theaflavins (orange, 'bright' black-tea pigment) 0± × +0.5? |
+| FIX → Bitterness | 0 | FIX → EGCG 0 × +0.5 |
+| FIX → Astringency (drying / puckering) | -0.25 | FIX → Free amino acids (total) +0.5 × -0.25; FIX → EGCG 0 × +0.75 |
+| FIX → Umami / brothy freshness | +0.5 | FIX → Free amino acids (total) +0.5 × +1 |
+| FIX → Floral aroma | -1? | FIX → Total volatiles (overall aroma load) -1 × +0.25?; FIX → Terpene volatiles (floral / woody) -1 × +1 |
+| FIX → Grassy / fresh-green aroma | -0.25? | FIX → Total volatiles (overall aroma load) -1 × +0.25? |
+| FIX → Calm / stress relief | 0? | FIX → EGCG 0 × -0.25? |
+| TOSS → Bitterness | -0.25? | TOSS → EGCG -0.25 × +0.5; TOSS → Non-galloylated catechins (C / EC / EGC) -0.5 × +0.25?; TOSS → Caffeine 0 × +1 |
+| TOSS → Astringency (drying / puckering) | -0.25?* | TOSS → EGCG -0.25 × +0.75; TOSS → Non-galloylated catechins (C / EC / EGC) -0.5 × +0.25; TOSS → Theaflavins (orange, 'bright' black-tea pigment) +0.5~ × +0.5?; TOSS → Free amino acids (total) +0.5~ × -0.25; TOSS → Caffeine 0 × +0 |
+| TOSS → Umami / brothy freshness | +0.5~ | TOSS → Free amino acids (total) +0.5~ × +1 |
+| TOSS → Floral aroma | +0.5? | TOSS → Terpene volatiles (floral / woody) +0.5~ × +1; TOSS → α-farnesene +0.5~ × +0.25? |
+| TOSS → Brightness of a black-tea liquor | +0.5~ | TOSS → Theaflavins (orange, 'bright' black-tea pigment) +0.5~ × +0.75 |
+| TOSS → Alertness and attention (caffeine kick) | 0 | TOSS → Caffeine 0 × +1 |
+| TOSS → Calm / stress relief | 0? | TOSS → EGCG -0.25 × -0.25?; TOSS → Caffeine 0 × -0.25? |
+| YELLOW → Bitterness | -0.5~ | YELLOW → Total catechins -0.5~ × +0.5; YELLOW → Flavonol glycosides -0.5~ × +0.5; YELLOW → Caffeine -0.25~ × +1 |
+| YELLOW → Astringency (drying / puckering) | -0.75~ | YELLOW → Total catechins -0.5~ × +0.75; YELLOW → Flavonol glycosides -0.5~ × +1; YELLOW → Caffeine -0.25~ × +0 |
+| YELLOW → Green colour of the leaf | -0.5~ | YELLOW → Chlorophyll content -0.5~ × +1 |
+| YELLOW → Alertness and attention (caffeine kick) | -0.25~ | YELLOW → Caffeine -0.25~ × +1 |
+| YELLOW → Calm / stress relief | 0? | YELLOW → Caffeine -0.25~ × -0.25? |
+| YELLOW → Iron absorbed from a meal | +0.25~± | YELLOW → Total catechins -0.5~ × -0.5± |
+| ROAST → Bitterness | -0.25 | ROAST → Total catechins -0.25 × +0.5; ROAST → Caffeine 0 × +1 |
+| ROAST → Astringency (drying / puckering) | -0.25? | ROAST → Free amino acids (total) -0.75 × -0.25; ROAST → Theaflavins (orange, 'bright' black-tea pigment) -0.5 × +0.5?; ROAST → Total catechins -0.25 × +0.75; ROAST → Caffeine 0 × +0 |
+| ROAST → Umami / brothy freshness | -1? | ROAST → Theanine -1 × +0.75?; ROAST → Free amino acids (total) -0.75 × +1 |
+| ROAST → Sweetness | -0.25? | ROAST → Theanine -1 × +0.25? |
+| ROAST → Floral aroma | -0.75? | ROAST → Terpene volatiles (floral / woody) -0.5~ × +1; ROAST → α-farnesene -1~ × +0.25? |
+| ROAST → Green-yellow infusion (not brown) | -0.5 | ROAST → Browning / darkening of the infusion +0.5 × -1 |
+| ROAST → Brightness of a black-tea liquor | -0.5 | ROAST → Theaflavins (orange, 'bright' black-tea pigment) -0.5 × +0.75 |
+| ROAST → Alertness and attention (caffeine kick) | 0± | ROAST → Theanine -1 × +0±; ROAST → Caffeine 0 × +1 |
+| ROAST → Calm / stress relief | -0.25? | ROAST → Theanine -1 × +0.25?; ROAST → Caffeine 0 × -0.25? |
+| ROAST → Iron absorbed from a meal | +0.25± | ROAST → Total catechins -0.25 × -0.5± |
+| PILE-FERM → Bitterness | -1± | PILE-FERM → Total polyphenols -1 × +0.5; PILE-FERM → EGCG -1 × +0.5; PILE-FERM → Total catechins -1 × +0.5; PILE-FERM → Caffeine 0± × +1; PILE-FERM → Flavonol glycosides -0.25 × +0.5 |
+| PILE-FERM → Astringency (drying / puckering) | -0.75?±* | PILE-FERM → Total polyphenols -1 × +0.75; PILE-FERM → EGCG -1 × +0.75; PILE-FERM → Total catechins -1 × +0.75; PILE-FERM → Free amino acids (total) -1 × -0.25; PILE-FERM → Caffeine 0± × +0; PILE-FERM → Theabrownins (dark brown polymers) +1 × -0.25?; PILE-FERM → Theaflavins (orange, 'bright' black-tea pigment) 0± × +0.5?; PILE-FERM → Flavonol glycosides -0.25 × +1 |
 | PILE-FERM → Umami / brothy freshness | -1 | PILE-FERM → Free amino acids (total) -1 × +1 |
 | PILE-FERM → Sweetness | 0?± | PILE-FERM → Soluble sugars in the plucked shoot 0± × +0.25? |
 | PILE-FERM → Aged / woody / stale aroma | +1 | PILE-FERM → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) +1 × +1 |

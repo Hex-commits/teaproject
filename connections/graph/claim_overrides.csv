@@ -1,38 +1,33 @@
 source,target,document,sign,note,scope,evidence_type
-aba,bud_break,hao2017,-1,Literature cited: ABA high in dormant buds,,
-aba,bud_break,tang2023,1,ABA higher in bud-break buds,,
+aba,bud_break,hao2017,-1,"Literature cited: ABA high in dormant buds, holds them dormant",,review or cited claim
+aba,bud_break,tang2023,0,"ABA content rose at bud break, but ABA-signalling genes were down-regulated; sprouting tracked the zeatin:ABA ratio",,"measured (primary study, figure only)"
 drought,total_catechins,wang2016-dr,-1,Severe PEG drought 5 d: −29.6 %,,
-drought,total_catechins,ahmed2014a,1,Field spring drought: up to 2× the monsoon crop,,
-drought,total_catechins,ahmed2019,hump,Review: short drought ↑; extended ↓,,
+drought,total_catechins,ahmed2019,hump,Review: short drought ↑; extended ↓,,review or cited claim
 drought,caffeine,wang2016-dr,-1,PEG drought −32 %,,
 drought,caffeine,ahmed2014b,-1,Greenhouse: lowest methylxanthines at low water,,
-drought,caffeine,ahmed2014a,1,Field: spring drought higher than monsoon,,
-drought,caffeine,liu2022-env,hump,Review: mild ↑; severe ↓,,
-drought,terpene_volatiles,wu2025,1,Review claim: linalool / geraniol ↑,,
-drought,terpene_volatiles,liu2022-env,-1,Terpene synthases down; volatile terpenes ↓,,
+drought,caffeine,liu2022-env,hump,Review: mild ↑; severe ↓,,review or cited claim
+drought,terpene_volatiles,wu2025,1,Review claim: linalool / geraniol ↑,,review or cited claim
+drought,terpene_volatiles,liu2022-env,-1,Review: terpene synthases down; volatile terpenes ↓,,review or cited claim
 drought,egcg,wang2016-dr,-1,PEG 5 d: −39 %,,
-drought,egcg,ahmed2014a,1,Field drought: higher than monsoon,,
 drought,egcg,ahmed2014b,0,Greenhouse water level: no effect,,
 drought,polyphenols,wang2016-dr,-1,Severe PEG drought ↓,,
 drought,polyphenols,gu2020,1,96 h without water ↑,,
-drought,polyphenols,ahmed2019,1,Review: 7 of 10 studies ↑,,
-rain_after_drought,caffeine,ahmed2014a,-1,Field: up to 50 % lower after monsoon onset,,
-rain_after_drought,caffeine,ahmed2014b,1,Greenhouse: more water raised methylxanthines,,
+drought,polyphenols,ahmed2019,1,Review: 7 of 10 studies ↑,,review or cited claim
 altitude,total_catechins,su2019,1,+11 % (Lu'an inner mountain),,
-altitude,total_catechins,wu2025,-1,Review claim: fewer at altitude,,
-altitude,total_catechins,ahmed2019,1,Wei 2011 (cited): more at elevation,,
+altitude,total_catechins,wu2025,-1,Review claim: fewer at altitude,,review or cited claim
+altitude,total_catechins,ahmed2019,1,Wei 2011 (cited): more at elevation,,review or cited claim
 anthracnose,caffeine,li2023,0,No induced increase (C. camelliae),C. camelliae; detached leaves of Zhongcha 108 / Longjing 43,measured in the plant
 anthracnose,caffeine,jeyaraj2023,1,Citing wang2016: rise in resistant young tissue,"C. fructicola, resistant tissue (Wang 2016, not retrieved)",review or cited claim
-chilling,theanine,zheng2016,-1,Theanine-pathway genes (GS / GOGAT) down under cold,,
-chilling,theanine,liu2022-env,1,Review claim: cold pre-treatment enhances umami,,
+chilling,theanine,zheng2016,-1,"Theanine-pathway genes under cold: GS and GOGAT down, ADC up (genes only)",15 d chilling to 4/2 °C,
+chilling,theanine,liu2022-env,1,Review claim: cold pre-treatment enhances umami,,review or cited claim
 chilling,terpene_volatiles,zheng2016,1,Terpene-synthase genes up under cold,,
 chilling,terpene_volatiles,cheng2023,-1,Claim: leaf aroma compounds fall at low temperature,,
 temperature,frost_injury,wang2021b,-1,China: frost days −2.7 d per decade with warming,,
 temperature,frost_injury,kimura2021,1,Japan: earlier budburst; frost risk rose in hill gardens,,
-temperature,total_catechins,liu2022-env,1,Review: 30/27 °C raises catechins,,
-temperature,total_catechins,ahmed2019,-1,3 of 4 studies: warmer → fewer catechins,,
-temperature,caffeine,liu2022-env,1,Review: 30/27 °C raises caffeine,,
-temperature,caffeine,ahmed2019,-1,Lee 2010 (cited): warm-grown tea lower caffeine,,
+temperature,total_catechins,liu2022-env,1,Review: 30/27 °C raises catechins,,review or cited claim
+temperature,total_catechins,ahmed2019,-1,3 of 4 studies: warmer → fewer catechins,,review or cited claim
+temperature,caffeine,liu2022-env,1,Review: 30/27 °C raises caffeine,,review or cited claim
+temperature,caffeine,ahmed2019,-1,Lee 2010 (cited): warm-grown tea lower caffeine,,review or cited claim
 autumn,theanine,gong2020,-1,114 → 12 mg/g in Xinyang (coarse September shoots),,
 autumn,theanine,zhang2020,1,Fall peak in 7 of 9 Mississippi cultivars,,
 autumn,hotrienol,zheng2025,-1,Higher in spring Tieguanyin,,
@@ -46,7 +41,7 @@ tree_age,theanine,yue2022,0,Mixed: −40 % and +9 % in two cultivars,,
 tree_age,caffeine,long2024,-1,−19 % in 1000-yr vs decades-old tree black tea,,
 tree_age,caffeine,yang2022,1,+6 % in ancient gardens,,
 ferment_temp,theabrownins,zhu2022-fe,1,Rise faster at 35 °C,,
-pile_fermentation,thearubigins,ma2017-ss,-1,7.0 → 2.7 %,,
+pile_fermentation,thearubigins,ma2017-ss,hump,∩: 7.0 → 7.8 % at day 7 → 2.7 % at day 35,"Industrial ripe pu-erh, Yunnan, 35 days",
 pile_fermentation,thearubigins,wang2023-pe,-1,Decreased,,
 pile_fermentation,thearubigins,chen2026-rp,1,Increased in all four lines,,
 pile_fermentation,leaf_sugars,wang2023-pe,1,3.5 → 7.6 % (fungal cellulases and pectinases),,
@@ -77,3 +72,38 @@ callose,leafhopper_pressure,chen2020,,"'Callose sealing also prevents sucking he
 bud_break,frost_injury,xu2021,,'The frost resistance ability of tea trees decreases after the sprouting of tea buds' (introduction),spring frost after budburst,review or cited claim
 bud_break,frost_injury,kimura2021,,"Frost-risk index weights cold by % budburst, because cold hardiness falls during bud development (cited Kimura et al.)",model assumption,model assumption
 frost_injury,bud_break,xu2021,,"'Frost damage … stops the germination of tea buds, causes bud death, and delays the picking period' (introduction)",spring frost after budburst,review or cited claim
+oxidation,theaflavins,deka2021,hump,"CTC fermentation: theaflavins peak at 20 min, then fall 13–36 % by 40 min",CTC black tea; 30 °C; 95 % RH,"measured (primary study, figure only)"
+yellowing,chlorophyll,sun2024-gy,,"Cited claim: yellow liquor from chlorophyll and carotenoid breakdown (Yu 2019)",Yinghong No.9 yellow tea,review or cited claim
+altitude,total_catechins,chen2014-alt,-1,"Taiwan oolong, 170 → 1,600 m: −50 % in the infusion","Chin-Shin oolong, one mountain area of central Taiwan, winter harvest",
+altitude,total_catechins,ren2025-alt,hump,"Highest at 518 m, lowest at 623 m","Lingtou Dancong at 396, 518 and 623 m; same management; soil P and K differ","measured (primary study, figure only)"
+altitude,total_catechins,chen2026-lsy,-1,First pick falls with altitude; the second pick peaks at 600–800 m,"Lushan Yunwu, local cultivar, 100–1,200 m","measured (primary study, figure only)"
+altitude,egcg,chen2014-alt,-1,"−65 % from 170 to 1,600 m; less galloylation","Chin-Shin oolong, central Taiwan",
+altitude,egcg,su2019,1,+17 % (inner vs outer mountain),"73 samples, 11 villages, Anhui",
+altitude,egcg,ren2025-alt,0,No significant change over 396–623 m,Lingtou Dancong,"measured (primary study, figure only)"
+altitude,caffeine,wu2025,,Review claim: less caffeine at altitude,,review or cited claim
+altitude,theanine,ren2025-alt,-1,"−58 % at 623 vs 396 m; the authors tie it to soil potassium, not altitude",Lingtou Dancong,
+altitude,theanine,su2019,0,−4 % (inner vs outer mountain),"73 samples, 11 villages, Anhui",
+altitude,free_aa,chen2026-lsy,hump,First pick peaks at 600–800 m (+55 %); second pick −15 % at the top,"Lushan Yunwu, local cultivar, 100–1,200 m",
+altitude,free_aa,wu2025,1,Review claim: more amino acids at altitude,,review or cited claim
+temperature,total_catechins,zhang2014-sh,-1,2–4 °C cooler under the same shade: flavan-3-ols ×1.04–1.14,"Longjing 43, summer; insulating film vs black net, both ~80 % shade",
+temperature,caffeine,zhang2014-sh,-1,2–4 °C cooler: caffeine ×1.03 (about −3 % when warmer),"Longjing 43, summer; insulating film vs black net, both ~80 % shade",
+withering,theanine,cheng2022-wrky,-1,24 h withering −54 %; unchanged when the shoots stood in water,"Longjing 43, 25 °C, 65 % RH, dark",
+withering,theanine,wang2022-wo,-1,Theanine broken down during solar withering; lower than after indoor withering,"Oolong, solar vs indoor withering","measured (primary study, figure only)"
+stem_inclusion,caffeine,huang2024-stem,-1,Stems 15.6 vs leaves 31.2 mg/g; the whole tea −14 %,"Large-leaf yellow tea, Huoshan",
+stem_inclusion,caffeine,zhang2022-stem,-1,Leaves richer in caffeine than stems of the same tenderness,Lu'an Guapian,"measured (primary study, figure only)"
+drought,terpene_volatiles,liu2024-md,-1,"Mild field drought: linalool, geraniol and sesquiterpenes lower; linalool oxides higher","20 d without irrigation, soil water 55 %; fresh leaves of Fuding Dabai and Wuniuzao",
+drought,glv,liu2024-md,-1,Mild field drought: (Z)-3-hexenol and (Z)-3-hexenyl acetate lower; green notes weaker,"20 d without irrigation, soil water 55 %; fresh leaves",
+drought,glv,liu2022-env,1,"Review: LOX, HPL, ADH up; green-leaf volatiles ↑",,review or cited claim
+autumn,caffeine,huang2025,1,+35 % and +32 % ('autumn' = August),"Sichuan white buds, two cultivars",
+autumn,caffeine,yin2022,1,+4 % (Sep–Oct green tea),Xinyang Maojian,
+autumn,caffeine,zhang2022-wt,-1,"Lower in Sep–Oct white teas, three years","Fuding, 'Fudingdahaocha'; white peony and Shou Mei, 2019–2021","measured (primary study, figure only)"
+autumn,polyphenols,huang2025,1,+28 % and +31 % (August),"Sichuan white buds, two cultivars",
+autumn,polyphenols,zhang2022-wt,-1,"Lower in Sep–Oct white teas, three years","Fuding, 'Fudingdahaocha'; white peony and Shou Mei, 2019–2021","measured (primary study, figure only)"
+tree_age,caffeine,fang2025-at,1,+9 % in ancient-tree vs 'Qiancha 1' white tea (genotype differs),"Yanhe, Guizhou, July 2024; trees ≥ 100 yr vs a modern cultivar",
+tree_age,caffeine,zhang2026,hump,"Peak at 20 yr (5–40 yr, one cultivar)",Wuyi Rougui,"measured (primary study, figure only)"
+pile_fermentation,theaflavins,ma2017-ss,hump,∩: 0.35 → 0.53 % at day 7 → 0.22 % at day 35,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,theaflavins,wang2023-pe,-1,Lower at the end of fermentation,"Ancient-tree maocha, Menghai, 36 days","measured (primary study, figure only)"
+pile_fermentation,theaflavins,chen2026-rp,1,Higher at the end in all four lines,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
+chilling,theanine,wang2025-th,-1,Review: low temperature lowers theanine synthesis; root-to-bud transport weakest in winter,,review or cited claim
+temperature,bud_break,kimura2021,,Phenology model: initial budburst advanced 0.18–0.33 d/yr with 1981–2020 temperatures,"Japanese tea areas, 50–300 m",model assumption
+chilling,free_aa,liu2022-env,,Review: total amino acids rise under cold,,review or cited claim

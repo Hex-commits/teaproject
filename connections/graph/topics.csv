@@ -5,7 +5,7 @@ water,Brewing water,"Water, the influence of which water we are using to get tea
 cultivar,Cultivar & genetics,Cultivar and genetics,4,cultivar,"Assam vs China type, albino and purple cultivars, caffeine-free relatives"
 farming,Farming inputs,Farming inputs,5,,"Fertiliser and soil-building inputs. No theme file yet: its nodes come from the terroir and bug-bitten themes"
 harvest,Harvest decisions,Harvest decisions,6,harvest,"Season, plucking standard, stems, hand vs machine, plucking interval, pruning and tree age"
-processing,Processing,"Processing, likely the biggest influence on the cup",7,processing,"Withering, oxidation, fermentation temperature and drying"
+processing,Processing,"Processing, likely the biggest influence on the cup",7,processing|tea-types|famous-teas,"Withering, tossing, fixing, yellowing, oxidation, fermentation temperature, drying and roasting; the route of each tea type; famous named teas"
 storage,"Storage, ageing & microbes","Storage, ageing and microbes",8,storage,"Pile fermentation, golden-flower fungus, ageing of pu-erh and white tea, green tea on the shelf"
 brewing,Brewing,"Brewing, beyond water chemistry",9,,Not researched yet
 safety,Safety,Safety of what's in the cup,10,,Not researched yet

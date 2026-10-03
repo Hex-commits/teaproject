@@ -8,20 +8,20 @@ Only open-access sources were used. See [README.md](README.md) for the legend. T
 
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
-| DR1 | Drought → catechins, caffeine: **up** when mild, **down** when severe | **Conflict** (+ up to 2× in the field; −30 % in severe lab drought) | A dry spell before the spring harvest gives the strongest, most prized tea; a long drought ruins it |
+| DR1 | Drought → catechins, EGCG, caffeine: **down** in both measured droughts; higher only relative to the rain-diluted monsoon crop (DR6) | **Moderate** (−30 to −39 % in severe drought); sign depends on severity | A dry spell before the spring harvest gives the strongest, most prized tea; a long drought ruins it |
 | DR2 | Severe drought → theanine −21 %, amino acids ↓, chlorophyll ↓ | **Moderate** | Less umami, duller green |
 | DR3 | Drought → flavonols, lignin ↑ | **Sig.** | A little more "velvety" astringency; tougher leaves |
-| DR4 | Drought → aroma: green notes ↑, terpenes disputed | Claimed | Farmers in Darjeeling, Yunnan and Sri Lanka prize dry-weather aroma |
+| DR4 | Mild drought → linalool, geraniol and green notes ↓, linalool oxides ↑ | **Weak–moderate** (linalool −5 to −50 %; one study, fresh leaves) | Farmers in Darjeeling, Yunnan and Sri Lanka prize dry-weather aroma; measured, the floral mix shifts rather than grows |
 | DR5 | Drought → yield −14 to −33 %, mortality +6 to 19 % | **Moderate–strong** | The quality gain of a mild drought is bought with less tea |
 | DR6 | Monsoon rain after drought → leaves +50 %, catechins and caffeine up to −50 %, price −51 % | **Strong** | Rain dilutes: more, bigger, blander leaves, and half the price |
 | DR7 | Season-long monsoon rain ↑, late retreat → yield ↓; sunshine ↑ → yield ↑ | **Weak–moderate** (elasticities) | Across China, wet seasons and dull years lower output |
 | HT1 | Heat (35 °C) → theanine −36 % | **Strong** | Why summer tea lacks umami |
 | HT2 | Heat (38 °C) → chlorophyll −11 to −34 %, leaves scorch | **Moderate** | Duller, yellowed leaves; heat-sensitive cultivars shrivel |
-| HT3 | Warmth (to 30 °C) → catechins, caffeine | **Conflict** | Summer tea is more bitter by reputation; studies disagree on why |
+| HT3 | Warmth at equal light → catechins −4 to −12 %, caffeine −3 % (for +2–4 °C) | **Weak** | Summer tea's extra catechins come from light, not heat; heat mainly removes theanine (HT1) |
 
 ---
 
-## DR1. Drought and the "concentration" effect: mild vs severe (conflict)
+## DR1. Drought and the "concentration" effect: mild vs severe (depends on severity)
 
 ```
 Mild / short drought   --[↑]--> catechins, caffeine, total phenolics --> stronger, more bitter-sweet
@@ -33,13 +33,13 @@ Severe / long drought  --[↓]--> catechins (−30 %), EGCG (−39 %), caffeine 
 | Severe drought → 7 catechins (sum) | ↓ | 132.2 → 93.1 mg/g, **−29.6 %** (derived, log2 −0.51) | 2-year-old cv. Longjingchangye, 20 % PEG for 5 d, 1st–2nd leaf | wang2016-dr, Table 1 |
 | → EGCG | ↓ | 59.8 → 36.5 mg/g, **−39 %** (−68 % at day 2, then partial recovery) | same | wang2016-dr, Table 1 |
 | → caffeine | ↓ | 26.4 → 17.9 mg/g, **−32 %** | same | wang2016-dr, Table 1 |
-| Field spring drought vs monsoon crop | ↑ | Catechins and methylxanthines **up to 2×** higher in drought (i.e. up to 50 % lower after rain) | Yunnan, 1,800 m, extreme drought of 2012 | ahmed2014a, Fig 3–4 |
+| Field spring drought vs monsoon crop | ↑ | Catechins and methylxanthines **up to 2×** higher in drought (i.e. up to 50 % lower after rain); scored once, on rain after drought (DR6) | Yunnan, 1,800 m, extreme drought of 2012 | ahmed2014a, Fig 3–4 |
 | Water level in the greenhouse | mixed | Low water: lowest methylxanthines; ECG highest; EGCG n.s. | 6 weeks, 4–8 % vs 28–32 % soil moisture | ahmed2014b, Fig 3–5 |
 | 96 h without water → total phenolics, flavonoids, lignin | ↑ | Sig. (figure) | cv. Zhongcha 108, mature leaves | gu2020, Fig 1 |
 | Review: drought → phenolics | ↑ | **7 of 10 studies** ↑; phenolics rise first and fall under extended drought | 86-article systematic review | ahmed2019 §Water stress |
 | Review: mild drought → caffeine ↑, severe ↓ | ∩ | Claimed | — | liu2022-env §3.2 |
 
-**Reading:** the direction depends on dose. A drought that slows growth but keeps the plant functioning concentrates catechins and caffeine; farmers call it the best tea of the year and traders pay for it (DR6). A drought severe enough to wilt and scorch the leaves (PEG treatment) collapses them. The matrix marks drought → catechins, EGCG, caffeine and polyphenols as ± (sources disagree).
+**Reading:** the direction depends on dose. A drought that slows growth but keeps the plant functioning concentrates catechins and caffeine; farmers call it the best tea of the year and traders pay for it (DR6). A drought severe enough to wilt and scorch the leaves (PEG treatment) collapses them. Both controlled droughts in the set lowered caffeine, and the severe one also catechins and EGCG, so the matrix leans these edges down (−0.5) but keeps them ± (scored 0), because the sign depends on severity. The field comparison of ahmed2014a is one contrast, the spring-drought crop against the rain crop. It used to be counted twice, once on each edge with the opposite sign; it is now scored only on rain after drought (DR6), and the greenhouse water-level study (ahmed2014b) only on drought. See [graph/conflicts.md](graph/conflicts.md).
 **Tier:** A.
 
 ---
@@ -70,16 +70,24 @@ Flavonol glycosides are the strongest "velvety" astringents in the project's sen
 
 ---
 
-## DR4. Drought and aroma (partly disputed)
+## DR4. Drought and aroma: the mix shifts
 
-| Link | Dir. | Source (tier) |
-|---|---|---|
-| Green-leaf and benzenoid volatiles ↑ (LOX, HPL, ADH genes up) | ↑ | liu2022-env §3.2 (C) |
-| Volatile terpenes ↓ (terpene synthases down); carotenoid aroma precursors ↑ | ↓ / ↑ | liu2022-env §3.2 (C) |
-| Linalool and geraniol ↑ | ↑ | wu2025 §3.2.3 (C) — conflicts with the line above |
-| Most aroma compounds at 54 % of field capacity, fewest at 100 % | ∩ | Cao 2007 via ahmed2019 (C) |
-| Dry weather enhances flavour and aroma (Kangra, Darjeeling, Sri Lanka, Yunnan) | ↑ | Farmer observation via liu2022-env (C) |
-| Spring (dry) crop stronger aroma than monsoon crop (81 % of farmers) | ↑ | ahmed2014a (farmer survey, B) |
+| Link | Dir. | Magnitude | Source (tier) |
+|---|---|---|---|
+| Green-leaf and benzenoid volatiles ↑ (LOX, HPL, ADH genes up) | ↑ | Genes only | liu2022-env §3.2 (C) |
+| Volatile terpenes ↓ (terpene synthases down); carotenoid aroma precursors ↑ | ↓ / ↑ | Claimed | liu2022-env §3.2 (C) |
+| Linalool and geraniol ↑ | ↑ | Claimed; not supported by the measured study below | wu2025 §3.2.3 (C) |
+| Mild field drought (20 d without irrigation, soil water 55 %) → linalool, geraniol (odour activity) | ↓ | Linalool 3,155 → 1,577 (**−50 %**, Fuding Dabai) and 2,308 → 2,191 (−5 %, Wuniuzao); geraniol −3 % and −24 % | liu2024-md, Table 1 (A) |
+| → linalool oxides, nerol, perilla alcohol | ↑ | Sig. | liu2024-md (A) |
+| → sesquiterpenes | ↓ | Sig. | liu2024-md (A) |
+| → green notes: (Z)-3-hexenol, (Z)-3-hexenyl acetate | ↓ | Odour activity 1.66 → not detected; 1.58 → 0.25; only 2-hexenal rose | liu2024-md, Table 1 (A) |
+| → total volatile concentration | ↓ | Both cultivars (figure) | liu2024-md, Fig 3A (B) |
+| Most aroma compounds at 54 % of field capacity, fewest at 100 % | ∩ | Claimed | Cao 2007 via ahmed2019 (C) |
+| Dry weather enhances flavour and aroma (Kangra, Darjeeling, Sri Lanka, Yunnan) | ↑ | Farmer observation | liu2022-env (C) |
+| Spring (dry) crop stronger aroma than monsoon crop | ↑ | 81 % of farmers | ahmed2014a (farmer survey, B) |
+
+**Reading:** the one measured study (fresh leaves, two cultivars) found that a mild drought lowers the main floral terpene alcohols and the green notes and raises linalool oxides, which smell sweet, woody and floral. The farmers' "dry-weather aroma" may come from these oxides, from less dilution than in the rain crop (DR6), or from processing; the leaves in liu2024-md were not made into tea. The matrix leans drought → terpenes and → green-leaf volatiles down (−0.25) and keeps them ± (one study; cultivars differ tenfold).
+**Tier:** A (liu2024-md), C (reviews).
 
 ---
 
@@ -110,9 +118,9 @@ Monsoon onset --[↑ up to +50 %]--> leaf length and weight
 | Rain → total phenolics, antioxidant activity | ↑ | Sig. (figure) | same | ahmed2014a, Fig 5 |
 | Leaf weight vs individual catechins, methylxanthines | r < 0 | P ≤ 0.05 | same | ahmed2014a |
 | Monsoon vs spring farm price | ↓ | **−51 %** on average, 2002–2012 | Farmer survey | ahmed2014a, Fig 6 |
-| More water in the greenhouse → new leaves ↑, methylxanthines ↑, ECG ↓ | mixed | Sig. | 2-year-old potted plants, 6 weeks | ahmed2014b, Fig 1–5 |
+| More water in the greenhouse → new leaves ↑, methylxanthines ↑, ECG ↓ | mixed | Sig.; a water-level contrast, scored on drought (DR1) | 2-year-old potted plants, 6 weeks | ahmed2014b, Fig 1–5 |
 
-**Two caveats.** First, the greenhouse study gives the *opposite* direction for methylxanthines (more water → more caffeine), so rain → caffeine is scored ±. Second, ahmed2014b contradicts itself on total phenolics: the Figure 6 caption says more water raised them, the Discussion says it lowered them.
+**Two caveats.** First, the greenhouse study gives the *opposite* direction for methylxanthines (more water → more caffeine). It is not a rain-after-drought contrast but a pot water level (4–8 % vs 28–32 % soil moisture), so it is now scored only on drought (DR1), where it agrees with the PEG study. The field decline after rain is dilution: rain-fed shoots grew up to 50 % bigger within days, which pots did not show. Rain after drought → caffeine is therefore −0.75 from the field study alone (it was ± while both papers sat on both edges). Second, ahmed2014b contradicts itself on total phenolics: the Figure 6 caption says more water raised them, the Discussion says it lowered them.
 **Tier:** A (field) and A (greenhouse).
 
 ---
@@ -158,7 +166,7 @@ The short-term flush after rain (DR6) and the long-term yield loss in wet season
 
 ---
 
-## HT3. Moderate warmth and the bitterness of summer tea (conflict)
+## HT3. Moderate warmth and the bitterness of summer tea (temperature alone: small, down)
 
 | Claim | Source (tier) |
 |---|---|
@@ -166,8 +174,9 @@ The short-term flush after rain (DR6) and the long-term yield loss in wet season
 | 3 of 4 studies: higher temperature → fewer catechins; warm-grown green tea lower in caffeine | ahmed2019 §Temperature (C) |
 | 14 of 18 studies: phenolics fall from the spring flush to later seasons | ahmed2019 §Seasonality (C) |
 | Summer > spring > fall for caffeine and polyphenols (Mississippi) | zhang2020 (A, existing edges) |
+| Measured at equal light: leaves 2–4 °C cooler under the same ~80 % shade (insulating film vs black net, summer, Longjing 43) had catechin ×1.14, EC ×1.08, EGCG ×1.05, GCG ×1.04, caffeine ×1.03 and theanine ×1.16, but fewer flavonol glycosides (×0.68–0.90). Shade itself (−80 % light) cut EGC, GC, EC and catechin to ×0.7–0.8 | zhang2014-sh, Table 2 (A; relative LC-MS intensities) |
 
-**Likely reason:** "summer" mixes temperature with light, rain and growth rate. Heat on its own (HT1) clearly lowers theanine, so the rising phenol : amino-acid ratio of summer tea is at least partly a theanine loss, not only a catechin gain.
+**Reading:** "summer" mixes temperature with light, rain and growth rate. zhang2014-sh pulls temperature and light apart: at equal light, warmer leaves carry slightly *fewer* catechins (−4 to −12 %) and a little less caffeine (−3 %), while cutting the light lowers catechins by 20–30 %. So the catechin rise of summer tea (+28 to +54 %, harvest.md HV1) is a light effect, and its loss of umami is heat (HT1). The review claim that 30/27 °C raises catechins (liu2022-env) rests on two days of exposure. In the matrix, temperature → catechins now leans down (−0.25, no longer ±); temperature → caffeine stays ± (a 3 % effect and two reviews that disagree).
 
 ---
 
@@ -185,11 +194,13 @@ The short-term flush after rain (DR6) and the long-term yield loss in wet season
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Drought → catechins, EGCG, caffeine | ↓ 30–39 % (wang2016-dr, severe PEG) | ↑ up to 2× in field drought (ahmed2014a); 7 of 10 studies ↑ (ahmed2019) | Mild vs severe / short vs extended drought |
-| Water → methylxanthines | More water ↑ (ahmed2014b, greenhouse) | Monsoon rain ↓ up to 50 % (ahmed2014a, field) | Dilution by fast leaf growth in the field; pots differ |
-| Drought → total phenolics | ↓ (wang2016-dr) | ↑ (gu2020; ahmed2019) | Severity; also ahmed2014b contradicts itself |
-| Drought → terpene aroma | ↑ linalool, geraniol (wu2025) | ↓ volatile terpenes (liu2022-env) | Both reviews; no measured tea data in the set |
-| Warmth → catechins, caffeine | ↑ at 30/27 °C (liu2022-env) | ↓ with temperature (ahmed2019, 3 of 4 studies) | Confounding of temperature with season, light and rain |
+| Drought → catechins, EGCG, caffeine | ↓ 30–39 % (wang2016-dr, severe PEG); least methylxanthines at low water (ahmed2014b) | ↑ in short droughts (ahmed2019 review; liu2022-env) | **Range:** mild vs severe, short vs extended. The field spring crop (ahmed2014a) was counted on both edges; now only on DR6 |
+| Water → methylxanthines | More water ↑ (ahmed2014b, greenhouse) | Monsoon rain ↓ up to 50 % (ahmed2014a, field) | **Resolved:** different contrasts (pot water level vs rain flush), now on different edges; the field decline is dilution by fast leaf growth |
+| Drought → total phenolics | ↓ (wang2016-dr) | ↑ (gu2020; ahmed2019) | **Range:** short (96 h) ↑, severe or extended ↓; ahmed2014b also contradicts itself |
+| Drought → terpene aroma | ↑ linalool, geraniol (wu2025, review) | ↓ volatile terpenes (liu2022-env, review); linalool −5 to −50 %, oxides ↑ (liu2024-md, measured) | **Context**, leaning ↓: the mix shifts; cultivars differ tenfold |
+| Drought → green notes | ↑ (liu2022-env, genes) | ↓ (Z)-3-hexenol, hexenyl acetate (liu2024-md) | **Weak:** one measured study against a gene-based review claim |
+| Warmth → catechins | ↑ at 30/27 °C for 2 d (liu2022-env) | ↓ 3 of 4 studies (ahmed2019); −4 to −12 % at equal light (zhang2014-sh) | **Leaning ↓:** the summer catechin rise is light, not heat |
+| Warmth → caffeine | ↑ (liu2022-env) | ↓ (Lee 2010 via ahmed2019); −3 % (zhang2014-sh) | **Weak:** a 3 % effect; reviews disagree |
 
 ---
 
@@ -212,6 +223,8 @@ The short-term flush after rain (DR6) and the long-term yield loss in wet season
 - **huang2024**: Huang, F., et al. (2024). Investigation of heat stress responses and adaptation mechanisms by integrative metabolome and transcriptome analysis in tea plants. *Scientific Reports*, *14*(1), 10023. https://doi.org/10.1038/s41598-024-60411-0
 - **boehm2016**: Boehm, R., et al. (2016). Association between empirically estimated monsoon dynamics and other weather factors and historical tea yields in China. *Climate*, *4*(2), 20. https://doi.org/10.3390/cli4020020
 - **sitienei2017**: Sitienei, B., Juma, S., & Opere, E. (2017). On the use of regression models to predict tea crop yield responses to climate change: A case of Nandi East, Kenya. *Climate*, *5*(3), 54. https://doi.org/10.3390/cli5030054
+- **liu2024-md**: Liu, X., et al. (2024). Impact of Mild Field Drought on the Aroma Profile and Metabolic Pathways of Fresh Tea (*Camellia sinensis*) Leaves Using HS-GC-IMS and HS-SPME-GC-MS. *Foods*, *13*(21), 3412. https://doi.org/10.3390/foods13213412
+- **zhang2014-sh**: Zhang, Q., et al. (2014). Metabolomic analysis using UPLC-Q-TOF MS uncovers the effects of light intensity and temperature under shading treatments on the metabolites in tea. *PLoS ONE*, *9*(11), e112572. https://doi.org/10.1371/journal.pone.0112572
 - **liu2022-env**, **decosta2007**, **wu2025**, **zhang2020**: see [sources/index.md](../sources/index.md).
 
 Full author lists are in [sources/index.md](../sources/index.md).

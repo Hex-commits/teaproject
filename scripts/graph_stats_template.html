@@ -203,6 +203,7 @@ table.data tbody tr[aria-selected="true"] td { background: var(--accent-soft); }
 .link { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 6px 8px; border-radius: 6px; background: var(--surface-2); font-size: 13px; align-items: start; }
 .link .who { overflow-wrap: anywhere; }
 .link .docs { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+.link .why { display: block; margin-top: 3px; color: var(--muted); font-size: 12.5px; line-height: 1.45; }
 .sg { display: inline-flex; align-items: center; gap: 3px; font: 500 11.5px/1 var(--font-mono); padding: 3px 5px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); white-space: nowrap; }
 .sg b { font-weight: 600; }
 .sg.pos b { color: var(--pos); } .sg.neg b { color: var(--neg); } .sg.zero b { color: var(--zero); } .sg.hump b { color: var(--conflict); }
@@ -360,6 +361,8 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
     <div class="grid-2">
       <div class="panel">
         <h3 id="contra-title">Disagreements</h3>
+        <p class="note">Each has a verdict from the conflict review (connections/graph/conflicts.md). Range, context, weak and genuine stay ± in the matrix and count as 0 in the cup model. Select a verdict to filter.</p>
+        <div class="bars" id="contra-bars"></div>
         <input type="search" id="contra-q" placeholder="Filter disagreements" aria-label="Filter disagreements">
         <div class="contra" id="contra-list"></div>
       </div>
@@ -767,11 +770,24 @@ function renderOutcomes() {
 (function weak() {
   document.getElementById("contra-title").textContent = `Disagreements (${D.contradictions.length} node pairs)`;
   const box = document.getElementById("contra-list");
-  const render = q => box.replaceChildren(...D.contradictions.filter(c => !q || (c.source + c.target + labelOf(c.source) + labelOf(c.target)).toLowerCase().includes(q)).map(c => el("div", { class: "link" },
-    el("span", { class: "who" }, `${labelOf(c.source)} → ${labelOf(c.target)}`, el("span", { class: "nid", text: c.kind })),
-    el("span", { class: "docs" }, c.documents.split(" | ").map(s => { const m = s.match(/^(.*) \((.*)\)$/); return m ? sgChip(m[2], m[1]) : s; })))));
-  render("");
-  document.getElementById("contra-q").oninput = e => render(e.target.value.toLowerCase());
+  const vOrder = ["resolved", "leaning", "range", "context", "weak", "genuine", "not reviewed"];
+  const vColor = { resolved: "var(--pos)", leaning: "var(--t-a)", range: "var(--t-b)", context: "var(--t-c)", weak: "var(--faint)", genuine: "var(--conflict)", "not reviewed": "var(--neg)" };
+  const vTip = { resolved: "a misread or misplaced claim, corrected", leaning: "the weight of evidence points one way; scored", range: "depends on dose, time or level", context: "depends on the setting", weak: "one side is only a claim, genes or a model", genuine: "measured studies disagree, no known reason", "not reviewed": "no verdict yet" };
+  const verdictOf = c => c.verdict || "not reviewed";
+  const vCount = {};
+  D.contradictions.forEach(c => { vCount[verdictOf(c)] = (vCount[verdictOf(c)] || 0) + 1; });
+  const vMax = Math.max(1, ...Object.values(vCount));
+  const cState = { q: "", v: null };
+  const render = () => {
+    document.getElementById("contra-bars").replaceChildren(...vOrder.filter(v => vCount[v]).map(v => barRow(v, vCount[v], vMax, vColor[v], { title: vTip[v], pressed: cState.v === v, onclick: () => { cState.v = cState.v === v ? null : v; render(); } })));
+    box.replaceChildren(...D.contradictions.filter(c => (!cState.v || verdictOf(c) === cState.v) && (!cState.q || (c.source + c.target + labelOf(c.source) + labelOf(c.target) + (c.explanation || "")).toLowerCase().includes(cState.q))).map(c => el("div", { class: "link" },
+      el("span", { class: "who" }, `${labelOf(c.source)} → ${labelOf(c.target)}`,
+        el("span", { class: "nid", text: c.verdict ? `${c.verdict}${c.leaning && c.leaning !== "none" ? " · leans " + c.leaning : ""}` : c.kind }),
+        c.explanation ? el("span", { class: "why", text: c.explanation }) : null),
+      el("span", { class: "docs" }, c.documents.split(" | ").map(s => { const m = s.match(/^(.*) \((.*)\)$/); return m ? sgChip(m[2], m[1]) : s; })))));
+  };
+  render();
+  document.getElementById("contra-q").oninput = e => { cState.q = e.target.value.toLowerCase(); render(); };
 
   const grades = {};
   D.cycles.forEach(c => { grades[c.grade] = (grades[c.grade] || 0) + 1; });

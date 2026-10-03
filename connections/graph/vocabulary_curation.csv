@@ -124,3 +124,7 @@ outcome:leaf_colour,Greenness of the dry and infused leaf,a* (−) or panel scor
 outcome:liquor_colour,Colour of a green-tea infusion,L* / a* or panel score,+ = greener / less brown,,,,,,,,,,cup
 outcome:brightness,Orange-red brightness of a black-tea liquor,brightness index or panel score,+ = brighter,,,,,,,,,,cup
 outcome:honey,Honey-like aroma (Oriental Beauty type),OAV or panel score,+ = more honey note,,,,,,,,,,cup
+fixing,"Heat that kills the leaf's enzymes (pan, drum, roller or steam)","fixed vs not yet fixed; 200–320 °C for 2–8 min, or steam for 40–50 s",+ = after fixing,,,,,,,,,,processing
+tossing,Rounds of drum tossing (bruising) with rests before fixing (oolong),tossed vs not; 3–4 rounds over 6–18 h,+ = after tossing,,,,,,,,,,processing
+yellowing,"Time the fixed, rolled leaf spends warm and damp (yellow tea)","hours (0–13 h at ~45 °C leaf temperature, 80 % RH)",+ = longer yellowing,,,,,,,,,,processing
+roasting,Roasting of dry oolong (temperature × time),light / moderate / full roast; 105–130 °C for hours,+ = heavier roast,,,,,,,,,,processing

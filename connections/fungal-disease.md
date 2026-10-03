@@ -285,7 +285,7 @@ Oxidised catechin products (theaflavins) normally form during black-tea fermenta
 | EGCG under blister blight | −35 % (han2024, field, measured) | ↑ C, EC, EGC, EGCG (zhang2024 review, citing Mur 2015) | Infection stage (Mur sampled early/middle/late blisters); Mur 2015 is paywalled |
 | Volatiles under blister blight | −42 % total (wan2023, small-leaf population) | More volatiles in infected Assam-type leaves (Zhang et al., cited in wan2023) | Variety and site |
 | Sugars under blister blight | ↑ in the whole shoot (han2024) | Sucrose and glucose ↓ inside lesions (Pius 1998, cited in han2024) | Tissue sampled |
-| Caffeine after *Colletotrichum* | ↑ in resistant young tissue (wang2016, via jeyaraj2023) | No induced rise (li2023) | Fungal species (*C. fructicola* vs *C. camelliae*) and tissue |
+| Caffeine after *Colletotrichum* | ↑ in resistant young tissue (wang2016, via jeyaraj2023) | No induced rise (li2023) | **Weak:** the rise is a cited claim (wang2016 not retrieved); fungal species (*C. fructicola* vs *C. camelliae*) and tissue also differ |
 | Shade trees | Lopping shade trees reduces blister blight (sen2020, chaliha2021) | Adding shade trees mitigates pests and diseases (tibpromma2021, general claim) | The blister-blight claim is specific; the general claim is not about this disease |
 
 ---

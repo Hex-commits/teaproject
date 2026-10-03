@@ -37,7 +37,9 @@ Withering (moisture 75 % → 60–65 %)
 | Withering → total free amino acids | ↑ | 10.9 → 14.4 mg/g (**+32 %**, derived from 26 amino acids) | Black tea, fresh leaf vs withered | chen2020-wi, Table 1 |
 | → phenylalanine, leucine, isoleucine | ↑↑ | 46 → 1,807 µg/g (**×39**); Leu ×34; Ile ×27; Val ×5.7; Tyr 0 → 556 | same | chen2020-wi, Table 1 |
 | → theanine | ↓ | 6.87 → 5.28 mg/g (**−23 %**) | same | chen2020-wi, Table 1 |
-| | ↑ | ×1.16 (0.5 → 11.5 h) | Longjing green tea | shan2023, Table 2 |
+| | ↑ | ×1.16 (0.5 → 11.5 h) | Longjing green tea, short spread with little water loss | shan2023, Table 2 |
+| | ↓ | 13.9 → 6.4 mg/g (**−54 %**) in 24 h; unchanged when the shoots stood in water; 25 % PEG −62 %. Water loss switches on CsWRKY40, which activates the theanine hydrolase CsPDX2.1 | 'Longjing 43', 25 °C, 65 % RH, dark | cheng2022-wrky, Fig 4–5 |
+| | ↓ | Broken down during solar withering; lower than after indoor withering (light speeds hydrolysis) | Oolong leaves, solar vs indoor withering | wang2022-wo, Fig 5 |
 | → total amino acids, green tea | ↑ ∩ | 3.19 → **3.72 %** at 70 % moisture (+17 %), 3.62 % at 65 % | Longjing, 75 → 65 % moisture | shan2023, Table 1 |
 | → catechins | ↓ | 13.47 → 11.69 mg/g (**−13 %**, 4 → 12 h) | Black tea | ntezimana2021, text / Table S2 |
 | | ≈ | EGCG 8.08 → 8.71 → 7.93 % | Green tea | shan2023, Table 1 |
@@ -47,6 +49,8 @@ Withering (moisture 75 % → 60–65 %)
 | Green tea withering → e-tongue | ↓ acidity, ↑ bitterness | Acidity 8.38 → 3.12; bitterness highest at 65 % moisture | Longjing | shan2023, Fig 1 |
 | Green tea withering → total score | ∩ | Best at **70 %** moisture | Longjing, 5 panelists | shan2023, Table S1 |
 | Sun withering degree (black tea) | ∩ | Best at **66–69 %** moisture; umami amino acids' share +20 %, bitter amino acids' share −17 % | Sun-withered vs indoor | wu2023-sw, Fig 2, 4 |
+| Withering → caffeine | ↑ | **+3 to +18 %** during withering (76–78 → 68–70 % water, 16–18 h); ×1.09–1.27 by the finished tea | 8 Assam cultivars, CTC line | deka2021, Fig 5 (tea-types.md BLACK1) |
+| White-tea withering → flavonol glycosides | ↓ | Main glycosides fall while their aglycones rise (glycosidases); water 73 → 35 % in 30 h | Fuding Dahao, 25 → 38 °C | deng2022-wt, Fig 2, Table S3 (tea-types.md WHITE1) |
 
 **Tier:** A (wu2023-sw B).
 
@@ -89,6 +93,8 @@ Rolling breaks cells --> PPO meets catechins (+ O2)
 | Fermentation time → theaflavins | ∩ | Peak after **~3.5 h** (25 °C), then fall | Yunnan Congou | zhu2022-fe, Fig 4a |
 | → thearubigins, theabrownins | ↑ | Keep rising (25–30 °C) | same | zhu2022-fe, Fig 4b–c |
 | Fermentation step → amino acids | ↓ | 13.4 → 11.7 mg/g (−13 %) | Black tea | chen2020-wi, Table 1 |
+| CTC fermentation → catechins | ↓↓ | Total catechins **−96 %**, EGCG −97 %, ECG −89 % from fresh leaf to black tea; EGCG −78 to −91 % within 40 min of fermentation | 8 Assam cultivars, 30 °C, 95 % RH | deka2021, Fig 3 (tea-types.md BLACK1) |
+| CTC fermentation → theaflavins | ∩ | Peak at **20 min**, then −13 to −36 % by 40 min | same | deka2021, Fig 4a |
 
 **Tier:** A (pigment curves B).
 
@@ -132,7 +138,7 @@ Rolling breaks cells --> PPO meets catechins (+ O2)
 | Roller fixing | Best aroma (**93.8**, chestnut) but most bitter (3.47) and astringent (4.47) | xue2023, §3.1 |
 | Light-wave fixing | Best total score (**92.35**); most umami (7.07), sweet, kokumi; lowest aroma (89.6, slightly grassy) | xue2023, §3.1 |
 
-**Tier:** A. Fixing is a trade-off between aroma and taste, so it has no single direction and no matrix node.
+**Tier:** A. The fixing method is a trade-off between aroma and taste. Fixing itself has a matrix node since the tea-types theme: it lowers the volatiles (−76 %) and raises umami amino acids (tea-types.md GREEN1).
 
 ---
 
@@ -155,9 +161,10 @@ li2023-six made all six tea types from Mingke No.1. Panel descriptors ran from "
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Theanine during withering | −23 % (chen2020-wi, black tea) | ×1.16 (shan2023, green tea) | Withering length and temperature; black-tea withering is longer and followed by rolling |
+| Theanine during withering | −23 % (chen2020-wi, black tea); −54 % in 24 h (cheng2022-wrky); lower after solar withering (wang2022-wo) | ×1.16 (shan2023, green tea) | **Context**, leaning ↓: water loss drives the breakdown (none in shoots kept in water); the green-tea spread is short and loses little water |
 | Withering → better tea | Expert score +5.6 points at 10 h (ntezimana2021) | Consumers: no difference (same study) | Trained vs untrained tasters |
-| Theabrownins vs fermentation temperature | Unchanged 20–30 °C (li2024-ft) | Rise fastest at 35 °C (zhu2022-fe) | The effect appears above 30 °C |
+| Theabrownins vs fermentation temperature | Unchanged 20–30 °C (li2024-ft) | Rise fastest at 35 °C (zhu2022-fe) | **Range:** the effect appears above 30 °C |
+| Theaflavins over oxidation time | ∩: peak after ~3.5 h at 25 °C (zhu2022-fe), after 20 min in CTC (deka2021) | ↑ with extra oxygen (jiang2025) | **Range:** all three agree on the arc; within normal fermentation times the effect is ↑ |
 | Theaflavins → "briskness" | Claimed (li2023-six, citing Okinda 2006) | No open-access taste threshold found | Scharbert 2005 (paywalled) would settle it |
 
 ---
@@ -171,6 +178,8 @@ li2023-six made all six tea types from Mingke No.1. Panel descriptors ran from "
 
 ## Sources
 
+- **cheng2022-wrky**: Cheng, H., Wu, W., Liu, X., Wang, Y., & Xu, P. (2022). Transcription factor CsWRKY40 regulates L-theanine hydrolysis by activating the CsPDX2.1 promoter in tea leaves during withering. *Horticulture Research*, *9*, uhac025. https://doi.org/10.1093/hr/uhac025
+- **wang2022-wo**: Wang, Y., Li, C., Lin, J., Sun, Y., Wei, S., & Wu, L. (2022). The Impact of Different Withering Approaches on the Metabolism of Flavor Compounds in Oolong Tea Leaves. *Foods*, *11*(22), 3601. https://doi.org/10.3390/foods11223601
 - **chen2020-wi**: Chen, Y., Zeng, L., Liao, Y., Li, J., Zhou, B., Yang, Z., & Tang, J. (2020). Enzymatic Reaction-Related Protein Degradation and Proteinaceous Amino Acid Metabolism during the Black Tea (Camellia sinensis) Manufacturing Process. *Foods*, *9*(1), 66. https://doi.org/10.3390/foods9010066
 - **shan2023**: Shan, X., Yu, Q., Chen, L., Zhang, S., Zhu, J., Jiang, Y., Yuan, H., Zhou, Q., Li, J., Wang, Y., Deng, Y., & Li, J. (2023). Analyzing the influence of withering degree on the dynamic changes in non-volatile metabolites and sensory quality of Longjing green tea by non-targeted metabolomics. *Frontiers in Nutrition*, *10*, 1104926. https://doi.org/10.3389/fnut.2023.1104926
 - **ntezimana2021**: Ntezimana, B., Li, Y., He, C., Yu, X., Zhou, J., Chen, Y., Yu, Z., & Ni, D. (2021). Different Withering Times Affect Sensory Qualities, Chemical Components, and Nutritional Characteristics of Black Tea. *Foods*, *10*(11), 2627. https://doi.org/10.3390/foods10112627

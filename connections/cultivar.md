@@ -150,9 +150,9 @@ A notable detail from feng2024: the best cultivar (Anhui 1) had the *highest* EG
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| EGCG, Assam vs China type | +51 % (sabhapondit2012, one Indian garden) | No difference (yu2020, 136 Chinese accessions) | Indian Assam clones vs Chinese var. assamica; one garden vs many sites |
+| EGCG, Assam vs China type | +51 % (sabhapondit2012, one Indian garden) | No difference (yu2020, 136 Chinese accessions) | **Context:** Indian Assam clones vs Chinese var. assamica; one garden vs many sites. No open-access study compares the two types in one design |
 | EGC, Assam vs China type | ×1.9 higher in Assam type (sabhapondit2012) | Higher in var. sinensis (yu2020) | Same as above |
-| Flavonol glycosides in Assam type | ×2.5–9 higher (yu2020) | "Absent or traces" (older work cited in sabhapondit2012) | Newer LC-MS vs older methods |
+| Flavonol glycosides in Assam type | ×2.5–9 higher (yu2020) | "Absent or traces" (older work cited in sabhapondit2012) | **Resolved:** sabhapondit2012 did not measure them; only yu2020's measurement is scored now (newer LC-MS vs older methods) |
 | Caffeine in albino cultivars | −29 % (li2019-xx) | Unchanged (liu2017) | Cultivar; li2019-xx compares leaves of different age |
 | Theobromine-type tea → bitterness | Theobromine not needed to explain bitterness (ye2025) | Caffeine-free wild tea was the most bitter (zeng2022) | Other bitter compounds in wild relatives; theobromine binds bitter receptors |
 | Theanine in var. pubilimba | Highest mean, 14.51 mg/g (huang2023) | Low total amino acids in its green tea (zeng2022) | Different populations; zeng2022 pooled wild plants |

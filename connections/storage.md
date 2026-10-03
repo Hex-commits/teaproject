@@ -46,6 +46,7 @@ Sun-dried green tea (maocha) + water (to ~20–40 % moisture) --> piles ~1 m hig
 | → theaflavins, thearubigins | **±** | TF 0.35 → 0.53 → 0.22 %, TR 7.0 → 7.8 → 2.7 % (rise, then fall; ma2017-ss); down (wang2023-pe); **up** in all four lines (chen2026-rp) | — | — |
 | → soluble sugars | **±** | 3.5 → **7.6 %** (×2.2; fungal cellulases and pectinases free sugars from cell walls; wang2023-pe) vs **down** in all four lines (sugars are the microbes' carbon source; chen2026-rp) | — | — |
 | Microbial numbers | ↑ | Bacteria and fungi from ~10³ to 10⁷–10⁸ CFU/g within 7 days | — | ma2017-ss |
+| Primary dark tea, 12-h piling → amino acids, sugars, polyphenols, flavonoids | ↓ | **−48 %**, −44 %, −32 %, −19 %; microbial PPO, cellulase and pectinase appear, the leaf's peroxidase −75 % | Anhua, 1.1 m pile, ~28 °C | li2018-dark, Figs 1–2 (tea-types.md DARK1) |
 | Inoculating *A. niger* | — | Changed 200 metabolites (mostly amino-acid pathways) and raised Bacillales and *Pseudomonas*; no sensory data | Pu-erh maocha, inoculated vs natural | zheng2024-an |
 
 A review of microbial tea fermentation names *Aspergillus niger*, *Eurotium cristatum*, yeasts and *Bacillus* as the main agents; they turn catechins into theabrownins and lower bitterness and astringency across dark teas (hu2022-mf, tier C).
@@ -196,9 +197,9 @@ Source: xu2025-raw, Table 2 (one producer and origin, Wenshan; stored locally; t
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Pile fermentation → soluble sugars | ×2.2 (wang2023-pe) | Down in all four lines (chen2026-rp) | Balance between fungal cell-wall enzymes (release) and microbial consumption; ancient-tree maocha |
-| Pile fermentation → theaflavins, thearubigins | Rise then fall (ma2017-ss); fall (wang2023-pe) | Rise in all four lines (chen2026-rp) | Which day is compared with the maocha; oxidation still running at the end |
-| Pile fermentation → caffeine | Unchanged (ma2017-ss) | Decreased (wang2023-pe) | Line and microbes; small effect either way |
+| Pile fermentation → soluble sugars | ×2.2 (wang2023-pe) | Down in all four lines (chen2026-rp); −44 % in 12 h of primary dark-tea piling (li2018-dark) | **Context:** balance between fungal cell-wall enzymes (release) and microbial consumption, which depends on the pile's community and duration |
+| Pile fermentation → theaflavins, thearubigins | Rise then fall: TF 0.35 → 0.53 → 0.22 %, TR 7.0 → 7.8 → 2.7 % over 35 days (ma2017-ss); fall (wang2023-pe) | Rise in all four lines (chen2026-rp) | **Range (time):** they peak in the first week and then polymerise into theabrownins; the end value depends on how long and how hot the pile ran |
+| Pile fermentation → caffeine | Unchanged (ma2017-ss, 28.5 → 30.5 mg/g); varies between lines (chen2026-rp) | Decreased (wang2023-pe, size only in a figure) | **Genuine** but small: no study removes enough to make ripe pu-erh a low-caffeine tea |
 | Ripe pu-erh ageing → bitterness | Falls (bo2026-9y panel 2.5 → 1.2; zheng2026-ra 8.6 → 3.0) | Rises at 10–15 yr (li2026-rs, electronic tongue) | Human panel vs sensor; organic acids and phenolic oxidation products register on sensors |
 | Ageing is better | Scores rise to 9 yr (raw), 15–30 yr (ripe) | Dip at 3–5 yr (xu2025-raw); Kejia worse at 20 than at 10 yr (wu2026-kj); umami lost after 15 yr (zheng2026-ra) | Ageing is a hump; "older is better" holds only up to a point |
 | Warm storage → EGCG (green tea) | Lower when warm (zhao2024-gt abstract) | Its own table: 6.68 / 6.81 / 6.96 % at −20 / 25 / 40 °C | Small differences after 12 months; the paper's own data do not support the abstract |

@@ -1,0 +1,776 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="pbi70346" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Plant Biotechnol J</journal-id><journal-id journal-id-type="iso-abbrev">Plant Biotechnol J</journal-id><journal-id journal-id-type="pmc-domain-id">4638</journal-id><journal-id journal-id-type="pmc-domain">plantbioj</journal-id><journal-id journal-id-type="nlm-id">101201889</journal-id><journal-id journal-id-type="publisher-id">PBI</journal-id><journal-title-group><journal-title>Plant Biotechnology Journal</journal-title></journal-title-group><issn pub-type="ppub">1467-7644</issn><issn pub-type="epub">1467-7652</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12665057</article-id><article-id pub-id-type="pmcid-ver">PMC12665057.1</article-id><article-id pub-id-type="pmcaid">12665057</article-id><article-id pub-id-type="pmcaiid">12665057</article-id><article-id pub-id-type="pmid">40901906</article-id><article-id pub-id-type="doi">10.1111/pbi.70346</article-id><article-id pub-id-type="publisher-id">PBI70346</article-id><article-id pub-id-type="other">PBI-00842-2025.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Cold Stress‐Induced (<italic toggle="no">Z</italic>)‐3‐Hexenol and Thymol Enhance Cold Tolerance of Tea Plants by Activating Ca<sup>2+</sup> Signalling</article-title></title-group><contrib-group><contrib id="pbi70346-cr-0001" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yuantao</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi70346-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="pbi70346-cr-0002" contrib-type="author"><name name-style="western"><surname>Song</surname><given-names initials="Y">Yaling</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0003" contrib-type="author"><name name-style="western"><surname>Luo</surname><given-names initials="Z">Zhengwei</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0004" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="L">Lisha</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0005" contrib-type="author"><name name-style="western"><surname>Jin</surname><given-names initials="J">Jieyang</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0006" contrib-type="author"><name name-style="western"><surname>Jing</surname><given-names initials="T">Tingting</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0007" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="M">Mingyue</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0008" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="Q">Qiang</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pbi70346-cr-0009" contrib-type="author"><name name-style="western"><surname>Schwab</surname><given-names initials="W">Wilfried</given-names></name><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="pbi70346-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="pbi70346-cr-0010" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ye</surname><given-names initials="M">Meng</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-6785-0099</contrib-id><xref rid="pbi70346-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>yemeng@caas.cn</email></address></contrib><contrib id="pbi70346-cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Song</surname><given-names initials="C">Chuankui</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7852-1194</contrib-id><xref rid="pbi70346-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>sckfriend@163.com</email></address></contrib></contrib-group><aff id="pbi70346-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">National Key Laboratory for Tea Plant Germplasm Innovation and Resource Utilization</named-content>
+<institution>Anhui Agricultural University</institution>
+<city>Hefei</city>
+<country country="CN">China</country>
+</aff><aff id="pbi70346-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Tea Research Institute</named-content>
+<institution>Chinese Academy of Agricultural Sciences</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="pbi70346-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Biotechnology of Natural Products</named-content>
+<institution>Technische Universität München</institution>
+<city>Freising</city>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Meng Ye (<email>yemeng@caas.cn</email>)<break/>
+Chuankui Song (<email>sckfriend@163.com</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>9</month><year>2025</year></pub-date><pub-date pub-type="collection"><month>12</month><year>2025</year></pub-date><volume>23</volume><issue seq="330">12</issue><issue-id pub-id-type="pmc-issue-id">501521</issue-id><issue-id pub-id-type="doi">10.1111/pbi.v23.12</issue-id><fpage>5833</fpage><lpage>5848</lpage><history><date date-type="rev-recd"><day>04</day><month>8</month><year>2025</year></date><date date-type="received"><day>17</day><month>6</month><year>2025</year></date><date date-type="accepted"><day>15</day><month>8</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>03</day><month>09</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>01</day><month>12</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-12-01 00:25:13.587"><day>01</day><month>12</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">Plant Biotechnology Journal</italic> published by Society for Experimental Biology and The Association of Applied Biologists and John Wiley &amp; Sons Ltd.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PBI-23-5833.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PBI-23-5833.pdf"/><abstract><title>ABSTRACT</title><p>Volatile organic compounds (VOCs) released under cold stress have emerged as important mediators of stress tolerance. However, the specific functional VOCs and the mechanisms through which they confer cold tolerance remain largely unknown. In this study, we established a Fluo‐8‐based calcium detection system in tea (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Camellia sinensis</italic>
+</styled-content>) protoplasts to investigate the interplay between cold‐induced VOCs, calcium signalling, and cold tolerance. We identified (<italic toggle="no">Z</italic>)‐3‐hexenol and thymol as key VOCs that significantly enhance tea plant cold tolerance by activating cytosolic calcium signalling. These VOCs upregulated cold‐responsive genes (<italic toggle="no">CsICE1</italic>, <italic toggle="no">CsCBF1</italic>, and <italic toggle="no">CsCBF2</italic>), enhanced antioxidant enzyme activities (SOD and POD), and improved photosynthetic efficiency under cold stress. Furthermore, we revealed that <italic toggle="no">CsCDPK4</italic>, a calcium‐dependent protein kinase, acts as a key mediator of (<italic toggle="no">Z</italic>)‐3‐hexenol and thymol‐induced calcium signalling. Silencing <italic toggle="no">CsCDPK4</italic> abolished the beneficial effects of (<italic toggle="no">Z</italic>)‐3‐hexenol and thymol, underscoring its critical role in translating calcium signals into physiological adaptations. Our findings provide a mechanistic framework linking VOC perception, calcium signalling, and cold stress tolerance, offering novel strategies for enhancing crop resilience against abiotic stress in the face of climate challenges.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pbi70346-kwd-0001">(<italic toggle="no">Z</italic>)‐3‐hexenol</kwd><kwd id="pbi70346-kwd-0002">Ca<sup>2+</sup> signalling</kwd><kwd id="pbi70346-kwd-0003">cold stress</kwd><kwd id="pbi70346-kwd-0004">Fluo‐8</kwd><kwd id="pbi70346-kwd-0005">tea plants</kwd><kwd id="pbi70346-kwd-0006">thymol</kwd><kwd id="pbi70346-kwd-0007">VOCs</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>German Research Foundation</institution><institution-id institution-id-type="doi">10.13039/501100001659</institution-id></institution-wrap>
+</funding-source><award-id>DFG, SCHW 634/34 1</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>32150017</award-id><award-id>32372775</award-id><award-id>U22A20499</award-id><award-id>U23A20213</award-id></award-group><award-group id="funding-0003"><funding-source>
+<institution-wrap><institution>Elite Youth Program of Chinese Academy of Agricultural Sciences</institution></institution-wrap>
+</funding-source></award-group><award-group id="funding-0004"><funding-source>
+<institution-wrap><institution>National Key Research and Development Program of China</institution><institution-id institution-id-type="doi">10.13039/501100012166</institution-id></institution-wrap>
+</funding-source><award-id>2022YFF1003103</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="0"/><page-count count="16"/><word-count count="9900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>December 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.6 mode:remove_FC converted:30.11.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="pbi70346-ntgp-0001"><fn fn-type="funding" id="pbi70346-note-0001"><p>
+<bold>Funding:</bold> This work was supported by the German Research Foundation, DFG, SCHW 634/34 1. National Natural Science Foundation of China, 32150017, 32372775, U22A20499, U23A20213. Elite Youth Program of Chinese Academy of Agricultural Sciences. National Key Research and Development Program of China, 2022YFF1003103.</p></fn></fn-group></notes></front><body id="pbi70346-body-0001"><sec id="pbi70346-sec-0001"><label>1</label><title>Introduction</title><p>Cold stress is among the major environmental factors that significantly impact plant growth and development. In response, plants activate a suite of defence mechanisms spanning molecular to physiological adaptations to mitigate cold stress (Ding et al. <xref rid="pbi70346-bib-0008" ref-type="bibr">2019</xref>; Kidokoro et al. <xref rid="pbi70346-bib-0018" ref-type="bibr">2022</xref>; Wang et al. <xref rid="pbi70346-bib-0039" ref-type="bibr">2024</xref>). Among these responses, the Inducer of CBF Expression (ICE) and its downstream C‐repeat Binding Factors (CBFs) are rapidly induced by cold stress, forming a regulatory module that plays a central role in cold acclimation across various plant species (Shi et al. <xref rid="pbi70346-bib-0032" ref-type="bibr">2018</xref>; Ding et al. <xref rid="pbi70346-bib-0008" ref-type="bibr">2019</xref>; Zhang et al. <xref rid="pbi70346-bib-0052" ref-type="bibr">2021</xref>; Adhikari et al. <xref rid="pbi70346-bib-0001" ref-type="bibr">2022</xref>; Wu et al. <xref rid="pbi70346-bib-0043" ref-type="bibr">2022</xref>). Additionally, protective antioxidant enzymes, such as superoxide dismutase (SOD) and peroxidase (POD), are elevated to reduce oxidative damage caused by cold exposure (Smirnoff and Arnaud <xref rid="pbi70346-bib-0033" ref-type="bibr">2019</xref>; Mittler et al. <xref rid="pbi70346-bib-0027" ref-type="bibr">2022</xref>).</p><p>Beyond these well‐studied responses, emerging studies indicate that plants under cold stress release specific volatile organic compounds (VOCs) that prime enhanced cold tolerance, thereby reducing cold‐induced damage. For example, green leaf volatiles (GLVs) have been shown to protect maize (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Zea mays</italic>
+</styled-content>) seedlings from cold stress (Cofer et al. <xref rid="pbi70346-bib-0007" ref-type="bibr">2018</xref>). In tea plants, cold‐induced nerolidol, geraniol, linalool, and methyl salicylate (MeSA) play crucial roles in priming cold tolerance (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>). Despite this promising progress, the specific VOCs that mediate plant responses to cold stress remain largely unidentified, and the mechanisms through which these VOCs confer cold tolerance are still poorly understood.</p><p>Cold stress is also known to trigger increases in cytosolic Ca<sup>2+</sup> concentration ([Ca<sup>2+</sup>]<sub>cyt</sub>) (Liu et al. <xref rid="pbi70346-bib-0022" ref-type="bibr">2021</xref>; Wang et al. <xref rid="pbi70346-bib-0040" ref-type="bibr">2021</xref>; Zhang et al. <xref rid="pbi70346-bib-0052" ref-type="bibr">2021</xref>; Wu et al. <xref rid="pbi70346-bib-0043" ref-type="bibr">2022</xref>). Various Ca<sup>2+</sup> sensors, including calmodulins (CaMs), calmodulin‐like proteins (CMLs), Ca<sup>2+</sup>‐dependent protein kinases (CDPKs), calcineurin B‐like proteins (CBLs), and their interacting kinases (CIPKs), decode these Ca<sup>2+</sup> signals, forming intricate signalling networks that enable plants to mount specific, robust defence responses (Liu et al. <xref rid="pbi70346-bib-0023" ref-type="bibr">2018</xref>; Luan and Wang <xref rid="pbi70346-bib-0025" ref-type="bibr">2021</xref>; Allan et al. <xref rid="pbi70346-bib-0002" ref-type="bibr">2022</xref>; Ding et al. <xref rid="pbi70346-bib-0009" ref-type="bibr">2022</xref>). Some evidence suggests that Ca<sup>2+</sup> signalling plays a critical role in VOC‐induced defences. For instance, exposure to the GLV (<italic toggle="yes">Z</italic>)‐3‐hexenyl acetate increases cytosolic Ca<sup>2+</sup> flux in tomato plants (Zebelo et al. <xref rid="pbi70346-bib-0051" ref-type="bibr">2012</xref>), while (<italic toggle="yes">E</italic>)‐2‐hexenal promotes cytosolic Ca<sup>2+</sup> transients in Arabidopsis, likely by enhancing reactive oxygen species (ROS) production and activating ROS‐responsive Ca<sup>2+</sup> channels (Asai et al. <xref rid="pbi70346-bib-0004" ref-type="bibr">2009</xref>). Similarly, indole boosts Ca<sup>2+</sup> signalling pathways by upregulating the expression of <italic toggle="yes">CML</italic>, <italic toggle="yes">CDPK</italic>, and <italic toggle="yes">CIPK</italic> genes (Ye et al. <xref rid="pbi70346-bib-0046" ref-type="bibr">2021</xref>). Although the role of Ca<sup>2+</sup> signalling in VOC‐induced defences is increasingly understood, whether Ca<sup>2+</sup> signalling also contributes to VOC‐mediated cold tolerance remains unknown.</p><p>Using transgenic Arabidopsis expressing the GCaMP3 fluorescent protein‐based Ca<sup>2+</sup> sensor (Toyota et al. <xref rid="pbi70346-bib-0036" ref-type="bibr">2018</xref>), Aratani et al. identified two GLVs, (<italic toggle="yes">Z</italic>)‐3‐hexenal and (<italic toggle="yes">E</italic>)‐2‐hexenal, that increase [Ca<sup>2+</sup>]<sub>cyt</sub> in Arabidopsis. They further demonstrated that these volatiles trigger the expression of biotic and abiotic stress‐responsive genes (Aratani et al. <xref rid="pbi70346-bib-0003" ref-type="bibr">2023</xref>). This approach provides a powerful tool for screening and identifying Ca<sup>2+</sup>‐dependent active volatiles, and for investigating the molecular basis of VOC‐mediated signalling mechanisms. However, this advanced system relies heavily on stable transformation for fluorescence reporter generation and on real‐time Ca<sup>2+</sup> imaging, making it challenging to apply in plants that lack stable transformation technology. Furthermore, achieving clear fluorescence imaging is difficult in leaves with thick wax layers, such as in tea plants. Therefore, there is a pressing need for a more practical method that can be broadly applied to non‐transformable plants.</p><p>In this study, using tea plants as a model, we first examined the connections between cold‐induced VOCs, calcium signalling, and cold tolerance. We then developed a real‐time detection system of cellular calcium dynamics in tea cells using a Fluo‐8 dye (Fluo‐8/AM, the acetoxymethyl ester form of Fluo‐8). With this high‐throughput system, we identified active volatiles, including (<italic toggle="yes">E</italic>)‐2‐hexenal, (<italic toggle="yes">Z</italic>)‐3‐hexenol, thymol, and α‐farnesene. Finally, through pharmacological manipulation and reverse genetic approaches, we elucidated the mechanism by which (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol enhance cold tolerance by activating Ca<sup>2+</sup> signalling. Our findings uncover specific VOCs and Ca<sup>2+</sup>‐dependent signalling pathways that can be targeted to improve cold resilience in crops, and offer a feasible method for VOC screening in plants that lack stable transformation capabilities. This research offers a novel framework for understanding the mechanistic role of VOCs in mediating cold tolerance in plants, representing a significant step forward in the development of stress‐resilient agricultural systems in the face of climate challenges.</p></sec><sec sec-type="results" id="pbi70346-sec-0002"><label>2</label><title>Results</title><sec id="pbi70346-sec-0003"><label>2.1</label><title>Calcium Signalling Is Essential for <styled-content style="fixed-case" toggle="no">VOC</styled-content>‐Induced Cold Tolerance in Tea Plants</title><p>To investigate the relationships between VOCs, calcium signalling, and cold tolerance, we first profiled VOCs released by tea plants during the recovery phase following cold treatment. This analysis identified 19 VOCs that significantly increased post‐cold treatment (Figure <xref rid="pbi70346-fig-0001" ref-type="fig">1a</xref>; Table <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>). Among these, geraniol, linalool, and MeSA are known to enhance cold stress resistance in tea plants (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>). This led us to hypothesise that these cold‐induced VOCs may play a regulatory role in tea plant cold tolerance. To test this, healthy tea plants were exposed to the full VOC blend released from cold‐stressed plants, and subsequently subjected to cold stress (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>). Compared to plants exposed to VOCs from unstressed controls, those treated with cold‐induced VOCs exhibited markedly improved cold tolerance, as evidenced by higher maximum quantum efficiency of photosystem II photochemistry (Fv/Fm) (Figure <xref rid="pbi70346-fig-0001" ref-type="fig">1b,c</xref>). Fv/Fm reflects the functional status of photosystem II; higher values indicate less damage caused by cold stress and thus stronger physiological resilience. Additionally, the plants exposed to cold‐induced VOCs gained increased antioxidant enzyme activities of SOD and POD (Figure <xref rid="pbi70346-fig-0001" ref-type="fig">1d,e</xref>).</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Calcium signalling is likely involved in mediating VOC‐induced cold tolerance in tea plants. (a) GC/MS total ion chromatograms of VOCs released during the recovery phase of tea plants following cold stress. For detailed VOC information, see Table <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>. (b) Chlorophyll fluorescence images of tea plants pre‐treated with calcium inhibitors LaCl<sub>3</sub> or EGTA, exposed to VOCs emitted from either control or cold‐stressed plants, and subsequently subjected to cold stress. Fv/Fm is presented using a pseudo‐colour scale ranging from 0 to 1. Higher Fv/Fm values (purple blue colours) indicate less damage to photosystem II caused by cold stress. The experimental design is outlined in Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>. (c–e) Measurements of Fv/Fm (c), SOD activity (d), and POD activity (e) in tea plants pre‐treated with calcium inhibitors LaCl<sub>3</sub> or EGTA, exposed to VOCs emitted from either control or cold‐stressed plants, and subsequently subjected to cold stress (±SE; <italic toggle="yes">n</italic> = 10 plants for c, <italic toggle="yes">n</italic> = 6 plants for d and e). Data points represent individual replicates. Different letters indicate significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's HSD post hoc test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PBI-23-5833-g002.jpg"/></fig><p>Calcium signalling has been previously shown to respond to VOCs (Asai et al. <xref rid="pbi70346-bib-0004" ref-type="bibr">2009</xref>; Zebelo et al. <xref rid="pbi70346-bib-0051" ref-type="bibr">2012</xref>; Ye et al. <xref rid="pbi70346-bib-0046" ref-type="bibr">2021</xref>; Aratani et al. <xref rid="pbi70346-bib-0003" ref-type="bibr">2023</xref>). To determine whether calcium signalling is involved in VOC‐induced cold tolerance in tea plants, we pre‐treated plants with LaCl<sub>3</sub> and EGTA, inhibitors that block calcium channels and chelate calcium, respectively. To exclude potential negative effects of these inhibitors on tea plants, we first treated plants with LaCl<sub>3</sub> or EGTA alone and then evaluated their impact on VOC‐induced cold responses under both cold stress and ambient conditions. The results showed that treatment with these inhibitors alone had no significant effect on Fv/Fm or on the activities of SOD and POD (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S2</xref>), suggesting that the inhibitors themselves did not adversely affect key physiological parameters in tea plants. However, pre‐treatment with LaCl<sub>3</sub> or EGTA substantially reduced VOC‐induced cold tolerance, as evidenced by significant decreases in Fv/Fm and the activities of SOD and POD following cold exposure (Figure <xref rid="pbi70346-fig-0001" ref-type="fig">1b–e</xref>). Furthermore, under non‐stress conditions, the VOC‐induced increases in SOD and POD activities were also significantly suppressed by calcium inhibition, whereas Fv/Fm remained unchanged (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S3</xref>). These results indicate that calcium signalling is likely involved in mediating VOC‐induced cold tolerance in tea plants.</p></sec><sec id="pbi70346-sec-0004"><label>2.2</label><title>Real‐Time Detection of Cellular Calcium Dynamics in Tea Leaf Cells Using Fluo‐8</title><p>To assess the responsiveness of calcium signalling to VOCs, we developed a method to detect real‐time changes in cellular calcium levels. Given limitations in stable transgenic technology for tea plants, direct observation of calcium‐sensitive fluorescence signals from transgenic lines is not feasible. Instead, we utilised tea leaf protoplasts as a detection system (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S4</xref>), applying the calcium‐sensitive fluorescent dye Fluo‐8 to monitor Ca<sup>2+</sup> dynamics. We first optimised Fluo‐8 concentrations for signal detection. Fluorescence intensity was comparable to control levels at 0.5 and 1 μM, but increased markedly at 5 μM, with even stronger signals observed at 25 and 50 μM (Figure <xref rid="pbi70346-fig-0002" ref-type="fig">2a,b</xref>). To balance sensitivity and minimise background fluorescence, we selected 5 μM Fluo‐8 for subsequent experiments.</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Real‐time detection of cellular Ca<sup>2+</sup> dynamics in tea leaf cells using Fluo‐8 dye under different stress conditions. (a) Confocal imaging of background [Ca<sup>2+</sup>]<sub>cyt</sub> fluorescence (<italic toggle="yes">F</italic>
+<sub>0</sub>) in tea protoplast loaded with different concentrations of Fluo‐8. Green fluorescence signals are presented using a pseudo‐colour scale to indicate the cytosolic Ca<sup>2+</sup> levels. (b) Quantification of fluorescence intensity in protoplasts treated with different Fluo‐8 concentrations presented in (a) (±SD; <italic toggle="yes">n</italic> = 30 protoplast cells). Asterisks indicate significant differences compared to the control (0 μM Fluo‐8) (**<italic toggle="yes">p</italic> &lt; 0.01, Student's <italic toggle="yes">t</italic>‐test). (c) Time‐course quantification of [Ca<sup>2+</sup>]<sub>cyt</sub> dynamics in tea protoplasts subjected to cold (0°C), salt (0.5 M NaCl), and hyper‐osmotic stress (1 M sorbitol). Luminescence was recorded at 1‐s intervals using a multimode microplate reader (±SE; <italic toggle="yes">n</italic> = 8 replicates). The red arrow indicates the time point of reagent addition and reaction initiation. The relative fluorescence intensity, calculated as (<italic toggle="yes">F–F</italic>
+<sub>0</sub>)/<italic toggle="yes">F</italic>
+<sub>0</sub>, was determined by normalising the fluorescence intensity at each time point (<italic toggle="yes">F</italic>) to the baseline fluorescence intensity (<italic toggle="yes">F</italic>
+<sub>0</sub>). (d) Comparison of the maximal Ca<sup>2+</sup> fluorescence intensity under each stress treatment shown in (c). Different letters indicate statistically significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's H‐SD post hoc test). (e) Confocal imaging of [Ca<sup>2+</sup>]<sub>cyt</sub> in protoplasts under cold (0°C), salt (0.5 M NaCl), and hyper‐osmotic stress (1 M sorbitol). Fluorescence is scaled by pseudo‐colour. (f) Quantification of relative Ca<sup>2+</sup> fluorescence intensity from (e). Asterisks indicate significant differences between the treatment and control at each time point (**<italic toggle="yes">p</italic> &lt; 0.01, Student's <italic toggle="yes">t</italic>‐test). (g) Comparison of the maximal Ca<sup>2+</sup> fluorescence intensity changes under different stress conditions shown in (e). Different letters indicate significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's HSD post hoc test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PBI-23-5833-g001.jpg"/></fig><p>To validate this Ca<sup>2+</sup> detection system, we combined Fluo‐8 with a fully automated fluorescence microplate reader capable of high‐frequency acquisition (1‐s intervals). Tea protoplasts were exposed to three abiotic stressors: cold (0°C), salt (0.5 M NaCl), and hyper‐osmotic stress (1 M sorbitol), all of which are known to rapidly elevate cytosolic Ca<sup>2+</sup> levels (Yuan et al. <xref rid="pbi70346-bib-0050" ref-type="bibr">2014</xref>; Ma et al. <xref rid="pbi70346-bib-0026" ref-type="bibr">2015</xref>; Jiang et al. <xref rid="pbi70346-bib-0012" ref-type="bibr">2019</xref>). Each treatment triggered a rapid rise in [Ca<sup>2+</sup>]<sub>cyt</sub> to a peak within seconds, followed by a gradual return to baseline levels (Figure <xref rid="pbi70346-fig-0002" ref-type="fig">2c</xref>), consistent with previous reports (Yuan et al. <xref rid="pbi70346-bib-0050" ref-type="bibr">2014</xref>; Ma et al. <xref rid="pbi70346-bib-0026" ref-type="bibr">2015</xref>; Jiang et al. <xref rid="pbi70346-bib-0012" ref-type="bibr">2019</xref>). These stress‐induced Ca<sup>2+</sup> transients were significantly attenuated by pre‐treatment with calcium inhibitors LaCl<sub>3</sub> or EGTA (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S5</xref>), confirming the Ca<sup>2+</sup>‐specific nature of the observed signals. Notably, the fluorescence intensity change was significantly higher in NaCl‐treated cells than in sorbitol‐treated cells at equivalent osmolality, indicating that NaCl's ionic effect may further elevate [Ca<sup>2+</sup>]<sub>cyt</sub> (Figure <xref rid="pbi70346-fig-0002" ref-type="fig">2c,d</xref>) (Jiang et al. <xref rid="pbi70346-bib-0012" ref-type="bibr">2019</xref>; Pei et al. <xref rid="pbi70346-bib-0029" ref-type="bibr">2022</xref>). This difference was readily and reproducibly detected by our Fluo‐8‐based system, highlighting its sensitivity and reliability in distinguishing nuanced Ca<sup>2+</sup> responses under varying stress conditions.</p><p>To complement the real‐time, high‐frequency acquisition of Ca<sup>2+</sup> dynamics obtained via fluorescence microplate assays, we also employed confocal laser scanning microscopy to visualise calcium fluorescence intensity under the aforementioned stress treatments at defined time points, providing intuitive and supportive confirmation of the observed Ca<sup>2+</sup> dynamics (Figure <xref rid="pbi70346-fig-0002" ref-type="fig">2e–g</xref>). Collectively, these results demonstrate that our Fluo‐8‐based detection system enables accurate, real‐time monitoring of [Ca<sup>2+</sup>]<sub>cyt</sub> dynamics in tea protoplasts in response to diverse stresses, laying the foundation for subsequent analyses of VOC‐triggered calcium signalling.</p></sec><sec id="pbi70346-sec-0005"><label>2.3</label><title>Screening of Cold Stress‐Induced Volatiles Using a Fluo‐8 Detection System</title><p>To assess the Fluo‐8 detection system's effectiveness for capturing VOC‐induced calcium responses, we monitored the [Ca<sup>2+</sup>]<sub>cyt</sub> changes in tea leaf protoplast cells in response to three known VOCs: eugenol, geraniol, and MeSA, each previously reported to enhance cold tolerance in tea plants (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>). Luminescence was recorded at 1‐min intervals using a multimode microplate reader. All three VOCs exhibited similar calcium response profiles, characterised by a gradual increase in [Ca<sup>2+</sup>]<sub>cyt</sub> that peaked and subsequently declined (Figure <xref rid="pbi70346-fig-0003" ref-type="fig">3a–c</xref>). Additionally, we also performed confocal laser scanning microscopy at 0, 10, 30, 60, and 120 min post‐treatment. The fluorescence imaging confirmed a comparable trend (Figure <xref rid="pbi70346-fig-0003" ref-type="fig">3h,i</xref>). Notably, the timing of the peak responses varied among the VOCs: eugenol and MeSA induced a rapid calcium peak shortly after treatment, whereas geraniol induced a delayed peak at approximately 60 min. These results indicate that individual VOCs trigger distinct calcium signatures, demonstrating the system's sensitivity and reliability for identifying candidate functional volatiles.</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Effects of cold stress‐induced volatiles on Ca<sup>2+</sup> dynamics in tea leaf protoplasts. (a–g) Time‐course quantification of [Ca<sup>2+</sup>]<sub>cyt</sub> dynamics in tea protoplasts treated with individual cold‐induced volatiles: Eugenol (a), geraniol (b), MeSA (c), 1‐hexanol (d), hexyl acetate (e), (<italic toggle="yes">Z</italic>)‐3‐hexenol (f) and thymol (g). Fluo‐8 dye was used for detection, and DMSO served as the negative control. Luminescence was recorded at 1‐min intervals using a multimode microplate reader (±SE, <italic toggle="yes">n</italic> = 4 replicates). The relative fluorescence intensity, calculated as (<italic toggle="yes">F–F</italic>
+<sub>0</sub>)/<italic toggle="yes">F</italic>
+<sub>0</sub>, was determined by normalising the fluorescence intensity at each time point (<italic toggle="yes">F</italic>) to the baseline fluorescence intensity (<italic toggle="yes">F</italic>
+<sub>0</sub>). The red arrow indicates the time point of reagent addition and reaction initiation. (h) Confocal imaging of [Ca<sup>2+</sup>]<sub>cyt</sub> in protoplasts treated with 0.01 μM of geraniol, eugenol, or MeSA. [Ca<sup>2+</sup>]<sub>cyt</sub> is displayed using a pseudo‐colour scale. (i) Quantification of Ca<sup>2+</sup> relative fluorescence intensity from (h) (±SE; <italic toggle="yes">n</italic> = 30 protoplast cells). (j) Confocal imaging of [Ca<sup>2+</sup>]<sub>cyt</sub> in protoplasts treated with 0.01 μM of 1‐hexanol, hexyl acetate, (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol. (k) Quantification of Ca<sup>2+</sup> relative fluorescence intensity from (j) (±SE; <italic toggle="yes">n</italic> = 30 protoplast cells). Relative fluorescence intensity was calculated as described above. Asterisks indicate significant differences between the treatment and control at the corresponding time points (**<italic toggle="yes">p</italic> &lt; 0.01, Student's <italic toggle="yes">t</italic>‐test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PBI-23-5833-g007.jpg"/></fig><p>Following this validation, we screened ten of the 19 cold‐induced VOCs from tea plants using the Fluo‐8 system: (<italic toggle="yes">E</italic>)‐2‐hexenal, (<italic toggle="yes">Z</italic>)‐3‐hexenol, 1‐hexanol, (<italic toggle="yes">E</italic>)‐3‐hexenyl acetate, hexyl acetate, 1,2,6‐hexanetriol, nonanal, (<italic toggle="yes">Z</italic>)‐3‐hexenyl 3‐methylbutanoate, thymol, and α‐farnesene. Among these, four VOCs, (<italic toggle="yes">Z</italic>)‐3‐hexenol, thymol, (<italic toggle="yes">E</italic>)‐2‐hexenal, and α‐farnesene, elicited significant increases in [Ca<sup>2+</sup>]<sub>cyt</sub> (Figures <xref rid="pbi70346-fig-0003" ref-type="fig">3d–g</xref> and <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S6</xref>). Based on their chemical classification, (<italic toggle="yes">Z</italic>)‐3‐hexenol and (<italic toggle="yes">E</italic>)‐2‐hexenal are GLVs, while thymol and α‐farnesene are terpenoids. To ensure representative coverage of both compound classes and comparable calcium signalling activity, we selected (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol for further calcium imaging analysis. Additionally, 1‐hexanol and hexyl acetate were included as potential negative controls. Protoplasts treated with (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol showed gradual increases in Ca<sup>2+</sup> fluorescence, peaking before returning to baseline, with (<italic toggle="yes">Z</italic>)‐3‐hexenol peaking at approximately 10 min while thymol at around 30 min. As expected, 1‐hexanol and hexyl acetate did not significantly affect Ca<sup>2+</sup> fluorescence (Figure <xref rid="pbi70346-fig-0003" ref-type="fig">3j,k</xref>). Additionally, pre‐treatment with the calcium inhibitors LaCl<sub>3</sub> or EGTA significantly suppressed calcium responses to (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S7</xref>), further confirming that the observed fluorescence changes reflect VOC‐induced calcium signalling. These findings indicate that specific cold‐induced VOCs can trigger distinct [Ca<sup>2+</sup>]<sub>cyt</sub> fluctuations in tea protoplasts, supporting their potential role in enhancing cold tolerance.</p></sec><sec id="pbi70346-sec-0006"><label>2.4</label><title>[Ca<sup>2+</sup>]<sub>cyt</sub>‐Responsive <styled-content style="fixed-case" toggle="no">VOCs</styled-content> Enhance Cold Tolerance in Tea Plants</title><p>As demonstrated above, [Ca<sup>2+</sup>]<sub>cyt</sub> is responsive to (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol but not to 1‐hexanol or hexyl acetate. To assess the ability of these volatiles to improve cold stress tolerance, we exposed tea plants to these compounds at concentrations matching those naturally released by tea plants under cold stress (Figures <xref rid="pbi70346-fig-0001" ref-type="fig">1a</xref> and <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S8</xref>). After exposure, the plants were subjected to −5°C in controlled incubators. Plants treated with (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol showed significantly higher Fv/Fm values compared to those treated with 1‐hexanol, hexyl acetate, or the control group, indicating less damage of photosynthetic system under cold stress (Figure <xref rid="pbi70346-fig-0004" ref-type="fig">4a,b</xref>). Additionally, antioxidant enzyme activities (SOD and POD) were significantly elevated in the (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol groups, reflecting enhanced oxidative stress management (Figure <xref rid="pbi70346-fig-0004" ref-type="fig">4c,d</xref>).</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>[Ca<sup>2+</sup>]<sub>cyt</sub>‐responsive volatiles enhance cold tolerance in tea plants. (a) Chlorophyll fluorescence images of tea plants exposed to 1‐hexanol, hexyl acetate, (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol and subsequently subjected to cold stress. DMSO was used as a negative control. Fv/Fm is presented using a pseudo‐colour scale ranging from 0 to 1. Higher Fv/Fm values (purple blue colours) indicate less damage to photosystem II caused by cold stress. (b–d) Measurements of Fv/Fm (b), SOD activity (c), and POD activity (d) in tea plants treated with DMSO, 1‐hexanol, hexyl acetate, (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol and subsequently subjected to cold stress (±SE; <italic toggle="yes">n</italic> = 10 plants for Fv/Fm, <italic toggle="yes">n</italic> = 6 plants for SOD and POD activity). Data points represent individual replicates. Different letters indicate significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's HSD post hoc test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="PBI-23-5833-g004.jpg"/></fig><p>To determine whether these physiological changes were specific to cold conditions, measured the same parameters in plants exposed to volatiles without subsequent cold treatment. While Fv/Fm remained unaffected, SOD and POD activities were significantly elevated in the (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol groups but not in the 1‐hexanol or hexyl acetate treatments (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S9</xref>). This indicates that (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol may prime the antioxidant system even in the absence of cold stress. Together, these results demonstrate that the [Ca<sup>2+</sup>]<sub>cyt</sub>‐responsive volatiles (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol can effectively increase cold tolerance in tea plants, potentially through improved ROS‐scavenging capacity and preservation of photosynthetic function.</p></sec><sec id="pbi70346-sec-0007"><label>2.5</label><title>Calcium Signalling Is Required for (<italic toggle="no">Z</italic>)‐3‐Hexenol and Thymol‐Enhanced Cold Tolerance</title><p>To investigate the role of calcium signalling in (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐enhanced cold tolerance, we pre‐treated tea plants with the calcium inhibitors LaCl<sub>3</sub> or EGTA before exposing them to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol, and then subjected to cold stress. Plants pre‐treated with these inhibitors exhibited significantly lower Fv/Fm values compared to untreated plants, indicating reduced cold tolerance (Figure <xref rid="pbi70346-fig-0005" ref-type="fig">5a,b</xref>). Similarly, antioxidant enzyme activities (SOD and POD) were significantly reduced in the LaCl<sub>3</sub> and EGTA pre‐treated groups (Figure <xref rid="pbi70346-fig-0005" ref-type="fig">5c,d</xref>). In addition, the expression of cold‐responsive genes <italic toggle="yes">CsICE1</italic>, <italic toggle="yes">CsCBF1</italic>, and Cs<italic toggle="yes">CBF2</italic>, which was significantly upregulated following exposure to (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol, was markedly reduced in the presence of LaCl<sub>3</sub> and EGTA after cold stress treatment (Figure <xref rid="pbi70346-fig-0005" ref-type="fig">5e–g</xref>), supporting the involvement of calcium signalling in volatile‐induced gene expression. These findings demonstrate the critical role of calcium signalling in converting cold‐induced VOC signals into enhanced cold tolerance in tea plants.</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Calcium is crucial for (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐induced cold tolerance in tea plants. (a) Chlorophyll fluorescence images of tea plants pre‐treated with LaCl<sub>3</sub> or EGTA, then exposed to DMSO, 0.01 μM (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol, followed by cold stress. Fv/Fm is presented using a pseudo‐colour scale ranging from 0 to 1. Higher Fv/Fm values (purple blue colours) indicate less damage to photosystem II caused by cold stress. (b–d) Measurements of Fv/Fm (b), SOD activity (c), and POD activity (d) in tea plants pre‐treated with LaCl<sub>3</sub> or EGTA, then exposed to DMSO, 0.01 μM (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol, and subjected to cold stress (± SE; <italic toggle="yes">n</italic> = 10 plants for Fv/Fm, <italic toggle="yes">n</italic> = 6 plants for SOD and POD activity). (e–g) Relative expression levels of cold‐responsive genes <italic toggle="yes">CsICE1</italic> (e), <italic toggle="yes">CsCBF1</italic> (f), and <italic toggle="yes">CsCBF2</italic> (g) in tea plants pre‐treated with LaCl<sub>3</sub> or EGTA, then exposed to DMSO, 0.01 μM (<italic toggle="yes">Z</italic>)‐3‐hexenol, or thymol, and subjected to cold stress (±SE; <italic toggle="yes">n</italic> = 3 plants). Data points represent individual replicates. Different letters indicate significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's HSD post hoc test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="PBI-23-5833-g003.jpg"/></fig></sec><sec id="pbi70346-sec-0008"><label>2.6</label><title>
+<styled-content style="fixed-case" toggle="no">CsCDPK4</styled-content> Translates (<italic toggle="no">Z</italic>)‐3‐Hexenol‐ and Thymol‐Induced Calcium Signals Into Cold Tolerance</title><p>Among the major classes of plant Ca<sup>2+</sup> sensors, including CaMs, CMLs, CBLs/CIPKs, and CDPKs, only CDPKs function both as direct Ca<sup>2+</sup> sensors and as signal transduction effectors, enabling the rapid conversion of Ca<sup>2+</sup> signatures into appropriate downstream responses (Yip Delormel and Boudsocq <xref rid="pbi70346-bib-0048" ref-type="bibr">2019</xref>; Ding et al. <xref rid="pbi70346-bib-0009" ref-type="bibr">2022</xref>; Yang et al. <xref rid="pbi70346-bib-0044" ref-type="bibr">2022</xref>). To further elucidate the role of calcium signalling in VOC‐induced cold tolerance, we selected eight significantly upregulated calcium signalling genes from a pool of fourteen cold‐responsive <italic toggle="yes">CDPK</italic> candidates identified through transcriptome analysis (Table <xref rid="pbi70346-supitem-0002" ref-type="supplementary-material">S2</xref>). We then examined their expression following VOC exposure. Among these eight cold‐inducible <italic toggle="yes">CsCDPK</italic> genes, only <italic toggle="yes">CsCDPK4</italic> showed significantly increased expression following exposure to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol. Notably, this effect was attenuated when plants were pre‐treatment with the calcium inhibitors LaCl<sub>3</sub> and EGTA (Figure <xref rid="pbi70346-fig-0006" ref-type="fig">6a</xref>).</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>CsCDPK4 is essential for mediating (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐induced cold tolerance in tea plants. (a) Heatmap of <italic toggle="yes">CDPK</italic>s' gene expression in tea plants exposed to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol after pre‐treatment with LaCl<sub>3</sub> or EGTA. The colour scale represents gene expression as log<sub>2</sub>(VOC vs. Control). Data are shown as the mean of three independent experiments. For the full dataset, see Table <xref rid="pbi70346-supitem-0002" ref-type="supplementary-material">S2</xref>. (b) Chlorophyll fluorescence images of control (s‐ODN) and <italic toggle="yes">CsCDPK4</italic>‐silenced (as<italic toggle="yes">‐cdpk4</italic>) tea plants exposed to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol and subsequently subjected to cold stress. Fv/Fm is scaled by pseudo‐colour. (c–e) Measurements of Fv/Fm (c), SOD activity (d), and POD activity (e) in tea plants exposed to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol and subsequently subjected to cold stress (±SE; <italic toggle="yes">n</italic> = 10 plants for Fv/Fm, <italic toggle="yes">n</italic> = 6 plants for SOD and POD activity). (f–h) Relative expression levels of cold‐responsive genes <italic toggle="yes">CsICE1</italic> (f), <italic toggle="yes">CsCBF1</italic> (g), and <italic toggle="yes">CsCBF2</italic> (h) in control (s‐ODN) and <italic toggle="yes">CsCDPK4</italic>‐silenced (as<italic toggle="yes">‐cdpk4</italic>) tea plants exposed to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol and subsequently subjected to cold stress (±SE; <italic toggle="yes">n</italic> = 3 plants). Data points represent individual replicates. Different letters indicate significant differences at <italic toggle="yes">p</italic> &lt; 0.05 (two‐way ANOVA with Tukey's HSD post hoc test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="PBI-23-5833-g005.jpg"/></fig><p>Using antisense oligonucleotide (as‐ODN) primers, we effectively silenced <italic toggle="yes">CsCDPK4</italic> in tea plants without affecting the expression of other homologous genes (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S10</xref>). Silencing <italic toggle="yes">CsCDPK4</italic> abolished the cold tolerance effects induced by (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol, as shown by reduced Fv/Fm values as well as SOD and POD activities (Figure <xref rid="pbi70346-fig-0006" ref-type="fig">6b–e</xref>). Additionally, the expression of cold‐responsive genes, including <italic toggle="yes">CsICE1</italic>, <italic toggle="yes">CsCBF1</italic>, and <italic toggle="yes">CsCBF2</italic>, was significantly lower in <italic toggle="yes">CsCDPK4</italic>‐silenced plants compared to controls, both under control and cold stress conditions (Figures <xref rid="pbi70346-fig-0006" ref-type="fig">6f–h</xref> and <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S11</xref>). These results underscore <italic toggle="yes">CsCDPK4</italic>'s role as a critical decoder of Ca<sup>2+</sup> signals initiated by cold‐induced volatiles, effectively translating these signals into cold resistance responses. This highlights the importance of calcium signalling in mediating VOC perception and activating cold stress defence pathways in tea plants.</p></sec></sec><sec sec-type="discussion" id="pbi70346-sec-0009"><label>3</label><title>Discussion</title><p>Recent evidence suggests that cold‐induced VOCs enhance plant cold tolerance, yet the specific functional VOCs and their underlying mechanisms remain poorly understood (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>; Jin, Zhao, Jing, Wang, et al. <xref rid="pbi70346-bib-0014" ref-type="bibr">2023</xref>). In this study, we addressed these key knowledge gaps by developing a real‐time calcium detection system in tea protoplasts and systematically investigating the interplay between cold‐induced VOCs, calcium signalling, and cold resistance. Below, we discuss the significance and implications of our findings.</p><p>First, our study bridges critical gaps in understanding the functional roles of cold‐induced VOCs and the mechanisms by which they confer cold tolerance. Consistent with previous reports (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>), we observed that cold stress significantly increases the release of VOCs such as nerolidol, geraniol, linalool, and MeSA, which enhance cold tolerance in tea plants. However, earlier studies did not elucidate how these VOCs confer cold resistance at the molecular level. Although emerging evidence links VOC‐induced resistance with calcium signalling (Ye et al. <xref rid="pbi70346-bib-0046" ref-type="bibr">2021</xref>; Upadhyay et al. <xref rid="pbi70346-bib-0037" ref-type="bibr">2025</xref>), the causal relationship among cold‐induced VOCs, Ca<sup>2+</sup> signalling, and cold resistance has remained unclear.</p><p>Through pharmacological inhibition, we demonstrated that calcium signalling is indispensable for the cold resistance conferred by cold stress‐induced VOCs. Using a combination of high‐throughput calcium detection and genetic approaches, we identified (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol as key functional VOCs that activate calcium signalling and enhance cold stress adaptation. These VOCs increase the expression of cold‐responsive genes and boost antioxidant enzyme activities, including SOD and POD through activation of calcium signalling, ultimately resulting in enhanced cold tolerance.</p><p>The functional roles of (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol extend beyond cold tolerance. (<italic toggle="yes">Z</italic>)‐3‐hexenol has previously been shown to enhance drought tolerance in tea plants and herbivore resistance in various plant species (Engelberth et al. <xref rid="pbi70346-bib-0010" ref-type="bibr">2004</xref>; Wang et al. <xref rid="pbi70346-bib-0038" ref-type="bibr">2015</xref>; Jing et al. <xref rid="pbi70346-bib-0017" ref-type="bibr">2019</xref>; Jin, Zhao, Jing, Wang, et al. <xref rid="pbi70346-bib-0014" ref-type="bibr">2023</xref>; Sugimoto et al. <xref rid="pbi70346-bib-0034" ref-type="bibr">2023</xref>). Thymol is known to mitigate cadmium stress in tobacco seedlings and confer salt stress tolerance in rice (Ye et al. <xref rid="pbi70346-bib-0047" ref-type="bibr">2016</xref>; Cheng et al. <xref rid="pbi70346-bib-0006" ref-type="bibr">2020</xref>). Our findings expand the functional repertoire of these VOCs, demonstrating their role in enhancing resilience to cold stress.</p><p>Second, we identified <italic toggle="yes">CsCDPK4</italic> as a key mediator in this process, underscoring the pivotal role of CDPKs in decoding (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐induced calcium signals. CDPK4 homologues in other plant species are well‐documented mediators of abiotic and biotic stresses. For instance, CDPK29 has been shown to mediate thermotolerance and immunity to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Ralstonia solanacearum</italic>
+</styled-content> in pepper (Yang et al. <xref rid="pbi70346-bib-0044" ref-type="bibr">2022</xref>), while CPK28 positively regulates plant responses to cold stress in Arabidopsis (Ding et al. <xref rid="pbi70346-bib-0009" ref-type="bibr">2022</xref>). In our study, <italic toggle="yes">CsCDPK4</italic> expression was significantly induced by exposure to (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol. Silencing <italic toggle="yes">CsCDPK4</italic> abolished the cold tolerance effects of these VOCs, reduced antioxidant enzyme activities, and suppressed the expression of cold‐responsive genes, including <italic toggle="yes">CsICE1</italic>, <italic toggle="yes">CsCBF1</italic>, and <italic toggle="yes">CsCBF2</italic>. However, the observation that (<italic toggle="yes">Z</italic>)‐3‐hexenol‐ and thymol‐induced <italic toggle="yes">CsICE1</italic> expression was not completely abolished in <italic toggle="yes">CsCDPK4</italic>‐silenced plants suggests that other calcium signalling components may also contribute to this process (Jing et al. <xref rid="pbi70346-bib-0016" ref-type="bibr">2021</xref>; Ye et al. <xref rid="pbi70346-bib-0046" ref-type="bibr">2021</xref>; Jiao et al. <xref rid="pbi70346-bib-0013" ref-type="bibr">2022</xref>; Jin, Zhao, Jing, Zhang, et al. <xref rid="pbi70346-bib-0015" ref-type="bibr">2023</xref>). Future studies involving transcriptomic profiling of tea plants treated with (<italic toggle="yes">Z</italic>)‐3‐hexenol or thymol under cold stress may help uncover the downstream regulatory cascades triggered by volatile perception. A more complete understanding of the crosstalk between VOC signalling and calcium‐mediated pathways would significantly advance our knowledge of cold stress responses. Nevertheless, our findings firmly establish CsCDPK4 as a critical node in the signalling cascade, translating (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐triggered calcium dynamics into physiological adaptations that bolster cold resistance. This discovery opens avenues for targeted genetic manipulation to enhance stress resilience in tea and other economically important crops.</p><p>Third, we demonstrated that the cold‐induced volatiles (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol significantly enhance cold tolerance in tea plants by triggering cytosolic Ca<sup>2+</sup> elevation. Other volatiles, including eugenol, geraniol, and MeSA, also induced Ca<sup>2+</sup> influx in tea protoplasts and have been associated with improved cold resistance (Zhao, Wang, et al. <xref rid="pbi70346-bib-0054" ref-type="bibr">2020</xref>; Zhao et al. <xref rid="pbi70346-bib-0053" ref-type="bibr">2022</xref>), further supporting a role for calcium signalling in VOC‐mediated responses. In contrast, 1‐hexanol and hexyl acetate, which did not elicit detectable Ca<sup>2+</sup> signals, failed to enhance cold tolerance, underscoring a strong correlation between VOC‐induced Ca<sup>2+</sup> signalling and cold acclimation. It is worth noting that (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol elicited stronger Ca<sup>2+</sup> transients than eugenol, geraniol, and MeSA in our assays, suggesting that these VOCs may exert a more potent protective effect against cold damage, warranting further investigation. Nonetheless, we acknowledge that not all cold‐induced VOCs triggered measurable Ca<sup>2+</sup> signals, suggesting that some may operate through Ca<sup>2+</sup>‐independent mechanisms. Alternative pathways, such as ROS accumulation, mitogen‐activated protein kinase (MAPK) cascades, or hormonal signalling via abscisic acid (ABA) and jasmonic acid (JA), have been implicated in plant stress responses and may be activated by specific VOCs (Zhao, Zhang, et al. <xref rid="pbi70346-bib-0055" ref-type="bibr">2020</xref>; Zhao et al. <xref rid="pbi70346-bib-0053" ref-type="bibr">2022</xref>; Chen et al. <xref rid="pbi70346-bib-0005" ref-type="bibr">2023</xref>; Jiang et al. <xref rid="pbi70346-bib-0011" ref-type="bibr">2023</xref>; Payá et al. <xref rid="pbi70346-bib-0028" ref-type="bibr">2023</xref>). A deeper understanding of these distinct or converging mechanisms could offer broader insights into VOC‐mediated stress adaptation in tea plants and other species.</p><p>Finally, while limited studies have reported on calcium fluorescence staining in living cells (Yang et al. <xref rid="pbi70346-bib-0045" ref-type="bibr">2023</xref>), we established a Fluo‐8‐based calcium detection system that enables real‐time monitoring of cytoplasmic calcium dynamics in tea protoplasts. This system proved highly effective in distinguishing functional VOCs based on their ability to trigger specific [Ca<sup>2+</sup>]<sub>cyt</sub> responses, providing a robust platform for investigating VOC signalling. By overcoming the limitations of traditional fluorescence protein‐based calcium sensors (Aratani et al. <xref rid="pbi70346-bib-0003" ref-type="bibr">2023</xref>), this method makes calcium imaging accessible to non‐transformable plants like tea. Similar approaches using alternative fluorescent probes, such as fluo‐8/AM, fluo‐4/AM, and Rhod‐2/AM, have been employed to detect cytosolic calcium in various plant species, including apple (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Malus domestica</italic>
+</styled-content>) (Qiu et al. <xref rid="pbi70346-bib-0030" ref-type="bibr">2020</xref>), wheat (Lindberg et al. <xref rid="pbi70346-bib-0021" ref-type="bibr">2012</xref>), <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Pyrus pyrifolia</italic>
+</styled-content> (Qu et al. <xref rid="pbi70346-bib-0031" ref-type="bibr">2016</xref>) and other plants (Suwińska et al. <xref rid="pbi70346-bib-0035" ref-type="bibr">2017</xref>). In our study, we opted for Fluo‐8/AM due to its higher sensitivity compared to its predecessor, Fluo‐3/AM and Fluo‐4/AM. Fluo‐8/AM efficiently enters protoplasts, allowing us to accurately detect calcium fluorescence in resting cells, optimise treatment concentrations, and monitor the real‐time calcium fluctuations triggered by environmental factors and volatile compounds. Using this system, we systematically screened for cold‐induced VOCs and identify novel compounds, (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol, that strongly enhance cold tolerance. Beyond VOCs, the system also detected calcium signalling responses to cold, hyper‐osmotic, and salt stress, suggesting its potential application in identifying other stress factors that trigger calcium signalling (Jiang et al. <xref rid="pbi70346-bib-0012" ref-type="bibr">2019</xref>; Laohavisit et al. <xref rid="pbi70346-bib-0020" ref-type="bibr">2020</xref>; Wu et al. <xref rid="pbi70346-bib-0042" ref-type="bibr">2020</xref>). However, this system relies on protoplast isolation, a process that may alter cellular physiology and potentially influence calcium signalling responses. Future advancements should aim to develop methods for tissue‐wide or systemic calcium imaging in intact plants to better replicate in vivo conditions. Such improvements could extend the utility of this system to broader applications in plant stress biology.</p><p>In summary, tea plants release specific VOC blends under cold stress, and some of these VOCs, such as (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol, activate cellular calcium signalling, including [Ca<sup>2+</sup>]<sub>cyt</sub> fluctuations and <italic toggle="yes">CsCDPK4</italic> expression. This activation enhances the expression of cold stress‐related genes (<italic toggle="yes">CsICE1</italic>, <italic toggle="yes">CsCBF1</italic>, and <italic toggle="yes">CsCBF2</italic>) and promotes the activities of protective antioxidant enzymes (SOD and POD), resulting in increased tolerance to cold stress (Figure <xref rid="pbi70346-fig-0007" ref-type="fig">7</xref>). Our findings not only advance the understanding of cold‐induced VOCs, but also provide a mechanistic framework linking VOC perception, calcium signalling, and stress tolerance. Integrating chemical ecology with calcium signalling offers novel insights into plant adaptation strategies and presents promising opportunities for improving agricultural sustainability in the face of climate change.</p><fig position="float" fig-type="FIGURE" id="pbi70346-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Proposed model illustrating how cold‐induced (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol enhance cold tolerance in tea plants. Cold‐induced volatile organic compounds (VOCs), such as (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol, are perceived by tea plants and trigger increases in cytosolic Ca<sup>2+</sup> concentration ([Ca<sup>2+</sup>]<sub>cyt</sub>). This calcium signal activates the Ca<sup>2+</sup> sensor protein CsCDPK4, which in turn induces the expression of cold‐responsive genes, including <italic toggle="yes">CsICE1</italic>, <italic toggle="yes">CsCBF1</italic>, and <italic toggle="yes">CsCBF2</italic>, and enhances the activities of antioxidant enzymes such as SOD and POD. Together, these responses contribute to improved cold tolerance in tea plants.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="PBI-23-5833-g006.jpg"/></fig></sec><sec sec-type="materials-and-methods" id="pbi70346-sec-0010"><label>4</label><title>Materials and Methods</title><sec id="pbi70346-sec-0011"><label>4.1</label><title>Plant Materials</title><p>Tender shoots of tea plants (<italic toggle="yes">
+<styled-content style="fixed-case" toggle="no">C. sinensis var. sinensis</styled-content> cv</italic>. ‘shuchazao’) at least five years old were collected from the Nongcuiyuan tea plantation of Anhui Agriculture University (Hefei, China). For protoplast isolation, the complete, healthy, and tender 2nd leaf (2 L) and 3rd leaf (3 L) blades (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S4</xref>) were picked and surface sterilised with 75% alcohol for the following experiments. Plant samples with one bud and two leaves were collected to measure cold stress resistance.</p></sec><sec id="pbi70346-sec-0012"><label>4.2</label><title>
+<styled-content style="fixed-case" toggle="no">VOCs</styled-content> Exposure and Cold Stress Treatment in Tea Plants</title><sec id="pbi70346-sec-0013"><label>4.2.1</label><title>
+<styled-content style="fixed-case" toggle="no">VOCs</styled-content> Exposure Experiment</title><p>To investigate the regulatory role of cold‐induced VOCs in cold tolerance, a full VOC blend exposure experiment was conducted (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>). Healthy tea plants were subjected to −5°C for 2 h and then placed in a 5 L glass vessel. Tea plants grown under normal conditions served as controls. Volatiles released by cold‐stressed or normal‐growth tea plants were pumped into adjacent glass vessels containing healthy tea plants for an 8‐h exposure period. Following the exposure treatment, the tea plants were either subjected to an additional 2‐h treatment at −5°C or maintained under normal conditions without cold stress. Then young tissues with one bud and two leaves were harvested for antioxidant activity assays and gene expression analysis.</p></sec><sec id="pbi70346-sec-0014"><label>4.2.2</label><title>Specific <styled-content style="fixed-case" toggle="no">VOC</styled-content> Exposure Experiment</title><p>To evaluate the ability of specific VOCs to enhance cold stress tolerance, tea plants were exposed to these compounds at concentrations corresponding to those naturally released by tea plants under cold stress (detailed calculations provided in the Section <xref rid="pbi70346-sec-0015" ref-type="sec">4.3</xref>). Solutions of commercially available specific VOCs were applied to cotton pieces placed in 5 L glass vessels containing healthy tea plants for 8 h. Each VOC was dissolved in dimethyl sulfoxide (DMSO), and neat DMSO was used as the control. After exposure, the tea plants were either subjected to a 2‐h treatment at −5°C or maintained under normal conditions without cold stress. Following the treatment, leaves were harvested for antioxidant activity assays and gene expression analysis. Commercial volatile standards were purchased from Sigma‐Aldrich.</p></sec></sec><sec id="pbi70346-sec-0015"><label>4.3</label><title>
+<styled-content style="fixed-case" toggle="no">VOCs</styled-content> Quantification</title><p>Volatiles emitted from tea plants under cold stress were identified and quantified as described previously (Jing et al. <xref rid="pbi70346-bib-0017" ref-type="bibr">2019</xref>). Briefly, to detect volatiles induced by cold stress, tea plants were subjected to −5°C for 2 h, which were then placed in a large glass vessel (5 L) for 1 h. Then, volatiles were collected by SPME fibre for 60 min under controlled conditions (25°C ± 2°C, 70%–80% humidity). After collection, the SPME fibre with absorbed volatile metabolites was subjected to GC–MS analysis. Volatile compounds were thermally desorbed by inserting the SPME fibre into a GC injector connected to a fused silica GC column (60 m × 0.25 mm, film thickness 0.25 μm, J&amp;W Scientific, Folsom, CA, USA) for 5 min. The injector temperature was 250°C using a splitless injection mode. Helium (&gt; 99.99%) was used as the carrier gas at a flow rate of 1 mL/min. The oven program was set as follows: 35°C (2 min), 2°C/min to 60°C (3 min), 2°C/min to 110°C (2 min), and 10°C/min to 250°C (3 min). Electron‐impact mass spectra were generated at 70 eV, with a scan range from 30 to 600 <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic>; the ion source temperature was 280°C, and the MS interface temperature was 300°C. Compounds were identified based on the mass‐spectral library NIST (National Institute of Standards and Technology).</p><p>To simulate the physiological concentrations of volatiles released by cold‐stressed tea plants, we collected data and calculated the release rates of different concentrations of pure volatile compounds. Individual volatile reagents at gradient concentrations were applied to cotton pieces, which were then placed in a 5 L glass vessel for 1 h. The released volatiles were quantified using GC–MS, and a standard curve was established based on the peak areas corresponding to the gradient concentrations (Figure <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S8</xref>). Based on the volatile release profiles of cold‐stressed tea plants (Table <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S1</xref>), 0.01 and 0.1 μM of specific VOCs were selected as physiological concentrations to simulate natural emissions for subsequent exposure treatments.</p></sec><sec id="pbi70346-sec-0016"><label>4.4</label><title>Ca<sup>2+</sup> Inhibitor Treatments</title><p>To determine the function of calcium signalling, 10 mM LaCl<sub>3</sub> (Lanthanum (III) chloride, a Ca<sup>2+</sup>‐channel blocker, Sigma) or 20 mM EGTA (glycol‐bis‐(2‐aminoethylether)‐N,N,N′,N′‐tetraacetic acid, chelate calcium, Sigma) was used to pre‐treat the tea plants (Knight et al. <xref rid="pbi70346-bib-0019" ref-type="bibr">1996</xref>; Aratani et al. <xref rid="pbi70346-bib-0003" ref-type="bibr">2023</xref>). All inhibitors were prepared in distilled water containing 0.02% (v/v) Tween‐20. To inhibit Ca<sup>2+</sup> signalling, tea plants were evenly sprayed with LaCl<sub>3</sub> or EGTA for 2 h, and then exposed to volatiles for 8 h. After exposure, the tea seedlings were either exposed to a 2‐h treatment at −5°C or maintained under normal temperature conditions. To evaluate the side effect of LaCl<sub>3</sub> and EGTA alone, a separate set of plants was treated with the inhibitors using the same protocol and then either exposed to −5°C or kept under normal conditions without volatile application.</p><p>To examine the effects of calcium inhibitors on cellular Ca<sup>2+</sup> dynamics in tea protoplasts, Fluo‐8 loaded cells were pre‐treated with 10 mM LaCl<sub>3</sub> or 20 mM EGTA for 5 min prior to the application of stress treatments (cold, salt, or hyper‐osmotic stress) or VOC exposure.</p></sec><sec id="pbi70346-sec-0017"><label>4.5</label><title>Measurement of Fv/Fm, <styled-content style="fixed-case" toggle="no">SOD</styled-content> and <styled-content style="fixed-case" toggle="no">POD</styled-content> Activities</title><p>The net photosynthetic rate and maximum efficiency of photosystem II photochemistry (Fv/Fm) was measured using a pulse‐modulated fluorimeter Imaging‐PAM (Walz, Effeltrich, Germany). Cold stress‐treated tea plants were recovered for 30 min in the dark, then the Fv/Fm was measured. Fv/Fm was quantified using Imaging WinGegE software.</p><p>The activities of SOD and POD were measured as described (Zhao, Zhang, et al. <xref rid="pbi70346-bib-0055" ref-type="bibr">2020</xref>). Briefly, 0.2 g of leaf samples were homogenised in 2 mL cold extraction buffer (0.1 M phosphate buffer, pH 7.0). After centrifugation at 8000 rpm for 10 min, the supernatants were analysed using the Superoxide Dismutase (SOD) assay kit (WST‐1 method) and the Peroxidase assay kit (Nanjing Jiancheng Bioengineering Institute, Nanjing, China).</p></sec><sec id="pbi70346-sec-0018"><label>4.6</label><title>Tea Leaf Protoplasts Isolation</title><p>Leaf protoplasts were isolated with modifications based on previously described protocols (Yoo et al. <xref rid="pbi70346-bib-0049" ref-type="bibr">2007</xref>; Wang et al. <xref rid="pbi70346-bib-0041" ref-type="bibr">2022</xref>). The enzyme solution was prepared using the following components: 0.4 M D‐mannitol (Sigma, Germany), 0.5% Macerozyme R10 (Yakult, Tokyo, Japan), 0.7% Snailase (YEASEN, Shanghai, China), and 1.5% Cellulase R10 (Yakult, Japan), supplemented with 20 mM 4‐morpholineethanesulfonic acid (MES, pH = 5.7), 20 mM KCl (Sigma), 10 mM CaCl<sub>2</sub> (Sigma), 10 mM β‐mercaptoethanol (Macklin, Shanghai, China), and 0.1% bovine serum albumin (BSA; Sigma). The final 20 mL enzyme solution was sterilised using a 0.45 μm syringe filter and dispensed into sterile glass Petri dishes (90 mm inner diameter). Fresh tea leaves (~0.5 g) were sliced into thin strips, with the major veins and leaf margins removed, and immediately transferred into the enzyme solution. Samples were vacuum‐infiltrated for 5 min to facilitate enzyme penetration, followed by static incubation at 25°C in the dark for 6 h. Gentle manual shaking was performed once every hour to enhance digestion efficiency. After digestion, the cell suspension was filtered through a 40 μm nylon mesh to remove undigested tissue. The resulting protoplast suspension was washed twice with 0.4 M D‐mannitol by gentle centrifugation and finally resuspended in 0.4 M D‐mannitol supplemented with 1 mM MES/KOH (pH 5.7). All centrifugation steps were conducted using a swinging bucket rotor (3‐18KS, Sigma, Germany) at 100 × <italic toggle="yes">g</italic> with acceleration and deceleration settings of 2, minimising shear stress and maximising cell viability. Isolated protoplasts were allowed to recover at 22°C for4 to 66 h before further use.</p><p>Protoplast quality was evaluated using two main criteria: cell viability and debris proportion. Viability was assessed by fluorescein diacetate (FDA) staining (2 μg/mL), with FDA‐positive cells considered viable. The percentage of viable cells was calculated as the number of FDA‐positive cells divided by the total number of cells. Observations were made under a confocal laser scanning microscope (Leica DMi8, Germany). Debris content was quantified using a haemocytometer by calculating the ratio of non‐cellular debris particles to total counted particles in a 100 μL aliquot. Only protoplast preparations with &gt; 90% viability and ≤ 10% debris content were considered qualified and used for downstream analyses.</p></sec><sec id="pbi70346-sec-0019"><label>4.7</label><title>Imaging of [Ca<sup>2+</sup>]<sub>cyt</sub> in Tea Leaf Protoplasts</title><p>To image cytosolic calcium concentration ([Ca<sup>2+</sup>]<sub>cyt</sub>) in tea leaf protoplasts, previously published methods were followed with minor adjustments (Qiu et al. <xref rid="pbi70346-bib-0030" ref-type="bibr">2020</xref>). Freshly isolated protoplasts were suspended in 0.4 M D‐mannitol containing 1 mM MES and incubated at 22°C under moderate light conditions (~100 μmol m<sup>−2</sup> s<sup>−1</sup>). For calcium imaging, the protoplasts were then loaded with the Ca<sup>2+</sup> sensitive fluorescent dye Fluo‐8/AM (ATT Bioquest, USA, hereafter referred to as Fluo‐8). To optimise dye loading and ensure cell viability, a range of Fluo‐8 concentrations (0.5–50 μM) was tested. A final concentration of 5 μM, with incubation at 37°C for 30 min in the dark, was determined to yield the best results, providing strong signal intensity with minimal cytotoxicity or background fluorescence (Figure <xref rid="pbi70346-fig-0002" ref-type="fig">2a,b</xref>). After loading, excess dye was removed by gently washing the cells three times with the same D‐mannitol‐based buffer. The protoplasts were then transferred to a confocal imaging plate and incubated at 22°C for 2 h to allow recovery and stabilisation of basal [Ca<sup>2+</sup>]<sub>cyt</sub> levels. Fluorescence imaging was performed using a laser scanning confocal microscope (Leica DMi8, Germany), with excitation at 488 nm and emission collected between 520 and 5500 nm. Calcium dynamics were quantified by normalising the fluorescence intensity at each time point (<italic toggle="yes">F</italic>) to the baseline fluorescence (<italic toggle="yes">F</italic>
+<sub>0</sub>), and relative change in fluorescence was calculated as (<italic toggle="yes">F</italic>–<italic toggle="yes">F</italic>
+<sub>0</sub>)/<italic toggle="yes">F</italic>
+<sub>0</sub>. All fluorescence intensity data were analysed using ImageJ software (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://imagej.net/ij/index.html" ext-link-type="uri">https://imagej.net/ij/index.html</ext-link>).</p></sec><sec id="pbi70346-sec-0020"><label>4.8</label><title>Real‐Time Detection of [Ca<sup>2+</sup>]<sub>cyt</sub> in Tea Leaf Protoplasts</title><p>Tea leaf protoplasts were suspended in 0.4 M D‐mannitol solution containing 1 mM MES and incubated with Fluo‐8 dye for 30 min at 37°C in the dark for calcium fluorescence labeling. Two hours after dye loading, the protoplasts were transferred into a white 96‐well plate. Solutions containing different abiotic stressors or volatile compounds were automatically injected into the wells. During treatment, the fluorescence intensity of [Ca<sup>2+</sup>]<sub>cyt</sub> was recorded at one‐second intervals (for abiotic stressors) or 1‐min intervals (for volatile compounds) using a multimode microplate reader (Promega, USA). Relative fluorescence intensity was calculated as described above.</p></sec><sec id="pbi70346-sec-0021"><label>4.9</label><title>Protoplast Treatments</title><p>For cold stress treatment, Fluo‐8‐loaded cells were incubated in culture buffer pre‐cooled to 0°C for varying durations, while buffer at room temperature served as the control. For salt stress, NaCl solution was added to the protoplast suspension to achieve a final concentration of 0.5 M. For hyper‐osmotic stress, sorbitol was added to reach a final concentration of 1 M. For volatile treatments, commercial volatile standards were added to reach a final concentration of 0.01 μM, using 0.1% DMSO as the co‐solvent. The corresponding control group was treated with 0.1% DMSO alone. Following these treatments, protoplasts were either subjected to real‐time calcium signal detection using a multimode microplate reader or imaged using a confocal laser scanning microscope to visualise [Ca<sup>2+</sup>]<sub>cyt</sub> dynamics.</p></sec><sec id="pbi70346-sec-0022"><label>4.10</label><title>Screening of Cold‐Induced Volatiles in Protoplasts</title><p>The dynamic changes of [Ca<sup>2+</sup>]<sub>cyt</sub> in leaf protoplasts induced by volatiles were detected according to the method previously described with modifications (Laohavisit et al. <xref rid="pbi70346-bib-0020" ref-type="bibr">2020</xref>). Protoplast cells (200 μL) loaded with Fluo‐8 were cultured in vitro in a white 96‐well plate. Solutions containing volatiles (100 μL) were automatically injected into the wells of a white 96‐well plate at final concentrations of 0.01 and 0.1 μM. The fluorescence intensity of calcium was recorded at intervals of 1 min using the multimode microplate reader (Promega, USA). 0.1% DMSO‐treated cells were used as control. Before volatile solutions treatment, the background calcium fluorescence intensity was collected.</p></sec><sec id="pbi70346-sec-0023"><label>4.11</label><title>Quantitative Real‐Time <styled-content style="fixed-case" toggle="no">PCR</styled-content> Analysis</title><p>RNA was isolated from leaves of tea plants using FastPure Universal Plant Total RNA Isolation Kit (Vazyme, China). Reverse transcription of cDNA from total RNA was performed with Hifair V one‐step RT‐gDNA digestion SuperMix for qPCR Kit (Yeasen, China). Hieff SYBRGreen Master Mix (Yeasen, China) was used for quantifying the relative expression of specific genes. Actin family protein (CsACTIN) was used as an internal reference gene, and the relative expression was calculated using the 2<sup>−∆∆CT</sup> method (Livak and Schmittgen <xref rid="pbi70346-bib-0024" ref-type="bibr">2001</xref>). The primers used for tested genes are listed in Table <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">S3</xref>.</p></sec><sec id="pbi70346-sec-0024"><label>4.12</label><title>Gene Suppression of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">CsCDPK4</italic>
+</styled-content>
+</title><p>Candidate gene‐specific antisense oligonucleotides (asODNs) targeting <italic toggle="yes">CsCDPK4</italic> were designed using the Soligo software based on its cDNA sequence (Zhao, Zhang, et al. <xref rid="pbi70346-bib-0055" ref-type="bibr">2020</xref>; Zhao et al. <xref rid="pbi70346-bib-0053" ref-type="bibr">2022</xref>). <italic toggle="yes">CsCDPK4</italic> asODN primer: CTTGGCCTAGCTTTTTGCCA. A 1 mL solution containing 40 μM of the asODN was infiltrated into tea plant leaves. Plants treated with the corresponding sense oligonucleotides (sODNs) served as controls. Prior to subsequent analyses, the silencing efficiency of <italic toggle="yes">CsCDPK4</italic> and the expression levels of its homologous genes in the asODN‐treated plants were verified. After a 24‐h incubation, the plants were subjected to volatile exposure and cold tolerance assays.</p></sec><sec id="pbi70346-sec-0025"><label>4.13</label><title>Statistical Analysis</title><p>Independent experiments were performed at least three times. Statistical analysis was performed using EXCEL software (Microsoft). Data were presented as mean ± standard error (SE) or standard deviation (SD). <italic toggle="yes">p</italic> values &lt; 0.05 were considered statistically significant. Two‐way analysis of variance (ANOVA) and Tukey honestly significant difference (HSD) post hoc test were used for data analysis.</p></sec><sec id="pbi70346-sec-0026"><label>4.14</label><title>Accession Numbers</title><p>Sequence data from this article can be found in the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">C. sinensis</italic>
+</styled-content> genome database (Tea Plant Information Archive [TPIA]: a comprehensive knowledge database for tea plant [teaplants.cn]) under accession numbers: CsCDPK4 (CSS0042249), CsCDPK17 (CSS0042985), CsCDPK10 (CSS0023979), CsCDPK28 (CSS0008031), CsCDPK30 (CSS0003317), CsCDPK1 (CSS0012731), CsCDPK2 (CSS0030469), and CsCDPK1L (CSS0006250).</p></sec></sec><sec id="pbi70346-sec-0028"><title>Author Contributions</title><p>Y.L., M.Y. and C.S. conceptualised the initial study; Y.L. and M.Y. designed the experimental layout; Y.L., Y.S., Z.L. and L.W. performed the lab experiments; Y.L. and M.Y. drafted the initial article; all authors discussed the results; Q.W., W.S., M.Y. and C.S. reviewed the manuscript and approved the final article.</p></sec><sec sec-type="COI-statement" id="pbi70346-sec-0029"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pbi70346-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1:</bold> Experimental design for VOC exposure‐mediated cold tolerance in tea plants.</p><p>
+<bold>Figure S2:</bold> Calcium inhibitors LaCl<sub>3</sub> and EGTA did not adversely affect key physiological parameters in tea plants.</p><p>
+<bold>Figure S3:</bold> Calcium signalling is likely involved in mediating VOC‐mediated cold tolerance in tea plants.</p><p>
+<bold>Figure S4:</bold> Isolation of tea plant protoplasts for cellular Ca<sup>2+</sup> dynamics detection.</p><p>
+<bold>Figure S5:</bold> Effects of calcium inhibitors on cellular Ca<sup>2+</sup> dynamics in tea cells using Fluo‐8 dye under different stress conditions.</p><p>
+<bold>Figure S6:</bold> High‐throughput screening of [Ca<sup>2+</sup>]<sub>cyt</sub>‐responsive volatiles induced by cold stress in tea protoplasts.</p><p>
+<bold>Figure S7:</bold> Effects of calcium inhibitors on (<italic toggle="yes">Z</italic>)‐3‐hexenol‐ and thymol‐induced [Ca<sup>2+</sup>]<sub>cyt</sub> responses in tea protoplasts.</p><p>
+<bold>Figure S8:</bold> Standard curve of 1‐hexanol, hexyl acetate, (<italic toggle="yes">Z</italic>)‐3‐hexenol, and thymol.</p><p>
+<bold>Figure S9:</bold> [Ca<sup>2+</sup>]<sub>cyt</sub>‐responsive volatiles (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol prime the antioxidant system in the absence of cold stress.</p><p>
+<bold>Figure S10:</bold> Relative expression of <italic toggle="yes">CsCDPK4</italic> and its homologous genes in <italic toggle="yes">CDPK4</italic>‐silenced tea plants.</p><p>
+<bold>Figure S11:</bold> CsCDPK4 is essential for (<italic toggle="yes">Z</italic>)‐3‐hexenol and thymol‐induced cold stress tolerance in tea plants.</p><p>
+<bold>Table S1:</bold> Volatile compounds emitted from tea plants in the recovery phase after cold stress.</p><p>
+<bold>Table S3:</bold> Primers used for real‐time RT‐PCR assays.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PBI-23-5833-s002.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="pbi70346-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S2:</bold> Expression patterns of calcium‐dependent protein kinases (<italic toggle="yes">CDPKs</italic>) in response to cold stress in tea plants.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PBI-23-5833-s001.xlsx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="pbi70346-sec-0027"><title>Acknowledgements</title><p>This study was financially supported by the National Key Research and Development Program of China (2022YFF1003103), the National Natural Science Foundation of China (U22A20499, U23A20213, 32150017, and 32372775), the German Research Foundation (DFG, SCHW 634/34 1) and the Elite Youth Program of the Chinese Academy of Agricultural Sciences for Meng Ye.</p></ack><sec sec-type="data-availability" id="pbi70346-sec-0031"><title>Data Availability Statement</title><p>The data that supports the findings of this study are available in the <xref rid="pbi70346-supitem-0001" ref-type="supplementary-material">Supporting Information</xref> of this article.</p></sec><ref-list content-type="cited-references" id="pbi70346-bibl-0001"><title>References</title><ref id="pbi70346-bib-0001"><mixed-citation publication-type="journal" id="pbi70346-cit-0001">
+<string-name name-style="western">
+<surname>Adhikari</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Baral</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Paudel</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Cold Stress in Plants: Strategies to Improve Cold Tolerance in Forage Species</article-title>.” <source>Plant Stress</source>
+<volume>4</volume>: <elocation-id>100081</elocation-id>.</mixed-citation></ref><ref id="pbi70346-bib-0002"><mixed-citation publication-type="journal" id="pbi70346-cit-0002">
+<string-name name-style="western">
+<surname>Allan</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Morris</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Meisrimler</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Dietz</surname>
+</string-name>. <year>2022</year>. “<article-title>Encoding, Transmission, Decoding, and Specificity of Calcium Signals in Plants</article-title>.” <source>Journal of Experimental Botany</source>
+<volume>73</volume>: <fpage>3372</fpage>–<lpage>3385</lpage>.<pub-id pub-id-type="pmid">35298633</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jxb/erac105</pub-id><pub-id pub-id-type="pmcid">PMC9162177</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0003"><mixed-citation publication-type="journal" id="pbi70346-cit-0003">
+<string-name name-style="western">
+<surname>Aratani</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Uemura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hagihara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Matsui</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Toyota</surname>
+</string-name>. <year>2023</year>. “<article-title>Green Leaf Volatile Sensory Calcium Transduction in Arabidopsis</article-title>.” <source>Nature Communications</source>
+<volume>14</volume>: <elocation-id>6236</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-023-41589-9</pub-id><pub-id pub-id-type="pmcid">PMC10582025</pub-id><pub-id pub-id-type="pmid">37848440</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0004"><mixed-citation publication-type="journal" id="pbi70346-cit-0004">
+<string-name name-style="western">
+<surname>Asai</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nishioka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Takabayashi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Furuichi</surname>
+</string-name>. <year>2009</year>. “<article-title>Plant Volatiles Regulate the Activities of Ca<sup>2+</sup>‐Permeable Channels and Promote Cytoplasmic Calcium Transients in Arabidopsis Leaf Cells</article-title>.” <source>Plant Signaling &amp; Behavior</source>
+<volume>4</volume>: <fpage>294</fpage>–<lpage>300</lpage>.<pub-id pub-id-type="pmid">19794844</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4161/psb.4.4.8275</pub-id><pub-id pub-id-type="pmcid">PMC2664488</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0005"><mixed-citation publication-type="journal" id="pbi70346-cit-0005">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Duan</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>The Effects of Overexpressing UDP‐Glycosyltransferases Genes on the Plant Response to Abiotic Stress: A Meta‐Analysis</article-title>.” <source>Beverage Plant Research</source>
+<volume>3</volume>: <elocation-id>28</elocation-id>.</mixed-citation></ref><ref id="pbi70346-bib-0006"><mixed-citation publication-type="journal" id="pbi70346-cit-0006">
+<string-name name-style="western">
+<surname>Cheng</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Kong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Z. Q.</given-names>
+<surname>Shi</surname>
+</string-name>. <year>2020</year>. “<article-title>Thymol Confers Tolerance to Salt Stress by Activating Anti‐Oxidative Defense and Modulating Na<sup>+</sup> Homeostasis in Rice Root</article-title>.” <source>Ecotoxicology and Environmental Safety</source>
+<volume>188</volume>: <elocation-id>109894</elocation-id>.<pub-id pub-id-type="pmid">31706239</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ecoenv.2019.109894</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0007"><mixed-citation publication-type="journal" id="pbi70346-cit-0007">
+<string-name name-style="western">
+<surname>Cofer</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Engelberth</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Engelberth</surname>
+</string-name>. <year>2018</year>. “<article-title>Green Leaf Volatiles Protect Maize (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Zea mays</italic>
+</styled-content>) Seedlings Against Damage From Cold Stress</article-title>.” <source>Plant, Cell &amp; Environment</source>
+<volume>41</volume>: <fpage>1673</fpage>–<lpage>1682</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pce.13204</pub-id><pub-id pub-id-type="pmid">29601632</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0008"><mixed-citation publication-type="journal" id="pbi70346-cit-0008">
+<string-name name-style="western">
+<surname>Ding</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>. <year>2019</year>. “<article-title>Advances and Challenges in Uncovering Cold Tolerance Regulatory Mechanisms in Plants</article-title>.” <source>New Phytologist</source>
+<volume>222</volume>: <fpage>1690</fpage>–<lpage>1704</lpage>.<pub-id pub-id-type="pmid">30664232</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.15696</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0009"><mixed-citation publication-type="journal" id="pbi70346-cit-0009">
+<string-name name-style="western">
+<surname>Ding</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wu</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>CPK28‐NLP7 Module Integrates Cold‐Induced Ca<sup>2+</sup> Signal and Transcriptional Reprogramming in Arabidopsis</article-title>.” <source>Science Advances</source>
+<volume>8</volume>: <elocation-id>eabn7901</elocation-id>.<pub-id pub-id-type="pmid">35767615</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/sciadv.abn7901</pub-id><pub-id pub-id-type="pmcid">PMC9242591</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0010"><mixed-citation publication-type="journal" id="pbi70346-cit-0010">
+<string-name name-style="western">
+<surname>Engelberth</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H. T.</given-names>
+<surname>Alborn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Schmelz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Tumlinson</surname>
+</string-name>. <year>2004</year>. “<article-title>Airborne Signals Prime Plants Against Insect Herbivore Attack</article-title>.” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>101</volume>: <fpage>1781</fpage>–<lpage>1785</lpage>.<pub-id pub-id-type="pmid">14749516</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0308037100</pub-id><pub-id pub-id-type="pmcid">PMC341853</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0011"><mixed-citation publication-type="journal" id="pbi70346-cit-0011">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Yu</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>A Geraniol Synthase Regulates Plant Defense via Alternative Splicing in Tea Plants</article-title>.” <source>Horticulture Research</source>
+<volume>10</volume>: <elocation-id>uhad184</elocation-id>.<pub-id pub-id-type="pmid">37885816</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hr/uhad184</pub-id><pub-id pub-id-type="pmcid">PMC10599320</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0012"><mixed-citation publication-type="journal" id="pbi70346-cit-0012">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tao</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Plant Cell‐Surface GIPC Sphingolipids Sense Salt to Trigger Ca<sup>2+</sup> Influx</article-title>.” <source>Nature</source>
+<volume>572</volume>: <fpage>341</fpage>–<lpage>346</lpage>.<pub-id pub-id-type="pmid">31367039</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-019-1449-z</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0013"><mixed-citation publication-type="journal" id="pbi70346-cit-0013">
+<string-name name-style="western">
+<surname>Jiao</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zuo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shen</surname>
+</string-name>. <year>2022</year>. “<article-title>Linalool Activates Oxidative and Calcium Burst and CAM3‐ACA8 Participates in Calcium Recovery in Arabidopsis Leaves</article-title>.” <source>International Journal of Molecular Sciences</source>
+<volume>23</volume>: <elocation-id>5357</elocation-id>.<pub-id pub-id-type="pmid">35628166</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms23105357</pub-id><pub-id pub-id-type="pmcid">PMC9142083</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0014"><mixed-citation publication-type="journal" id="pbi70346-cit-0014">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Jing</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>(Z)‐3‐Hexenol Integrates Drought and Cold Stress Signaling by Activating Abscisic Acid Glucosylation in Tea Plants</article-title>.” <source>Plant Physiology</source>
+<volume>193</volume>: <fpage>1491</fpage>–<lpage>1507</lpage>.<pub-id pub-id-type="pmid">37315209</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/plphys/kiad346</pub-id><pub-id pub-id-type="pmcid">PMC10517186</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0015"><mixed-citation publication-type="journal" id="pbi70346-cit-0015">
+<string-name name-style="western">
+<surname>Jin</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Jing</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Volatile Compound‐Mediated Plant–Plant Interactions Under Stress With the Tea Plant as a Model</article-title>.” <source>Horticulture Research</source>
+<volume>10</volume>: <elocation-id>uhad143</elocation-id>.<pub-id pub-id-type="pmid">37691961</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hr/uhad143</pub-id><pub-id pub-id-type="pmcid">PMC10483893</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0016"><mixed-citation publication-type="journal" id="pbi70346-cit-0016">
+<string-name name-style="western">
+<surname>Jing</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Du</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Herbivore‐Induced Volatiles Influence Moth Preference by Increasing the Beta‐Ocimene Emission of Neighbouring Tea Plants</article-title>.” <source>Plant, Cell &amp; Environment</source>
+<volume>44</volume>: <fpage>3667</fpage>–<lpage>3680</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pce.14174</pub-id><pub-id pub-id-type="pmid">34449086</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0017"><mixed-citation publication-type="journal" id="pbi70346-cit-0017">
+<string-name name-style="western">
+<surname>Jing</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gao</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Glucosylation of (<italic toggle="yes">Z</italic>)‐3‐Hexenol Informs Intraspecies Interactions in Plants: A Case Study in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Camellia sinensis</italic>
+</styled-content>
+</article-title>.” <source>Plant, Cell &amp; Environment</source>
+<volume>42</volume>: <fpage>1352</fpage>–<lpage>1367</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pce.13479</pub-id><pub-id pub-id-type="pmid">30421786</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0018"><mixed-citation publication-type="journal" id="pbi70346-cit-0018">
+<string-name name-style="western">
+<surname>Kidokoro</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shinozaki</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yamaguchi‐Shinozaki</surname>
+</string-name>. <year>2022</year>. “<article-title>Transcriptional Regulatory Network of Plant Cold‐Stress Responses</article-title>.” <source>Trends in Plant Science</source>
+<volume>27</volume>: <fpage>922</fpage>–<lpage>935</lpage>.<pub-id pub-id-type="pmid">35210165</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tplants.2022.01.008</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0019"><mixed-citation publication-type="journal" id="pbi70346-cit-0019">
+<string-name name-style="western">
+<surname>Knight</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Trewavas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. R.</given-names>
+<surname>Knight</surname>
+</string-name>. <year>1996</year>. “<article-title>Cold Calcium Signaling in Arabidopsis Involves Two Cellular Pools and a Change in Calcium Signature After Acclimation</article-title>.” <source>Plant Cell</source>
+<volume>8</volume>: <fpage>489</fpage>–<lpage>503</lpage>.<pub-id pub-id-type="pmid">8721751</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1105/tpc.8.3.489</pub-id><pub-id pub-id-type="pmcid">PMC161115</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0020"><mixed-citation publication-type="journal" id="pbi70346-cit-0020">
+<string-name name-style="western">
+<surname>Laohavisit</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wakatake</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ishihama</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Quinone Perception in Plants via Leucine‐Rich‐Repeat Receptor‐Like Kinases</article-title>.” <source>Nature</source>
+<volume>587</volume>: <fpage>92</fpage>–<lpage>97</lpage>.<pub-id pub-id-type="pmid">32879491</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-020-2655-4</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0021"><mixed-citation publication-type="book" id="pbi70346-cit-0021">
+<string-name name-style="western">
+<surname>Lindberg</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Kader</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Yemelyanov</surname>
+</string-name>. <year>2012</year>. “<part-title>Calcium Signalling in Plant Cells Under Environmental Stress</part-title>.” In <source>Environmental Adaptations and Stress Tolerance of Plants in the Era of Climate Change</source>, edited by <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Ahmad</surname>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<given-names>M. N. V.</given-names>
+<surname>Prasad</surname>
+</string-name>
+</person-group>, <fpage>325</fpage>–<lpage>360</lpage>. <publisher-name>Springer New York</publisher-name>.</mixed-citation></ref><ref id="pbi70346-bib-0022"><mixed-citation publication-type="journal" id="pbi70346-cit-0022">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Shi</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>The Calcium Transporter ANNEXIN1 Mediates Cold‐Induced Calcium Signaling and Freezing Tolerance in Plants</article-title>.” <source>EMBO Journal</source>
+<volume>40</volume>: <elocation-id>e104559</elocation-id>.<pub-id pub-id-type="pmid">33372703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.15252/embj.2020104559</pub-id><pub-id pub-id-type="pmcid">PMC7809786</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0023"><mixed-citation publication-type="journal" id="pbi70346-cit-0023">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>The Calcium‐Dependent Kinase OsCPK24 Functions in Cold Stress Responses in Rice</article-title>.” <source>Journal of Integrative Plant Biology</source>
+<volume>60</volume>: <fpage>173</fpage>–<lpage>188</lpage>.<pub-id pub-id-type="pmid">29193704</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jipb.12614</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0024"><mixed-citation publication-type="journal" id="pbi70346-cit-0024">
+<string-name name-style="western">
+<surname>Livak</surname>, <given-names>K. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T. D.</given-names>
+<surname>Schmittgen</surname>
+</string-name>. <year>2001</year>. “<article-title>Analysis of Relative Gene Expression Data Using Real‐Time Quantitative PCR and the 2<sup>−ΔΔCT</sup> Method</article-title>.” <source>Methods</source>
+<volume>25</volume>: <fpage>402</fpage>–<lpage>408</lpage>.<pub-id pub-id-type="pmid">11846609</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/meth.2001.1262</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0025"><mixed-citation publication-type="journal" id="pbi70346-cit-0025">
+<string-name name-style="western">
+<surname>Luan</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2021</year>. “<article-title>Calcium Signaling Mechanisms Across Kingdoms</article-title>.” <source>Annual Review of Cell and Developmental Biology</source>
+<volume>37</volume>: <fpage>311</fpage>–<lpage>340</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-cellbio-120219-035210</pub-id><pub-id pub-id-type="pmid">34375534</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0026"><mixed-citation publication-type="journal" id="pbi70346-cit-0026">
+<string-name name-style="western">
+<surname>Ma</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Dai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, et al. <year>2015</year>. “<article-title>COLD1 Confers Chilling Tolerance in Rice</article-title>.” <source>Cell</source>
+<volume>160</volume>: <fpage>1209</fpage>–<lpage>1221</lpage>.<pub-id pub-id-type="pmid">25728666</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2015.01.046</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0027"><mixed-citation publication-type="journal" id="pbi70346-cit-0027">
+<string-name name-style="western">
+<surname>Mittler</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. I.</given-names>
+<surname>Zandalinas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fichman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Van Breusegem</surname>
+</string-name>. <year>2022</year>. “<article-title>Reactive Oxygen Species Signalling in Plant Stress Responses</article-title>.” <source>Nature Reviews Molecular Cell Biology</source>
+<volume>23</volume>: <fpage>663</fpage>–<lpage>679</lpage>.<pub-id pub-id-type="pmid">35760900</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41580-022-00499-2</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0028"><mixed-citation publication-type="journal" id="pbi70346-cit-0028">
+<string-name name-style="western">
+<surname>Payá</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Belda‐Palazón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Vera‐Sirera</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Signalling Mechanisms and Agricultural Applications of (<italic toggle="yes">Z</italic>)‐3‐Hexenyl Butyrate‐Mediated Stomatal Closure</article-title>.” <source>Horticulture Research</source>
+<volume>11</volume>: <elocation-id>uhad248</elocation-id>.<pub-id pub-id-type="pmid">38239809</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hr/uhad248</pub-id><pub-id pub-id-type="pmcid">PMC10794947</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0029"><mixed-citation publication-type="journal" id="pbi70346-cit-0029">
+<string-name name-style="western">
+<surname>Pei</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>OSCA1 Is an Osmotic Specific Sensor: A Method to Distinguish Ca<sup>2+</sup>‐Mediated Osmotic and Ionic Perception</article-title>.” <source>New Phytologist</source>
+<volume>235</volume>: <fpage>1665</fpage>–<lpage>1678</lpage>.<pub-id pub-id-type="pmid">35527515</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.18217</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0030"><mixed-citation publication-type="journal" id="pbi70346-cit-0030">
+<string-name name-style="western">
+<surname>Qiu</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qu</surname>
+</string-name>. <year>2020</year>. “<article-title>Loading Calcium Fluorescent Probes Into Protoplasts to Detect Calcium in the Flesh Tissue Cells of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Malus domestica</italic>
+</styled-content>
+</article-title>.” <source>Horticulture Research</source>
+<volume>7</volume>: <elocation-id>91</elocation-id>.<pub-id pub-id-type="pmid">32528703</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41438-020-0315-3</pub-id><pub-id pub-id-type="pmcid">PMC7261807</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0031"><mixed-citation publication-type="journal" id="pbi70346-cit-0031">
+<string-name name-style="western">
+<surname>Qu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xing</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>. <year>2016</year>. “<article-title>Rapid and Inexpensive Method of Loading Fluorescent Dye Into Pollen Tubes and Root Hairs</article-title>.” <source>PLoS One</source>
+<volume>11</volume>: <elocation-id>e0152320</elocation-id>.<pub-id pub-id-type="pmid">27055240</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0152320</pub-id><pub-id pub-id-type="pmcid">PMC4824429</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0032"><mixed-citation publication-type="journal" id="pbi70346-cit-0032">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ding</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>. <year>2018</year>. “<article-title>Molecular Regulation of CBF Signaling in Cold Acclimation</article-title>.” <source>Trends in Plant Science</source>
+<volume>23</volume>: <fpage>623</fpage>–<lpage>637</lpage>.<pub-id pub-id-type="pmid">29735429</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tplants.2018.04.002</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0033"><mixed-citation publication-type="journal" id="pbi70346-cit-0033">
+<string-name name-style="western">
+<surname>Smirnoff</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Arnaud</surname>
+</string-name>. <year>2019</year>. “<article-title>Hydrogen Peroxide Metabolism and Functions in Plants</article-title>.” <source>New Phytologist</source>
+<volume>221</volume>: <fpage>1197</fpage>–<lpage>1214</lpage>.<pub-id pub-id-type="pmid">30222198</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.15488</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0034"><mixed-citation publication-type="journal" id="pbi70346-cit-0034">
+<string-name name-style="western">
+<surname>Sugimoto</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ono</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Inaba</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Identification of a Tomato UDP‐Arabinosyltransferase for Airborne Volatile Reception</article-title>.” <source>Nature Communications</source>
+<volume>14</volume>: <elocation-id>677</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-023-36381-8</pub-id><pub-id pub-id-type="pmcid">PMC9908901</pub-id><pub-id pub-id-type="pmid">36755045</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0035"><mixed-citation publication-type="journal" id="pbi70346-cit-0035">
+<string-name name-style="western">
+<surname>Suwińska</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Wasąg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Zakrzewski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lenartowska</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lenartowski</surname>
+</string-name>. <year>2017</year>. “<article-title>Calreticulin Is Required for Calcium Homeostasis and Proper Pollen Tube Tip Growth in Petunia</article-title>.” <source>Planta</source>
+<volume>245</volume>: <fpage>909</fpage>–<lpage>926</lpage>.<pub-id pub-id-type="pmid">28078426</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00425-017-2649-0</pub-id><pub-id pub-id-type="pmcid">PMC5391374</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0036"><mixed-citation publication-type="journal" id="pbi70346-cit-0036">
+<string-name name-style="western">
+<surname>Toyota</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Spencer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Sawai‐Toyota</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Glutamate Triggers Long‐Distance, Calcium‐Based Plant Defense Signaling</article-title>.” <source>Science</source>
+<volume>361</volume>: <fpage>1112</fpage>–<lpage>1115</lpage>.<pub-id pub-id-type="pmid">30213912</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aat7744</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0037"><mixed-citation publication-type="journal" id="pbi70346-cit-0037">
+<string-name name-style="western">
+<surname>Upadhyay</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Saini</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. K.</given-names>
+<surname>Shukla</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. N.</given-names>
+<surname>Tiwari</surname>
+</string-name>. <year>2025</year>. “<article-title>Role of Secondary Metabolites in Plant Defense Mechanisms: A Molecular and Biotechnological Insights</article-title>.” <source>Phytochemistry Reviews</source>
+<volume>24</volume>: <fpage>953</fpage>–<lpage>983</lpage>.</mixed-citation></ref><ref id="pbi70346-bib-0038"><mixed-citation publication-type="journal" id="pbi70346-cit-0038">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Xin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ji</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. J. P. M. B. R.</given-names>
+<surname>Lou</surname>
+</string-name>. <year>2015</year>. “<article-title>(<italic toggle="yes">Z</italic>)‐3‐Hexenal, One of the Green Leaf Volatiles, Increases Susceptibility of Rice to the White‐Backed Planthopper <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sogatella furcifera</italic>
+</styled-content>
+</article-title>.” <source>Plant Molecular Biology Reporter</source>
+<volume>33</volume>: <fpage>377</fpage>–<lpage>387</lpage>.</mixed-citation></ref><ref id="pbi70346-bib-0039"><mixed-citation publication-type="journal" id="pbi70346-cit-0039">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Guo</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Evolution and Functional Divergence of Glycosyltransferase Genes Shaped the Quality and Cold Tolerance of Tea Plants</article-title>.” <source>Plant Cell</source>
+<volume>37</volume>: <elocation-id>koae268</elocation-id>.<pub-id pub-id-type="pmid">39365921</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/plcell/koae268</pub-id><pub-id pub-id-type="pmcid">PMC11663605</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0040"><mixed-citation publication-type="journal" id="pbi70346-cit-0040">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Transcriptional Activation and Phosphorylation of OsCNGC9 Confer Enhanced Chilling Tolerance in Rice</article-title>.” <source>Molecular Plant</source>
+<volume>14</volume>: <fpage>315</fpage>–<lpage>329</lpage>.<pub-id pub-id-type="pmid">33278597</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molp.2020.11.022</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0041"><mixed-citation publication-type="journal" id="pbi70346-cit-0041">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Peng</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Single‐Cell Transcriptome Atlas Reveals Developmental Trajectories and a Novel Metabolic Pathway of Catechin Esters in Tea Leaves</article-title>.” <source>Plant Biotechnology Journal</source>
+<volume>20</volume>: <fpage>2089</fpage>–<lpage>2106</lpage>.<pub-id pub-id-type="pmid">35810348</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pbi.13891</pub-id><pub-id pub-id-type="pmcid">PMC9616531</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0042"><mixed-citation publication-type="journal" id="pbi70346-cit-0042">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Jiang</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Hydrogen Peroxide Sensor HPCA1 Is an LRR Receptor Kinase in Arabidopsis</article-title>.” <source>Nature</source>
+<volume>578</volume>: <fpage>577</fpage>–<lpage>581</lpage>.<pub-id pub-id-type="pmid">32076270</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41586-020-2032-3</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0043"><mixed-citation publication-type="journal" id="pbi70346-cit-0043">
+<string-name name-style="western">
+<surname>Wu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nadeem</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Galagedara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Thomas</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cheema</surname>
+</string-name>. <year>2022</year>. “<article-title>Recent Insights Into Cell Responses to Cold Stress in Plants: Signaling, Defence, and Potential Functions of Phosphatidic Acid</article-title>.” <source>Environmental and Experimental Botany</source>
+<volume>203</volume>: <elocation-id>105068</elocation-id>.</mixed-citation></ref><ref id="pbi70346-bib-0044"><mixed-citation publication-type="journal" id="pbi70346-cit-0044">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Shen</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>A CaCDPK29‐CaWRKY27b Module Promotes CaWRKY40‐Mediated Thermotolerance and Immunity to <italic toggle="yes">Ralstonia solanacearum</italic> in Pepper</article-title>.” <source>New Phytologist</source>
+<volume>233</volume>: <fpage>1843</fpage>–<lpage>1863</lpage>.<pub-id pub-id-type="pmid">34854082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.17891</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0045"><mixed-citation publication-type="journal" id="pbi70346-cit-0045">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Molecule Fluorescent Probes for Sensing and Imaging Analytes in Plants: Developments and Challenges</article-title>.” <source>Coordination Chemistry Reviews</source>
+<volume>487</volume>: <elocation-id>215154</elocation-id>.</mixed-citation></ref><ref id="pbi70346-bib-0046"><mixed-citation publication-type="journal" id="pbi70346-cit-0046">
+<string-name name-style="western">
+<surname>Ye</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Erb</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Indole Primes Defence Signalling and Increases Herbivore Resistance in Tea Plants</article-title>.” <source>Plant, Cell &amp; Environment</source>
+<volume>44</volume>: <fpage>1165</fpage>–<lpage>1177</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/pce.13897</pub-id><pub-id pub-id-type="pmid">32996129</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0047"><mixed-citation publication-type="journal" id="pbi70346-cit-0047">
+<string-name name-style="western">
+<surname>Ye</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xue</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Thymol Mitigates Cadmium Stress by Regulating Glutathione Levels and Reactive Oxygen Species Homeostasis in Tobacco Seedlings</article-title>.” <source>Molecules</source>
+<volume>21</volume>: <elocation-id>1339</elocation-id>.<pub-id pub-id-type="pmid">27754435</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/molecules21101339</pub-id><pub-id pub-id-type="pmcid">PMC6273743</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0048"><mixed-citation publication-type="journal" id="pbi70346-cit-0048">
+<string-name name-style="western">
+<surname>Yip Delormel</surname>, <given-names>T.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boudsocq</surname>
+</string-name>. <year>2019</year>. “<article-title>Properties and Functions of Calcium‐Dependent Protein Kinases and Their Relatives in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Arabidopsis thaliana</italic>
+</styled-content>
+</article-title>.” <source>New Phytologist</source>
+<volume>224</volume>: <fpage>585</fpage>–<lpage>604</lpage>.<pub-id pub-id-type="pmid">31369160</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.16088</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0049"><mixed-citation publication-type="journal" id="pbi70346-cit-0049">
+<string-name name-style="western">
+<surname>Yoo</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Cho</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sheen</surname>
+</string-name>. <year>2007</year>. “<article-title>Arabidopsis Mesophyll Protoplasts: A Versatile Cell System for Transient Gene Expression Analysis</article-title>.” <source>Nature Protocols</source>
+<volume>2</volume>: <fpage>1565</fpage>–<lpage>1572</lpage>.<pub-id pub-id-type="pmid">17585298</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2007.199</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0050"><mixed-citation publication-type="journal" id="pbi70346-cit-0050">
+<string-name name-style="western">
+<surname>Yuan</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xue</surname>
+</string-name>, et al. <year>2014</year>. “<article-title>OSCA1 Mediates Osmotic‐Stress‐Evoked Ca<sup>2+</sup> Increases Vital for Osmosensing in Arabidopsis</article-title>.” <source>Nature</source>
+<volume>514</volume>: <fpage>367</fpage>–<lpage>371</lpage>.<pub-id pub-id-type="pmid">25162526</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature13593</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0051"><mixed-citation publication-type="journal" id="pbi70346-cit-0051">
+<string-name name-style="western">
+<surname>Zebelo</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Matsui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Ozawa</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Maffei</surname>
+</string-name>. <year>2012</year>. “<article-title>Plasma Membrane Potential Depolarization and Cytosolic Calcium Flux Are Early Events Involved in Tomato (<italic toggle="yes">Solanum lycopersicon</italic>) Plant‐To‐Plant Communication</article-title>.” <source>Plant Science</source>
+<volume>196</volume>: <fpage>93</fpage>–<lpage>100</lpage>.<pub-id pub-id-type="pmid">23017903</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.plantsci.2012.08.006</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0052"><mixed-citation publication-type="journal" id="pbi70346-cit-0052">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Gong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhu</surname>
+</string-name>. <year>2021</year>. “<article-title>Abiotic Stress Responses in Plants</article-title>.” <source>Nature Reviews Genetics</source>
+<volume>23</volume>: <fpage>104</fpage>–<lpage>119</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41576-021-00413-0</pub-id><pub-id pub-id-type="pmid">34561623</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0053"><mixed-citation publication-type="journal" id="pbi70346-cit-0053">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Eugenol Functions as a Signal Mediating Cold and Drought Tolerance via UGT71A59‐Mediated Glucosylation in Tea Plants</article-title>.” <source>Plant Journal</source>
+<volume>109</volume>: <fpage>1489</fpage>–<lpage>1506</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/tpj.15647</pub-id><pub-id pub-id-type="pmid">34931743</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0054"><mixed-citation publication-type="journal" id="pbi70346-cit-0054">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Induction of Priming by Cold Stress via Inducible Volatile Cues in Neighboring Tea Plants</article-title>.” <source>Journal of Integrative Plant Biology</source>
+<volume>62</volume>: <fpage>1461</fpage>–<lpage>1468</lpage>.<pub-id pub-id-type="pmid">32275096</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jipb.12937</pub-id></mixed-citation></ref><ref id="pbi70346-bib-0055"><mixed-citation publication-type="journal" id="pbi70346-cit-0055">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gao</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Sesquiterpene Glucosylation Mediated by Glucosyltransferase UGT91Q2 Is Involved in the Modulation of Cold Stress Tolerance in Tea Plants</article-title>.” <source>New Phytologist</source>
+<volume>226</volume>: <fpage>362</fpage>–<lpage>372</lpage>.<pub-id pub-id-type="pmid">31828806</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nph.16364</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

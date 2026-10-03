@@ -15,7 +15,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend.
 |---|---|---|---|
 | TE1 | Soil pH ↑ (within 3.3–5.6) → amino acids ↑, fertility ↑; growth peaks at pH 4.5–5.6 | **Moderate**, hump-shaped for growth | Tea likes acid soil, but not too acid: below ~4 the soil loses nutrients and microbes, above ~6 the plant struggles |
 | TE2 | Soil fertility (N, P, organic matter) → amino acids ↑, EGCG ↓ | **Moderate** (r = 0.36–0.62 and −0.45 to −0.61) | Rich soil gives a sweeter, more umami, less astringent leaf, the same trade-off as nitrogen in wine grapes |
-| TE3 | Altitude → EGCG +17 %, theanine ≈, yield ↓ | **Weak** for chemistry | Mountain tea is not simply "more of everything"; the altitude signal in the cup is mostly aroma (shade.md S12) |
+| TE3 | Altitude → catechins −35 to −50 % and caffeine −25 % toward the top, often after a mid-elevation peak; amino acids and theanine inconsistent; yield ↓ | **Moderate** (catechins over > 1,000 m), weak over a few hundred metres | High-mountain tea is less astringent and less bitter, as its reputation says; it is not reliably more umami. The larger altitude signal in the cup is aroma (shade.md S12) |
 | TE4 | Decades of monoculture → soil pH −1.4 to −1.9 units → amino acids, theanine, growth ↓ | **Strong** (pH), **Sig.** (leaf) | "Soil sickness": old conventional gardens give weaker bushes and less savoury tea |
 | TE5 | Organic fertiliser, legume intercropping → soil pH / fertility ↑ → amino acids +21 %, caffeine −24 % | **Moderate** | Soil-building practices shift the cup toward umami and away from bitterness |
 | TE6 | UV-B (sunlight) → EGCG ↑, flavonols ↑ | **Sig.** | Full sun makes a more astringent, more bitter leaf; shade does the reverse |
@@ -66,7 +66,7 @@ Soil N, P, organic matter ↑ --[↑, r 0.36–0.62]--> free amino acids, EGC
 
 ---
 
-## TE3. Altitude: aroma yes, catechins barely
+## TE3. Altitude: fewer catechins toward the top, often after a mid-elevation peak
 
 | Link | Dir. | Magnitude | Conditions | Source |
 |---|---|---|---|---|
@@ -77,9 +77,13 @@ Soil N, P, organic matter ↑ --[↑, r 0.36–0.62]--> free amino acids, EGC
 | Altitude → yield | ↓ | Lower elevations out-yield higher ones under good management | Review | hajiboland2017 citing Carr & Stephens 1992 |
 | Altitude → shoot growth | ↓ | Shoot cycle longer, extension slower; a harvestable shoot needs 330–370 °C-days above 12.5 °C at high elevation vs 500–600 at low (Sri Lanka) | Review | hajiboland2017 |
 | Climate change and altitude | ↑ / ↓ | Models to 2050: yields up at high altitude, down at low altitude (Sri Lanka) | Review | hajiboland2017 citing de Costa 2007 |
-| Altitude → catechins | conflict | wu2025 (review) claims fewer catechins; Wei 2011 (via ahmed2019) and su2019 find more | — | scored ± in the matrix |
+| Altitude (170–1,600 m) → catechins in the oolong infusion | ↓ | 5.12 → 2.58 mM (**−50 %**); 200 → 1,300 m: 4.93 → 3.19 mM (−35 %); EGCG 1.92 → 0.67 mM (**−65 %**); galloylation also falls | 'Chin-Shin' oolong, one mountain area of central Taiwan, 10 altitudes, Nov–Dec harvest; low-altitude leaf was fermented slightly more | chen2014-alt, Table 1, Fig 2–3 |
+| Altitude (396 / 518 / 623 m) → catechins, caffeine, theanine | ∩ / ↓ / ↓ | Catechins highest at 518 m and lowest at 623 m (12.9 %); caffeine **−24.8 %** and theanine **−58 %** at 623 vs 396 m; EGCG ns | Lingtou Dancong, Fenghuang Mountain, same management for 50 years; one bud + two leaves; soil P and K lowest at the top | ren2025-alt, Fig 4A |
+| Altitude (100–300 / 600–800 / 1,000–1,200 m) → catechins, caffeine | ↓ (1st pick); ∩ (2nd pick) | Both fall with altitude in the first pick; in the second pick they peak at 600–800 m (figure) | Lushan Yunwu, local cultivar, same practice; one bud + one leaf | chen2026-lsy, Fig 3 |
+| → total amino acids | ∩ (1st pick); ↓ (2nd pick) | First pick 25.4 / **39.4** / 33.4 mg/g (+55 % at mid, +32 % at the top); second pick 31.7 / 32.3 / 27.0 (−15 % at the top) | same | chen2026-lsy, §3.2 |
+| Altitude → catechins (reviews) | ↓ / ↑ | wu2025 (review) claims fewer; Wei 2011 (via ahmed2019) more | — | wu2025 §3.2.4; ahmed2019 (C) |
 
-**Reading:** the measured altitude effect on non-volatiles is small (TE3). The large, well-documented altitude effect is on **aroma**: hotrienol ×2.4 and linalool ×1.7 from 110 to 730 m (shade.md S12). Altitude also carries costs: slower growth, more frost (frost-cold.md FR1) and more blister blight (fungal-disease.md FG6).
+**Reading:** over a long gradient, catechins fall: in one Taiwan oolong cultivar they halve between 170 and 1,600 m, and EGCG falls by two thirds, which fits the gentler astringency of high-mountain oolong. Over a few hundred metres the picture is mixed: two series peak at mid elevation (Fenghuang 518 m; the Lushan second pick), which explains the small rise in inner-mountain Lu'an tea (su2019). The matrix now scores altitude → catechins −0.5 (no longer ±), altitude → caffeine −0.5, and keeps altitude → EGCG, → theanine and → amino acids ± ([graph/conflicts.md](graph/conflicts.md)). Every altitude study also changes temperature, light, fog and soil: in Fenghuang the authors tie the theanine drop at the top to soil potassium, not to altitude (ren2025-alt). The large, well-documented altitude effect on **aroma** stands: hotrienol ×2.4 and linalool ×1.7 from 110 to 730 m (shade.md S12). Altitude also carries costs: slower growth, more frost (frost-cold.md FR1) and more blister blight (fungal-disease.md FG6).
 **Tier:** A (chemistry), C (yield).
 
 ---
@@ -177,7 +181,9 @@ This is also the topic "Plant age, ancient trees" in `Notes.md`; the tree age an
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Altitude → catechins | ↓ (wu2025, review) | ↑ +11 % (su2019); ↑ (Wei 2011 via ahmed2019) | Altitude is confounded with temperature, light, soil and cultivar |
+| Altitude → catechins | ↓ −50 % over 170–1,600 m (chen2014-alt); lowest at the top (ren2025-alt; chen2026-lsy, first pick); wu2025 (review) | ↑ +11 % (su2019); ↑ (Wei 2011 via ahmed2019) | **Leaning ↓:** mid elevations can peak; over > 1,000 m catechins fall |
+| Altitude → EGCG | −65 % (chen2014-alt) | +17 % (su2019); ns (ren2025-alt) | **Range:** only long gradients show it |
+| Altitude → theanine, amino acids | Theanine −58 % at 623 vs 396 m (ren2025-alt, soil K lower at the top) | Amino acids +32 to +55 % at mid and high altitude in the Lushan first pick (chen2026-lsy); review claim ↑ (wu2025) | **Context / range:** soil and picking round decide; no consistent altitude effect |
 | Soil pH → catechins | ↓ with rising pH (zhang2025, 2nd harvest) | ↑ polyphenols with rising pH (Jia 2024, cited) | Different measures (catechins vs total polyphenols); pot vs field |
 | Soil pH → caffeine | Lower in acid soils (1st harvest) | Highest in the most acid soil (2nd harvest) | Harvest and nutrient status (both zhang2025) |
 | Old gardens | Soil sickness, fewer amino acids (arafat2020, 15–30 years, intensive) | More fertile soil, more amino acids (yang2022, > 100 years, natural) | Management, not age alone |
@@ -193,6 +199,9 @@ This is also the topic "Plant age, ancient trees" in `Notes.md`; the tree age an
 - **lin2019**: Lin, W., et al. (2019). The effects of chemical and organic fertilizer usage on rhizosphere soil in tea orchards. *PLoS ONE*, *14*(5), e0217018. https://doi.org/10.1371/journal.pone.0217018
 - **huang2022**: Huang, Z., et al. (2022). Tea plant–legume intercropping simultaneously improves soil fertility and tea quality by changing *Bacillus* species composition. *Horticulture Research*, *9*, uhac046. https://doi.org/10.1093/hr/uhac046
 - **peng2023**: Peng, A., et al. (2023). Aluminum and fluoride stresses altered organic acid and secondary metabolism in tea (*Camellia sinensis*) plants. *International Journal of Molecular Sciences*, *24*(5), 4640. https://doi.org/10.3390/ijms24054640
+- **chen2014-alt**: Chen, G. H., Yang, C. Y., Lee, S. J., Wu, C. C., & Tzen, J. T. (2014). Catechin content and the degree of its galloylation in oolong tea are inversely correlated with cultivation altitude. *Journal of Food and Drug Analysis*, *22*(3), 303-309. https://doi.org/10.1016/j.jfda.2013.12.001
+- **ren2025-alt**: Ren, X., et al. (2025). Effects of Altitude on Tea Composition: Dual Regulation by Soil Physicochemical Properties and Microbial Communities. *Plants*, *14*(11), 1642. https://doi.org/10.3390/plants14111642
+- **chen2026-lsy**: Chen, G. Z., et al. (2026). Altitude and picking period affect the quality of Lushan Yunwu tea: Insights from sensory and metabolomic analysis. *Food Chemistry: X*, *33*, 103328. https://doi.org/10.1016/j.fochx.2025.103328
 - **su2019**: Su, H., Wu, W., Wan, X., & Ning, J. (2019). Discriminating geographical origins of green tea based on amino acid, polyphenol, and caffeine content through high-performance liquid chromatography. *Food Science & Nutrition*, *7*(6), 2167–2175. https://doi.org/10.1002/fsn3.1062
 - **zi2020**: Zi, H., et al. (2020). Change of rhizospheric bacterial community of the ancient wild tea along elevational gradients in Ailao mountain, China. *Scientific Reports*, *10*(1), 9203. https://doi.org/10.1038/s41598-020-66173-9
 - **liu2018-uv**: Liu, L., et al. (2018). Metabolite profiling and transcriptomic analyses reveal an essential role of UVR8-mediated signal transduction pathway in regulating flavonoid biosynthesis in tea plants in response to shading. *BMC Plant Biology*, *18*(1), 233. https://doi.org/10.1186/s12870-018-1440-0

@@ -132,7 +132,7 @@ Haem iron (meat) is not affected; vitamin C partly counteracts
 
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
-| Theanine + caffeine at tea doses | Improves attention (payne2025, median 82 + 89 mg) | Theanine **cancels** caffeine's gains (dodd2015, 50 + 75 mg) | Dose and ratio; small crossover samples |
+| Theanine + caffeine at tea doses | Improves attention (payne2025, median 82 + 89 mg) | Theanine **cancels** caffeine's gains (dodd2015, 50 + 75 mg) | **Context:** theanine alone speeds reaction time; with caffeine the result depends on dose and ratio; small crossover samples |
 | Theanine → relaxation | Resting alpha waves up (payne2025, cited studies) | No effect on calmness after cognitive tests (same review) | State (rest vs task); outcome measures differ |
 | Tea → iron | −61 to −72 % absorption in single meals (delimont2017) | Ferritin not lower in 1,639 tea drinkers; iron-deficiency OR n.s. (delimont2017; nanri2023) | Adaptation over time; meals taken without tea; haem iron in the diet |
 | Green vs black tea → iron | Green tea −26 %, n.s. | Black tea −61 to −72 % | Dose and polyphenol type; one study each |

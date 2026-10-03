@@ -2,7 +2,7 @@
 
 A condensed view of [matrix.md](matrix.md). Nodes that measure the same thing, or that the data shows moving together, are merged. Scale, markers and tiers are the same as in the detailed matrix. The detailed matrix remains the reference.
 
-**Size:** 108 detailed nodes → 87 compact nodes; 69 causes × 39 effects, 275 filled cells.
+**Size:** 112 detailed nodes → 91 compact nodes; 73 causes × 39 effects, 301 filled cells.
 
 **How cells were combined:** links landing in the same compact cell keep the best-evidenced value (measured > `~` > `?`, then tier A > B > C, then the larger magnitude). If members point in opposite directions, or any member was already `±`, the cell becomes `±`. Every compact cell lists its detailed links at the bottom.
 
@@ -55,6 +55,10 @@ A condensed view of [matrix.md](matrix.md). Nodes that measure the same thing, o
 | OXID | Oxidation extent in black-tea fermentation (longer, more oxygen) | — |
 | FERM-TEMP | Fermentation temperature (higher, ~20–35 °C) | — |
 | DRYING | Drying / firing (black tea) | — |
+| FIX | Fixing (kill-green: pan, drum or steam heat) | — |
+| TOSS | Tossing and resting (oolong zuoqing) | — |
+| YELLOW | Yellowing (menhuang: damp-heat heaping of yellow tea) | — |
+| ROAST | Roasting (oolong re-firing over charcoal or in an oven) | — |
 | PILE-FERM | Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days) | — |
 | FLOWERING | Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum) | — |
 | AGE-RAW | Years of storage: raw pu-erh, white and other unfermented teas | — |
@@ -86,47 +90,47 @@ Rows are effects, columns are causes. Blank = no link.
 
 <div style="overflow-x:auto">
 
-| Effect ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-LONG | LH-DAYS | JA | ABA | DREB17 | ELICIT | GROW-HORM | FARNES | HEAT | CHILL | HUMID | MONSOON | ALT | SUN-HRS | LEAF-WET | WARM-LONG | WATER | SOIL-PH | SOIL-FERT | MONOCROP | ASSAMICA | ALBINO | PURPLE | NO-CAF | N-FERT | PLK-INT | INTERCROP | LEGUME | ORG-FERT | FROST-PROT | REMOVAL | SUMMER | AUTUMN | LATE-SPR | COARSE | STEMS | MACHINE | WITHER | SUN-WITHER | OXID | FERM-TEMP | DRYING | PILE-FERM | FLOWERING | AGE-RAW | AGE-RIPE | SHELF | STORE-T | ALK-W | HARD-W | IRON-W | FLUSH | LEAF-AGE | CHL | PHOTOSYN | FROST | TREE-AGE | AMINO | CATECHIN | FLAV-GLY | ALKALOID | DEFENCE | ANTHRAC | GREY-BLT | SHOOT-DIS | GROWTH |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Non-galloylated catechins (C / EC / EGC)** |  | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |
-| **Soluble sugars in the plucked shoot** |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |
-| **Theaflavins (orange, 'bright' black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | -1 |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
-| **Thearubigins (red-brown black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | -0.5 |  | 0± |  | +0.5~ | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
-| **Theabrownins (dark brown polymers)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | 0± |  | +1 |  | +0.5~ | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Theanine & free amino acids (umami / sweet)** | +0.5~ |  |  | -1 |  |  |  |  |  |  |  | -0.75 | 0± |  |  | +0.5? |  |  | -0.5? | +0.5 | +0.5~ | +0.5 | -0.5~ | -0.5 | +1 |  |  | +0.5? |  | +1 | +0.5 | +0.5~ |  | -0.75 | -0.75 | 0± | -0.5 | -0.25 | +1 | -0.5~ | 0± |  | 0 |  | -0.75 | -1 | -0.75 | -0.75 | -0.5 |  |  |  |  |  |  | -0.5~ | -0.75 |  | -0.75? | 0± |  |  |  |  |  |  |  | -1 |  |
-| **Catechins & polyphenols incl. EGCG (astringency)** | -0.5~ | -0.25 | +0.5~ | +0.5~ | -0.5~ |  |  |  |  |  |  |  | -0.5? |  |  | 0± |  |  | 0± | 0± | 0± | -0.5 | -0.5~ | 0± | -0.75 |  |  | -0.5? |  | +1 | -0.25 |  |  | +0.5 | +0.75 | +0.5 | +0.75 | -0.25 |  | -1 | -0.25 |  | -0.75 | -0.75 |  | -1 | -0.75 | -0.5~ | -0.75 | -1 | -0.25~ | -1 | -1 |  |  | -0.5~ | +0.5? | +1 | +0.5? | -0.5 |  |  |  |  | -0.5? | -0.75 | +1 | -0.75 |  |
-| **Flavonol glycosides & anthocyanins** | -0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  | -0.5~ |  |  |  | 0± | +0.75~ | +1 |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  | -0.75 |  |  | -0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 | -1 |  |  |
-| **Caffeine & theobromine (bitterness)** | +0.5~ |  |  | 0 | -0.5~ |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  | 0± | 0± | 0± |  |  | +0.5~ | 0± |  | 0± |  | -0.25 |  | -0.5 | -0.5~ |  | +0.5? | 0± | +0.5 | +0.25 | -0.75 | 0± |  |  |  |  |  |  | 0± | 0 | 0 | -0.25 |  |  | 0± |  |  |  | -0.5~ |  |  |  | 0± |  |  |  |  |  | 0± | +1 | -0.5 |  |
-| **α-farnesene** |  |  |  |  | +1 | +0.5~ |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Green-leaf volatiles (grassy)** |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -1 |  |
-| **Total volatiles (overall aroma load)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | 0± | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |
-| **Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +1 | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors)** | +0.5~ |  |  | +0.5~ | +1 |  |  |  |  |  |  |  | 0± |  |  | +1 |  |  |  | 0± | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | 0± |  | -0.5 |  |  | 0± | +0.25 |  |  |  |  |  | -0.75 |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |
-| **Browning / darkening of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +0.75~ |  |  |  | +1 | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Haze, tea cream and surface film (scum)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Jasmonic acid** |  |  |  | 0 |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +0.5? |  |
-| **CsDREB17 expression** |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Salicylic acid** |  |  |  | +0.5~ |  |  |  |  | 0 |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? | +0.5? |  |
-| **Glutathione** |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO)** |  |  |  | +0.75 | +0.5~ |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |
-| **Chlorophyll a/b ratio** | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Leaf / canopy temperature** | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Overwintering-leaf share of canopy photosynthesis** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Chlorophyll content** | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  | +0.5~ |  |  |  |  | -1 |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Photosynthesis (net rate / capacity)** | +0.5~ | -1 |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  | 0± | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break)** |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  | +1 |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |
-| **Leafhopper pressure (population / feeding / survival)** | -0.5? |  |  |  |  |  |  |  | -0.75 |  |  | -1 |  | +0.5? |  |  |  |  | +1 |  |  |  |  |  |  |  |  | +0.5? |  | -0.5? |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? | -0.5? |  |  | -0.5? |  |  |  |  |
-| **Anthracnose / brown blight infection (Colletotrichum; mature leaves)** |  |  |  |  |  |  |  |  | -0.75 |  |  | -1~ |  | +0.5? |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5~ | -0.5~ |  |  |  |  |  |
-| **Fungal disease of the young shoot, field (blister blight; small leaf spot)** |  |  | -0.5? |  |  |  |  |  |  |  |  | -1 |  | +1 |  | +0.5? | -1 | +1 |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Soluble sugars in the bud** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |
-| **Flushing & shoot growth (bud break, shoot growth, yield)** |  |  |  | -0.5 |  |  | 0± | -0.5 |  | +0.5~ |  |  |  |  | -0.25 | -0.5? | +0.5 |  | +0.75 | +0.75 | 0± |  | -0.5~ |  |  |  |  |  | +1 |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  | -0.75 |  | -0.75 |  |
-| **Heat stress (> 35 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Relative humidity (higher)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Warm temperature & long days (growing season; within ~12–30 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Soil pH (higher; tea range ~3.3–6.5)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Soil fertility (organic matter, available N and P)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Stems (internodes) kept in the plucked leaf** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Effect ↓ / Cause → | SHADE | HI-LIGHT | UV-B | LH-LONG | LH-DAYS | JA | ABA | DREB17 | ELICIT | GROW-HORM | FARNES | HEAT | CHILL | HUMID | MONSOON | ALT | SUN-HRS | LEAF-WET | WARM-LONG | WATER | SOIL-PH | SOIL-FERT | MONOCROP | ASSAMICA | ALBINO | PURPLE | NO-CAF | N-FERT | PLK-INT | INTERCROP | LEGUME | ORG-FERT | FROST-PROT | REMOVAL | SUMMER | AUTUMN | LATE-SPR | COARSE | STEMS | MACHINE | WITHER | SUN-WITHER | OXID | FERM-TEMP | DRYING | FIX | TOSS | YELLOW | ROAST | PILE-FERM | FLOWERING | AGE-RAW | AGE-RIPE | SHELF | STORE-T | ALK-W | HARD-W | IRON-W | FLUSH | LEAF-AGE | CHL | PHOTOSYN | FROST | TREE-AGE | AMINO | CATECHIN | FLAV-GLY | ALKALOID | DEFENCE | ANTHRAC | GREY-BLT | SHOOT-DIS | GROWTH |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **Non-galloylated catechins (C / EC / EGC)** |  | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  | -1 |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |
+| **Soluble sugars in the plucked shoot** |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |
+| **Theaflavins (orange, 'bright' black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± | -1 |  |  | +0.5~ |  | -0.5 | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
+| **Thearubigins (red-brown black-tea pigment)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | -0.5 |  |  |  |  |  | 0± |  | +0.5~ | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |
+| **Theabrownins (dark brown polymers)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75~ | 0± |  |  |  |  |  | +1 |  | +0.5~ | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Theanine & free amino acids (umami / sweet)** | +0.5~ |  |  | -1 |  |  |  |  |  |  |  | -0.75 | 0± |  |  | 0± |  |  | -0.5? | +0.5 | +0.5~ | +0.5 | -0.5~ | -0.5 | +1 |  |  | +0.5? |  | +1 | +0.5 | +0.5~ |  | -0.75 | -0.75 | 0± | -0.5 | -0.25 | +1 | -0.5~ | 0± |  | 0 |  | -0.75 | +0.5 | +0.5~ |  | -1 | -1 | -0.75 | -0.75 | -0.5 |  |  |  |  |  |  | -0.5~ | -0.75 |  | -0.75? | 0± |  |  |  |  |  |  |  | -1 |  |
+| **Catechins & polyphenols incl. EGCG (astringency)** | -0.5~ | -0.25 | +0.5~ | +0.5~ | -0.5~ |  |  |  |  |  |  |  | -0.5? |  |  | 0± |  |  | -0.25 | 0± | 0± | -0.5 | -0.5~ | 0± | -0.75 |  |  | -0.5? |  | +1 | -0.25 |  |  | +0.5 | +0.75 | 0± | +0.75 | -0.25 |  | -1 | -0.25 |  | -1 | -0.75 |  | 0 | -0.25 | -0.5~ | -0.25 | -1 | -0.75 | -0.5~ | -0.75 | -1 | -0.25~ | -1 | -1 |  |  | -0.5~ | +0.5? | +1 | +0.5? | -0.5 |  |  |  |  | -0.5? | -0.75 | +1 | -0.75 |  |
+| **Flavonol glycosides & anthocyanins** | -0.5~ |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  | -0.5~ |  |  |  | +0.75 | +0.75~ | +1 |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  | -0.75 | -0.5~ |  | -0.25 |  |  |  |  | -0.5~ |  | -0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 | -1 |  |  |
+| **Caffeine & theobromine (bitterness)** | +0.5~ |  |  | 0 | -0.5~ |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  | 0± | 0± | 0± |  |  | +0.5~ | 0± |  | 0± |  | -0.25 |  | -0.5 | -0.5~ |  | +0.5? | 0± | 0± | +0.25 | -0.75 | -0.25 |  | +0.25 |  |  |  |  |  | 0 | -0.25~ | 0 | 0± | 0 | 0 | -0.25 |  |  | 0± |  |  |  | -0.5~ |  |  |  | 0± |  |  |  |  |  | 0± | +1 | -0.5 |  |
+| **α-farnesene** |  |  |  |  | +1 | +0.5~ |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  | -1~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Green-leaf volatiles (grassy)** |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  | -1 |  |
+| **Total volatiles (overall aroma load)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 0± |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  | 0± | 0± | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |
+| **Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +1 | +0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors)** | +0.5~ |  |  | +0.5~ | +1 |  |  |  |  |  |  |  | 0± |  |  | +1 |  |  |  | 0± | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | 0± |  | -0.5 |  |  | 0± | +0.25 |  |  |  | -1 | +0.5~ |  | -0.5~ |  |  | -0.75 |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |
+| **Browning / darkening of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5 | +1 |  | +0.75~ |  |  |  | +1 | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Haze, tea cream and surface film (scum)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Jasmonic acid** |  |  |  | 0 |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +1 |  | +0.5? |  |
+| **CsDREB17 expression** |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Salicylic acid** |  |  |  | +0.5~ |  |  |  |  | 0 |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? | +0.5? |  |
+| **Glutathione** |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO)** |  |  |  | +0.75 | +0.5~ |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |
+| **Chlorophyll a/b ratio** | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Leaf / canopy temperature** | -0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Overwintering-leaf share of canopy photosynthesis** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Chlorophyll content** | +0.5~ | -0.5~ |  |  |  |  |  |  |  |  |  | -0.5 |  |  |  |  |  |  |  | +0.5~ |  |  |  |  | -1 |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  | -0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Photosynthesis (net rate / capacity)** | +0.5~ | -1 |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  | 0± | +1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break)** |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  | +1 |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |
+| **Leafhopper pressure (population / feeding / survival)** | -0.5? |  |  |  |  |  |  |  | -0.75 |  |  | -1 |  | +0.5? |  |  |  |  | +1 |  |  |  |  |  |  |  |  | +0.5? |  | -0.5? |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? | -0.5? |  |  | -0.5? |  |  |  |  |
+| **Anthracnose / brown blight infection (Colletotrichum; mature leaves)** |  |  |  |  |  |  |  |  | -0.75 |  |  | -1~ |  | +0.5? |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ | -0.5~ | -0.5~ |  |  |  |  |  |
+| **Fungal disease of the young shoot, field (blister blight; small leaf spot)** |  |  | -0.5? |  |  |  |  |  |  |  |  | -1 |  | +1 |  | +0.5? | -1 | +1 |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  | 0± |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soluble sugars in the bud** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5~ |
+| **Flushing & shoot growth (bud break, shoot growth, yield)** |  |  |  | -0.5 |  |  | -0.5? | -0.5 |  | +0.5~ |  |  |  |  | -0.25 | -0.5? | +0.5 |  | +0.75 | +0.75 | 0± |  | -0.5~ |  |  |  |  |  | +1 |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.75 |  |  |  |  |  |  | -0.75 |  | -0.75 |  |
+| **Heat stress (> 35 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Relative humidity (higher)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.25? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Warm temperature & long days (growing season; within ~12–30 °C)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soil pH (higher; tea range ~3.3–6.5)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | -1 |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Soil fertility (organic matter, available N and P)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5~ |  |  |  |  |  |  |  |  |  | +0.75 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Stems (internodes) kept in the plucked leaf** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | +0.5? |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 </div>
 
@@ -255,7 +259,7 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | LH-DAYS → Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO) | +0.5~ | DAMAGE → Polyphenol oxidase activity: +0.5?; LH-SHORT → Callose: +0.5~ |
 | JA → α-farnesene | +0.5~ | JA → α-farnesene: +0.5~ |
 | ABA → CsDREB17 expression | +0.5~ | ABA → CsDREB17 expression: +0.5~ |
-| ABA → Flushing & shoot growth (bud break, shoot growth, yield) | 0± | ABA → Bud break / active flushing (opposite of dormancy): 0± |
+| ABA → Flushing & shoot growth (bud break, shoot growth, yield) | -0.5? | ABA → Bud break / active flushing (opposite of dormancy): -0.5? |
 | DREB17 → Flushing & shoot growth (bud break, shoot growth, yield) | -0.5 | DREB17 → Bud break / active flushing (opposite of dormancy): -0.5 |
 | ELICIT → α-farnesene | +0.5~ | WOUND → α-farnesene: +0.5~ |
 | ELICIT → Jasmonic acid | +0.5~ | WOUND → Jasmonic acid: +0.5~; NEROL → Jasmonic acid: +0.5~ |
@@ -272,7 +276,7 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | HEAT → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | -1~ | HEAT → Anthracnose / brown blight infection (Colletotrichum; mature leaves): -1~ |
 | HEAT → Fungal disease of the young shoot, field (blister blight; small leaf spot) | -1 | HEAT → Blister blight infection (Exobasidium vexans; young shoot, field): -1 |
 | CHILL → Soluble sugars in the plucked shoot | +1 | CHILL → Soluble sugars in the plucked shoot: +1 |
-| CHILL → Theanine & free amino acids (umami / sweet) | 0± | CHILL → Free amino acids (total): +0.5~; CHILL → Theanine: 0± |
+| CHILL → Theanine & free amino acids (umami / sweet) | 0± | CHILL → Free amino acids (total): +0.5~; CHILL → Theanine: -0.25± |
 | CHILL → Catechins & polyphenols incl. EGCG (astringency) | -0.5? | CHILL → Total catechins: -0.5? |
 | CHILL → Flavonol glycosides & anthocyanins | +0.5? | CHILL → Anthocyanins: +0.5?; CHILL → Flavonol glycosides: +0.5? |
 | CHILL → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | 0± | CHILL → Terpene volatiles (floral / woody): 0± |
@@ -281,9 +285,9 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | HUMID → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | +0.5? | HUMID → Anthracnose / brown blight infection (Colletotrichum; mature leaves): +0.5? |
 | HUMID → Fungal disease of the young shoot, field (blister blight; small leaf spot) | +1 | HUMID → Blister blight infection (Exobasidium vexans; young shoot, field): +1 |
 | MONSOON → Flushing & shoot growth (bud break, shoot growth, yield) | -0.25 | MONSOON → Yield: -0.25 |
-| ALT → Theanine & free amino acids (umami / sweet) | +0.5? | ALT → Free amino acids (total): +0.5?; ALT → Theanine: 0 |
-| ALT → Catechins & polyphenols incl. EGCG (astringency) | 0± | ALT → Total catechins: 0±; ALT → EGCG: +0.25 |
-| ALT → Caffeine & theobromine (bitterness) | -0.5? | ALT → Caffeine: -0.5? |
+| ALT → Theanine & free amino acids (umami / sweet) | 0± | ALT → Free amino acids (total): +0.25±; ALT → Theanine: -0.25± |
+| ALT → Catechins & polyphenols incl. EGCG (astringency) | 0± | ALT → Total catechins: -0.5; ALT → EGCG: -0.25± |
+| ALT → Caffeine & theobromine (bitterness) | -0.5 | ALT → Caffeine: -0.5 |
 | ALT → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | +1 | ALT → Terpene volatiles (floral / woody): +0.75; ALT → Hotrienol (formed in processing): +1 |
 | ALT → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break) | +1 | ALT → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break): +1 |
 | ALT → Fungal disease of the young shoot, field (blister blight; small leaf spot) | +0.5? | ALT → Blister blight infection (Exobasidium vexans; young shoot, field): +0.5? |
@@ -292,8 +296,8 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | SUN-HRS → Flushing & shoot growth (bud break, shoot growth, yield) | +0.5 | SUN-HRS → Yield: +0.5 |
 | LEAF-WET → Fungal disease of the young shoot, field (blister blight; small leaf spot) | +1 | LEAF-WET → Blister blight infection (Exobasidium vexans; young shoot, field): +1 |
 | WARM-LONG → Theanine & free amino acids (umami / sweet) | -0.5? | TEMP → Theanine: -0.5? |
-| WARM-LONG → Catechins & polyphenols incl. EGCG (astringency) | 0± | TEMP → Total catechins: 0± |
-| WARM-LONG → Caffeine & theobromine (bitterness) | 0± | TEMP → Caffeine: 0± |
+| WARM-LONG → Catechins & polyphenols incl. EGCG (astringency) | -0.25 | TEMP → Total catechins: -0.25 |
+| WARM-LONG → Caffeine & theobromine (bitterness) | 0± | TEMP → Caffeine: -0.25± |
 | WARM-LONG → CsDREB17 expression | -0.5~ | TEMP → CsDREB17 expression: -0.5~ |
 | WARM-LONG → Photosynthesis (net rate / capacity) | 0± | TEMP → Photosynthesis (net rate / capacity): 0± |
 | WARM-LONG → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break) | 0± | TEMP → Frost injury to buds and young leaves (Tmin ≲ 0–4 °C after bud break): 0± |
@@ -301,11 +305,11 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | WARM-LONG → Anthracnose / brown blight infection (Colletotrichum; mature leaves) | +0.5~ | TEMP → Anthracnose / brown blight infection (Colletotrichum; mature leaves): +0.5~ |
 | WARM-LONG → Flushing & shoot growth (bud break, shoot growth, yield) | +0.75 | TEMP → Shoot growth (rate / weight): +0.75; TEMP → Bud break / active flushing (opposite of dormancy): +0.5~; SHORT-DAY → Bud break / active flushing (opposite of dormancy): -0.5~ (sign flipped); SHORT-DAY → Shoot growth (rate / weight): -0.5~ (sign flipped) |
 | WATER → Theanine & free amino acids (umami / sweet) | +0.5 | DROUGHT → Theanine: -0.5 (sign flipped); DROUGHT → Free amino acids (total): -0.5~ (sign flipped) |
-| WATER → Catechins & polyphenols incl. EGCG (astringency) | 0± | DROUGHT → Total catechins: 0± (sign flipped); DROUGHT → EGCG: 0± (sign flipped); DROUGHT → Total polyphenols: 0± (sign flipped); RAIN → Total catechins: -0.75; RAIN → Total polyphenols: +0.5~ |
+| WATER → Catechins & polyphenols incl. EGCG (astringency) | 0± | DROUGHT → Total catechins: -0.5± (sign flipped); DROUGHT → EGCG: -0.5± (sign flipped); DROUGHT → Total polyphenols: 0± (sign flipped); RAIN → Total catechins: -0.75; RAIN → Total polyphenols: +0.5~ |
 | WATER → Flavonol glycosides & anthocyanins | -0.5~ | DROUGHT → Flavonol glycosides: +0.5~ (sign flipped) |
-| WATER → Caffeine & theobromine (bitterness) | 0± | DROUGHT → Caffeine: 0± (sign flipped); RAIN → Caffeine: 0± |
-| WATER → Green-leaf volatiles (grassy) | -0.5? | DROUGHT → Green-leaf volatiles (grassy): +0.5? (sign flipped) |
-| WATER → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | 0± | DROUGHT → Terpene volatiles (floral / woody): 0± (sign flipped) |
+| WATER → Caffeine & theobromine (bitterness) | 0± | DROUGHT → Caffeine: -0.5± (sign flipped); RAIN → Caffeine: -0.75 |
+| WATER → Green-leaf volatiles (grassy) | 0± | DROUGHT → Green-leaf volatiles (grassy): -0.25± (sign flipped) |
+| WATER → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | 0± | DROUGHT → Terpene volatiles (floral / woody): -0.25± (sign flipped) |
 | WATER → Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO) | -0.5~ | DROUGHT → Lignin: +0.5~ (sign flipped) |
 | WATER → Chlorophyll content | +0.5~ | DROUGHT → Chlorophyll content: -0.5~ (sign flipped) |
 | WATER → Photosynthesis (net rate / capacity) | +1 | DROUGHT → Photosynthesis (net rate / capacity): -1 (sign flipped) |
@@ -326,7 +330,7 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | ASSAMICA → Non-galloylated catechins (C / EC / EGC) | 0± | ASSAMICA → Non-galloylated catechins (C / EC / EGC): +0.5± |
 | ASSAMICA → Theanine & free amino acids (umami / sweet) | -0.5 | ASSAMICA → Theanine: 0; ASSAMICA → Free amino acids (total): -0.5 |
 | ASSAMICA → Catechins & polyphenols incl. EGCG (astringency) | 0± | ASSAMICA → Total catechins: +0.75; ASSAMICA → EGCG: +0.5± |
-| ASSAMICA → Flavonol glycosides & anthocyanins | 0± | ASSAMICA → Flavonol glycosides: +0.75± |
+| ASSAMICA → Flavonol glycosides & anthocyanins | +0.75 | ASSAMICA → Flavonol glycosides: +0.75 |
 | ASSAMICA → Caffeine & theobromine (bitterness) | +0.5~ | ASSAMICA → Caffeine: 0; ASSAMICA → Theobromine: +0.5~ |
 | ALBINO → Theanine & free amino acids (umami / sweet) | +1 | ALBINO → Theanine: +1; ALBINO → Free amino acids (total): +0.75 |
 | ALBINO → Catechins & polyphenols incl. EGCG (astringency) | -0.75 | ALBINO → Total catechins: -0.75; ALBINO → EGCG: -0.75; ALBINO → Total polyphenols: -0.75 |
@@ -370,9 +374,9 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | SUMMER → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | -0.5~ | SUMMER → Terpene volatiles (floral / woody): -0.5~ |
 | SUMMER → Heat stress (> 35 °C) | +0.75 | SUMMER → Heat stress (> 35 °C): +0.75 |
 | AUTUMN → Soluble sugars in the plucked shoot | -0.5 | AUTUMN → Soluble sugars in the plucked shoot: -0.5 |
-| AUTUMN → Theanine & free amino acids (umami / sweet) | 0± | AUTUMN → Theanine: 0±; AUTUMN → Free amino acids (total): -0.5 |
-| AUTUMN → Catechins & polyphenols incl. EGCG (astringency) | +0.5 | AUTUMN → Total polyphenols: +0.5 |
-| AUTUMN → Caffeine & theobromine (bitterness) | +0.5 | AUTUMN → Caffeine: +0.5 |
+| AUTUMN → Theanine & free amino acids (umami / sweet) | 0± | AUTUMN → Theanine: -0.5±; AUTUMN → Free amino acids (total): -0.5 |
+| AUTUMN → Catechins & polyphenols incl. EGCG (astringency) | 0± | AUTUMN → Total polyphenols: +0.25± |
+| AUTUMN → Caffeine & theobromine (bitterness) | 0± | AUTUMN → Caffeine: +0.25± |
 | AUTUMN → Total volatiles (overall aroma load) | 0± | AUTUMN → Total volatiles (overall aroma load): 0± |
 | AUTUMN → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | 0± | AUTUMN → Terpene volatiles (floral / woody): -0.5; AUTUMN → Hotrienol (formed in processing): 0± |
 | LATE-SPR → Theanine & free amino acids (umami / sweet) | -0.5 | LATE-SPR → Free amino acids (total): -0.5; LATE-SPR → Theanine: -0.5~ |
@@ -385,33 +389,59 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | COARSE → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | -0.5 | COARSE → Terpene volatiles (floral / woody): -0.5 |
 | COARSE → Physical & enzymatic defences (leaf toughness, lignin, wax, callose, PPO) | +0.75 | COARSE → Leaf thickness / toughness: +0.75 |
 | STEMS → Theanine & free amino acids (umami / sweet) | +1 | STEMS → Theanine: +1; STEMS → Free amino acids (total): +0.75 |
-| STEMS → Caffeine & theobromine (bitterness) | 0± | STEMS → Caffeine: 0± |
+| STEMS → Caffeine & theobromine (bitterness) | -0.25 | STEMS → Caffeine: -0.25 |
 | MACHINE → Theanine & free amino acids (umami / sweet) | -0.5~ | MACHINE → Theanine: -0.5~ |
 | MACHINE → Catechins & polyphenols incl. EGCG (astringency) | -1 | MACHINE → Total catechins: -1 |
 | MACHINE → Flavonol glycosides & anthocyanins | -0.75 | MACHINE → Flavonol glycosides: -0.75 |
 | MACHINE → Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2) | +0.5? | MACHINE → Coarser plucking standard (bud + 3–4 leaves instead of bud + 1–2): +0.5? |
 | MACHINE → Stems (internodes) kept in the plucked leaf | +0.5? | MACHINE → Stems (internodes) kept in the plucked leaf: +0.5? |
-| WITHER → Theanine & free amino acids (umami / sweet) | 0± | WITHER → Free amino acids (total): +0.5; WITHER → Theanine: -0.25± |
+| WITHER → Theanine & free amino acids (umami / sweet) | 0± | WITHER → Free amino acids (total): +0.5; WITHER → Theanine: -0.5± |
 | WITHER → Catechins & polyphenols incl. EGCG (astringency) | -0.25 | WITHER → Total catechins: -0.25 |
+| WITHER → Flavonol glycosides & anthocyanins | -0.5~ | WITHER → Flavonol glycosides: -0.5~ |
+| WITHER → Caffeine & theobromine (bitterness) | +0.25 | WITHER → Caffeine: +0.25 |
 | WITHER → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | 0± | WITHER → Terpene volatiles (floral / woody): +0.5± |
 | SUN-WITHER → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | +0.25 | SUN-WITHER → Terpene volatiles (floral / woody): +0.25 |
 | OXID → Theaflavins (orange, 'bright' black-tea pigment) | 0± | OXID → Theaflavins (orange, 'bright' black-tea pigment): 0± |
 | OXID → Thearubigins (red-brown black-tea pigment) | +0.75~ | OXID → Thearubigins (red-brown black-tea pigment): +0.75~ |
 | OXID → Theabrownins (dark brown polymers) | +0.75~ | OXID → Theabrownins (dark brown polymers): +0.75~ |
 | OXID → Theanine & free amino acids (umami / sweet) | 0 | OXID → Free amino acids (total): 0 |
-| OXID → Catechins & polyphenols incl. EGCG (astringency) | -0.75 | OXID → Total polyphenols: -0.75; OXID → Total catechins: -1~ |
+| OXID → Catechins & polyphenols incl. EGCG (astringency) | -1 | OXID → Total polyphenols: -0.75; OXID → Total catechins: -1; OXID → EGCG: -1 |
 | OXID → Flavonol glycosides & anthocyanins | -0.25 | OXID → Flavonol glycosides: -0.25 |
 | FERM-TEMP → Theaflavins (orange, 'bright' black-tea pigment) | -1 | FERM-TEMP → Theaflavins (orange, 'bright' black-tea pigment): -1 |
 | FERM-TEMP → Thearubigins (red-brown black-tea pigment) | -0.5 | FERM-TEMP → Thearubigins (red-brown black-tea pigment): -0.5 |
 | FERM-TEMP → Theabrownins (dark brown polymers) | 0± | FERM-TEMP → Theabrownins (dark brown polymers): 0± |
 | FERM-TEMP → Catechins & polyphenols incl. EGCG (astringency) | -0.75 | FERM-TEMP → Total polyphenols: -0.5; FERM-TEMP → Total catechins: -0.75 |
 | DRYING → Theanine & free amino acids (umami / sweet) | -0.75 | DRYING → Theanine: -0.75; DRYING → Free amino acids (total): -0.75 |
+| FIX → Theanine & free amino acids (umami / sweet) | +0.5 | FIX → Free amino acids (total): +0.5 |
+| FIX → Catechins & polyphenols incl. EGCG (astringency) | 0 | FIX → EGCG: 0 |
+| FIX → Total volatiles (overall aroma load) | -1 | FIX → Total volatiles (overall aroma load): -1 |
+| FIX → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | -1 | FIX → Terpene volatiles (floral / woody): -1 |
+| TOSS → Non-galloylated catechins (C / EC / EGC) | -0.5 | TOSS → Non-galloylated catechins (C / EC / EGC): -0.5 |
+| TOSS → Theaflavins (orange, 'bright' black-tea pigment) | +0.5~ | TOSS → Theaflavins (orange, 'bright' black-tea pigment): +0.5~ |
+| TOSS → Theanine & free amino acids (umami / sweet) | +0.5~ | TOSS → Free amino acids (total): +0.5~ |
+| TOSS → Catechins & polyphenols incl. EGCG (astringency) | -0.25 | TOSS → EGCG: -0.25 |
+| TOSS → Caffeine & theobromine (bitterness) | 0 | TOSS → Caffeine: 0 |
+| TOSS → α-farnesene | +0.5~ | TOSS → α-farnesene: +0.5~ |
+| TOSS → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | +0.5~ | TOSS → Terpene volatiles (floral / woody): +0.5~ |
+| TOSS → Jasmonic acid | +1 | TOSS → Jasmonic acid: +1 |
+| YELLOW → Catechins & polyphenols incl. EGCG (astringency) | -0.5~ | YELLOW → Total catechins: -0.5~ |
+| YELLOW → Flavonol glycosides & anthocyanins | -0.5~ | YELLOW → Flavonol glycosides: -0.5~ |
+| YELLOW → Caffeine & theobromine (bitterness) | -0.25~ | YELLOW → Caffeine: -0.25~ |
+| YELLOW → Chlorophyll content | -0.5~ | YELLOW → Chlorophyll content: -0.5~ |
+| ROAST → Theaflavins (orange, 'bright' black-tea pigment) | -0.5 | ROAST → Theaflavins (orange, 'bright' black-tea pigment): -0.5 |
+| ROAST → Theanine & free amino acids (umami / sweet) | -1 | ROAST → Theanine: -1; ROAST → Free amino acids (total): -0.75 |
+| ROAST → Catechins & polyphenols incl. EGCG (astringency) | -0.25 | ROAST → Total catechins: -0.25 |
+| ROAST → Caffeine & theobromine (bitterness) | 0 | ROAST → Caffeine: 0 |
+| ROAST → α-farnesene | -1~ | ROAST → α-farnesene: -1~ |
+| ROAST → Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | -0.5~ | ROAST → Terpene volatiles (floral / woody): -0.5~ |
+| ROAST → Browning / darkening of the infusion | +0.5 | ROAST → Browning / darkening of the infusion: +0.5 |
 | PILE-FERM → Soluble sugars in the plucked shoot | 0± | PILE-FERM → Soluble sugars in the plucked shoot: 0± |
 | PILE-FERM → Theaflavins (orange, 'bright' black-tea pigment) | 0± | PILE-FERM → Theaflavins (orange, 'bright' black-tea pigment): 0± |
 | PILE-FERM → Thearubigins (red-brown black-tea pigment) | 0± | PILE-FERM → Thearubigins (red-brown black-tea pigment): 0± |
 | PILE-FERM → Theabrownins (dark brown polymers) | +1 | PILE-FERM → Theabrownins (dark brown polymers): +1 |
 | PILE-FERM → Theanine & free amino acids (umami / sweet) | -1 | PILE-FERM → Free amino acids (total): -1 |
 | PILE-FERM → Catechins & polyphenols incl. EGCG (astringency) | -1 | PILE-FERM → Total polyphenols: -1; PILE-FERM → EGCG: -1; PILE-FERM → Total catechins: -1 |
+| PILE-FERM → Flavonol glycosides & anthocyanins | -0.25 | PILE-FERM → Flavonol glycosides: -0.25 |
 | PILE-FERM → Caffeine & theobromine (bitterness) | 0± | PILE-FERM → Caffeine: 0± |
 | PILE-FERM → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) | +1 | PILE-FERM → Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides): +1 |
 | PILE-FERM → Browning / darkening of the infusion | +1 | PILE-FERM → Browning / darkening of the infusion: +1 |

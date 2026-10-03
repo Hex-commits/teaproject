@@ -3,10 +3,11 @@
 Usage:
     python3 scripts/build_graph_map.py      write connections/graph/map.html
 
-Reads connections/graph/{nodes,edges,topics}.csv, the theme table in connections/README.md and the
-citations in sources/index.md, and injects them as JSON into scripts/graph_map_template.html at the
-/*DATA*/ placeholder. The page draws the graph with Cytoscape.js and the fCoSE layout; each topic is a
-compound box, and the per-document claims are grouped into one line per node pair (or one per paper).
+Reads connections/graph/{nodes,edges,topics,contradictions,conflict_review}.csv, the theme table in
+connections/README.md and the citations in sources/index.md, and injects them as JSON into
+scripts/graph_map_template.html at the /*DATA*/ placeholder. The page draws the graph with Cytoscape.js and
+the fCoSE layout; each topic is a compound box, and the per-document claims are grouped into one line per
+node pair (or one per paper). Contested links carry the verdict of the conflict review.
 """
 import csv
 import json
@@ -100,6 +101,17 @@ def docs_data():
     return out
 
 
+def reviews_data():
+    """Return {'source|target': {v, l, x}}: the conflict verdicts, including pairs whose conflict was removed."""
+    out = {f"{c['source']}|{c['target']}": {"v": c["verdict"], "l": c["leaning"], "x": c["explanation"]}
+           for c in read(GRAPH / "contradictions.csv") if c["level"] == "node pair" and c["verdict"]}
+    for r in read(GRAPH / "conflict_review.csv"):
+        if r["verdict"] == "removed":
+            out[f"{r['source']}|{r['target']}"] = {"v": "removed", "l": r["leaning"],
+                                                    "x": f"{r['explanation']} {r['change']}"}
+    return out
+
+
 def main():
     """Collect the data and write the page."""
     nodes = nodes_data()
@@ -109,7 +121,7 @@ def main():
     pairs = {(c["s"], c["t"], c["ty"] == "association") for c in claims}
     data = {"built": date.today().isoformat(), "links": LINKS, "topics": topics_data(nodes),
             "themes": themes_data(), "nodes": nodes, "claims": claims, "structure": structure,
-            "docs": {k: v for k, v in docs.items() if k in papers},
+            "reviews": reviews_data(), "docs": {k: v for k, v in docs.items() if k in papers},
             "counts": {"nodes": len(nodes), "claims": len(claims), "pairs": len(pairs), "papers": len(papers)}}
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/", payload, 1)

@@ -107,3 +107,7 @@ aging_ripe,AGE-RIPE,Years of storage: ripe pu-erh and dark teas (already ferment
 shelf_time,SHELF,"Months on the shelf (green tea, sealed)",storage,shelf life|shelf time|green tea storage time|months of storage
 storage_temp,STORE-T,Warmer storage (green tea; room / 40 °C vs refrigerated / frozen),storage,storage temperature|warm storage|refrigerated storage|cold storage of tea
 aged_aroma,,"Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)",aroma,aged aroma|stale aroma|woody aroma|chen xiang|methoxybenzenes|trimethoxybenzene
+fixing,FIX,"Fixing (kill-green: pan, drum or steam heat)",processing,fixing|fixation|kill-green|de-enzyming|shaqing|pan-firing|steaming|steam fixation|roller fixation
+tossing,TOSS,Tossing and resting (oolong zuoqing),processing,tossing|zuoqing|yaoqing|turning over|turning-over|turnover|shaking|shaking and setting|rocking|green-making|bruising
+yellowing,YELLOW,Yellowing (menhuang: damp-heat heaping of yellow tea),processing,yellowing|menhuang|sealed yellowing|yellowing time|yellowing duration
+roasting,ROAST,Roasting (oolong re-firing over charcoal or in an oven),processing,roasting|roast|baking|re-firing|charcoal roasting|roasting degree|aroma-enhancing treatment

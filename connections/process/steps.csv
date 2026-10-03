@@ -1,0 +1,14 @@
+step_id,label,what_happens,typical_conditions,graph_node
+fresh_leaf,Fresh leaf,"The plucked shoot: still alive, 73–78 % water, enzymes active","Bud + 1–2 leaves for green, white and yellow tea; bud + 3–6 leaves for oolong and dark tea",
+withering,Withering,"The leaf loses water in air while its cells stay alive; proteins and glycosides start to break down and caffeine is still made","Spreading 4–6 h (green, yellow); 12–18 h to 60–70 % water (black); 30–72 h (white); sun 10–30 min plus indoors 1–3 h (oolong)",withering
+tossing,Tossing and resting,"The leaf is tossed in a drum until its edges bruise, then rests for hours so the wound response and partial oxidation can run; repeated 3–4 times","3–33 min of tossing and 1.5–11 h of rest per round, 6–18 h in all, ~20 °C, 60 % RH",tossing
+fixing,Fixing,"A burst of heat kills the leaf's enzymes: oxidation stops, and the catechins and green colour are kept","Pan, drum or roller at 200–320 °C for 2–8 min, or steam for 40–50 s",fixing
+rolling,Rolling,"Twists and shapes the leaf and breaks its cells so sap coats the surface. In black tea it starts the oxidation; CTC machines cut the leaf finely","15–90 min; balls for Tieguanyin, twists for Wuyi oolong and most green teas",
+oxidation,Oxidation,"The ruptured leaf rests warm and humid while polyphenol oxidase turns catechins into theaflavins and thearubigins (called fermentation in the trade)","1–6 h at 25–30 °C, 90–95 % RH",oxidation
+yellowing,Yellowing,"The fixed, rolled leaf is kept warm and damp for hours; without enzymes, heat and moisture change it slowly","10–13 h at ~45 °C leaf temperature, ~37 % leaf water, 80 % RH",yellowing
+sun_drying,Sun drying,"Rolled large-leaf tea dries in sunlight to maocha, the raw material of pu-erh","About a day, from > 60 % to < 10 % water",
+piling,Pile fermentation,"Moist leaf is heaped so that yeasts, moulds and bacteria grow and supply new enzymes","12 h at ~28 °C (Anhua dark tea); 30–60 days at 40–60 °C, turned every ~10 days (ripe pu-erh)",pile_fermentation
+drying,Drying,"Heat takes the leaf below 6–10 % water, stops what is left of the enzymes and starts Maillard reactions","60–135 °C, often a hot first pass and a cooler second one",drying
+roasting,Roasting,"Dry oolong is roasted for hours over charcoal or in an oven","105–130 °C for 1–5 h or more",roasting
+pressing,Pressing,"The leaf is steamed and pressed into cakes or bricks","Cakes for pu-erh; Fu, Hei and Hua bricks for dark tea",
+ageing,Ageing,"Years in a warehouse: slow oxidation, epimerisation and microbes","Years to decades",aging_raw

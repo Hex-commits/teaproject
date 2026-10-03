@@ -1,0 +1,2141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <key id="n_kind" for="node" attr.name="kind" attr.type="string" />
+  <key id="n_label" for="node" attr.name="label" attr.type="string" />
+  <key id="n_what_happens" for="node" attr.name="what_happens" attr.type="string" />
+  <key id="n_typical_conditions" for="node" attr.name="typical_conditions" attr.type="string" />
+  <key id="n_graph_node" for="node" attr.name="graph_node" attr.type="string" />
+  <key id="n_chinese" for="node" attr.name="chinese" attr.type="string" />
+  <key id="n_examples" for="node" attr.name="examples" attr.type="string" />
+  <key id="n_oxidation" for="node" attr.name="oxidation" attr.type="string" />
+  <key id="n_defining_step" for="node" attr.name="defining_step" attr.type="string" />
+  <key id="n_special" for="node" attr.name="special" attr.type="string" />
+  <key id="n_cup" for="node" attr.name="cup" attr.type="string" />
+  <key id="n_chain" for="node" attr.name="chain" attr.type="string" />
+  <key id="n_origin" for="node" attr.name="origin" attr.type="string" />
+  <key id="n_leaf" for="node" attr.name="leaf" attr.type="string" />
+  <key id="n_detail" for="node" attr.name="detail" attr.type="string" />
+  <key id="n_steps" for="node" attr.name="steps" attr.type="string" />
+  <key id="n_levers" for="node" attr.name="levers" attr.type="string" />
+  <key id="n_compounds" for="node" attr.name="compounds" attr.type="string" />
+  <key id="n_source" for="node" attr.name="source" attr.type="string" />
+  <key id="n_tier" for="node" attr.name="tier" attr.type="string" />
+  <key id="e_relation" for="edge" attr.name="relation" attr.type="string" />
+  <key id="e_tea_id" for="edge" attr.name="tea_id" attr.type="string" />
+  <key id="e_order" for="edge" attr.name="order" attr.type="string" />
+  <key id="e_handed_on" for="edge" attr.name="handed_on" attr.type="string" />
+  <key id="e_detail" for="edge" attr.name="detail" attr.type="string" />
+  <key id="e_conditions" for="edge" attr.name="conditions" attr.type="string" />
+  <key id="e_source" for="edge" attr.name="source" attr.type="string" />
+  <key id="e_tier" for="edge" attr.name="tier" attr.type="string" />
+  <graph id="tea-process" edgedefault="directed">
+    <node id="fresh_leaf">
+      <data key="n_kind">step</data>
+      <data key="n_label">Fresh leaf</data>
+      <data key="n_what_happens">The plucked shoot: still alive, 73–78 % water, enzymes active</data>
+      <data key="n_typical_conditions">Bud + 1–2 leaves for green, white and yellow tea; bud + 3–6 leaves for oolong and dark tea</data>
+      <data key="n_graph_node" />
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="withering">
+      <data key="n_kind">step</data>
+      <data key="n_label">Withering</data>
+      <data key="n_what_happens">The leaf loses water in air while its cells stay alive; proteins and glycosides start to break down and caffeine is still made</data>
+      <data key="n_typical_conditions">Spreading 4–6 h (green, yellow); 12–18 h to 60–70 % water (black); 30–72 h (white); sun 10–30 min plus indoors 1–3 h (oolong)</data>
+      <data key="n_graph_node">withering</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tossing">
+      <data key="n_kind">step</data>
+      <data key="n_label">Tossing and resting</data>
+      <data key="n_what_happens">The leaf is tossed in a drum until its edges bruise, then rests for hours so the wound response and partial oxidation can run; repeated 3–4 times</data>
+      <data key="n_typical_conditions">3–33 min of tossing and 1.5–11 h of rest per round, 6–18 h in all, ~20 °C, 60 % RH</data>
+      <data key="n_graph_node">tossing</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="fixing">
+      <data key="n_kind">step</data>
+      <data key="n_label">Fixing</data>
+      <data key="n_what_happens">A burst of heat kills the leaf's enzymes: oxidation stops, and the catechins and green colour are kept</data>
+      <data key="n_typical_conditions">Pan, drum or roller at 200–320 °C for 2–8 min, or steam for 40–50 s</data>
+      <data key="n_graph_node">fixing</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="rolling">
+      <data key="n_kind">step</data>
+      <data key="n_label">Rolling</data>
+      <data key="n_what_happens">Twists and shapes the leaf and breaks its cells so sap coats the surface. In black tea it starts the oxidation; CTC machines cut the leaf finely</data>
+      <data key="n_typical_conditions">15–90 min; balls for Tieguanyin, twists for Wuyi oolong and most green teas</data>
+      <data key="n_graph_node" />
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="oxidation">
+      <data key="n_kind">step</data>
+      <data key="n_label">Oxidation</data>
+      <data key="n_what_happens">The ruptured leaf rests warm and humid while polyphenol oxidase turns catechins into theaflavins and thearubigins (called fermentation in the trade)</data>
+      <data key="n_typical_conditions">1–6 h at 25–30 °C, 90–95 % RH</data>
+      <data key="n_graph_node">oxidation</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="yellowing">
+      <data key="n_kind">step</data>
+      <data key="n_label">Yellowing</data>
+      <data key="n_what_happens">The fixed, rolled leaf is kept warm and damp for hours; without enzymes, heat and moisture change it slowly</data>
+      <data key="n_typical_conditions">10–13 h at ~45 °C leaf temperature, ~37 % leaf water, 80 % RH</data>
+      <data key="n_graph_node">yellowing</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="sun_drying">
+      <data key="n_kind">step</data>
+      <data key="n_label">Sun drying</data>
+      <data key="n_what_happens">Rolled large-leaf tea dries in sunlight to maocha, the raw material of pu-erh</data>
+      <data key="n_typical_conditions">About a day, from &gt; 60 % to &lt; 10 % water</data>
+      <data key="n_graph_node" />
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="piling">
+      <data key="n_kind">step</data>
+      <data key="n_label">Pile fermentation</data>
+      <data key="n_what_happens">Moist leaf is heaped so that yeasts, moulds and bacteria grow and supply new enzymes</data>
+      <data key="n_typical_conditions">12 h at ~28 °C (Anhua dark tea); 30–60 days at 40–60 °C, turned every ~10 days (ripe pu-erh)</data>
+      <data key="n_graph_node">pile_fermentation</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="drying">
+      <data key="n_kind">step</data>
+      <data key="n_label">Drying</data>
+      <data key="n_what_happens">Heat takes the leaf below 6–10 % water, stops what is left of the enzymes and starts Maillard reactions</data>
+      <data key="n_typical_conditions">60–135 °C, often a hot first pass and a cooler second one</data>
+      <data key="n_graph_node">drying</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="roasting">
+      <data key="n_kind">step</data>
+      <data key="n_label">Roasting</data>
+      <data key="n_what_happens">Dry oolong is roasted for hours over charcoal or in an oven</data>
+      <data key="n_typical_conditions">105–130 °C for 1–5 h or more</data>
+      <data key="n_graph_node">roasting</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="pressing">
+      <data key="n_kind">step</data>
+      <data key="n_label">Pressing</data>
+      <data key="n_what_happens">The leaf is steamed and pressed into cakes or bricks</data>
+      <data key="n_typical_conditions">Cakes for pu-erh; Fu, Hei and Hua bricks for dark tea</data>
+      <data key="n_graph_node" />
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="ageing">
+      <data key="n_kind">step</data>
+      <data key="n_label">Ageing</data>
+      <data key="n_what_happens">Years in a warehouse: slow oxidation, epimerisation and microbes</data>
+      <data key="n_typical_conditions">Years to decades</data>
+      <data key="n_graph_node">aging_raw</data>
+      <data key="n_chinese" />
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special" />
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:green">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Green tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">绿茶 lǜchá</data>
+      <data key="n_examples">Longjing, Xinyang Maojian, Biluochun; sencha (steamed)</data>
+      <data key="n_oxidation">None: fixed before any oxidation</data>
+      <data key="n_defining_step">fixing</data>
+      <data key="n_special">Fixed first, so the catechins and the green colour stay. Fixing drives off about three quarters of the fresh aroma (volatiles −76 %) and forms chestnut notes</data>
+      <data key="n_cup">Fresh, umami, slightly astringent; yellow-green liquor</data>
+      <data key="n_chain">GREEN1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:white">
+      <data key="n_kind">tea</data>
+      <data key="n_label">White tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">白茶 báichá</data>
+      <data key="n_examples">Baihao Yinzhen, Bai Mudan, Shoumei</data>
+      <data key="n_oxidation">Slight: the enzymes stay alive through 1–3 days of withering</data>
+      <data key="n_defining_step">withering</data>
+      <data key="n_special">Never fixed or rolled: slow withering is the whole process, and the living leaf breaks down its own flavonol glycosides</data>
+      <data key="n_cup">Fresh floral-fruity, clean and sweet; pale liquor; the most caffeine of the six types</data>
+      <data key="n_chain">WHITE1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:yellow">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Yellow tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">黄茶 huángchá</data>
+      <data key="n_examples">Junshan Yinzhen, Huoshan Huangya, Mengding Huangya</data>
+      <data key="n_oxidation">Light, without enzymes (after fixing)</data>
+      <data key="n_defining_step">yellowing</data>
+      <data key="n_special">Green tea kept warm and damp for 10–13 h after rolling: heat and moisture, not enzymes, make it sweeter and mellower</data>
+      <data key="n_cup">Sweet, mellow, less astringent; bright-yellow liquor</data>
+      <data key="n_chain">YELLOW1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:oolong">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Oolong, light</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">乌龙茶 wūlóngchá</data>
+      <data key="n_examples">Tieguanyin, Baozhong, Dongding</data>
+      <data key="n_oxidation">Partial: about 10–60 % by style</data>
+      <data key="n_defining_step">tossing</data>
+      <data key="n_special">Bruised on purpose: rounds of tossing and rest damage the leaf edges, which partly oxidise, and the wound response (jasmonic acid ×11) releases nerolidol, indole and farnesene. Only then is the leaf fixed</data>
+      <data key="n_cup">Floral-fruity, mellow and thick; golden-yellow liquor</data>
+      <data key="n_chain">OOLONG1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:oolong_roasted">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Oolong, roasted</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">烘焙乌龙 hōngbèi wūlóng</data>
+      <data key="n_examples">Wuyi rock tea (Dahongpao, Rougui, Shuixian), traditional Tieguanyin</data>
+      <data key="n_oxidation">Partial, then roasted</data>
+      <data key="n_defining_step">roasting</data>
+      <data key="n_special">The light-oolong route plus hours of roasting: floral aroma and theanine (−52 to −81 %) are traded for roasted, sweet notes</data>
+      <data key="n_cup">Roasted, sweet aftertaste, less astringent; orange to red liquor</data>
+      <data key="n_chain">OOLONG2</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:black">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Black tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">红茶 hóngchá (red tea)</data>
+      <data key="n_examples">Keemun, Dianhong, Assam (orthodox and CTC)</data>
+      <data key="n_oxidation">Full</data>
+      <data key="n_defining_step">oxidation</data>
+      <data key="n_special">Rolled or cut to break every cell, then oxidised: 96 % of the catechins become theaflavins and thearubigins. In China it is called red tea after its liquor</data>
+      <data key="n_cup">Sweet, mellow (brisk in CTC); red liquor</data>
+      <data key="n_chain">BLACK1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:dark">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Dark tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">黑茶 hēichá</data>
+      <data key="n_examples">Anhua Fu brick, Hei brick, Hua brick, Qianliang</data>
+      <data key="n_oxidation">Post-fermented by microbes</data>
+      <data key="n_defining_step">piling</data>
+      <data key="n_special">Mature leaf fixed and rolled, then piled wet: yeasts and moulds supply the enzymes the fixed leaf no longer has</data>
+      <data key="n_cup">Mellow, woody, 'stale' aroma; brown-yellow liquor</data>
+      <data key="n_chain">DARK1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:raw_puerh">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Pu-erh, raw</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">生普 shēng pǔ</data>
+      <data key="n_examples">Sheng pu-erh cakes</data>
+      <data key="n_oxidation">Slow, over years of storage</data>
+      <data key="n_defining_step">sun_drying</data>
+      <data key="n_special">Sun-dried maocha pressed into cakes; the flavour develops over years (awkward at 3–5 years, best around year 9)</data>
+      <data key="n_cup">Young: strong and astringent; aged: mellow, sweet, woody</data>
+      <data key="n_chain">PUERH1</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="tea:ripe_puerh">
+      <data key="n_kind">tea</data>
+      <data key="n_label">Pu-erh, ripe</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">熟普 shú pǔ</data>
+      <data key="n_examples">Shou pu-erh cakes and bricks</data>
+      <data key="n_oxidation">Post-fermented in weeks</data>
+      <data key="n_defining_step">piling</data>
+      <data key="n_special">The raw pu-erh route up to maocha, then 30–60 days of wet piling: EGCG ×0.02, theabrownins ×5; bitterness and astringency vanish</data>
+      <data key="n_cup">Mellow, sweet, earthy; red-brown liquor</data>
+      <data key="n_chain">PUERH2</data>
+      <data key="n_origin" />
+      <data key="n_leaf" />
+      <data key="n_detail" />
+      <data key="n_steps" />
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source" />
+      <data key="n_tier" />
+    </node>
+    <node id="variety:west_lake_longjing">
+      <data key="n_kind">variety</data>
+      <data key="n_label">West Lake Longjing</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">西湖龙井 xīhú lóngjǐng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Pressed flat in the hot pan: flat, smooth leaves with a green bloom, a fragrant scent and a brisk, mellow taste</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">West Lake, Hangzhou, Zhejiang</data>
+      <data key="n_leaf">Early-spring bud with 1–2 leaves</data>
+      <data key="n_detail">Fixed and shaped in a flat-tea stir-frying pan; the best score came at about 70 % leaf water after spreading, while amino acids rose from 3.19 to 3.72 %</data>
+      <data key="n_steps">withering|fixing</data>
+      <data key="n_levers">withering|fixing</data>
+      <data key="n_compounds">free_aa</data>
+      <data key="n_source">shan2023 Introduction, Table 1, Table S1</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:xinyang_maojian">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Xinyang Maojian</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">信阳毛尖 xìnyáng máojiān</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A roller-fixed, twisted green tea from the northern edge of tea country; fixing sets its aroma</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Xinyang, Henan, the northernmost Chinese green-tea area</data>
+      <data key="n_leaf">Bud with one leaf</data>
+      <data key="n_detail">Fixing removes 76 % of the shoot's volatiles (linalool −89 %); the key odorants include (E)-nerolidol, geranylacetone, linalool, (Z)-jasmone and methyl jasmonate</data>
+      <data key="n_steps">fixing|rolling</data>
+      <data key="n_levers">fixing</data>
+      <data key="n_compounds">terpene_volatiles|total_volatiles</data>
+      <data key="n_source">yin2022-xm Table 1</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:luan_guapian">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Lu'an Guapian</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">六安瓜片 lù'ān guāpiàn</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">The only famous green tea made from single leaves; gardens in the inner mountains give more EGCG</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Lu'an, Anhui</data>
+      <data key="n_leaf">A single leaf, without bud</data>
+      <data key="n_detail">Inner (higher) vs outer mountain: EGCG 9.28 vs 7.93 % (+17 %, 73 samples); between cultivars the infusion's theanine differs ×2.8 (301.8 vs 108.8 µg/mL)</data>
+      <data key="n_steps">fixing|drying</data>
+      <data key="n_levers">altitude</data>
+      <data key="n_compounds">egcg|theanine</data>
+      <data key="n_source">feng2024 Introduction; su2019 Table 1</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:taiping_houkui">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Taiping Houkui</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">太平猴魁 tàipíng hóukuí</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Long, flat, straight leaves with an orchid fragrance; the growing place sets how floral it is</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Huangshan area, Anhui</data>
+      <data key="n_leaf">'Shidacha 2' bud with two leaves</data>
+      <data key="n_detail">Across 14 production regions linalool OAV 166–889 and geraniol 12–141; theanine and glutamate (umami) and caffeine (bitterness) separate the regions. A baked green tea: grade A carries more limonene and linalool</data>
+      <data key="n_steps">fixing|drying</data>
+      <data key="n_levers" />
+      <data key="n_compounds">terpene_volatiles|theanine</data>
+      <data key="n_source">huang2024-tphk Table 2; zou2023-baked</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:huangshan_maofeng">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Huangshan Maofeng</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">黄山毛峰 huángshān máofēng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A baked (not pan-fired) green tea; the top grade is marked by limonene and linalool in the aroma and by galloylglucoses and strictinin in the taste</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Huangshan, Anhui</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Grade A baked green teas (Huangshan Maofeng, Taiping Houkui, Shucheng Xiaolanhua) have much more D-limonene and linalool than lower grades</data>
+      <data key="n_steps">fixing|drying</data>
+      <data key="n_levers" />
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">zou2023-baked</data>
+      <data key="n_tier">B</data>
+    </node>
+    <node id="variety:biluochun">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Biluochun</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">碧螺春 bìluóchūn</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Made from the diverse local tea populations of Dongting Mountain rather than from one clonal cultivar</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Dongting Mountain, Suzhou, Jiangsu (also made in Taiwan)</data>
+      <data key="n_leaf">Local Dongting tea populations</data>
+      <data key="n_detail">95 plants form two genetic groups with high trait diversity; gene variants are linked to GCG, GC and caffeine. Taiwan's Bi-Luo-Chun defines the Taiwan green-tea sensory wheel</data>
+      <data key="n_steps">fixing|rolling</data>
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source">lei2023-blc; su2021-tw Table 1</data>
+      <data key="n_tier">B</data>
+    </node>
+    <node id="variety:anji_bai_cha">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Anji Bai Cha</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">安吉白茶 ānjí báichá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A green tea despite its name ('white tea'): an albino cultivar whose shoots whiten below about 20 °C, with far more theanine and less EGCG</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Anji, Zhejiang</data>
+      <data key="n_leaf">Albino cultivar 'Baiye 1', shoots white in cool spring</data>
+      <data key="n_detail">Albino and yellow cultivars: theanine ×2.8 and EGCG −47 % vs green-leaf cultivars; the white stage has more theanine and less chlorophyll than the re-greened stage</data>
+      <data key="n_steps">fixing</data>
+      <data key="n_levers">albino_cultivar|temperature</data>
+      <data key="n_compounds">theanine|chlorophyll</data>
+      <data key="n_source">li2016-ab Figs 5–6; cultivar.md CV2</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:enshi_steamed">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Enshi steamed green tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">恩施玉露 ēnshī yùlù (the region's steamed tea)</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">China's steamed green tea: fixed with steam instead of a hot pan, like Japanese sencha</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Enshi, Hubei</data>
+      <data key="n_leaf">Longjing 43, bud with two leaves</data>
+      <data key="n_detail">Steaming changes 206 of 735 metabolites (amino acids and phenolic acids up, lipids down), far more than rolling (41), shaping (55) or drying (35)</data>
+      <data key="n_steps">fixing|rolling|drying</data>
+      <data key="n_levers">fixing</data>
+      <data key="n_compounds">free_aa</data>
+      <data key="n_source">gui2023-steam §3.2</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:sencha">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Sencha</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">煎茶 sencha</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Japan's everyday green tea: steamed, then rolled into needles; the first flush is far richer in theanine than later pickings</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Japan</data>
+      <data key="n_leaf">First to autumn flush</data>
+      <data key="n_detail">Theanine 20.4 mg/g in the first flush vs 3.3 mg/g in autumn bancha; CE/TA 2.1 → 14.6; about 44 mg theanine in a cup of superior sencha</data>
+      <data key="n_steps">fixing|rolling|drying</data>
+      <data key="n_levers">autumn|summer</data>
+      <data key="n_compounds">theanine|egcg</data>
+      <data key="n_source">unno2026-jp Table 3; unno2025 Table 3</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:gyokuro">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Gyokuro</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">玉露 gyokuro</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Shaded for at least 20 days before the first picking: more amino acids, fewer catechins, a pronounced umami and a seaweed-like aroma</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Japan</data>
+      <data key="n_leaf">First flush, shaded for at least 20 days</data>
+      <data key="n_detail">Leaf theanine 31 mg/g; a 60 mL cup carries about 170 mg theanine; CE/TA 0.70, the lowest of the Japanese teas</data>
+      <data key="n_steps">fixing|rolling|drying</data>
+      <data key="n_levers">shade</data>
+      <data key="n_compounds">theanine|chlorophyll|egcg</data>
+      <data key="n_source">unno2026-jp Tables 1, 5; unno2025 Table 3</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:matcha">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Matcha</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">抹茶 matcha</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Shaded leaf steamed and dried without rolling, then ground to powder; the whole leaf is drunk</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Japan</data>
+      <data key="n_leaf">First flush, shaded for more than 20 days (tencha)</data>
+      <data key="n_detail">Authentic matcha: theanine 41.4 mg/g vs 8.5–8.7 mg/g in lower grades (×4.8); EGCG 57 vs 76–80 mg/g; CE/TA 1.0 vs 5.7–6.2. 'Food-grade' powder is under-shaded or later-harvest</data>
+      <data key="n_steps">fixing|drying</data>
+      <data key="n_levers">shade</data>
+      <data key="n_compounds">theanine|egcg|chlorophyll</data>
+      <data key="n_source">unno2026-jp Tables 1–2</data>
+      <data key="n_tier">C</data>
+    </node>
+    <node id="variety:hojicha">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Hojicha</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">ほうじ茶 hōjicha</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Green tea roasted brown: almost no theanine is left and the aroma is roasted</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Japan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">About 1 mg theanine per cup (vs ~170 mg in gyokuro); CE/TA 49, the highest of the Japanese teas</data>
+      <data key="n_steps">fixing|roasting</data>
+      <data key="n_levers">roasting</data>
+      <data key="n_compounds">theanine</data>
+      <data key="n_source">unno2025 Table 3</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:pingyang_huangtang">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Pingyang Huangtang</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">平阳黄汤 píngyáng huángtāng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A yellow tea made by sealed yellowing: chlorophyll turns to pheophytin, galloylated catechins fall, and the tea turns yellow and mellow</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Pingyang, Zhejiang</data>
+      <data key="n_leaf">'Pingyang Tezao'; better from 'Zhenong 801', 'Zhongcha 108', 'Jiukengzao'</data>
+      <data key="n_detail">Best at 60 °C and 70 % RH for 10 h with two airings; compared with green tea, lower chlorophylls and higher pheophytins; four other cultivars made better tea than the usual 'Pingyang Tezao'</data>
+      <data key="n_steps">yellowing</data>
+      <data key="n_levers">yellowing</data>
+      <data key="n_compounds">chlorophyll|egcg</data>
+      <data key="n_source">wu2025-yt Fig 2</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:silver_needle">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Silver Needle</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">白毫银针 báiháo yínzhēn</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">The top white tea: downy buds only, withered and dried</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Fuding and Zhenghe, Fujian</data>
+      <data key="n_leaf">Buds only</data>
+      <data key="n_detail">Silver Needle and White Peony share 44 volatiles that are higher than in Shoumei; alcohols and aldehydes give the fresh, green-floral aroma</data>
+      <data key="n_steps">withering|drying</data>
+      <data key="n_levers">withering</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">chen2020-wt</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:white_peony">
+      <data key="n_kind">variety</data>
+      <data key="n_label">White Peony</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">白牡丹 bái mǔdān</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Bud with one or two leaves: between Silver Needle and Shoumei</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Fuding and Zhenghe, Fujian</data>
+      <data key="n_leaf">Bud with one or two leaves</data>
+      <data key="n_detail">Close to Silver Needle in aroma; phenylethyl alcohol, γ-nonalactone, trans-β-ionone, a linalool oxide, α-ionone and cis-3-hexenyl butyrate separate the three grades</data>
+      <data key="n_steps">withering|drying</data>
+      <data key="n_levers">withering</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">chen2020-wt</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:shoumei">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Shoumei</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">寿眉 shòuméi</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">The leafy, lower grade of white tea</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Fujian</data>
+      <data key="n_leaf">More than two leaves, with or without bud</data>
+      <data key="n_detail">59 volatiles higher than in the bud grades. Aged white tea (any grade) loses 37 % of its amino acids in six years while caffeine holds</data>
+      <data key="n_steps">withering|drying|ageing</data>
+      <data key="n_levers">withering|aging_raw</data>
+      <data key="n_compounds">free_aa</data>
+      <data key="n_source">chen2020-wt; zhou2025-wt Table 3</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:yunnan_white">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Yunnan white tea</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">云南白茶 yúnnán báichá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">White tea from Yunnan: more catechins, flavonoids and caffeine than white tea from the other regions</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Yunnan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Highest of three regions in six catechins, four flavonoids and two purine alkaloids; the regions separate on 12 compounds</data>
+      <data key="n_steps">withering|drying</data>
+      <data key="n_levers" />
+      <data key="n_compounds">egcg|caffeine</data>
+      <data key="n_source">ma2022-wt</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:tieguanyin">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Tieguanyin</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">铁观音 tiěguānyīn</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Ball-rolled, lightly oxidised and floral, with a thick, mellow 'Yin rhyme' that comes from the cultivar more than from the process</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Anxi, Fujian</data>
+      <data key="n_leaf">Tieguanyin cultivar</data>
+      <data key="n_detail">Fresh Tieguanyin leaf has ×9.4 the theanine of Jinguanyin; most of the change happens at fixing; benzyl alcohol sets it apart from Dancong and Dahongpao. Traditional roasting at 130 °C cuts theanine by 81 %</data>
+      <data key="n_steps">tossing|fixing|rolling|roasting</data>
+      <data key="n_levers">tossing|roasting</data>
+      <data key="n_compounds">theanine</data>
+      <data key="n_source">li2024-tgy Table 1, Fig 4; li2022-dc; cao2021-roast Table 1</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:phoenix_dancong">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Phoenix Dancong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">凤凰单丛 fènghuáng dāncóng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">'Single bush': each selected bush is picked and made on its own, and each has its own named aroma (orchid, gardenia, almond, honey orchid, magnolia, osmanthus…)</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Fenghuang Mountain, Chaozhou, Guangdong</data>
+      <data key="n_leaf">Single bushes selected from Fenghuang Shuixian</data>
+      <data key="n_detail">Nine aroma types are 47–96 % alike; the most linalool of three famous oolongs, with β-ocimene, α-pinene and limonene; the empty cup keeps a nectar, ginger-like, floral scent carried by 17 key odorants</data>
+      <data key="n_steps">tossing</data>
+      <data key="n_levers">tossing</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">zheng2024-dc; li2020-dc Table 2; li2022-dc; kun2025-dc</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:ya_shi_xiang">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Ya Shi Xiang ("Duck Shit Aroma")</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">鸭屎香 yā shǐ xiāng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A Phoenix Dancong whose name literally means 'duck-shit aroma', while the tea smells floral and honeyed: its top volatile is hotrienol, the same honey compound as in Oriental Beauty</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Fenghuang Mountain, Chaozhou, Guangdong</data>
+      <data key="n_leaf">A Phoenix Dancong single-bush variety</data>
+      <data key="n_detail">Hotrienol 22.8 %, indole 18.9 % and a ketone found only in Ya Shi Xiang 13.1 % of its volatiles; ketones 35.9 % vs 9–20 % in four other Dancong</data>
+      <data key="n_steps">tossing</data>
+      <data key="n_levers">tossing</data>
+      <data key="n_compounds">hotrienol|terpene_volatiles</data>
+      <data key="n_source">zheng2024-dc Table 1</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:oriental_beauty">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Oriental Beauty</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">东方美人 dōngfāng měirén</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Made from leaves the leafhopper has fed on: the bitten leaf makes diendiol and hotrienol, the honey note; heavily oxidised (60–80 %) and grown without pesticides</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Hsinchu and Miaoli, Taiwan</data>
+      <data key="n_leaf">Leaves bitten by the tea green leafhopper</data>
+      <data key="n_detail">Leafhopper feeding raises diendiol I ~39× per insect per leaf; in 'beauty tea' made from Jinguanyin, medium bite damage gave the most aroma (geraniol 24.8 mg/kg, linalool OAV 1,833)</data>
+      <data key="n_steps">tossing</data>
+      <data key="n_levers">leafhopper_short|leafhopper_long</data>
+      <data key="n_compounds">hotrienol|diendiol</data>
+      <data key="n_source">su2021-tw §3.1; kong2025-lh; scott2020 (bug-bitten.md B2); sheibani2016</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:wenshan_baozhong">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Wenshan Baozhong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">文山包种 wénshān bāozhǒng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">The lightest oolong: strip-shaped, about 10 % oxidised, very floral</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wenshan, New Taipei, Taiwan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">The 'fragrant strip-type' oolong of the Taiwan sensory wheels (50 samples); oxidation about 10 %</data>
+      <data key="n_steps">tossing|rolling</data>
+      <data key="n_levers">tossing</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">su2021-tw Table 1; sheibani2016</data>
+      <data key="n_tier">B</data>
+    </node>
+    <node id="variety:taiwan_high_mountain">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Taiwan high-mountain oolong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">高山茶 gāoshān chá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Ball-rolled, lightly oxidised oolong from high gardens: the 'fragrant ball-type' of the Taiwan sensory wheels</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Alishan and other high gardens, Taiwan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">73 samples from Nantou and Chiayi define the fragrant ball-type wheel</data>
+      <data key="n_steps">tossing|rolling</data>
+      <data key="n_levers">altitude|tossing</data>
+      <data key="n_compounds" />
+      <data key="n_source">su2021-tw Table 1</data>
+      <data key="n_tier">B</data>
+    </node>
+    <node id="variety:dong_ding">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Dong Ding</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">冻顶乌龙 dòngdǐng wūlóng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A ball-rolled, roasted Taiwan oolong with a caramel aroma that comes from roast pyrazines</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Lugu, Nantou, Taiwan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Three pyrazines make the caramel note (omission test); higher grades carry more pyrazines and (Z)-jasmone; oxidation about 15–25 %</data>
+      <data key="n_steps">tossing|rolling|roasting</data>
+      <data key="n_levers">roasting</data>
+      <data key="n_compounds" />
+      <data key="n_source">wang2023-dd; su2021-tw Table 1; sheibani2016</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:red_oolong">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Red Oolong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">红乌龙 hóng wūlóng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A red, roasted ball-type oolong grouped with Dong Ding in the heavy-roast family</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Taitung, Taiwan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Grouped with Dongding and Muzha Tieguanyin in the heavy-roast ball-type sensory wheel (22 samples)</data>
+      <data key="n_steps">tossing|rolling|roasting</data>
+      <data key="n_levers">roasting</data>
+      <data key="n_compounds" />
+      <data key="n_source">su2021-tw Table 1</data>
+      <data key="n_tier">B</data>
+    </node>
+    <node id="variety:da_hong_pao">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Da Hong Pao</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">大红袍 dà hóng páo</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">The best-known Wuyi 'rock tea': charcoal-roasted, with more geraniol and furfural than Dancong or Tieguanyin</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wuyi Mountains, Fujian</data>
+      <data key="n_leaf">Dahongpao cultivar</data>
+      <data key="n_detail">Roasting from light to full cuts theanine by 52 % and total amino acids by 35 % in Dahongpao; geraniol and furfural set it apart from Dancong and Tieguanyin</data>
+      <data key="n_steps">tossing|roasting</data>
+      <data key="n_levers">roasting</data>
+      <data key="n_compounds">theanine|theaflavins</data>
+      <data key="n_source">li2022-dc; liu2021-wuyi Tables 1–3</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:rougui">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Rougui ("Cinnamon")</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">肉桂 ròuguì</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A Wuyi rock tea named for its cinnamon note, which comes from benzenepropanal and α-terpineol</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wuyi Mountains, Fujian</data>
+      <data key="n_leaf">Rougui cultivar</data>
+      <data key="n_detail">Linalool masks the cinnamon note (6.7 → 4.3 on the panel scale) and heat depletes linalool; amino acids peak on 10-year-old bushes</data>
+      <data key="n_steps">tossing|roasting</data>
+      <data key="n_levers">roasting|tree_age</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">deng2026-rg; liu2021-wuyi; zhang2026</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:laocong_shuixian">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Laocong Shuixian</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">老丛水仙 lǎocóng shuǐxiān</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Rock tea from old Shuixian bushes, prized for a woody, bamboo-leaf, glutinous-rice 'Cong flavour'</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wuyi Mountains, Fujian</data>
+      <data key="n_leaf">Old Shuixian bushes</data>
+      <data key="n_detail">Theaspirone (OAV 500, woody), 2-acetylpyrrole (OAV 163, rice-like) and δ-decalactone (OAV 66) carry the Cong flavour; Wuyi Shuixian has more theanine (0.18 %) than Huizhou rock tea</data>
+      <data key="n_steps">tossing|roasting</data>
+      <data key="n_levers">tree_age|roasting</data>
+      <data key="n_compounds" />
+      <data key="n_source">zheng2025-lc; wu2024-rock</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:keemun">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Keemun</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">祁门红茶 qímén hóngchá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">China's classic Anhui black tea: sweet, malty and floral, with a green edge</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Qimen, Anhui</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Dimethyl sulfide, 3-methylbutanal (malty), 2-methylpropanal and linalool have the highest odour activities; the greenest (hexanal) of three famous black teas; one year of storage lowers every key odorant except β-damascenone</data>
+      <data key="n_steps">withering|rolling|oxidation|drying</data>
+      <data key="n_levers">oxidation</data>
+      <data key="n_compounds">terpene_volatiles|total_volatiles</data>
+      <data key="n_source">tao2022-keemun; niu2022-black</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:dianhong">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Dianhong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">滇红 diānhóng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Yunnan black tea: the most roasted and caramel-sweet of three famous Chinese black teas</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Yunnan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Furfuryl alcohol (caramel, sweet) has the top odour activity; in Yunnan Congou, theaflavins peak after about 3.5 h of fermentation</data>
+      <data key="n_steps">withering|rolling|oxidation|drying</data>
+      <data key="n_levers">oxidation</data>
+      <data key="n_compounds">theaflavins</data>
+      <data key="n_source">niu2022-black; zhu2022-fe</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:jin_jun_mei">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Jin Jun Mei</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">金骏眉 jīn jùn méi</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A high-grade Wuyi black tea, the most floral of three famous Chinese black teas</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wuyi Mountains, Fujian</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Linalool has the top odour activity; methyl salicylate masks some of its floral odorants and boosts others</data>
+      <data key="n_steps">withering|rolling|oxidation|drying</data>
+      <data key="n_levers">oxidation</data>
+      <data key="n_compounds">terpene_volatiles</data>
+      <data key="n_source">niu2022-black</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:lapsang_souchong">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Lapsang Souchong</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">正山小种 zhèngshān xiǎozhǒng</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Considered the ancestor of black tea; smoked over burning pinewood, which gives a smoky, dried-longan note</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Tongmu village, Wuyi Mountains, Fujian</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Guaiacol, β-caryophyllene, nerolidol and α-terpineol (OAV &gt; 1) are highest in the traditionally smoked tea; smoking only during drying gives a lighter, sweeter smoke</data>
+      <data key="n_steps">withering|rolling|oxidation|drying</data>
+      <data key="n_levers" />
+      <data key="n_compounds" />
+      <data key="n_source">tian2025-smoke</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:assam_ctc">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Assam CTC</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">Assam</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Cut-tear-curl black tea: the leaf is shredded, so oxidation is fast and complete</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Assam, India</data>
+      <data key="n_leaf">Assam-type cultivars</data>
+      <data key="n_detail">Catechins −96 % (EGCG −97 %); theaflavins peak after only 20 min of fermentation; caffeine +9 to +27 % over processing</data>
+      <data key="n_steps">withering|rolling|oxidation|drying</data>
+      <data key="n_levers">var_assamica|oxidation</data>
+      <data key="n_compounds">theaflavins|egcg|caffeine</data>
+      <data key="n_source">deka2021</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:fu_brick">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Fu brick</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">茯砖 fúzhuān</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A pressed dark tea in which the 'golden flower' mould Eurotium (Aspergillus) cristatum is grown on purpose</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Anhua (Hunan) and Shaanxi</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Flowering lowers EGCG and theanine by 47 %; loose Fu tea grew 56 % more golden-flower mould than pressed</data>
+      <data key="n_steps">piling|drying|pressing</data>
+      <data key="n_levers">fungal_flowering</data>
+      <data key="n_compounds">egcg|theanine</data>
+      <data key="n_source">ma2026-fu; liang2025-fu (storage.md ST3)</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:qianliang">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Qianliang</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">千两茶 qiānliǎng chá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A dark tea steamed and rolled into a long log ('roll tea'), then aged for years</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Anhua, Hunan</data>
+      <data key="n_leaf" />
+      <data key="n_detail">Over 2–25 years total polyphenols, free amino acids and most catechins fall while caffeine stays; the taste mellows</data>
+      <data key="n_steps">piling|drying|pressing|ageing</data>
+      <data key="n_levers">aging_ripe</data>
+      <data key="n_compounds">egcg|free_aa</data>
+      <data key="n_source">xia2026-ql</data>
+      <data key="n_tier">A</data>
+    </node>
+    <node id="variety:liupao">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Liupao</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">六堡茶 liùbǎo chá</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">A 'red, heavy, aged and mellow' dark tea with a betel-nut note</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Wuzhou, Guangxi</data>
+      <data key="n_leaf" />
+      <data key="n_detail">cis-Linalool oxide (~37 % higher than in other dark teas), methyl salicylate and 2-pentylfuran give the betel-nut note; more than 2,000 volatiles reported; kept in pottery it stays brighter</data>
+      <data key="n_steps">piling|drying|ageing</data>
+      <data key="n_levers">pile_fermentation|aging_ripe</data>
+      <data key="n_compounds">aged_aroma</data>
+      <data key="n_source">ye2026-aroma; ye2026-lp; mao2026-np (storage.md ST8)</data>
+      <data key="n_tier">C</data>
+    </node>
+    <node id="variety:ancient_tree_puerh">
+      <data key="n_kind">variety</data>
+      <data key="n_label">Ancient-tree pu-erh</data>
+      <data key="n_what_happens" />
+      <data key="n_typical_conditions" />
+      <data key="n_graph_node" />
+      <data key="n_chinese">古树普洱 gǔshù pǔ'ěr</data>
+      <data key="n_examples" />
+      <data key="n_oxidation" />
+      <data key="n_defining_step" />
+      <data key="n_special">Raw pu-erh from old trees, sold at a premium; tree age changes the leaf's chemistry, but not always in the same direction</data>
+      <data key="n_cup" />
+      <data key="n_chain" />
+      <data key="n_origin">Yunnan</data>
+      <data key="n_leaf">Leaves from very old tea trees</data>
+      <data key="n_detail">Old trees have less EGCG across studies; their effect on amino acids, theanine and caffeine is disputed</data>
+      <data key="n_steps">sun_drying|pressing|ageing</data>
+      <data key="n_levers">tree_age</data>
+      <data key="n_compounds">egcg|free_aa</data>
+      <data key="n_source">harvest.md HV9 (yang2022; chen2024-age; yue2022; long2024)</data>
+      <data key="n_tier">A</data>
+    </node>
+    <edge id="T001" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Shoot, 73–78 % water</data>
+      <data key="e_detail">Bud + 1–2 leaves, alive, enzymes active</data>
+      <data key="e_conditions">Plucked in spring</data>
+      <data key="e_source">deng2022-wt Fig 1B; lin2016-shake §3.1; deka2021 Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T002" source="withering" target="fixing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Wilted; volatiles −3 %</data>
+      <data key="e_detail">Spread 4–6 h: total volatiles −3 %, cis-jasmone ×1.8, linalool −13 %; the leaf is soft enough to fix evenly</data>
+      <data key="e_conditions">4–6 h at ~20 °C</data>
+      <data key="e_source">yin2022-xm Table 1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T003" source="fixing" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Enzymes dead; aroma −76 %</data>
+      <data key="e_detail">Enzymes dead, catechins and green colour kept (EGCG unchanged); total volatiles −76 % (linalool −89 %, methyl salicylate −97 %); umami amino acids +31 to +72 %; steaming alone changes 206 of 735 metabolites</data>
+      <data key="e_conditions">Roller or pan 200–300 °C for 2–5 min, or steam for 40–50 s</data>
+      <data key="e_source">yin2022-xm Table 1; xue2023 Table 1; li2023-six; gui2023-steam §3.2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T004" source="rolling" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Twisted; little change</data>
+      <data key="e_detail">Shaped, cells broken; volatiles −1 %, the fewest metabolite changes of any step</data>
+      <data key="e_conditions">40 min</data>
+      <data key="e_source">yin2022-xm Table 1; gui2023-steam §3.2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T005" source="drying" target="tea:green">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">&lt; 6 % water; net aroma −73 %</data>
+      <data key="e_detail">Shaping and drying: volatiles +12 % and +15 % at 86–115 °C, then −9 % in the final drying at 80 °C, so the dry tea keeps 27 % of the shoot's volatiles. Pan-fired tea keeps more geraniol, nerolidol and methyl salicylate than steamed tea</data>
+      <data key="e_conditions">80–120 °C</data>
+      <data key="e_source">yin2022-xm Table 1; gui2023-steam §2.2; shi2022-pan Figs 2C, 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T006" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Shoot, 73 % water</data>
+      <data key="e_detail">Bud + 2 leaves (Fuding Dahao), alive</data>
+      <data key="e_conditions" />
+      <data key="e_source">deng2022-wt Fig 1B</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T007" source="withering" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">35 % water; glycosides split</data>
+      <data key="e_detail">After 30 h: 34.9 % water, 65 % of the weight gone, leaf at 37 °C; flavonol glycosides split into aglycones and sugars; EGCG slightly down; caffeine is still made. No fixing, no rolling</data>
+      <data key="e_conditions">30–72 h at 25–38 °C, 60–80 % RH, 2–3 cm layers</data>
+      <data key="e_source">deng2022-wt Figs 1–2; li2023-six</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T008" source="drying" target="tea:white">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Floral and sweet; most caffeine</data>
+      <data key="e_detail">Gentle drying locks in the withered state: fresh floral-fruity aroma, clean and sweet taste; of the six types the most caffeine and the least theanine</data>
+      <data key="e_conditions">60 °C for 1.5 h</data>
+      <data key="e_source">li2023-six Table 1, Table S3</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T009" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Shoot, bud + 2 leaves</data>
+      <data key="e_detail">Fresh shoot</data>
+      <data key="e_conditions" />
+      <data key="e_source">fan2022-yl §4.1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T010" source="withering" target="fixing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Wilted leaf</data>
+      <data key="e_detail">Spread 6 h as for green tea; withering mainly sets the later bitterness and astringency</data>
+      <data key="e_conditions">6 h indoors</data>
+      <data key="e_source">fan2022-yl §4.1; sun2024-gy</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T011" source="fixing" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Enzymes dead</data>
+      <data key="e_detail">Roller fixing at 300 °C; from here on no enzyme reactions</data>
+      <data key="e_conditions">300 °C</data>
+      <data key="e_source">fan2022-yl §4.1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T012" source="rolling" target="yellowing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Warm, 37 % water</data>
+      <data key="e_detail">The rolled leaf is kept at 45 °C with 37 % leaf water and 80 % humidity</data>
+      <data key="e_conditions">Rolled 25 min</data>
+      <data key="e_source">fan2022-yl §4.1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T013" source="yellowing" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">Catechins ↓; sweetest at 10 h</data>
+      <data key="e_detail">After 10–13 h of damp heat: catechins, flavonol glycosides and caffeine down; umami (8.7) and green aroma (8.8) fade; sweet taste 8.0 and sweet aroma 9.0 at 10 h, then a stale note; amino acids dip, then rise</data>
+      <data key="e_conditions">10–13 h at 45 °C, 80 % RH</data>
+      <data key="e_source">fan2022-yl Figs 1–2; sun2024-gy</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T014" source="drying" target="tea:yellow">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order">6</data>
+      <data key="e_handed_on">Bright yellow, sweet</data>
+      <data key="e_detail">Dried below 6.5 % water: bright-yellow liquor, sweet and mellow</data>
+      <data key="e_conditions">90 °C for 30 min</data>
+      <data key="e_source">fan2022-yl §4.1; sun2024-gy</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T015" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Shoot, 73 % water</data>
+      <data key="e_detail">Bud + 3–4 leaves, more mature than for green tea</data>
+      <data key="e_conditions" />
+      <data key="e_source">lin2016-shake §3.1; li2024-tgy Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T016" source="withering" target="tossing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Soft, stressed leaf</data>
+      <data key="e_detail">Sun 30 min, then indoors 1–3 h: water loss and UV start the stress response</data>
+      <data key="e_conditions">Sun at 28–32 °C, then 20 °C indoors</data>
+      <data key="e_source">li2024-tgy Methods; liu2021-wuyi</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T017" source="tossing" target="fixing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Edges bruised; 10–60 % oxidised</data>
+      <data key="e_detail">After 3–4 rounds of tossing and rest: water 73 → 63 %; EGC −32 %, EGCG −15 %; theaflavins at their peak; jasmonic acid ×10.7; free fatty acids up; indole, nerolidol and farnesene released about 40 min after each tossing; amino acids at their peak</data>
+      <data key="e_conditions">6–18 h in all, ~20 °C, 60 % RH</data>
+      <data key="e_source">lin2016-shake Table 1; hu2023-jgy; li2024-tgy Fig 4; zheng2022-wound Fig 1C; sheibani2016</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T018" source="fixing" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Oxidation stopped</data>
+      <data key="e_detail">Fixed at 260–270 °C: oxidation stops; amino acids and theaflavins start to fall; flavonol glycosides fall; for Tieguanyin the largest single change</data>
+      <data key="e_conditions">3–8 min</data>
+      <data key="e_source">li2024-tgy Fig 3C; hu2023-jgy</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T019" source="rolling" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">Balled or twisted</data>
+      <data key="e_detail">Rolled into balls (Tieguanyin) or twists (Wuyi)</data>
+      <data key="e_conditions">Room temperature</data>
+      <data key="e_source">li2024-tgy Methods; liu2021-wuyi</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T020" source="drying" target="tea:oolong">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order">6</data>
+      <data key="e_handed_on">Floral, golden-yellow</data>
+      <data key="e_detail">Dried at 65 °C: sweet floral-fruity aroma, mellow, golden-yellow liquor; caffeine unchanged along the whole route</data>
+      <data key="e_conditions">65–120 °C</data>
+      <data key="e_source">li2024-tgy Table 1; hu2023-jgy</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T021" source="drying" target="roasting">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Dry light oolong</data>
+      <data key="e_detail">The finished light oolong, 1–7 % water</data>
+      <data key="e_conditions" />
+      <data key="e_source">liu2021-wuyi Table 1; cao2021-roast Materials</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T022" source="roasting" target="tea:oolong_roasted">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Theanine −52 to −81 %; roasted</data>
+      <data key="e_detail">Theanine −52 to −81 %, amino acids −35 to −64 %, theaflavins −20 to −29 %, catechins −13 to −17 %, caffeine within ±20 %; floral volatiles collapse at 130 °C (α-farnesene gone) while pyrazines, pyrroles and furans form; astringency down, sweet aftertaste up; liquor darkens from yellow to orange-red</data>
+      <data key="e_conditions">105–130 °C for 1–5 h or more</data>
+      <data key="e_source">liu2021-wuyi Tables 1–3; cao2021-roast Table 1, Figs 1–2, 5; sheibani2016</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T023" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Shoot, 76–78 % water</data>
+      <data key="e_detail">Bud + 2–3 leaves</data>
+      <data key="e_conditions" />
+      <data key="e_source">deka2021 Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T024" source="withering" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Flaccid, 60–70 % water</data>
+      <data key="e_detail">After 12–18 h: 60–70 % water; amino acids +32 % (phenylalanine ×39); caffeine +3 to +18 %; theanine −23 %</data>
+      <data key="e_conditions">12–18 h at ~28 °C</data>
+      <data key="e_source">deka2021 Fig 5; chen2020-wi Table 1; ye2021-dry §2.2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T025" source="rolling" target="oxidation">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Cells broken open</data>
+      <data key="e_detail">Rolled for 15–90 min or cut by CTC: cells ruptured, catechins meet polyphenol oxidase, and theaflavins start forming at once</data>
+      <data key="e_conditions">15–90 min; CTC three times</data>
+      <data key="e_source">deka2021 Results</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T026" source="oxidation" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Catechins −96 %; red pigments</data>
+      <data key="e_detail">After 1–6 h: catechins −96 % (EGCG −97 %), polyphenols −26 to −37 %; theaflavins peak (20 min in CTC, ~3.5 h orthodox) and then fall 13–36 %; thearubigins and theabrownins keep rising; the liquor turns red</data>
+      <data key="e_conditions">28–30 °C, 90–95 % RH</data>
+      <data key="e_source">deka2021 Figs 3–4; zhu2022-fe Fig 4; jiang2025</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T027" source="drying" target="tea:black">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">Theanine −45 %; enzymes stopped</data>
+      <data key="e_detail">Drying stops the enzymes; theanine −45 % and amino acids −42 % in this step. Hot-air drying keeps more polyphenols (13.3 vs 9.1 %) and theaflavins (0.40 vs 0.35 %) than a hot roller and scores higher (89.0 vs 87.1)</data>
+      <data key="e_conditions">120 °C, then 90 °C</data>
+      <data key="e_source">chen2020-wi Table 1; ye2021-dry Tables 1, 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T028" source="fresh_leaf" target="fixing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Mature leaf, wetted</data>
+      <data key="e_detail">Mature leaves (bud + 3–6 leaves), sprinkled with water</data>
+      <data key="e_conditions">Anhua, Hunan</data>
+      <data key="e_source">li2018-dark Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T029" source="fixing" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Enzymes dead</data>
+      <data key="e_detail">Fixed at 280–320 °C</data>
+      <data key="e_conditions" />
+      <data key="e_source">li2018-dark Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T030" source="rolling" target="piling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Rolled twice</data>
+      <data key="e_detail">Rolled twice; ~930 kg heaped 1.1 m high</data>
+      <data key="e_conditions">~28 °C</data>
+      <data key="e_source">li2018-dark Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T031" source="piling" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Amino acids −48 %; microbial enzymes</data>
+      <data key="e_detail">After 12 h: amino acids −48 %, sugars −44 %, polyphenols −32 %, flavonoids −19 %; microbial polyphenol oxidase, cellulase and pectinase appear (yeast Cyberlindnera, Aspergillus, Klebsiella) while the leaf's own peroxidase falls 75 %</data>
+      <data key="e_conditions">12 h</data>
+      <data key="e_source">li2018-dark Figs 1–2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T032" source="drying" target="pressing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">Primary dark tea</data>
+      <data key="e_detail">Dried twice at 120–130 °C, or in the sun</data>
+      <data key="e_conditions" />
+      <data key="e_source">li2018-dark Methods</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T033" source="pressing" target="tea:dark">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order">6</data>
+      <data key="e_handed_on">Bricks</data>
+      <data key="e_detail">Pressed into Fu, Hei or Hua brick or Qianliang tea; Fu bricks then grow the golden-flower fungus (EGCG and theanine −47 %)</data>
+      <data key="e_conditions" />
+      <data key="e_source">li2018-dark Introduction; storage.md ST3 (ma2026-fu)</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T034" source="fresh_leaf" target="withering">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Large-leaf shoot</data>
+      <data key="e_detail">Large-leaf (assamica) shoots, bud + 2–3 leaves</data>
+      <data key="e_conditions">Yunnan</data>
+      <data key="e_source">chen2022-sun Methods</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T035" source="withering" target="fixing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">Spread leaf</data>
+      <data key="e_detail">Spread, then fixed by machine</data>
+      <data key="e_conditions" />
+      <data key="e_source">chen2022-sun Methods</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="T036" source="fixing" target="rolling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Fixed leaf</data>
+      <data key="e_detail">Rolled by machine</data>
+      <data key="e_conditions" />
+      <data key="e_source">chen2022-sun Methods</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="T037" source="rolling" target="sun_drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Rolled, moist leaf</data>
+      <data key="e_detail">The rolled leaf is spread out in the sun</data>
+      <data key="e_conditions" />
+      <data key="e_source">chen2022-sun Methods</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T038" source="sun_drying" target="pressing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">5</data>
+      <data key="e_handed_on">Maocha, &lt; 10 % water</data>
+      <data key="e_detail">Sun-dried from &gt; 60 % to &lt; 10 % water over about a day; humidity, radiation and UV set the quality; claimed to be the step that defines raw pu-erh</data>
+      <data key="e_conditions">About a day in the sun</data>
+      <data key="e_source">chen2022-sun Results, Introduction</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="T039" source="pressing" target="ageing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">6</data>
+      <data key="e_handed_on">Cakes</data>
+      <data key="e_detail">Pressed cakes go into storage</data>
+      <data key="e_conditions" />
+      <data key="e_source">storage.md ST4</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="T040" source="ageing" target="tea:raw_puerh">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order">7</data>
+      <data key="e_handed_on">Score 92 → 84 → 94</data>
+      <data key="e_detail">Over years the score goes 92 (year 1) → 84 (year 4) → 94 (year 9); catechins and amino acids fall, theaflavins, thearubigins and theabrownins rise; caffeine unchanged</data>
+      <data key="e_conditions">Years in a warehouse</data>
+      <data key="e_source">storage.md ST4 (xu2025-raw; ma2025-aa)</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T041" source="sun_drying" target="piling">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">ripe_puerh</data>
+      <data key="e_order">1</data>
+      <data key="e_handed_on">Maocha re-wetted to 20–40 %</data>
+      <data key="e_detail">Maocha re-wetted to ~20–40 % water and heaped ~1 m high</data>
+      <data key="e_conditions">40–60 °C inside the pile</data>
+      <data key="e_source">storage.md ST1 (ma2017-ss; wang2023-pe)</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T042" source="piling" target="drying">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">ripe_puerh</data>
+      <data key="e_order">2</data>
+      <data key="e_handed_on">EGCG ×0.02; theabrownins ×5</data>
+      <data key="e_detail">After 30–60 days: EGCG ×0.02, polyphenols ×0.3–0.5, amino acids ×0.25, theabrownins ×4.7–5.8, caffeine ≈; astringency 8 → 0, sweetness 0 → 6; liquor red-brown; stale, then aged aroma</data>
+      <data key="e_conditions">Turned every ~10 days</data>
+      <data key="e_source">storage.md ST1–ST2 (ma2017-ss; wang2023-pe; yang2025-pf)</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="T043" source="drying" target="pressing">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">ripe_puerh</data>
+      <data key="e_order">3</data>
+      <data key="e_handed_on">Dried ripe leaf</data>
+      <data key="e_detail">Dried and sorted</data>
+      <data key="e_conditions" />
+      <data key="e_source">storage.md ST1</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="T044" source="pressing" target="tea:ripe_puerh">
+      <data key="e_relation">next_step</data>
+      <data key="e_tea_id">ripe_puerh</data>
+      <data key="e_order">4</data>
+      <data key="e_handed_on">Cakes or bricks</data>
+      <data key="e_detail">Pressed; keeps softening for 10–15 years (polyphenols ×0.57, thearubigins ×2.8)</data>
+      <data key="e_conditions" />
+      <data key="e_source">storage.md ST5</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:west_lake_longjing" source="variety:west_lake_longjing" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">shan2023 Introduction, Table 1, Table S1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:xinyang_maojian" source="variety:xinyang_maojian" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">yin2022-xm Table 1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:luan_guapian" source="variety:luan_guapian" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">feng2024 Introduction; su2019 Table 1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:taiping_houkui" source="variety:taiping_houkui" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">huang2024-tphk Table 2; zou2023-baked</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:huangshan_maofeng" source="variety:huangshan_maofeng" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">zou2023-baked</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:biluochun" source="variety:biluochun" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">lei2023-blc; su2021-tw Table 1</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:anji_bai_cha" source="variety:anji_bai_cha" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">li2016-ab Figs 5–6; cultivar.md CV2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:enshi_steamed" source="variety:enshi_steamed" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">gui2023-steam §3.2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:sencha" source="variety:sencha" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">unno2026-jp Table 3; unno2025 Table 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:gyokuro" source="variety:gyokuro" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">unno2026-jp Tables 1, 5; unno2025 Table 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:matcha" source="variety:matcha" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">unno2026-jp Tables 1–2</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="V:hojicha" source="variety:hojicha" target="tea:green">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">green</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">unno2025 Table 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:pingyang_huangtang" source="variety:pingyang_huangtang" target="tea:yellow">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">yellow</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">wu2025-yt Fig 2</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:silver_needle" source="variety:silver_needle" target="tea:white">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">chen2020-wt</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:white_peony" source="variety:white_peony" target="tea:white">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">chen2020-wt</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:shoumei" source="variety:shoumei" target="tea:white">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">chen2020-wt; zhou2025-wt Table 3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:yunnan_white" source="variety:yunnan_white" target="tea:white">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">white</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">ma2022-wt</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:tieguanyin" source="variety:tieguanyin" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">li2024-tgy Table 1, Fig 4; li2022-dc; cao2021-roast Table 1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:phoenix_dancong" source="variety:phoenix_dancong" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">zheng2024-dc; li2020-dc Table 2; li2022-dc; kun2025-dc</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:ya_shi_xiang" source="variety:ya_shi_xiang" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">zheng2024-dc Table 1</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:oriental_beauty" source="variety:oriental_beauty" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">su2021-tw §3.1; kong2025-lh; scott2020 (bug-bitten.md B2); sheibani2016</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:wenshan_baozhong" source="variety:wenshan_baozhong" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">su2021-tw Table 1; sheibani2016</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:taiwan_high_mountain" source="variety:taiwan_high_mountain" target="tea:oolong">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">su2021-tw Table 1</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:dong_ding" source="variety:dong_ding" target="tea:oolong_roasted">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">wang2023-dd; su2021-tw Table 1; sheibani2016</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:red_oolong" source="variety:red_oolong" target="tea:oolong_roasted">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">su2021-tw Table 1</data>
+      <data key="e_tier">B</data>
+    </edge>
+    <edge id="V:da_hong_pao" source="variety:da_hong_pao" target="tea:oolong_roasted">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">li2022-dc; liu2021-wuyi Tables 1–3</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:rougui" source="variety:rougui" target="tea:oolong_roasted">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">deng2026-rg; liu2021-wuyi; zhang2026</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:laocong_shuixian" source="variety:laocong_shuixian" target="tea:oolong_roasted">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">oolong_roasted</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">zheng2025-lc; wu2024-rock</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:keemun" source="variety:keemun" target="tea:black">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">tao2022-keemun; niu2022-black</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:dianhong" source="variety:dianhong" target="tea:black">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">niu2022-black; zhu2022-fe</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:jin_jun_mei" source="variety:jin_jun_mei" target="tea:black">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">niu2022-black</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:lapsang_souchong" source="variety:lapsang_souchong" target="tea:black">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">tian2025-smoke</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:assam_ctc" source="variety:assam_ctc" target="tea:black">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">black</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">deka2021</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:fu_brick" source="variety:fu_brick" target="tea:dark">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">ma2026-fu; liang2025-fu (storage.md ST3)</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:qianliang" source="variety:qianliang" target="tea:dark">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">xia2026-ql</data>
+      <data key="e_tier">A</data>
+    </edge>
+    <edge id="V:liupao" source="variety:liupao" target="tea:dark">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">dark</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">ye2026-aroma; ye2026-lp; mao2026-np (storage.md ST8)</data>
+      <data key="e_tier">C</data>
+    </edge>
+    <edge id="V:ancient_tree_puerh" source="variety:ancient_tree_puerh" target="tea:raw_puerh">
+      <data key="e_relation">variety_of</data>
+      <data key="e_tea_id">raw_puerh</data>
+      <data key="e_order" />
+      <data key="e_handed_on" />
+      <data key="e_detail" />
+      <data key="e_conditions" />
+      <data key="e_source">harvest.md HV9 (yang2022; chen2024-age; yue2022; long2024)</data>
+      <data key="e_tier">A</data>
+    </edge>
+  </graph>
+</graphml>
