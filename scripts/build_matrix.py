@@ -1,4 +1,4 @@
-"""Build the cause-by-effect magnitude matrix from connections/matrix/{nodes,edges}.csv.
+"""Build the cause-by-effect impact matrix from connections/matrix/{nodes,edges}.csv.
 
 Usage:
     python3 scripts/build_matrix.py                 validate and write matrix.md + matrix.csv
@@ -6,19 +6,20 @@ Usage:
 
 Validation fails (exit 1) when two different nodes share a normalised name or alias,
 when an edge references an unknown node, when a cause-effect pair appears twice,
-or when a value or marker is outside the allowed scale.
+or when an impact or marker is outside the allowed scale.
 """
 import csv
 import re
 import sys
 from collections import defaultdict
+
+import impact
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "connections" / "matrix"
 STOPWORDS = {"tea", "the", "of", "a", "an", "and", "plant", "plants",
              "camellia", "sinensis", "content", "level", "in", "on", "to", "vs"}
-ALLOWED_VALUES = {-1.0, -0.75, -0.5, -0.25, 0.0, 0.25, 0.5, 0.75, 1.0}
 ALLOWED_MARKERS = {"", "~", "?", "±"}
 CAUSE_ORDER = ["light", "insect", "signal", "aroma", "climate", "soil", "genotype", "management", "harvest", "processing", "storage", "brewing", "plant-state", "taste", "defence", "physiology", "pest", "phenology"]
 EFFECT_ORDER = ["taste", "aroma", "infusion", "signal", "defence", "physiology", "plant-state", "insect", "pest", "phenology", "light", "climate", "soil", "genotype", "management", "harvest", "processing", "storage", "brewing"]
@@ -73,8 +74,8 @@ def validate(nodes, edges):
         if pair in seen:
             errors.append(f"edges.csv line {i}: duplicate pair {pair}")
         seen.add(pair)
-        if float(e["value"]) not in ALLOWED_VALUES:
-            errors.append(f"edges.csv line {i}: value {e['value']} not on the 0.25 grid")
+        if not impact.valid(e["impact"]):
+            errors.append(f"edges.csv line {i}: impact '{e['impact']}' is not one of {', '.join(impact.SCALE)}")
         if e["marker"] not in ALLOWED_MARKERS:
             errors.append(f"edges.csv line {i}: marker '{e['marker']}' not allowed")
         if e["cause"] in nodes and not nodes[e["cause"]]["short"]:
@@ -89,10 +90,8 @@ def ordered(ids, nodes, order):
 
 
 def cell(edge):
-    """Format one matrix cell, e.g. '+0.75', '-0.5~', '0±'."""
-    v = float(edge["value"])
-    text = "0" if v == 0 else f"{v:+.2f}".rstrip("0").rstrip(".")
-    return text + edge["marker"]
+    """Format one matrix cell, e.g. '↑↑', '↓~', '0±'."""
+    return impact.symbol(edge["impact"], edge["marker"])
 
 
 def write_csv(causes, effects, lookup, nodes):
@@ -121,7 +120,7 @@ def write_md(causes, effects, lookup, nodes, edges):
     out.append("\n</div>\n")
     out.append(MERGES)
     out.append("## Cell provenance\n")
-    out.append("| Cause → Effect | Value | Tier | Chain | Source | Basis for the score |\n|---|---|---|---|---|---|")
+    out.append("| Cause → Effect | Impact | Tier | Chain | Source | Basis |\n|---|---|---|---|---|---|")
     by_cause = defaultdict(list)
     for e in edges:
         by_cause[e["cause"]].append(e)
@@ -134,32 +133,30 @@ def write_md(causes, effects, lookup, nodes, edges):
     (DATA / "matrix.md").write_text("\n".join(out), encoding="utf-8")
 
 
-HEADER = """# Cause → Effect Magnitude Matrix
+HEADER = """# Cause → Effect Impact Matrix
 
-Derived from the chains in `connections/*.md`. Each cell scores how strongly a cause (column) moves an effect (row).
+Derived from the chains in `connections/*.md`. Each cell gives the impact of a cause (column) on an effect (row).
 
-## Scale (−1 … +1)
+## Impact
 
-The sign is the direction: **+** means more of the cause gives more of the effect, **−** means less. Scores sit on a 0.25 grid.
+Positive means more of the cause gives more of the effect, negative means less. The measured sizes stay in the basis of each cell.
 
-| Score | Meaning | Rule for measured changes | Rule for correlations |
+| Impact | Cell | Measured changes | Correlations |
 |---|---|---|---|
-| ±1.0 | Very strong | ≥ 2-fold (≥ +100 % or ≤ −50 %), or an on/off threshold switch | \\|r\\| ≥ 0.9 |
-| ±0.75 | Strong | ≈ +41–100 % / −29–50 % (\\|log2 fold change\\| 0.5–1) | \\|r\\| 0.7–0.9 |
-| ±0.5 | Moderate | ≈ +19–41 % / −16–29 % (\\|log2 FC\\| 0.25–0.5) | \\|r\\| 0.4–0.7 |
-| ±0.25 | Weak | < ≈ 19 % / 16 %, or explains < 15 % of variation | \\|r\\| < 0.4 |
-| 0 | No effect | Tested and not significant | — |
+| high positive / high negative | ↑↑ / ↓↓ | about +40 % or more / −30 % or more (\\|log2 fold change\\| ≥ 0.5), or an on/off switch | \\|r\\| ≥ 0.7 |
+| low positive / low negative | ↑ / ↓ | smaller significant changes | \\|r\\| < 0.7 |
+| none | 0 | tested and not significant | — |
 
-Changes in absolute units (e.g. °C of leaf temperature) are scored by judgement; the basis is stated in the provenance table.
+Changes in absolute units (e.g. °C of leaf temperature) are classed by judgement; the basis says how.
 
 ## Markers
 
-| Marker | Meaning | How the score was set |
+| Marker | Meaning | How the impact was set |
 |---|---|---|
 | (none) | Size reported in the source | Rule above |
-| **~** | Significant, but the size is only in a figure | Placed at ±0.5 |
-| **?** | Claim in a review, no data in that paper | From the review's wording: "slight" 0.25, plain 0.5, "much / sharply" 0.75 |
-| **±** | Sources disagree | Scored 0 downstream; a value beside the ± is the side the evidence leans to (verdicts in `connections/graph/conflicts.md`) |
+| **~** | Significant, but the size is only in a figure | Low |
+| **?** | Claim in a review, no data in that paper | From the review's wording: "much / sharply" high, otherwise low |
+| **±** | Sources disagree | Counted as none downstream; the impact beside the ± is the side the evidence leans to (verdicts in `connections/graph/conflicts.md`) |
 
 Evidence tiers (A–D) are defined in `connections/README.md`.
 """

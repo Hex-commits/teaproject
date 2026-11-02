@@ -9,9 +9,9 @@ Merging rules:
     (e.g. drought becomes 'less water supply').
     Links between two members of the same group are dropped and listed as absorbed.
     Several links landing in one compact cell are combined:
-        opposite non-zero signs, or any '±' member  -> '±' (conflict, scored 0)
+        opposite directions, or any '±' member  -> '±' (conflict, counted as none)
         otherwise the best-evidenced member is kept: measured > '~' > '?', then tier A > B > C > D,
-        then the larger magnitude.
+        then high before low.
 """
 import csv
 import itertools
@@ -21,6 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_matrix as bm
+import impact
 
 MARKER_RANK = {"": 0, "~": 1, "?": 2}
 TIER_RANK = {"A": 0, "B": 1, "C": 2, "D": 3}
@@ -56,18 +57,17 @@ def load_groups(nodes):
 
 def combine(members):
     """Collapse several detailed links into one compact cell."""
-    signs = {1 if m["v"] > 0 else -1 for m in members if m["v"] != 0}
+    signs = {impact.sign(m["impact"]) for m in members} - {0}
     if len(signs) > 1 or any(m["marker"] == "±" for m in members):
-        return {"v": 0.0, "marker": "±"}
-    live = [m for m in members if m["v"] != 0] or members
-    best = min(live, key=lambda m: (MARKER_RANK[m["marker"]], TIER_RANK.get(m["tier"], 9), -abs(m["v"])))
-    return {"v": best["v"], "marker": best["marker"]}
+        return {"impact": impact.NONE, "marker": "±"}
+    live = [m for m in members if impact.sign(m["impact"])] or members
+    best = min(live, key=lambda m: (MARKER_RANK[m["marker"]], TIER_RANK.get(m["tier"], 9), -impact.strength(m["impact"])))
+    return {"impact": best["impact"], "marker": best["marker"]}
 
 
 def fmt(c):
     """Format a compact cell."""
-    text = "0" if c["v"] == 0 else f"{c['v']:+.2f}".rstrip("0").rstrip(".")
-    return text + c["marker"]
+    return impact.symbol(c["impact"], c["marker"])
 
 
 def compact_edges(nodes, edges, mapping):
@@ -75,7 +75,8 @@ def compact_edges(nodes, edges, mapping):
     cells, absorbed = defaultdict(list), []
     for e in edges:
         (gc, sc), (ge, se) = mapping[e["cause"]], mapping[e["effect"]]
-        m = {"v": float(e["value"]) * sc * se, "marker": e["marker"], "tier": e["tier"], "edge": e, "flip": sc * se}
+        m = {"impact": e["impact"] if sc * se > 0 else impact.flip(e["impact"]), "marker": e["marker"],
+             "tier": e["tier"], "edge": e, "flip": sc * se}
         if gc == ge:
             absorbed.append(e)
         else:
@@ -84,8 +85,8 @@ def compact_edges(nodes, edges, mapping):
 
 
 def scan(edges):
-    """Print row and column pairs whose signed scores agree or disagree across shared partners."""
-    values = {(e["cause"], e["effect"]): float(e["value"]) for e in edges if e["marker"] != "±"}
+    """Print row and column pairs whose impacts agree or disagree in direction across shared partners."""
+    values = {(e["cause"], e["effect"]): impact.sign(e["impact"]) for e in edges if e["marker"] != "±"}
     for axis, own, other in (("EFFECTS", 1, 0), ("CAUSES", 0, 1)):
         vec = defaultdict(dict)
         for k, v in values.items():
@@ -133,7 +134,7 @@ def write(compact, cells, members, absorbed, nodes, n_detailed):
     for r in effects:
         out.append(f"| {compact[r]['label']} | {merged_from(r, nodes)} |")
     out.append(DECISIONS)
-    out.append("## Absorbed links (both ends fell into the same group)\n\n| Detailed link | Value | Why it disappears |\n|---|---|---|")
+    out.append("## Absorbed links (both ends fell into the same group)\n\n| Detailed link | Impact | Why it disappears |\n|---|---|---|")
     for e in absorbed:
         out.append(f"| {nodes[e['cause']]['label']} → {nodes[e['effect']]['label']} | {bm.cell(e)} | "
                    f"Internal to one compact node; kept in the detailed matrix |")
@@ -171,17 +172,17 @@ def compact_used(cells):
 
 HEADER = """# Compact Cause → Effect Matrix
 
-A condensed view of [matrix.md](matrix.md). Nodes that measure the same thing, or that the data shows moving together, are merged. Scale, markers and tiers are the same as in the detailed matrix. The detailed matrix remains the reference.
+A condensed view of [matrix.md](matrix.md). Nodes that measure the same thing, or that the data shows moving together, are merged. Impact scale, markers and tiers are the same as in the detailed matrix. The detailed matrix remains the reference.
 
 **Size:** {n_detailed} detailed nodes → {n_compact} compact nodes; {cols} causes × {rows} effects, {cells} filled cells.
 
-**How cells were combined:** links landing in the same compact cell keep the best-evidenced value (measured > `~` > `?`, then tier A > B > C, then the larger magnitude). If members point in opposite directions, or any member was already `±`, the cell becomes `±`. Every compact cell lists its detailed links at the bottom.
+**How cells were combined:** links landing in the same compact cell keep the best-evidenced impact (measured > `~` > `?`, then tier A > B > C, then high before low). If members point in opposite directions, or any member was already `±`, the cell becomes `±`. Every compact cell lists its detailed links at the bottom.
 """
 
 DECISIONS = """
 ## Merge decisions
 
-The search compared every pair of rows (and of columns) in the detailed matrix. It checked whether their scores point the same way across the causes (or effects) they share. `python3 scripts/compact_matrix.py --scan` reprints it. Each candidate also had to make sense as a single concept.
+The search compared every pair of rows (and of columns) in the detailed matrix. It checked whether their impacts point the same way across the causes (or effects) they share. `python3 scripts/compact_matrix.py --scan` reprints it. Each candidate also had to make sense as a single concept.
 
 | Merge | Data check | Meaning check |
 |---|---|---|

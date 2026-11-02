@@ -1,5 +1,5 @@
 <title>Tea Evidence Map</title>
-<meta name="description" content="The tea evidence graph as an explorable map: every variable, link and paper, boxed by the topics of the notes.">
+<meta name="description" content="The tea evidence graph from levers through the compounds that reach the cup to taste, body and grower outcomes, with the full step-by-step graph behind a toggle.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
@@ -150,6 +150,7 @@ button.chip:hover { color: var(--ink); }
 .key .ln { width: 22px; height: 0; border-top: 2.5px solid var(--c, var(--zero)); display: inline-block; }
 .key .ln.dash { border-top-style: dashed; }
 .key .ln.dot { border-top-style: dotted; }
+.key svg.wide { width: 22px; }
 .key .sep { width: 1px; height: 14px; background: var(--line); }
 
 .stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 390px); gap: 14px; align-items: start; }
@@ -251,16 +252,20 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
   <header class="top">
     <span class="eyebrow">Camellia sinensis · evidence map</span>
     <h1>How the evidence <em>connects</em></h1>
-    <p class="lede" id="lede">Every variable and claim in the evidence graph, boxed by the topics of the notes.</p>
+    <p class="lede" id="lede"></p>
   </header>
 
   <div class="toolbar">
+    <div class="seg" role="group" aria-label="View">
+      <button type="button" data-view="simple" aria-pressed="true">Levers → cup</button>
+      <button type="button" data-view="full" aria-pressed="false">All steps</button>
+    </div>
     <div class="search">
       <label for="q" class="sr">Find a node</label>
       <input id="q" type="search" placeholder="Find a node: shade, theanine, umami…" autocomplete="off" spellcheck="false">
       <div class="sugg" id="sugg" hidden></div>
     </div>
-    <div class="seg" role="group" aria-label="Lines">
+    <div class="seg" role="group" aria-label="Lines" data-view-only="full" hidden>
       <button type="button" data-mode="pair" aria-pressed="true">One line per link</button>
       <button type="button" data-mode="paper" aria-pressed="false">One line per paper</button>
     </div>
@@ -273,9 +278,9 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
       </select>
     </label>
     <div class="checks">
-      <label class="check"><input type="checkbox" id="f-struct" checked> Structure links</label>
-      <label class="check"><input type="checkbox" id="f-assoc" checked> Associations</label>
-      <label class="check"><input type="checkbox" id="f-var" checked> Variables</label>
+      <label class="check" data-view-only="full" hidden><input type="checkbox" id="f-struct" checked> Structure links</label>
+      <label class="check" data-view-only="full" hidden><input type="checkbox" id="f-assoc" checked> Associations</label>
+      <label class="check" data-view-only="full" hidden><input type="checkbox" id="f-var" checked> Variables</label>
       <label class="check"><input type="checkbox" id="f-contested"> Only where papers disagree</label>
     </div>
   </div>
@@ -287,7 +292,7 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
     <span><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" rx="3" style="fill: var(--k-state)"/></svg>Plant state</span>
     <span><svg viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1 14.2,4.5 14.2,11.5 8,15 1.8,11.5 1.8,4.5" style="fill: var(--k-constituent)"/></svg>Compound</span>
     <span><svg viewBox="0 0 16 16" aria-hidden="true"><polygon points="8,1 15,8 8,15 1,8" style="fill: var(--k-outcome)"/></svg>Outcome</span>
-    <span><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" style="fill: none; stroke: var(--k-variable); stroke-width: 2; stroke-dasharray: 2.6 2"/></svg>Variable</span>
+    <span data-view-only="full" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" style="fill: none; stroke: var(--k-variable); stroke-width: 2; stroke-dasharray: 2.6 2"/></svg>Variable</span>
     <i class="sep" aria-hidden="true"></i>
     <span><i class="ln" style="--c: var(--pos)"></i>Raises</span>
     <span><i class="ln" style="--c: var(--neg)"></i>Lowers</span>
@@ -296,17 +301,18 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
     <i class="sep" aria-hidden="true"></i>
     <span><i class="ln dash" style="--c: var(--muted)"></i>Best evidence a review</span>
     <span><i class="ln dot" style="--c: var(--muted)"></i>Inference only</span>
+    <span data-view-only="simple"><svg class="wide" viewBox="0 0 22 14" aria-hidden="true"><line x1="0" y1="7" x2="22" y2="7" style="stroke: var(--muted); stroke-width: 2"/><circle cx="11" cy="7" r="3.4" style="fill: var(--muted)"/></svg>Through plant processes</span>
     <span>Thicker line: more papers</span>
   </div>
 
   <div class="stage">
     <div class="canvas" id="canvas">
-      <div id="cy" role="img" aria-label="Network of tea variables grouped into topic boxes; use the search box or the panel to explore it with the keyboard"></div>
+      <div id="cy" role="img" aria-label="Map of tea levers, compounds and outcomes grouped into topic boxes"></div>
       <div class="tools">
         <button type="button" id="z-in" title="Zoom in" aria-label="Zoom in">+</button>
         <button type="button" id="z-out" title="Zoom out" aria-label="Zoom out">−</button>
         <button type="button" id="z-fit" title="Show everything" aria-label="Show everything"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-        <button type="button" id="z-lay" title="Arrange again" aria-label="Arrange again"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <button type="button" id="z-lay" title="Arrange again" aria-label="Arrange again" data-view-only="full" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9M13.5 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
       </div>
       <div class="status" id="status" hidden></div>
       <div class="tip" id="tip" hidden></div>
@@ -344,7 +350,10 @@ const VERDICT = {
 const STRUCT = {part_of: "is part of", precursor_of: "turns into", implies: "implies", instance_of: "is a range of"};
 const COLUMNS = [["biology", "terroir"], ["cultivar", "harvest", "processing", "storage", "water", "brewing"], ["chemistry"], ["cup", "drinker", "grower"]];
 const OUTCOME_LAYERS = new Set(["chemistry", "cup", "drinker", "grower"]);
-const TRY = ["shade", "leafhopper_long", "oxidation", "water_minerals", "outcome:umami", "outcome:iron_absorption"];
+const TRY = ["shade", "nitrogen", "leafhopper_long", "oxidation", "water_minerals", "outcome:umami", "outcome:iron_absorption"];
+const LEVER_SPLIT = [["biology", "terroir", "cultivar"], ["harvest", "processing", "storage", "water", "brewing"]];
+const OUTCOME_ORDER = ["cup", "drinker", "grower"];
+const LEVER_X = [0, 350], LEVER_ROW = 30, MID_X = 740, MID_ROW = 46, OUT_X = 1190, OUT_ROW = 54, BOX_GAP = 100;
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const FONT = '"IBM Plex Sans", "Segoe UI", system-ui, sans-serif';
 
@@ -356,6 +365,11 @@ for (const c of D.claims) {
   PAIRS.get(id).claims.push(c);
   PAIR_OF.set(c.id, PAIRS.get(id));
 }
+const ROUTES = new Map((D.routes || []).map(r => [r.id, r]));
+const layerOf = id => NODE.get(id)?.layer ?? "step";
+const LEVER_TARGETS = new Set(["lever", "compound", "outcome"]);
+/** Whether a node pair belongs to the lever view: lever → lever, compound or outcome, and compound → outcome. */
+const inLeverView = p => !p.assoc && ((layerOf(p.s) === "lever" && LEVER_TARGETS.has(layerOf(p.t))) || (layerOf(p.s) === "compound" && layerOf(p.t) === "outcome"));
 const REVIEW_LABEL = {resolved: "Resolved", leaning: "Leans one way", range: "Depends on the range", context: "Depends on the setting", weak: "Weak evidence", genuine: "Unexplained", removed: "Conflict removed"};
 /** The conflict-review verdict for a link, or null. */
 const reviewOf = p => p.assoc ? null : (D.reviews?.[`${p.s}|${p.t}`] ?? null);
@@ -367,18 +381,8 @@ for (const p of PAIRS.values()) { NEIGHBOURS.get(p.s)?.add(p.t); NEIGHBOURS.get(
 for (const e of D.structure) { NEIGHBOURS.get(e.s)?.add(e.t); NEIGHBOURS.get(e.t)?.add(e.s); }
 const degree = id => NEIGHBOURS.get(id)?.size ?? 0;
 
-const TOPIC_STATS = new Map(D.topics.map(t => [t.id, {links: 0, papers: new Set()}]));
-for (const p of PAIRS.values()) {
-  for (const tid of new Set([NODE.get(p.s)?.topic, NODE.get(p.t)?.topic])) {
-    const st = TOPIC_STATS.get(tid);
-    if (!st) continue;
-    st.links++;
-    p.claims.forEach(c => st.papers.add(c.d));
-  }
-}
-
-const state = {mode: "pair", tier: "D", structure: true, assoc: true, variables: true, contested: false,
-  hidden: new Set(), sel: null, trace: null, depth: 2, traceResult: null};
+const state = {view: "simple", mode: "pair", tier: "D", structure: true, assoc: true, variables: true, contested: false,
+  hidden: new Set(), sel: null, trace: null, depth: 2, traceResult: null, fullPos: null};
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
 const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
@@ -413,6 +417,88 @@ function summarise(p) {
   return {claims, verdict, best, n: new Set(claims.map(c => c.d)).size};
 }
 
+/** Whether a summarised node pair is drawn in the current view. */
+function pairShown(p, s) {
+  if (!s) return false;
+  return state.view === "full" || (inLeverView(p) && s.verdict !== "none");
+}
+
+/** Whether a collapsed route is drawn: lever view only, and its weakest step passes the evidence filter. */
+const routeShown = r => state.view === "simple" && TIER[r.ti] <= TIER[state.tier];
+
+/** The plant steps a collapsed route runs through, in order of first appearance. */
+const viaText = r => [...new Set(r.paths.flatMap(p => p.slice(1, -1)))].map(shortOf).join(", ");
+
+/** Nodes, links and papers per topic in the current view. */
+function topicCounts() {
+  const st = new Map(D.topics.map(t => [t.id, {nodes: 0, links: 0, papers: new Set()}]));
+  for (const n of D.nodes) if (state.view === "full" || n.layer !== "step") st.get(n.topic).nodes++;
+  const touched = (s, t) => new Set([NODE.get(s)?.topic, NODE.get(t)?.topic]);
+  for (const p of PAIRS.values()) {
+    const s = summarise(p);
+    if (!pairShown(p, s)) continue;
+    for (const tid of touched(p.s, p.t)) {
+      const c = st.get(tid);
+      if (!c) continue;
+      c.links++;
+      s.claims.forEach(cl => c.papers.add(cl.d));
+    }
+  }
+  for (const r of ROUTES.values()) {
+    if (!routeShown(r)) continue;
+    for (const tid of touched(r.s, r.t)) if (st.has(tid)) st.get(tid).links++;
+  }
+  return st;
+}
+
+/** Lever-view positions: levers listed in their topic boxes in two columns on the left, compounds in the middle, outcomes on the right, each list ordered to keep lines short. */
+function simplePositions() {
+  const pos = new Map();
+  const outs = new Map(D.nodes.map(n => [n.id, []]));
+  for (const p of PAIRS.values()) if (inLeverView(p) && p.claims.some(c => c.sg !== 0)) outs.get(p.s).push(p.t);
+  for (const r of ROUTES.values()) outs.get(r.s).push(r.t);
+  const mean = xs => xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
+  const centre = ids => {
+    const ys = ids.map(id => pos.get(id).y);
+    const shift = (Math.min(...ys) + Math.max(...ys)) / 2;
+    ids.forEach(id => { pos.get(id).y -= shift; });
+  };
+  const outcomes = [];
+  let y = 0;
+  for (const tid of OUTCOME_ORDER) {
+    const ids = D.nodes.filter(n => n.layer === "outcome" && n.topic === tid).map(n => n.id);
+    if (!ids.length) continue;
+    ids.forEach(id => { pos.set(id, {x: OUT_X, y}); y += OUT_ROW; });
+    outcomes.push(...ids);
+    y += BOX_GAP;
+  }
+  centre(outcomes);
+  const yOf = id => pos.get(id)?.y;
+  const bary = id => mean(outs.get(id).map(yOf).filter(v => v !== undefined));
+  const compounds = D.nodes.filter(n => n.layer === "compound").map(n => n.id);
+  compounds.sort((a, b) => (bary(a) ?? 1e9) - (bary(b) ?? 1e9) || shortOf(a).localeCompare(shortOf(b)));
+  compounds.forEach((id, i) => pos.set(id, {x: MID_X, y: i * MID_ROW}));
+  centre(compounds);
+  const leverBary = new Map(D.nodes.filter(n => n.layer === "lever").map(n => [n.id, bary(n.id)]));
+  for (const [id, b] of leverBary) {
+    if (b === null) leverBary.set(id, mean(outs.get(id).map(t => leverBary.get(t)).filter(v => v !== null && v !== undefined)));
+  }
+  LEVER_SPLIT.forEach((topics, column) => {
+    const levers = [];
+    y = 0;
+    for (const tid of topics) {
+      const ids = D.nodes.filter(n => n.layer === "lever" && n.topic === tid).map(n => n.id);
+      if (!ids.length) continue;
+      ids.sort((a, b) => (leverBary.get(a) ?? 1e9) - (leverBary.get(b) ?? 1e9) || shortOf(a).localeCompare(shortOf(b)));
+      ids.forEach(id => { pos.set(id, {x: LEVER_X[column], y}); y += LEVER_ROW; });
+      y += BOX_GAP;
+      levers.push(...ids);
+    }
+    if (levers.length) centre(levers);
+  });
+  return pos;
+}
+
 /** Deterministic pseudo-random numbers for the starting positions. */
 function mulberry32(a) {
   return () => {
@@ -443,9 +529,11 @@ function seedPositions() {
   return pos;
 }
 
-/** All graph elements: topic boxes, nodes, one edge per pair, one per claim, and the structural edges. */
+/** All graph elements: topic boxes, nodes, one edge per pair, one per claim, the collapsed routes and the structural edges. */
 function elements() {
-  const pos = seedPositions();
+  const seed = seedPositions();
+  const simple = simplePositions();
+  const pos = id => simple.get(id) ?? seed.get(id);
   const els = [];
   for (const t of D.topics) {
     if (t.n) els.push({group: "nodes", data: {id: "topic:" + t.id, label: t.label, topic: t.id}, classes: "topic" + (t.shared ? " shared" : "")});
@@ -453,15 +541,20 @@ function elements() {
   for (const n of D.nodes) {
     const d = degree(n.id);
     const fs = d >= 15 || (n.kind === "outcome" && n.topic !== "grower") ? 17 : d >= 8 ? 13 : 11;
-    els.push({group: "nodes", position: pos.get(n.id),
+    els.push({group: "nodes", position: {...pos(n.id)},
       data: {id: n.id, parent: "topic:" + n.topic, label: n.short, kind: n.kind, size: Math.round(18 + 4 * Math.sqrt(d)), fs},
       classes: "node" + (TOPIC.get(n.topic)?.shared ? " in-shared" : "")});
   }
   for (const p of PAIRS.values()) {
-    els.push({group: "edges", data: {id: p.id, source: p.s, target: p.t, verdict: "none", n: 1, best: "D"}, classes: "pair" + (p.assoc ? " assoc" : "")});
+    const fromLever = layerOf(p.s) === "lever";
+    const bend = fromLever && layerOf(p.t) === "lever" ? " ll" : fromLever && layerOf(p.t) === "outcome" ? " lo" : "";
+    els.push({group: "edges", data: {id: p.id, source: p.s, target: p.t, verdict: "none", n: 1, best: "D"}, classes: "pair" + (p.assoc ? " assoc" : "") + bend});
     for (const c of p.claims) {
       els.push({group: "edges", data: {id: "c:" + c.id, source: c.s, target: c.t, verdict: claimVerdict(c), best: c.ti, claim: c.id, pv: "none"}, classes: "paper" + (p.assoc ? " assoc" : "")});
     }
+  }
+  for (const r of ROUTES.values()) {
+    els.push({group: "edges", data: {id: r.id, source: r.s, target: r.t, verdict: r.v, n: 1, best: r.ti}, classes: "route" + (layerOf(r.t) === "outcome" ? " lo" : "")});
   }
   for (const e of D.structure) {
     els.push({group: "edges", data: {id: "s:" + e.id, source: e.s, target: e.t, rel: e.ty}, classes: "struct st-" + e.ty});
@@ -491,6 +584,10 @@ function styles(T) {
       "text-outline-color": T.box, "text-outline-width": 2.5, "text-outline-opacity": 1, "min-zoomed-font-size": 7, "overlay-opacity": 0}},
     {selector: "node.in-shared", style: {"border-color": T.boxShared, "text-outline-color": T.boxShared}},
     {selector: "node.node[kind = \"variable\"]", style: {"background-opacity": 0, "border-width": 2, "border-style": "dashed", "border-color": T.kind.variable}},
+    {selector: "node.node.side-l, node.node.side-r", style: {"text-valign": "center", "text-margin-y": 0, "text-max-width": 250, "text-wrap": "ellipsis", "font-size": 16, "font-weight": 400, "width": 16, "height": 16}},
+    {selector: "node.node.side-l", style: {"text-halign": "left", "text-margin-x": -8}},
+    {selector: "node.node.side-r", style: {"text-halign": "right", "text-margin-x": 8, "width": 20, "height": 20, "font-size": 17}},
+    {selector: "node.node.side-r[kind = \"outcome\"], node.node.side-r[kind = \"aggregate\"]", style: {"width": 22, "height": 22, "font-size": 18, "font-weight": 600}},
     {selector: "node.topic", style: {
       "shape": "round-rectangle", "background-color": T.box, "background-opacity": 1, "border-width": 1, "border-color": T.boxLine,
       "label": "data(label)", "font-family": FONT, "font-weight": 600, "font-size": 13, "text-transform": "uppercase", "color": T.muted,
@@ -509,6 +606,11 @@ function styles(T) {
     {selector: "edge.assoc", style: {"line-color": T.faint, "target-arrow-shape": "none", "line-style": "dotted"}},
     {selector: "edge.struct", style: {"line-color": T.muted, "target-arrow-color": T.muted, "target-arrow-shape": "vee", "width": 1.2, "opacity": 0.5}},
     {selector: "edge.st-instance_of", style: {"line-color": T.kind.variable, "target-arrow-shape": "none", "line-style": "dashed", "line-dash-pattern": [3, 3]}},
+    {selector: "edge.route", style: {"width": 2.2, "mid-target-arrow-shape": "circle", "arrow-scale": 0.9,
+      "mid-target-arrow-color": e => ({up: T.pos, down: T.neg, mixed: T.conflict, hump: T.conflict}[e.data("verdict")] || T.zero)}},
+    {selector: "edge.ll.arc", style: {"curve-style": "unbundled-bezier", "control-point-distances": 48, "control-point-weights": 0.5}},
+    {selector: "edge.lo.arc", style: {"curve-style": "unbundled-bezier", "control-point-distances": 70, "control-point-weights": 0.5}},
+    {selector: "edge.sv", style: {"opacity": 0.3}},
     {selector: ".off", style: {"display": "none"}},
     {selector: "node.node.dim", style: {"opacity": 0.14}},
     {selector: "edge.dim", style: {"opacity": 0.04}},
@@ -557,24 +659,30 @@ function causal(e) {
 
 /** Apply topic, variable, tier, association and line-mode filters to the graph. */
 function applyFilters() {
+  const simple = state.view === "simple";
   cy.batch(() => {
     for (const t of D.topics) {
       if (t.n) cy.getElementById("topic:" + t.id).toggleClass("off", state.hidden.has(t.id));
     }
     cy.nodes(".node").forEach(el => {
       const n = NODE.get(el.id());
-      el.toggleClass("off", state.hidden.has(n.topic) || (n.kind === "variable" && !state.variables));
+      el.toggleClass("off", state.hidden.has(n.topic) || (simple ? n.layer === "step" : n.kind === "variable" && !state.variables));
+      el.toggleClass("side-l", simple && n.layer === "lever");
+      el.toggleClass("side-r", simple && (n.layer === "compound" || n.layer === "outcome"));
     });
     for (const p of PAIRS.values()) {
       const s = summarise(p);
       const el = cy.getElementById(p.id);
       if (s) el.data({verdict: s.verdict, n: s.n, best: s.best});
-      el.toggleClass("off", state.mode !== "pair" || !s);
+      el.toggleClass("off", simple ? !pairShown(p, s) : state.mode !== "pair" || !s);
       for (const c of p.claims) {
-        cy.getElementById("c:" + c.id).data("pv", s ? s.verdict : "none").toggleClass("off", state.mode !== "paper" || !claimShown(c));
+        cy.getElementById("c:" + c.id).data("pv", s ? s.verdict : "none").toggleClass("off", simple || state.mode !== "paper" || !claimShown(c));
       }
     }
-    cy.edges(".struct").forEach(e => e.toggleClass("off", e.data("rel") === "instance_of" ? !state.variables : !state.structure));
+    for (const r of ROUTES.values()) cy.getElementById(r.id).toggleClass("off", !routeShown(r));
+    cy.edges(".struct").forEach(e => e.toggleClass("off", simple || (e.data("rel") === "instance_of" ? !state.variables : !state.structure)));
+    cy.edges().toggleClass("sv", simple);
+    cy.edges(".ll, .lo").toggleClass("arc", simple);
   });
   if (state.sel?.type === "node" && !visibleNode(state.sel.id)) { state.sel = null; state.trace = null; }
   if (state.sel?.type === "topic" && state.hidden.has(state.sel.id)) state.sel = null;
@@ -625,7 +733,7 @@ function highlight() {
       edges = cy.edges(".pair, .paper").filter(e => visibleEdge(e) && edgePairId(e) === sel.id);
       nodes = cy.getElementById(p.s).union(cy.getElementById(p.t));
       edges.addClass("sel");
-    } else if (sel?.type === "struct") {
+    } else if (sel?.type === "struct" || sel?.type === "route") {
       edges = cy.getElementById(sel.id);
       nodes = edges.connectedNodes();
       edges.addClass("sel");
@@ -671,10 +779,11 @@ function select(sel, {zoomTo = false, keepTrace = false} = {}) {
   if (zoomTo && nodes) focus(nodes);
 }
 
-/** Select a node from outside the canvas, showing its topic and the variables first if they are hidden. */
+/** Select a node from outside the canvas, showing its topic, the variables or the full graph first if it is hidden. */
 function pickNode(id, zoomTo = true) {
   const n = NODE.get(id);
   if (!n) return;
+  if (state.view === "simple" && n.layer === "step") setView("full");
   let changed = false;
   if (state.hidden.has(n.topic)) { state.hidden.delete(n.topic); changed = true; }
   if (n.kind === "variable" && !state.variables) { state.variables = true; document.getElementById("f-var").checked = true; changed = true; }
@@ -709,6 +818,22 @@ function linkRow(r) {
     + `<span class="meta">${plural(r.s.n, "paper")}<span class="tier t-${r.s.best}" title="Best evidence: tier ${r.s.best}, ${esc(TIER_TEXT[r.s.best])}">${r.s.best}</span></span></button>`;
 }
 
+/** One row for a collapsed route from or to the selected node. */
+function routeRow(r, other) {
+  const v = VERDICT[r.v];
+  return `<button type="button" class="row" data-route="${esc(r.id)}"><span class="sg ${v.cls}" title="${esc(v.short)}">${v.glyph}</span>`
+    + `<span class="who">${esc(shortOf(other))}<small>via ${esc(viaText(r))}</small></span>`
+    + `<span class="meta"><span class="tier t-${r.ti}" title="Weakest step: tier ${r.ti}, ${esc(TIER_TEXT[r.ti])}">${r.ti}</span></span></button>`;
+}
+
+/** One row for a step of a collapsed route. */
+function hopRow(p, s) {
+  const v = VERDICT[s.verdict];
+  return `<button type="button" class="row" data-pair="${esc(p.id)}"><span class="sg ${v.cls}" title="${esc(v.short)}">${v.glyph}</span>`
+    + `<span class="who">${esc(shortOf(p.s))} → ${esc(shortOf(p.t))}</span>`
+    + `<span class="meta">${plural(s.n, "paper")}<span class="tier t-${s.best}" title="Best evidence: tier ${s.best}, ${esc(TIER_TEXT[s.best])}">${s.best}</span></span></button>`;
+}
+
 /** One row for a structural edge (part of, turns into, implies). */
 function structRow(e, outgoing) {
   const other = outgoing ? e.t : e.s;
@@ -716,21 +841,20 @@ function structRow(e, outgoing) {
   return `<button type="button" class="row" data-struct="s:${esc(e.id)}"><span class="sg struct">⊂</span><span class="who">${text}<small>structure</small></span><span class="meta"></span></button>`;
 }
 
-/** Overview panel: how to use the map and the topics with their size. */
+/** Overview panel: example nodes and the topics with their size in the current view. */
 function introHTML() {
+  const counts = topicCounts();
   const rows = D.topics.map(t => {
-    if (!t.n) return `<tr class="empty"><th scope="row">${esc(t.label)}</th><td colspan="3">not researched yet</td></tr>`;
-    const st = TOPIC_STATS.get(t.id);
+    const c = counts.get(t.id);
+    if (!c.nodes) return `<tr class="empty"><th scope="row">${esc(t.label)}</th><td colspan="3">—</td></tr>`;
     return `<tr><th scope="row"><button type="button" class="lnk" data-topic="${t.id}">${esc(t.label)}</button>${t.shared ? '<span class="tag">shared</span>' : ""}</th>`
-      + `<td class="num">${t.n}</td><td class="num">${st.links}</td><td class="num">${st.papers.size}</td></tr>`;
+      + `<td class="num">${c.nodes}</td><td class="num">${c.links}</td><td class="num">${c.papers.size}</td></tr>`;
   }).join("");
   const tries = TRY.filter(id => NODE.has(id)).map(id => `<button type="button" class="chip" data-node="${esc(id)}">${esc(shortOf(id))}</button>`).join("");
-  return `<div class="p-head"><span class="eyebrow">Start here</span><h2>Pick a node or a line</h2></div>
-    <p class="p-text">Click a node to see what it changes and what changes it, then trace the chain back to its causes or forward to the cup. Click a line to read the papers behind it. Drag to pan; scroll or pinch to zoom.</p>
+  return `<div class="p-head"><span class="eyebrow">Overview</span><h2>${state.view === "simple" ? "Levers → cup" : "All steps"}</h2></div>
     <div class="chips">${tries}</div>
     <h3>Topics</h3>
-    <table class="topic-table"><thead><tr><th scope="col">Topic</th><th scope="col" class="r">Nodes</th><th scope="col" class="r">Links</th><th scope="col" class="r">Papers</th></tr></thead><tbody>${rows}</tbody></table>
-    <p class="p-note">Solid boxes are the topics of the notes. Dashed boxes are shared layers that every topic acts on: the chemistry of the leaf and infusion, the cup and the grower's yield. Links counts each node pair once for every topic it touches.</p>`;
+    <table class="topic-table"><thead><tr><th scope="col">Topic</th><th scope="col" class="r">Nodes</th><th scope="col" class="r">Links</th><th scope="col" class="r">Papers</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 
 /** Panel listing the links where papers disagree. */
@@ -738,11 +862,10 @@ function contestedHTML() {
   const rows = [];
   for (const p of PAIRS.values()) {
     const s = summarise(p);
-    if (s && s.verdict === "mixed" && visibleNode(p.s) && visibleNode(p.t)) rows.push({p, s});
+    if (s && s.verdict === "mixed" && pairShown(p, s) && visibleNode(p.s) && visibleNode(p.t)) rows.push({p, s});
   }
   rows.sort((a, b) => b.s.n - a.s.n || shortOf(a.p.s).localeCompare(shortOf(b.p.s)));
   return `<div class="p-head"><span class="eyebrow">Where papers disagree</span><h2>${plural(rows.length, "contested link")}</h2></div>
-    <p class="p-text">Papers point in different directions, or one finds an effect and another none. Each link carries the verdict of the conflict review. Pick one to compare the papers side by side.</p>
     <div class="rows">${rows.map(r => { const rv = reviewOf(r.p); return `<button type="button" class="row" data-pair="${esc(r.p.id)}"><span class="sg mixed">±</span><span class="who">${esc(shortOf(r.p.s))} → ${esc(shortOf(r.p.t))}<small>${esc(topicOf(r.p.s)?.label ?? "")}${rv ? ` · ${esc(REVIEW_LABEL[rv.v] ?? rv.v)}` : ""}</small></span><span class="meta">${plural(r.s.n, "paper")}</span></button>`; }).join("")}</div>`;
 }
 
@@ -756,7 +879,7 @@ function traceHTML() {
   if (!ids.length) return `<div class="trace-res"><p>Nothing ${up ? "leads here" : "follows from here"} with the current filters.</p></div>`;
   const verb = up ? (ids.length === 1 ? "leads here" : "lead here") : (ids.length === 1 ? "follows from here" : "follow from here");
   const groups = D.topics.map(t => [t, ids.filter(id => NODE.get(id).topic === t.id).sort((a, b) => dist.get(a) - dist.get(b) || shortOf(a).localeCompare(shortOf(b)))]).filter(([, xs]) => xs.length);
-  return `<div class="trace-res"><p><b>${plural(ids.length, "node")}</b> ${verb} ${steps}, by topic (the small number is the steps away):</p>`
+  return `<div class="trace-res"><p><b>${plural(ids.length, "node")}</b> ${verb} ${steps}</p>`
     + groups.map(([t, xs]) => `<div class="grp"><b>${esc(t.label)}</b><div class="chips">${xs.map(id => `<button type="button" class="chip" data-node="${esc(id)}">${esc(shortOf(id))} <small>${dist.get(id)}</small></button>`).join("")}</div></div>`).join("")
     + `</div>`;
 }
@@ -771,15 +894,22 @@ function nodeHTML(id) {
     if (p.s !== id && p.t !== id) continue;
     const other = p.s === id ? p.t : p.s;
     const s = summarise(p);
-    if (!s || !visibleNode(other)) { hidden++; continue; }
+    if (!pairShown(p, s) || !visibleNode(other)) { hidden++; continue; }
     s.claims.forEach(c => papers.add(c.d));
     (p.s === id ? out : inc).push({p, s, other});
   }
   const order = (a, b) => b.s.n - a.s.n || TIER[a.s.best] - TIER[b.s.best] || shortOf(a.other).localeCompare(shortOf(b.other));
   out.sort(order);
   inc.sort(order);
-  const sOut = state.structure ? D.structure.filter(e => e.s === id && e.ty !== "instance_of" && visibleNode(e.t)) : [];
-  const sIn = state.structure ? D.structure.filter(e => e.t === id && e.ty !== "instance_of" && visibleNode(e.s)) : [];
+  const rOut = [], rIn = [];
+  for (const r of ROUTES.values()) {
+    if (!routeShown(r)) continue;
+    if (r.s === id && visibleNode(r.t)) rOut.push(r);
+    if (r.t === id && visibleNode(r.s)) rIn.push(r);
+  }
+  const structures = state.structure && state.view === "full";
+  const sOut = structures ? D.structure.filter(e => e.s === id && e.ty !== "instance_of" && visibleNode(e.t)) : [];
+  const sIn = structures ? D.structure.filter(e => e.t === id && e.ty !== "instance_of" && visibleNode(e.s)) : [];
   const ranges = D.structure.filter(e => e.t === id && e.ty === "instance_of");
   const variable = n.vid ? NODE.get(n.vid) : null;
   const kv = [
@@ -792,10 +922,10 @@ function nodeHTML(id) {
     n.composite && ["Bundles", esc(n.composite)],
     n.note && ["Note", esc(n.note)],
   ].filter(Boolean);
-  const list = (title, rows, structs, outgoing) => {
-    const total = rows.length + structs.length;
+  const list = (title, rows, routes, structs, outgoing) => {
+    const total = rows.length + routes.length + structs.length;
     if (!total) return `<h3>${title} <span class="ct">0</span></h3><p class="p-note">Nothing with the current filters.</p>`;
-    return `<h3>${title} <span class="ct">${total}</span></h3><div class="rows">${rows.map(linkRow).join("")}${structs.map(e => structRow(e, outgoing)).join("")}</div>`;
+    return `<h3>${title} <span class="ct">${total}</span></h3><div class="rows">${rows.map(linkRow).join("")}${routes.map(r => routeRow(r, outgoing ? r.t : r.s)).join("")}${structs.map(e => structRow(e, outgoing)).join("")}</div>`;
   };
   const pressed = dir => String(state.trace?.dir === dir);
   const depthBtns = [1, 2, 3, 0].map(d => `<button type="button" data-depth="${d}" aria-pressed="${state.depth === d}">${d || "All"}</button>`).join("");
@@ -804,14 +934,14 @@ function nodeHTML(id) {
       <h2>${esc(n.label)}</h2>
     </div>
     ${kv.length ? `<dl class="kv">${kv.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>` : ""}
-    <div class="statline"><span><b>${out.length + inc.length}</b> links</span><span><b>${papers.size}</b> papers</span></div>
+    <div class="statline"><span>${plural(out.length + inc.length + rOut.length + rIn.length, "link").replace(/^(\d+)/, "<b>$1</b>")}</span><span>${plural(papers.size, "paper").replace(/^(\d+)/, "<b>$1</b>")}</span></div>
     <div class="trace">
       <div class="seg" role="group" aria-label="Trace the chain"><button type="button" data-trace="up" aria-pressed="${pressed("up")}">↑ What leads here</button><button type="button" data-trace="down" aria-pressed="${pressed("down")}">↓ Where it leads</button></div>
       <div class="seg" role="group" aria-label="Steps to follow">${depthBtns}</div>
     </div>
     ${traceHTML()}
-    ${list("Leads to", out, sOut, true)}
-    ${list("Comes from", inc, sIn, false)}
+    ${list("Leads to", out, rOut, sOut, true)}
+    ${list("Comes from", inc, rIn, sIn, false)}
     ${hidden ? `<p class="p-note">${plural(hidden, "more link")} hidden by the filters.</p>` : ""}
     ${n.aliases.length ? `<details class="aka"><summary>Also called (${n.aliases.length})</summary><p>${n.aliases.map(esc).join(" · ")}</p></details>` : ""}`;
 }
@@ -854,7 +984,7 @@ function pairHTML(pid, focusClaim) {
   }
   const tallies = [...byVerdict].map(([v, docs]) => `<span class="tally"><span class="sg ${VERDICT[v].cls}">${VERDICT[v].glyph}</span>${plural(docs.size, "paper")}: ${VERDICT[v].short}</span>`).join("");
   let verdict;
-  if (p.assoc) verdict = `${S} and ${T} vary together across cultivars. That is not a mechanism, so traces skip this link.`;
+  if (p.assoc) verdict = `${S} and ${T} vary together.`;
   else if (!s) verdict = "Every claim on this link is hidden by the evidence filter.";
   else if (s.verdict === "mixed") verdict = `Papers disagree on how ${S} changes ${T}.`;
   else verdict = `${s.n > 1 ? plural(s.n, "paper") + " agree" : "One paper"}: ${S} ${VERDICT[s.verdict].say} ${T}.`;
@@ -873,20 +1003,39 @@ function structHTML(sid) {
   const e = STRUCT_BY_ID.get(sid);
   return `${backBtn()}<div class="p-head"><span class="eyebrow">Structure</span><h2><button type="button" class="lnk" data-node="${esc(e.s)}">${esc(shortOf(e.s))}</button> ${STRUCT[e.ty]} <button type="button" class="lnk" data-node="${esc(e.t)}">${esc(shortOf(e.t))}</button></h2></div>
     ${e.no ? `<p class="p-text">${esc(e.no)}</p>` : ""}
-    <p class="p-note">A link in the model itself, not a measured effect${e.d && e.d !== "definition" ? ` (source: <span class="mono">${esc(e.d)}</span>)` : ""}. Traces follow it, except “is a range of”.</p>`;
+    ${e.d ? `<dl class="kv"><dt>Source</dt><dd class="mono">${esc(e.d)}</dd></dl>` : ""}`;
+}
+
+/** Collapsed-route panel: the plant steps between a lever and a compound or outcome, with the papers of each step. */
+function routeHTML(rid) {
+  const r = ROUTES.get(rid);
+  const S = esc(shortOf(r.s)), T = esc(shortOf(r.t));
+  const verdict = r.v === "mixed" ? `The routes from ${S} to ${T} point in different directions.` : `${S} ${VERDICT[r.v].say} ${T} via ${esc(viaText(r))}.`;
+  const paths = r.paths.map(path => {
+    const hops = path.slice(1).map((target, i) => {
+      const p = PAIRS.get(`p:${path[i]}|${target}|c`);
+      const s = p && summarise(p);
+      return s ? hopRow(p, s) : `<p class="p-note">${esc(shortOf(path[i]))} → ${esc(shortOf(target))}: hidden by the evidence filter.</p>`;
+    }).join("");
+    return `<h3>${path.map(id => esc(shortOf(id))).join(" → ")}</h3><div class="rows">${hops}</div>`;
+  }).join("");
+  return `${backBtn()}<div class="p-head"><span class="eyebrow">Through plant processes</span><h2><button type="button" class="lnk" data-node="${esc(r.s)}">${S}</button> → <button type="button" class="lnk" data-node="${esc(r.t)}">${T}</button></h2></div>
+    <p class="verdict">${verdict}</p>
+    <dl class="kv"><dt>Weakest step</dt><dd><span class="tier t-${r.ti}">${r.ti}</span> ${esc(TIER_TEXT[r.ti])}</dd></dl>
+    ${paths}`;
 }
 
 /** Topic panel: where it comes from in the notes, its files and its nodes by kind. */
 function topicHTML(tid) {
   const t = TOPIC.get(tid);
-  const st = TOPIC_STATS.get(tid);
-  const nodes = D.nodes.filter(n => n.topic === tid);
+  const st = topicCounts().get(tid);
+  const nodes = D.nodes.filter(n => n.topic === tid && (state.view === "full" || n.layer !== "step"));
   const kinds = ["driver", "state", "constituent", "outcome", "aggregate", "variable"].map(k => [k, nodes.filter(n => n.kind === k)]).filter(([, ns]) => ns.length);
   const files = t.files.map(f => `<li><span class="mono">${esc(f)}</span><span>${esc(D.themes[f] ?? "")}</span></li>`).join("");
   const onlyThis = OUTCOME_LAYERS.has(tid) ? "" : `<button type="button" class="btn" data-only="${esc(tid)}">Show only this topic, chemistry and outcomes</button>`;
   return `${backBtn()}<div class="p-head"><span class="eyebrow">${t.shared ? "Shared layer" : "Topic from the notes"}</span><h2>${esc(t.label)}</h2>${t.heading ? `<p class="sub">Notes.md: “${esc(t.heading)}”</p>` : ""}</div>
     <p class="p-text">${esc(t.note)}</p>
-    <div class="statline"><span><b>${t.n}</b> nodes</span><span><b>${st.links}</b> links</span><span><b>${st.papers.size}</b> papers</span></div>
+    <div class="statline"><span><b>${st.nodes}</b> nodes</span><span><b>${st.links}</b> links</span><span><b>${st.papers.size}</b> papers</span></div>
     <div class="btns">${onlyThis}<button type="button" class="btn" data-showall>Show all topics</button></div>
     ${files ? `<h3>Notes files</h3><ul class="files">${files}</ul>` : ""}
     ${kinds.map(([k, ns]) => `<h3>${KIND_PLURAL[k]} <span class="ct">${ns.length}</span></h3><div class="chips">${ns.sort((a, b) => a.short.localeCompare(b.short)).map(n => `<button type="button" class="chip" data-node="${esc(n.id)}">${esc(n.short)}</button>`).join("")}</div>`).join("")}`;
@@ -900,6 +1049,7 @@ function renderPanel() {
   else if (sel.type === "node") html = nodeHTML(sel.id);
   else if (sel.type === "pair") html = pairHTML(sel.id, sel.claim);
   else if (sel.type === "struct") html = structHTML(sel.id);
+  else if (sel.type === "route") html = routeHTML(sel.id);
   else html = topicHTML(sel.id);
   panel.innerHTML = html;
   panel.scrollTop = 0;
@@ -907,9 +1057,13 @@ function renderPanel() {
 
 /** Render the topic chips above the map. */
 function renderChips() {
-  document.getElementById("topics").innerHTML = `<span class="lab">Topics</span>` + D.topics.map(t => t.n
-    ? `<button type="button" class="chip${t.shared ? " shared" : ""}" data-chip="${t.id}" aria-pressed="${!state.hidden.has(t.id)}" title="${esc(t.note)}">${esc(t.label)}<span class="ct">${t.n}</span></button>`
-    : `<span class="chip ghost" title="${esc(t.note)}">${esc(t.label)}<span class="ct">not yet</span></span>`).join("");
+  const counts = topicCounts();
+  document.getElementById("topics").innerHTML = `<span class="lab">Topics</span>` + D.topics.filter(t => t.n).map(t => {
+    const n = counts.get(t.id).nodes;
+    return n
+      ? `<button type="button" class="chip${t.shared ? " shared" : ""}" data-chip="${t.id}" aria-pressed="${!state.hidden.has(t.id)}">${esc(t.label)}<span class="ct">${n}</span></button>`
+      : `<span class="chip ghost">${esc(t.label)}<span class="ct">0</span></span>`;
+  }).join("");
 }
 
 /** Find nodes by short label, full label or alias. */
@@ -945,6 +1099,7 @@ function tipHTML(t) {
     return `${esc(n.label)}<small>${esc(KIND_TEXT[n.kind])} · ${esc(TOPIC.get(n.topic)?.label ?? "")}</small>`;
   }
   if (t.hasClass("struct")) { const e = STRUCT_BY_ID.get(t.id()); return `${esc(shortOf(e.s))} ${STRUCT[e.ty]} ${esc(shortOf(e.t))}`; }
+  if (t.hasClass("route")) { const r = ROUTES.get(t.id()); return `${esc(shortOf(r.s))} → ${esc(shortOf(r.t))}<small>via ${esc(viaText(r))} · ${VERDICT[r.v].short} · weakest step tier ${r.ti}</small>`; }
   const p = PAIRS.get(edgePairId(t));
   if (!p) return "";
   if (t.hasClass("paper")) {
@@ -966,7 +1121,13 @@ function runLayout(reshuffle) {
   setStatus("Arranging the map…");
   setTimeout(() => {
     const eles = cy.elements().filter(e => !e.hasClass("paper") && !e.hasClass("off"));
-    const done = () => { setStatus(""); cy.fit(shownElements(), 24); updateTopicLabels(); };
+    const done = () => {
+      setStatus("");
+      state.fullPos = new Map(cy.nodes(".node").map(n => [n.id(), {...n.position()}]));
+      const lit = state.sel ? highlight() : null;
+      if (lit && lit.length) focus(lit); else cy.fit(shownElements(), 24);
+      updateTopicLabels();
+    };
     const fcose = {name: "fcose", quality: "proof", randomize: true, samplingType: !reshuffle, animate: false, fit: false,
       nodeDimensionsIncludeLabels: true, packComponents: true, tile: true, nodeRepulsion: () => 5000, idealEdgeLength: () => 60,
       edgeElasticity: () => 0.45, nestingFactor: 0.1, gravity: 0.25, gravityCompound: 1.0, gravityRangeCompound: 1.5,
@@ -974,6 +1135,43 @@ function runLayout(reshuffle) {
     try { eles.layout(fcose).run(); }
     catch (err) { eles.layout({name: "cose", animate: false, fit: false, randomize: false, stop: done}).run(); }
   }, 30);
+}
+
+/** Whether the current selection can still be shown in the current view. */
+function selectionVisible() {
+  const sel = state.sel;
+  if (!sel) return true;
+  if (sel.type === "node") return visibleNode(sel.id);
+  if (sel.type === "route") return state.view === "simple";
+  if (sel.type === "pair") { const p = PAIRS.get(sel.id); return pairShown(p, summarise(p)); }
+  if (sel.type === "struct") return state.view === "full";
+  return true;
+}
+
+/** Switch between the lever view and the full graph, keeping each view's arrangement. */
+function setView(view) {
+  if (view === state.view) return;
+  if (state.view === "full" && state.fullPos) cy.nodes(".node").forEach(n => state.fullPos.set(n.id(), {...n.position()}));
+  state.view = view;
+  state.mode = "pair";
+  document.querySelectorAll("[data-mode]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === "pair")));
+  document.querySelectorAll("[data-view]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === view)));
+  document.querySelectorAll("[data-view-only]").forEach(el => { el.hidden = el.dataset.viewOnly !== view; });
+  state.trace = null;
+  renderChips();
+  applyFilters();
+  if (!selectionVisible()) select(null);
+  if (view === "simple") {
+    const simple = simplePositions();
+    cy.nodes(".node").positions(n => simple.get(n.id()) ?? n.position());
+  } else if (state.fullPos) {
+    cy.nodes(".node").positions(n => state.fullPos.get(n.id()) ?? n.position());
+  } else {
+    return runLayout(false);
+  }
+  const lit = state.sel ? highlight() : null;
+  if (lit && lit.length) focus(lit); else cy.fit(shownElements(), 24);
+  updateTopicLabels();
 }
 
 /** Restyle the canvas after a theme change. */
@@ -984,6 +1182,7 @@ function restyle() {
 
 /** Wire up the toolbar, chips, search, panel, zoom buttons, tooltips and theme changes. */
 function wire() {
+  document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => setView(b.dataset.view)));
   document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => {
     state.mode = b.dataset.mode;
     document.querySelectorAll("[data-mode]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
@@ -1038,7 +1237,15 @@ function wire() {
     if (!b) return;
     const d = b.dataset;
     if (d.node) return pickNode(d.node, true);
-    if (d.pair) return select({type: "pair", id: d.pair}, {zoomTo: true});
+    if (d.route) return select({type: "route", id: d.route}, {zoomTo: true});
+    if (d.pair) {
+      const p = PAIRS.get(d.pair);
+      if (state.view === "simple" && !pairShown(p, summarise(p))) {
+        state.sel = {type: "pair", id: d.pair};
+        setView("full");
+      }
+      return select({type: "pair", id: d.pair}, {zoomTo: true});
+    }
     if (d.struct) return select({type: "struct", id: d.struct}, {zoomTo: true});
     if (d.topic) return select({type: "topic", id: d.topic}, {zoomTo: true});
     if (d.trace) {
@@ -1083,6 +1290,7 @@ function wire() {
     if (t === cy) return select(null);
     if (t.isNode()) return t.hasClass("topic") ? select({type: "topic", id: t.data("topic")}) : select({type: "node", id: t.id()});
     if (t.hasClass("struct")) return select({type: "struct", id: t.id()});
+    if (t.hasClass("route")) return select({type: "route", id: t.id()});
     const pid = edgePairId(t);
     if (pid) select({type: "pair", id: pid, claim: t.hasClass("paper") ? t.data("claim") : null});
   });
@@ -1109,8 +1317,8 @@ function wire() {
 /** Fill in the header and footer counts. */
 function renderText() {
   const c = D.counts;
-  document.getElementById("lede").innerHTML = `${c.nodes} variables and ${c.claims} claims from ${c.papers} papers, boxed by the topics of the notes: biology, terroir, water, cultivar, harvest, processing, storage, brewing and the drinker. The <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a> ranks what reaches the cup; the <a href="${D.links.stats}" target="_blank" rel="noopener">statistics page</a> counts the evidence.`;
-  document.getElementById("footer").textContent = `Built ${D.built} from connections/graph (nodes.csv, edges.csv, topics.csv): ${c.nodes} nodes, ${c.pairs} links, ${c.claims} claims, ${c.papers} papers. Drawn with Cytoscape.js and the fCoSE layout.`;
+  document.getElementById("lede").innerHTML = `${c.nodes} variables · ${c.claims} claims · ${c.papers} papers · <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a> · <a href="${D.links.stats}" target="_blank" rel="noopener">Statistics</a>`;
+  document.getElementById("footer").textContent = `Built ${D.built} · ${c.nodes} nodes · ${c.pairs} links · ${c.claims} claims · ${c.papers} papers`;
 }
 
 renderText();
@@ -1122,8 +1330,10 @@ if (typeof cytoscape === "undefined") {
   cy = cytoscape({container: document.getElementById("cy"), elements: elements(), style: styles(tokens()), layout: {name: "preset"},
     minZoom: 0.06, maxZoom: 3, boxSelectionEnabled: false, autounselectify: true});
   wire();
+  document.querySelectorAll("[data-view-only]").forEach(el => { el.hidden = el.dataset.viewOnly !== state.view; });
   applyFilters();
-  runLayout(false);
+  cy.fit(shownElements(), 24);
+  updateTopicLabels();
   setTimeout(readHash, 120);
 }
 </script>

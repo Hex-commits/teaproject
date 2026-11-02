@@ -1,0 +1,375 @@
+<title>Tea Compass</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="What changes a cup of tea: pick what you want from your cup, see what a lever does, and how one leaf becomes nine teas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+/* Layout: three questions stacked in one reading column; celadon paper and sumi ink, teal and copper only on effects */
+:root {
+  --paper: #eef1ea;
+  --surface: #f8f9f5;
+  --ink: #18211b;
+  --ink-2: #4b574f;
+  --muted: #6f7a72;
+  --hair: #dce1d8;
+  --axis: #b9c1b5;
+  --dot-faint: #c7cec3;
+  --raise: #2a8a6c;
+  --lower: #c55f1d;
+  --watermark: #e1e6dc;
+  --font-display: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --font-ui: "Zen Kaku Gothic New", "Hiragino Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1411;
+    --surface: #161c18;
+    --ink: #e7ece4;
+    --ink-2: #b6c0b7;
+    --muted: #8c978e;
+    --hair: #29322b;
+    --axis: #3d473f;
+    --dot-faint: #3a443c;
+    --raise: #0c9c82;
+    --lower: #d77939;
+    --watermark: #1b221d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1411;
+  --surface: #161c18;
+  --ink: #e7ece4;
+  --ink-2: #b6c0b7;
+  --muted: #8c978e;
+  --hair: #29322b;
+  --axis: #3d473f;
+  --dot-faint: #3a443c;
+  --raise: #0c9c82;
+  --lower: #d77939;
+  --watermark: #1b221d;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 15.5px/1.55 var(--font-ui);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px;
+}
+a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--axis); }
+a:hover { text-decoration-color: var(--ink); }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.frame { max-width: 1120px; margin-inline: auto; display: grid; gap: 64px; }
+
+.mast { position: relative; display: grid; gap: 8px; padding-block: 6px 0; }
+.mast .mark { position: absolute; right: 0; top: -40px; font: 800 clamp(140px, 20vw, 230px)/1 var(--font-display); color: var(--watermark); pointer-events: none; user-select: none; z-index: 0; }
+.eyebrow { position: relative; margin: 0; font: 500 12px/1.3 var(--font-ui); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.eyebrow i { font-style: italic; letter-spacing: 0.04em; text-transform: none; }
+h1 { position: relative; margin: 0; font: 800 clamp(46px, 7.4vw, 88px)/0.98 var(--font-display); letter-spacing: -0.01em; }
+
+section { display: grid; gap: 22px; }
+h2 { margin: 0; font: 600 clamp(26px, 3.2vw, 36px)/1.15 var(--font-display); text-wrap: balance; max-width: 22ch; }
+h3 { margin: 0; font: 700 11.5px/1.3 var(--font-ui); letter-spacing: 0.13em; text-transform: uppercase; color: var(--muted); }
+
+.goals { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 28px; }
+.goal-group { display: grid; gap: 8px; align-content: start; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--hair); background: var(--surface); border-radius: 999px; padding: 6px 13px; cursor: pointer; font-size: 14px; color: var(--ink-2); }
+.chip:hover { border-color: var(--axis); color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface); }
+
+.answer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+@media (max-width: 860px) { .answer { grid-template-columns: minmax(0, 1fr); } }
+.col { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 18px 18px 14px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.col h3 { color: var(--ink); font-size: 12px; }
+.side { display: grid; gap: 6px; }
+.side .kick { margin: 0; font-size: 13px; font-weight: 700; display: flex; gap: 7px; align-items: center; }
+.side .kick .mk { width: 10px; height: 10px; border-radius: 2px; background: var(--c); flex: none; }
+ul.items { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.item { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; border: 0; background: none; padding: 6px 8px; margin-inline: -8px; border-radius: 6px; cursor: pointer; font-size: 14.5px; }
+.item:hover { background: var(--paper); }
+.item .nm { overflow-wrap: anywhere; }
+.item .meta { display: inline-flex; gap: 8px; align-items: center; }
+.tag { font-size: 11.5px; color: var(--muted); border: 1px solid var(--hair); border-radius: 999px; padding: 1px 7px; white-space: nowrap; }
+.dots { display: inline-flex; gap: 3px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--c); }
+.dots i.on { background: var(--c); }
+.none { margin: 0; color: var(--muted); font-size: 14px; }
+.more { justify-self: start; border: 0; background: none; padding: 2px 0; cursor: pointer; font-size: 13px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--axis); text-underline-offset: 3px; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); align-items: center; }
+.key span { display: inline-flex; gap: 7px; align-items: center; }
+
+.lever-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+@media (max-width: 860px) { .lever-layout { grid-template-columns: minmax(0, 1fr); } }
+.compass-wrap { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 10px; }
+.compass-wrap svg { display: block; width: 100%; height: auto; }
+.compass-wrap text { font-family: var(--font-ui); }
+.ring { fill: none; stroke: var(--hair); stroke-width: 1; }
+.cross { stroke: var(--hair); stroke-width: 1; }
+.pole { font-size: 13px; fill: var(--ink-2); font-weight: 500; }
+.faint { fill: var(--dot-faint); cursor: pointer; }
+.faint:hover { fill: var(--ink-2); }
+.needle { stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+.tip { fill: var(--ink); stroke: var(--surface); stroke-width: 2; }
+.hub { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+.lever-side { display: grid; gap: 14px; align-content: start; }
+.pick { display: grid; gap: 6px; }
+.pick label { font: 700 11.5px/1.3 var(--font-ui); letter-spacing: 0.13em; text-transform: uppercase; color: var(--muted); }
+select { border: 1px solid var(--axis); background: var(--surface); border-radius: 6px; padding: 8px 10px; font-size: 15px; max-width: 100%; }
+.lever-name { margin: 0; font: 600 clamp(26px, 3vw, 32px)/1.15 var(--font-display); }
+ul.effects { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.effect { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 15px; }
+.arrow { width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; justify-self: center; }
+.arrow.up { border-bottom: 11px solid var(--ink); }
+.arrow.down { border-top: 11px solid var(--ink); }
+
+.teas { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.tea { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 18px; display: grid; gap: 10px; align-content: start; }
+.tea h3 { font: 600 22px/1.15 var(--font-display); letter-spacing: 0; text-transform: none; color: var(--ink); }
+.tea .local { margin: -6px 0 0; font-size: 13px; color: var(--muted); }
+.traits { display: flex; flex-wrap: wrap; gap: 5px; list-style: none; margin: 0; padding: 0; }
+.traits li { font-size: 13px; border: 1px solid var(--hair); border-radius: 999px; padding: 2px 9px; background: var(--paper); }
+.tea dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 12px; font-size: 13.5px; }
+.tea dt { color: var(--muted); }
+.tea dd { margin: 0; overflow-wrap: anywhere; }
+
+footer { border-top: 1px solid var(--hair); padding-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13.5px; color: var(--muted); }
+</style>
+
+<div class="frame">
+  <header class="mast">
+    <span class="mark" aria-hidden="true">茶</span>
+    <p class="eyebrow"><i>Camellia sinensis</i> · from garden to cup</p>
+    <h1>Tea Compass</h1>
+  </header>
+
+  <section id="want" aria-labelledby="want-h">
+    <h2 id="want-h">What do you want from your cup?</h2>
+    <div class="goals" id="goals"></div>
+    <div class="answer" id="answer" aria-live="polite"></div>
+    <div class="key">
+      <span><span class="dots" style="--c: var(--ink-2)"><i class="on"></i><i class="on"></i></span>strong</span>
+      <span><span class="dots" style="--c: var(--ink-2)"><i class="on"></i><i></i></span>mild</span>
+      <span><span class="tag">less certain</span>review claims or disagreeing studies</span>
+    </div>
+  </section>
+
+  <section id="lever" aria-labelledby="lever-h">
+    <h2 id="lever-h">What does it change?</h2>
+    <div class="lever-layout">
+      <div class="compass-wrap" id="compass"></div>
+      <div class="lever-side">
+        <div class="pick">
+          <label for="lever-pick">Lever</label>
+          <select id="lever-pick"></select>
+        </div>
+        <p class="lever-name" id="lever-name"></p>
+        <ul class="effects" id="effects" aria-live="polite"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="teas" aria-labelledby="teas-h">
+    <h2 id="teas-h">Nine teas, one leaf</h2>
+    <div class="teas" id="tea-cards"></div>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+
+<script>
+const D = {"built":"2026-11-02","pages":{"report":"https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA","map":"https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh"},"papers":193,"outcomes":[{"id":"bitterness","group":"Taste"},{"id":"astringency","group":"Taste"},{"id":"umami","group":"Taste"},{"id":"sweetness","group":"Taste"},{"id":"floral","group":"Aroma"},{"id":"honey","group":"Aroma"},{"id":"grassy","group":"Aroma"},{"id":"aged_note","group":"Aroma"},{"id":"leaf_colour","group":"Look"},{"id":"liquor_colour","group":"Look"},{"id":"clarity","group":"Look"},{"id":"brightness","group":"Look"},{"id":"stimulant","group":"Body"},{"id":"calm","group":"Body"},{"id":"iron_absorption","group":"Body"},{"id":"yield","group":"Grower"},{"id":"pest","group":"Grower"}],"levers":[{"id":"shade","name":"Shade-grown","where":"buy","effects":{"leaf_colour":{"i":"low positive","m":"~","x":false},"umami":{"i":"low positive","m":"?","x":false},"astringency":{"i":"low negative","m":"~","x":false},"pest":{"i":"low positive","m":"?","x":true},"sweetness":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"low positive","m":"~±","x":false},"calm":{"i":"low positive","m":"?","x":true},"bitterness":{"i":"low negative","m":"~","x":true},"iron_absorption":{"i":"low positive","m":"~±","x":false},"floral":{"i":"low positive","m":"?","x":false}}},{"id":"excess_light","name":"Strong sun","where":"farm","effects":{"astringency":{"i":"low negative","m":"","x":false},"bitterness":{"i":"low negative","m":"?","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"calm":{"i":"low positive","m":"?","x":false},"leaf_colour":{"i":"low negative","m":"~","x":false}}},{"id":"uvb","name":"More UV light","where":"farm","effects":{"astringency":{"i":"low positive","m":"~","x":false},"bitterness":{"i":"low positive","m":"~","x":false},"iron_absorption":{"i":"none","m":"~±","x":false},"leaf_colour":{"i":"low negative","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false},"calm":{"i":"low negative","m":"?","x":false}}},{"id":"leafhopper_short","name":"Brief leafhopper attack","where":"farm","effects":{"floral":{"i":"high positive","m":"?","x":false},"honey":{"i":"low positive","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"leafhopper_long","name":"Bug-bitten leaf","where":"buy","effects":{"astringency":{"i":"low positive","m":"~","x":true},"bitterness":{"i":"low positive","m":"~","x":true},"iron_absorption":{"i":"none","m":"~±","x":false},"calm":{"i":"low negative","m":"?","x":false},"floral":{"i":"low positive","m":"?","x":false},"umami":{"i":"high negative","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"~±","x":false},"yield":{"i":"low negative","m":"","x":false}}},{"id":"visible_damage","name":"Hopperburn damage","where":"farm","effects":{"grassy":{"i":"low positive","m":"","x":false},"astringency":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~±","x":false},"pest":{"i":"low positive","m":"?","x":false},"iron_absorption":{"i":"low positive","m":"~","x":false},"calm":{"i":"low positive","m":"?","x":false}}},{"id":"temperature","name":"Warmer weather","where":"farm","effects":{"pest":{"i":"high positive","m":"~","x":false},"yield":{"i":"high positive","m":"~","x":false},"astringency":{"i":"low negative","m":"±","x":false},"bitterness":{"i":"low negative","m":"±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"stimulant":{"i":"none","m":"?±","x":false},"calm":{"i":"low negative","m":"?±","x":false},"umami":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false}}},{"id":"heat","name":"Heat waves","where":"farm","effects":{"pest":{"i":"high negative","m":"~","x":false},"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"~","x":false},"leaf_colour":{"i":"low negative","m":"","x":false}}},{"id":"chilling","name":"Cold spells","where":"farm","effects":{"sweetness":{"i":"low positive","m":"?±","x":false},"umami":{"i":"low positive","m":"~±","x":false},"astringency":{"i":"low negative","m":"?","x":true},"pest":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"none","m":"~±","x":false},"leaf_colour":{"i":"low negative","m":"?","x":false},"bitterness":{"i":"none","m":"?","x":true},"iron_absorption":{"i":"none","m":"?±","x":false},"floral":{"i":"none","m":"±","x":false}}},{"id":"humidity","name":"Humid air","where":"farm","effects":{"pest":{"i":"high positive","m":"?","x":false}}},{"id":"drought","name":"Drought","where":"farm","effects":{"yield":{"i":"high negative","m":"?","x":false},"astringency":{"i":"low positive","m":"~±","x":false},"bitterness":{"i":"low positive","m":"~±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"umami":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"~±","x":false},"floral":{"i":"none","m":"±","x":false},"pest":{"i":"low negative","m":"?±","x":false},"grassy":{"i":"none","m":"±","x":false},"leaf_colour":{"i":"low negative","m":"~","x":false}}},{"id":"rain_after_drought","name":"Rain after drought","where":"farm","effects":{"yield":{"i":"high positive","m":"?","x":false},"astringency":{"i":"low negative","m":"~","x":true},"bitterness":{"i":"low negative","m":"~","x":true},"iron_absorption":{"i":"low negative","m":"~±","x":false},"stimulant":{"i":"high negative","m":"","x":false},"calm":{"i":"low positive","m":"~","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"monsoon_rain","name":"Heavy monsoon rain","where":"farm","effects":{"yield":{"i":"low negative","m":"","x":false}}},{"id":"photoperiod_short","name":"Short days","where":"farm","effects":{"yield":{"i":"low negative","m":"~","x":false},"leaf_colour":{"i":"low negative","m":"","x":false}}},{"id":"altitude","name":"High-mountain garden","where":"buy","effects":{"umami":{"i":"none","m":"?±","x":false},"astringency":{"i":"low negative","m":"±","x":false},"pest":{"i":"low positive","m":"?±","x":false},"floral":{"i":"high positive","m":"","x":false},"honey":{"i":"high positive","m":"","x":false},"bitterness":{"i":"low negative","m":"±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"stimulant":{"i":"low negative","m":"±","x":false},"calm":{"i":"low positive","m":"~±","x":false},"yield":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"none","m":"?±","x":false}}},{"id":"sunshine","name":"Sunny weather","where":"farm","effects":{"pest":{"i":"high negative","m":"","x":false},"yield":{"i":"low positive","m":"","x":false}}},{"id":"leaf_wetness","name":"Long-wet leaves","where":"farm","effects":{"pest":{"i":"high positive","m":"","x":false}}},{"id":"soil_ph","name":"Less acidic soil","where":"farm","effects":{"umami":{"i":"low positive","m":"~","x":false},"astringency":{"i":"low negative","m":"~±","x":false},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"none","m":"±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"none","m":"~±","x":false},"yield":{"i":"none","m":"±","x":false},"floral":{"i":"low positive","m":"?","x":false}}},{"id":"soil_fertility","name":"Richer soil","where":"farm","effects":{"umami":{"i":"low positive","m":"","x":false},"astringency":{"i":"low negative","m":"","x":true},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"none","m":"?","x":true},"calm":{"i":"low positive","m":"?","x":false}}},{"id":"plantation_age","name":"Decades of tea on the same soil","where":"farm","effects":{"umami":{"i":"low negative","m":"?","x":false},"astringency":{"i":"none","m":"~","x":true},"pest":{"i":"none","m":"?","x":true},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"~±","x":false},"calm":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"low positive","m":"~","x":false},"yield":{"i":"low negative","m":"~","x":false}}},{"id":"var_assamica","name":"Assam-type plant","where":"buy","effects":{"astringency":{"i":"high positive","m":"±","x":false},"bitterness":{"i":"low positive","m":"±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"calm":{"i":"none","m":"?±","x":false},"stimulant":{"i":"none","m":"±","x":false},"umami":{"i":"low negative","m":"","x":false},"sweetness":{"i":"none","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"albino_cultivar","name":"Albino or yellow-leaf cultivar","where":"buy","effects":{"leaf_colour":{"i":"high negative","m":"","x":false},"umami":{"i":"high positive","m":"?","x":false},"sweetness":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low positive","m":"?±","x":false},"astringency":{"i":"low negative","m":"~±","x":true},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low negative","m":"~±","x":true},"iron_absorption":{"i":"high positive","m":"±","x":false}}},{"id":"purple_cultivar","name":"Purple-leaf cultivar","where":"buy","effects":{"leaf_colour":{"i":"low negative","m":"?","x":false}}},{"id":"theobromine_type","name":"Caffeine-free tea relatives","where":"buy","effects":{"bitterness":{"i":"high negative","m":"±","x":false},"astringency":{"i":"none","m":"","x":false},"stimulant":{"i":"high negative","m":"","x":false},"calm":{"i":"low positive","m":"~","x":false}}},{"id":"nitrogen","name":"More nitrogen fertiliser","where":"farm","effects":{"pest":{"i":"low positive","m":"?±","x":false},"umami":{"i":"low positive","m":"?","x":false},"sweetness":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"low positive","m":"±","x":false},"calm":{"i":"none","m":"~","x":true},"astringency":{"i":"low negative","m":"~±","x":false},"bitterness":{"i":"none","m":"~±","x":true},"iron_absorption":{"i":"none","m":"~±","x":false},"leaf_colour":{"i":"low positive","m":"~","x":false},"yield":{"i":"low positive","m":"","x":false}}},{"id":"pruning","name":"Pruning","where":"farm","effects":{"pest":{"i":"low negative","m":"?","x":true},"astringency":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low positive","m":"?","x":false},"iron_absorption":{"i":"none","m":"?±","x":false},"stimulant":{"i":"low positive","m":"?±","x":false},"calm":{"i":"low negative","m":"?","x":false},"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"yield":{"i":"low positive","m":"?","x":false}}},{"id":"plucking","name":"Plucking the tips","where":"farm","effects":{"yield":{"i":"low positive","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"plucking_interval","name":"Longer gaps between pickings","where":"farm","effects":{"yield":{"i":"none","m":"","x":true},"bitterness":{"i":"low negative","m":"","x":false},"astringency":{"i":"none","m":"","x":false},"stimulant":{"i":"low negative","m":"","x":false},"calm":{"i":"low positive","m":"~","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"intercropping","name":"Shade trees in the garden","where":"farm","effects":{"umami":{"i":"high positive","m":"","x":false},"astringency":{"i":"low positive","m":"","x":true},"pest":{"i":"low positive","m":"?","x":true},"bitterness":{"i":"low positive","m":"","x":false},"iron_absorption":{"i":"none","m":"±","x":false}}},{"id":"legume_intercrop","name":"Legume cover crops","where":"farm","effects":{"umami":{"i":"low positive","m":"","x":false},"astringency":{"i":"low negative","m":"","x":false},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"low positive","m":"","x":false},"stimulant":{"i":"low negative","m":"","x":false},"calm":{"i":"low positive","m":"~","x":false}}},{"id":"organic_fert","name":"Organic fertiliser","where":"farm","effects":{"umami":{"i":"low positive","m":"~","x":false},"astringency":{"i":"low negative","m":"~","x":false},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"stimulant":{"i":"low negative","m":"~","x":false},"calm":{"i":"low positive","m":"~","x":false}}},{"id":"summer","name":"Summer picking","where":"buy","effects":{"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"?±","x":false},"astringency":{"i":"high positive","m":"~±","x":false},"pest":{"i":"low negative","m":"?","x":false},"bitterness":{"i":"low positive","m":"~±","x":false},"iron_absorption":{"i":"low negative","m":"~±","x":false},"floral":{"i":"low negative","m":"~","x":false}}},{"id":"autumn","name":"Autumn picking","where":"buy","effects":{"umami":{"i":"low negative","m":"±","x":false},"sweetness":{"i":"low negative","m":"?±","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"none","m":"~±","x":false},"astringency":{"i":"low positive","m":"±","x":false},"pest":{"i":"low negative","m":"?±","x":false},"bitterness":{"i":"none","m":"±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"floral":{"i":"low negative","m":"±","x":false},"grassy":{"i":"none","m":"?±","x":false},"honey":{"i":"none","m":"±","x":false}}},{"id":"late_spring","name":"Later spring picking","where":"buy","effects":{"umami":{"i":"low negative","m":"?","x":false},"astringency":{"i":"high positive","m":"","x":false},"pest":{"i":"low negative","m":"?","x":false},"bitterness":{"i":"low positive","m":"","x":false},"calm":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"low positive","m":"±","x":false},"sweetness":{"i":"low negative","m":"?","x":false}}},{"id":"coarse_plucking","name":"Coarser leaf (more leaves per bud)","where":"buy","effects":{"bitterness":{"i":"high negative","m":"","x":false},"astringency":{"i":"none","m":"","x":true},"stimulant":{"i":"high negative","m":"","x":false},"calm":{"i":"low positive","m":"~","x":false},"floral":{"i":"low negative","m":"","x":false},"grassy":{"i":"low positive","m":"","x":false},"pest":{"i":"low negative","m":"?","x":true},"umami":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"low positive","m":"","x":false}}},{"id":"stem_inclusion","name":"Stems left in","where":"buy","effects":{"umami":{"i":"high positive","m":"?","x":false},"sweetness":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"low negative","m":"±","x":false},"calm":{"i":"low positive","m":"~","x":false},"astringency":{"i":"low negative","m":"","x":false},"pest":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low negative","m":"","x":false}}},{"id":"machine_harvest","name":"Machine-picked","where":"buy","effects":{"astringency":{"i":"high negative","m":"","x":false},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"umami":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"~±","x":false},"calm":{"i":"low negative","m":"~","x":false},"yield":{"i":"high negative","m":"","x":false}}},{"id":"withering","name":"Longer withering","where":"buy","effects":{"umami":{"i":"low positive","m":"±","x":false},"astringency":{"i":"low negative","m":"~","x":false},"sweetness":{"i":"none","m":"?±","x":false},"stimulant":{"i":"low positive","m":"±","x":false},"calm":{"i":"low negative","m":"~±","x":false},"bitterness":{"i":"low negative","m":"~","x":true},"iron_absorption":{"i":"none","m":"±","x":false},"floral":{"i":"none","m":"±","x":false}}},{"id":"sun_withering","name":"Sun withering","where":"buy","effects":{"floral":{"i":"low positive","m":"","x":false}}},{"id":"oxidation","name":"More oxidation (black tea)","where":"buy","effects":{"astringency":{"i":"high negative","m":"?±","x":false},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"none","m":"~±","x":true},"brightness":{"i":"high negative","m":"~±","x":false},"umami":{"i":"none","m":"","x":false},"calm":{"i":"low positive","m":"?","x":false}}},{"id":"ferment_temp","name":"Warmer oxidation","where":"buy","effects":{"brightness":{"i":"low negative","m":"~±","x":true},"astringency":{"i":"high negative","m":"?±","x":false},"iron_absorption":{"i":"low positive","m":"~±","x":false},"bitterness":{"i":"low negative","m":"","x":false}}},{"id":"drying","name":"Drying (black tea)","where":"buy","effects":{"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"~","x":false},"astringency":{"i":"low positive","m":"","x":false}}},{"id":"fixing","name":"Fixing (kill-green)","where":"buy","effects":{"floral":{"i":"high negative","m":"?","x":false},"grassy":{"i":"low negative","m":"?","x":false},"umami":{"i":"low positive","m":"","x":false},"astringency":{"i":"low negative","m":"","x":false},"bitterness":{"i":"none","m":"","x":false},"calm":{"i":"none","m":"?","x":false}}},{"id":"tossing","name":"Tossing (oolong)","where":"buy","effects":{"astringency":{"i":"low negative","m":"?","x":true},"bitterness":{"i":"low negative","m":"?","x":false},"calm":{"i":"low positive","m":"?","x":false},"brightness":{"i":"low positive","m":"~","x":false},"umami":{"i":"low positive","m":"~","x":false},"floral":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"none","m":"","x":false}}},{"id":"yellowing","name":"Yellowing (yellow tea)","where":"buy","effects":{"astringency":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"none","m":"~±","x":false},"stimulant":{"i":"low negative","m":"~","x":false},"calm":{"i":"low positive","m":"~","x":false},"leaf_colour":{"i":"low negative","m":"~","x":false}}},{"id":"roasting","name":"Roasting (oolong)","where":"buy","effects":{"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"~","x":false},"astringency":{"i":"low negative","m":"?","x":true},"brightness":{"i":"low negative","m":"","x":false},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"floral":{"i":"low negative","m":"?","x":false},"liquor_colour":{"i":"low negative","m":"","x":false}}},{"id":"pile_fermentation","name":"Pile-fermented (ripe pu-erh, dark tea)","where":"buy","effects":{"astringency":{"i":"low negative","m":"?±","x":true},"bitterness":{"i":"low negative","m":"±","x":false},"iron_absorption":{"i":"high positive","m":"±","x":false},"calm":{"i":"low positive","m":"?±","x":false},"umami":{"i":"high negative","m":"","x":false},"stimulant":{"i":"none","m":"±","x":false},"brightness":{"i":"high negative","m":"±","x":false},"sweetness":{"i":"none","m":"?±","x":false},"liquor_colour":{"i":"high negative","m":"","x":false},"aged_note":{"i":"high positive","m":"","x":false}}},{"id":"fungal_flowering","name":"Golden-flower Fu brick tea","where":"buy","effects":{"astringency":{"i":"low negative","m":"","x":true},"bitterness":{"i":"low negative","m":"","x":false},"calm":{"i":"none","m":"?","x":true},"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"iron_absorption":{"i":"low positive","m":"","x":false}}},{"id":"aging_raw","name":"Aged raw pu-erh or white tea","where":"buy","effects":{"umami":{"i":"high negative","m":"","x":false},"astringency":{"i":"low negative","m":"?","x":true},"bitterness":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"none","m":"~","x":true},"calm":{"i":"low positive","m":"?","x":false},"stimulant":{"i":"none","m":"","x":false},"brightness":{"i":"low negative","m":"~","x":false},"floral":{"i":"high negative","m":"","x":false},"aged_note":{"i":"high positive","m":"","x":false},"liquor_colour":{"i":"high negative","m":"~","x":false}}},{"id":"aging_ripe","name":"Aged ripe pu-erh or dark tea","where":"buy","effects":{"astringency":{"i":"low negative","m":"","x":true},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"none","m":"~","x":true},"calm":{"i":"low positive","m":"?","x":false},"umami":{"i":"low negative","m":"","x":false},"stimulant":{"i":"low negative","m":"","x":false},"brightness":{"i":"low negative","m":"~","x":false},"aged_note":{"i":"low positive","m":"","x":false}}},{"id":"shelf_time","name":"Green tea kept for months","where":"brew","effects":{"astringency":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"none","m":"~±","x":false}}},{"id":"storage_temp","name":"Green tea stored warm","where":"brew","effects":{"astringency":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"none","m":"~±","x":false},"leaf_colour":{"i":"low negative","m":"~","x":false}}},{"id":"water_alkalinity","name":"Alkaline water","where":"brew","effects":{"astringency":{"i":"high negative","m":"±","x":false},"bitterness":{"i":"low negative","m":"?±","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"calm":{"i":"low positive","m":"?±","x":false},"stimulant":{"i":"none","m":"±","x":false},"liquor_colour":{"i":"high negative","m":"","x":false},"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},{"id":"water_minerals","name":"Hard, mineral-rich water","where":"brew","effects":{"astringency":{"i":"high negative","m":"","x":false},"bitterness":{"i":"low negative","m":"","x":false},"calm":{"i":"low positive","m":"?","x":false},"iron_absorption":{"i":"none","m":"±","x":false},"clarity":{"i":"high negative","m":"","x":false},"liquor_colour":{"i":"high negative","m":"","x":false},"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},{"id":"water_iron","name":"Iron in the water","where":"brew","effects":{"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"low negative","m":"±","x":false},"astringency":{"i":"low negative","m":"","x":false},"bitterness":{"i":"low negative","m":"","x":false},"iron_absorption":{"i":"none","m":"±","x":false}}},{"id":"brew_temperature","name":"Hotter water","where":"brew","effects":{"bitterness":{"i":"low positive","m":"~","x":false},"astringency":{"i":"low positive","m":"?","x":true},"stimulant":{"i":"low positive","m":"±","x":false},"calm":{"i":"low negative","m":"~","x":false},"iron_absorption":{"i":"high negative","m":"~±","x":false},"brightness":{"i":"low positive","m":"~","x":true},"umami":{"i":"low positive","m":"~","x":false},"sweetness":{"i":"none","m":"?","x":false},"floral":{"i":"low positive","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false},"liquor_colour":{"i":"low negative","m":"","x":false}}},{"id":"steep_time","name":"Longer steeping","where":"brew","effects":{"bitterness":{"i":"high positive","m":"~","x":false},"astringency":{"i":"low positive","m":"~","x":false},"stimulant":{"i":"high positive","m":"±","x":false},"calm":{"i":"none","m":"~","x":true},"umami":{"i":"low positive","m":"?","x":false},"sweetness":{"i":"low positive","m":"?","x":false},"iron_absorption":{"i":"low negative","m":"±","x":false},"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},{"id":"leaf_ratio","name":"More leaf per cup","where":"brew","effects":{"astringency":{"i":"none","m":"~","x":true},"bitterness":{"i":"low positive","m":"~","x":false},"iron_absorption":{"i":"low negative","m":"~","x":false},"stimulant":{"i":"low positive","m":"~","x":false},"calm":{"i":"low negative","m":"~","x":false},"umami":{"i":"low positive","m":"~","x":false}}},{"id":"infusion_number","name":"Later re-steeps","where":"brew","effects":{"bitterness":{"i":"low negative","m":"?±","x":false},"astringency":{"i":"low negative","m":"~±","x":false},"stimulant":{"i":"none","m":"±","x":false},"calm":{"i":"low negative","m":"~±","x":false},"umami":{"i":"high negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"iron_absorption":{"i":"low positive","m":"~","x":false}}},{"id":"cold_brew","name":"Cold brew","where":"brew","effects":{"astringency":{"i":"none","m":"±","x":true},"bitterness":{"i":"low negative","m":"?±","x":true},"iron_absorption":{"i":"low positive","m":"","x":false},"calm":{"i":"low positive","m":"~±","x":false},"stimulant":{"i":"high negative","m":"","x":false},"liquor_colour":{"i":"low positive","m":"~","x":false}}},{"id":"tea_bag","name":"Tea bag instead of loose leaf","where":"brew","effects":{"bitterness":{"i":"low positive","m":"","x":false},"astringency":{"i":"none","m":"","x":false},"stimulant":{"i":"low positive","m":"","x":false},"calm":{"i":"low negative","m":"~","x":false},"floral":{"i":"low positive","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false}}},{"id":"teapot_steel","name":"Steel teapot","where":"brew","effects":{"astringency":{"i":"low positive","m":"?","x":false},"bitterness":{"i":"low positive","m":"","x":false},"iron_absorption":{"i":"low negative","m":"~","x":false},"stimulant":{"i":"low positive","m":"","x":false},"calm":{"i":"low negative","m":"~","x":false},"brightness":{"i":"none","m":"~","x":true}}},{"id":"clay_teapot","name":"Yixing clay teapot","where":"brew","effects":{"umami":{"i":"low positive","m":"~","x":false},"astringency":{"i":"low negative","m":"~","x":false}}},{"id":"milk","name":"Milk","where":"brew","effects":{"astringency":{"i":"low negative","m":"~","x":false},"bitterness":{"i":"low negative","m":"~","x":false},"sweetness":{"i":"low positive","m":"~","x":false}}},{"id":"leaf_age","name":"Older, lower leaves","where":"buy","effects":{"umami":{"i":"low negative","m":"?","x":false},"sweetness":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"low negative","m":"~±","x":false},"calm":{"i":"low positive","m":"?","x":true},"astringency":{"i":"low negative","m":"?","x":true},"bitterness":{"i":"low negative","m":"?","x":true},"iron_absorption":{"i":"none","m":"?±","x":false},"floral":{"i":"low negative","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false}}},{"id":"frost_injury","name":"Frost damage","where":"farm","effects":{"yield":{"i":"high negative","m":"?","x":false},"umami":{"i":"high negative","m":"?","x":false},"astringency":{"i":"low positive","m":"?","x":false},"pest":{"i":"low negative","m":"?","x":false},"bitterness":{"i":"low positive","m":"?","x":false},"iron_absorption":{"i":"low negative","m":"?","x":false}}},{"id":"tree_age","name":"Old or ancient trees","where":"buy","effects":{"astringency":{"i":"low negative","m":"±","x":false},"bitterness":{"i":"low negative","m":"±","x":false},"calm":{"i":"low positive","m":"?±","x":false},"umami":{"i":"none","m":"?±","x":false},"pest":{"i":"none","m":"?±","x":false},"sweetness":{"i":"none","m":"?±","x":false},"stimulant":{"i":"none","m":"±","x":false}}},{"id":"anthracnose","name":"Anthracnose","where":"farm","effects":{"astringency":{"i":"low negative","m":"~±","x":true},"bitterness":{"i":"none","m":"~±","x":true},"calm":{"i":"low positive","m":"?±","x":false},"leaf_colour":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"none","m":"±","x":false},"pest":{"i":"low positive","m":"?","x":true},"yield":{"i":"high negative","m":"","x":false}}},{"id":"blister_blight","name":"Blister blight","where":"farm","effects":{"astringency":{"i":"low negative","m":"","x":true},"bitterness":{"i":"low negative","m":"?","x":true},"iron_absorption":{"i":"none","m":"±","x":false},"calm":{"i":"low positive","m":"?","x":true},"stimulant":{"i":"low negative","m":"±","x":false},"umami":{"i":"low negative","m":"?","x":false},"pest":{"i":"low positive","m":"?","x":true},"sweetness":{"i":"none","m":"?","x":true},"floral":{"i":"low negative","m":"?","x":false},"grassy":{"i":"high negative","m":"?","x":false},"yield":{"i":"high negative","m":"","x":false}}},{"id":"leaf_spot","name":"Leaf spot","where":"farm","effects":{"astringency":{"i":"none","m":"~","x":true},"bitterness":{"i":"low negative","m":"?","x":true},"iron_absorption":{"i":"none","m":"±","x":false},"calm":{"i":"low positive","m":"?","x":true},"stimulant":{"i":"low negative","m":"~±","x":false},"umami":{"i":"high negative","m":"?","x":false},"pest":{"i":"low positive","m":"?","x":true},"sweetness":{"i":"none","m":"?","x":true},"floral":{"i":"high negative","m":"?","x":false},"grassy":{"i":"low negative","m":"?","x":false}}},{"id":"grey_blight","name":"Grey blight","where":"farm","effects":{"astringency":{"i":"none","m":"","x":true},"bitterness":{"i":"low positive","m":"","x":true},"calm":{"i":"low negative","m":"?","x":false},"stimulant":{"i":"high positive","m":"","x":false},"pest":{"i":"high positive","m":"","x":false}}}],"teas":[{"id":"green","name":"Green tea","local":"绿茶 lǜchá","examples":"Longjing, Xinyang Maojian, Biluochun; sencha (steamed)","cup":"Fresh, umami, slightly astringent; yellow-green liquor","key":"Fixing","route":["Withering","Fixing","Rolling","Drying"]},{"id":"white","name":"White tea","local":"白茶 báichá","examples":"Baihao Yinzhen, Bai Mudan, Shoumei","cup":"Fresh floral-fruity, clean and sweet; pale liquor; the most caffeine of the six types","key":"Withering","route":["Withering","Drying"]},{"id":"yellow","name":"Yellow tea","local":"黄茶 huángchá","examples":"Junshan Yinzhen, Huoshan Huangya, Mengding Huangya","cup":"Sweet, mellow, less astringent; bright-yellow liquor","key":"Yellowing","route":["Withering","Fixing","Rolling","Yellowing","Drying"]},{"id":"oolong","name":"Oolong, light","local":"乌龙茶 wūlóngchá","examples":"Tieguanyin, Baozhong, Dongding","cup":"Floral-fruity, mellow and thick; golden-yellow liquor","key":"Tossing and resting","route":["Withering","Tossing and resting","Fixing","Rolling","Drying"]},{"id":"oolong_roasted","name":"Oolong, roasted","local":"烘焙乌龙 hōngbèi wūlóng","examples":"Wuyi rock tea (Dahongpao, Rougui, Shuixian), traditional Tieguanyin","cup":"Roasted, sweet aftertaste, less astringent; orange to red liquor","key":"Roasting","route":["Withering","Tossing and resting","Fixing","Rolling","Drying","Roasting"]},{"id":"black","name":"Black tea","local":"红茶 hóngchá (red tea)","examples":"Keemun, Dianhong, Assam (orthodox and CTC)","cup":"Sweet, mellow (brisk in CTC); red liquor","key":"Oxidation","route":["Withering","Rolling","Oxidation","Drying"]},{"id":"dark","name":"Dark tea","local":"黑茶 hēichá","examples":"Anhua Fu brick, Hei brick, Hua brick, Qianliang","cup":"Mellow, woody, 'stale' aroma; brown-yellow liquor","key":"Pile fermentation","route":["Fixing","Rolling","Pile fermentation","Drying","Pressing"]},{"id":"raw_puerh","name":"Pu-erh, raw","local":"生普 shēng pǔ","examples":"Sheng pu-erh cakes","cup":"Young: strong and astringent; aged: mellow, sweet, woody","key":"Sun drying","route":["Withering","Fixing","Rolling","Sun drying","Pressing","Ageing"]},{"id":"ripe_puerh","name":"Pu-erh, ripe","local":"熟普 shú pǔ","examples":"Shou pu-erh cakes and bricks","cup":"Mellow, sweet, earthy; red-brown liquor","key":"Pile fermentation","route":["Withering","Fixing","Rolling","Sun drying","Pile fermentation","Drying","Pressing"]}]};
+
+const WHERE = [["brew", "When you brew"], ["buy", "When you choose a tea"], ["farm", "In the garden"]];
+const PHRASE = {
+  bitterness: ["More bitter", "Less bitter"], astringency: ["More astringent", "Less astringent"],
+  umami: ["More umami", "Less umami"], sweetness: ["Sweeter", "Less sweet"],
+  floral: ["More floral", "Less floral"], honey: ["More honey notes", "Fewer honey notes"],
+  grassy: ["Fresher green aroma", "Less green aroma"], aged_note: ["More aged, woody notes", "Fewer aged notes"],
+  leaf_colour: ["Greener leaf", "Duller leaf"], liquor_colour: ["Green-yellow cup", "Browner cup"],
+  clarity: ["Clearer cup", "Hazier cup"], brightness: ["Brighter black tea", "Duller black tea"],
+  stimulant: ["More alerting", "Less alerting"], calm: ["More calming", "Less calming"],
+  iron_absorption: ["More iron absorbed", "Less iron absorbed"],
+  yield: ["Bigger harvest", "Smaller harvest"], pest: ["More pests and disease", "Fewer pests and disease"],
+};
+const GOALS = [
+  ["Taste", [["bitterness", -1, "Less bitter"], ["astringency", -1, "Less astringent"], ["umami", 1, "More umami"], ["sweetness", 1, "Sweeter"]]],
+  ["Aroma", [["floral", 1, "More floral"], ["honey", 1, "Honey notes"], ["grassy", 1, "Fresh green aroma"], ["aged_note", 1, "Aged, woody notes"]]],
+  ["Look", [["leaf_colour", 1, "Greener leaf"], ["liquor_colour", 1, "Green-yellow cup"], ["clarity", 1, "Clearer cup"], ["brightness", 1, "Brighter black tea"]]],
+  ["In your body", [["stimulant", 1, "More alert"], ["calm", 1, "Calmer"], ["iron_absorption", 1, "More iron absorbed"]]],
+];
+const SHOW = {helps: 6, against: 4};
+const LEVER = new Map(D.levers.map(l => [l.id, l]));
+const ORDER = new Map(D.outcomes.map((o, i) => [o.id, i]));
+const state = {goal: ["bitterness", -1], lever: LEVER.has("shade") ? "shade" : D.levers[0].id, open: new Set()};
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+const dir = i => i.endsWith("positive") ? 1 : i.endsWith("negative") ? -1 : 0;
+const strong = i => i.startsWith("high");
+const unsure = e => /[?±]/.test(e.m);
+const rank = i => dir(i) * (strong(i) ? 2 : 1);
+const dotsHTML = (high, colour) => `<span class="dots" style="--c: ${colour}" aria-label="${high ? "strong" : "mild"}"><i class="on"></i><i${high ? ' class="on"' : ""}></i></span>`;
+
+/** Goal chips grouped by Taste, Aroma, Look and In your body. */
+function renderGoals() {
+  document.getElementById("goals").innerHTML = GOALS.map(([group, goals]) =>
+    `<div class="goal-group"><h3>${esc(group)}</h3><div class="chips">${goals.map(([o, d, label]) =>
+      `<button type="button" class="chip" data-goal="${o}|${d}" aria-pressed="${state.goal[0] === o && state.goal[1] === d}">${esc(label)}</button>`).join("")}</div></div>`).join("");
+}
+
+/** Levers that help or work against the chosen goal, split by when they are decided. */
+function renderAnswer() {
+  const [outcome, want] = state.goal;
+  const order = (a, b) => strong(b.e.i) - strong(a.e.i) || unsure(a.e) - unsure(b.e) || a.l.name.localeCompare(b.l.name);
+  const cols = WHERE.map(([where, title]) => {
+    const rows = D.levers.filter(l => l.where === where && l.effects[outcome] && dir(l.effects[outcome].i)).map(l => ({l, e: l.effects[outcome]}));
+    const helps = rows.filter(r => dir(r.e.i) === want).sort(order);
+    const against = rows.filter(r => dir(r.e.i) === -want).sort(order);
+    const list = (kind, items, colour, label) => {
+      if (!items.length) return "";
+      const key = `${where}|${kind}`;
+      const shown = state.open.has(key) ? items : items.slice(0, SHOW[kind]);
+      const extra = items.length - shown.length;
+      return `<div class="side"><p class="kick"><span class="mk" style="--c: ${colour}"></span>${label}</p><ul class="items">${shown.map(r =>
+        `<li><button type="button" class="item" data-lever="${esc(r.l.id)}"><span class="nm">${esc(r.l.name)}</span><span class="meta">${unsure(r.e) ? '<span class="tag">less certain</span>' : ""}${dotsHTML(strong(r.e.i), colour)}</span></button></li>`).join("")}</ul>`
+        + (extra > 0 ? `<button type="button" class="more" data-open="${key}">${extra} more</button>` : state.open.has(key) && items.length > SHOW[kind] ? `<button type="button" class="more" data-open="${key}">Fewer</button>` : "")
+        + `</div>`;
+    };
+    const body = list("helps", helps, "var(--raise)", "Helps") + list("against", against, "var(--lower)", "Works against");
+    return `<article class="col"><h3>${esc(title)}</h3>${body || `<p class="none">Nothing found in the studies.</p>`}</article>`;
+  });
+  document.getElementById("answer").innerHTML = cols.join("");
+}
+
+/** Where a lever points on the taste compass: umami and sweetness across, bitterness and astringency up. */
+function pull(l) {
+  const r = o => l.effects[o] ? rank(l.effects[o].i) : 0;
+  let x = r("umami") + r("sweetness"), y = r("bitterness") + r("astringency");
+  const length = Math.hypot(x, y);
+  if (length > 4) { x = x * 4 / length; y = y * 4 / length; }
+  return {x, y};
+}
+
+/** The compass: every lever as a faint dot, the chosen one as a needle from the centre. */
+function renderCompass() {
+  const W = 560, H = 440, cx = 280, cy = 220, R = 150;
+  const at = p => [cx + p.x / 4 * R, cy - p.y / 4 * R];
+  let svg = `<circle class="ring" cx="${cx}" cy="${cy}" r="${R}"/><circle class="ring" cx="${cx}" cy="${cy}" r="${R / 2}"/>`
+    + `<line class="cross" x1="${cx - R}" x2="${cx + R}" y1="${cy}" y2="${cy}"/><line class="cross" x1="${cx}" x2="${cx}" y1="${cy - R}" y2="${cy + R}"/>`
+    + `<text class="pole" x="${cx}" y="${cy - R - 16}" text-anchor="middle">More bitter &amp; astringent</text>`
+    + `<text class="pole" x="${cx}" y="${cy + R + 28}" text-anchor="middle">Smoother</text>`
+    + `<text class="pole" x="${cx + R + 14}" y="${cy - 4}">More umami</text><text class="pole" x="${cx + R + 14}" y="${cy + 14}">&amp; sweetness</text>`
+    + `<text class="pole" x="${cx - R - 14}" y="${cy - 4}" text-anchor="end">Less umami</text><text class="pole" x="${cx - R - 14}" y="${cy + 14}" text-anchor="end">&amp; sweetness</text>`;
+  for (const l of D.levers) {
+    if (l.id === state.lever) continue;
+    const p = pull(l);
+    if (!p.x && !p.y) continue;
+    const [x, y] = at(p);
+    svg += `<circle class="faint" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" data-lever="${esc(l.id)}"><title>${esc(l.name)}</title></circle>`;
+  }
+  const l = LEVER.get(state.lever);
+  const p = pull(l);
+  const [x, y] = at(p);
+  if (p.x || p.y) {
+    const len = Math.hypot(x - cx, y - cy), ux = (x - cx) / len, uy = (y - cy) / len;
+    const bx = x - ux * 14, by = y - uy * 14;
+    svg += `<line class="needle" x1="${cx}" y1="${cy}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}"/>`
+      + `<polygon class="tip" points="${x.toFixed(1)},${y.toFixed(1)} ${(bx - uy * 7).toFixed(1)},${(by + ux * 7).toFixed(1)} ${(bx + uy * 7).toFixed(1)},${(by - ux * 7).toFixed(1)}"/>`;
+  }
+  svg += `<circle class="hub" cx="${cx}" cy="${cy}" r="6"/>`;
+  const words = [p.y > 0 ? "more bitter and astringent" : p.y < 0 ? "smoother" : "", p.x > 0 ? "more umami and sweetness" : p.x < 0 ? "less umami and sweetness" : ""].filter(Boolean);
+  const label = words.length ? `${l.name} points toward ${words.join(" and ")}` : `${l.name} does not move the taste`;
+  document.getElementById("compass").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">${svg}</svg>`;
+}
+
+/** The chosen lever's effects on the cup, strongest first. */
+function renderLever() {
+  const l = LEVER.get(state.lever);
+  document.getElementById("lever-name").textContent = l.name;
+  document.getElementById("lever-pick").value = l.id;
+  const rows = Object.entries(l.effects).filter(([, e]) => dir(e.i))
+    .sort(([a, x], [b, y]) => strong(y.i) - strong(x.i) || unsure(x) - unsure(y) || ORDER.get(a) - ORDER.get(b));
+  document.getElementById("effects").innerHTML = rows.length
+    ? rows.map(([o, e]) => {
+      const up = dir(e.i) > 0;
+      return `<li class="effect"><span class="arrow ${up ? "up" : "down"}" aria-hidden="true"></span><span>${esc(PHRASE[o][up ? 0 : 1])}</span><span class="meta" style="display:inline-flex;gap:8px;align-items:center">${unsure(e) ? '<span class="tag">less certain</span>' : ""}${dotsHTML(strong(e.i), "var(--ink-2)")}</span></li>`;
+    }).join("")
+    : `<li class="none">No clear effect on the cup in the studies.</li>`;
+  renderCompass();
+}
+
+/** The lever picker, grouped by when each lever is decided. */
+function renderPicker() {
+  document.getElementById("lever-pick").innerHTML = WHERE.map(([where, title]) =>
+    `<optgroup label="${esc(title)}">${D.levers.filter(l => l.where === where).sort((a, b) => a.name.localeCompare(b.name))
+      .map(l => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join("")}</optgroup>`).join("");
+}
+
+/** One card per tea: its cup in a few words, its key step and its route. */
+function renderTeas() {
+  const traits = cup => cup.split(/;\s*|,\s*(?![^()]*\))/).map(s => s.trim()).filter(Boolean).map(s => s[0].toUpperCase() + s.slice(1));
+  document.getElementById("tea-cards").innerHTML = D.teas.map(t => `<article class="tea">
+      <h3>${esc(t.name)}</h3>
+      <p class="local">${esc(t.local)}</p>
+      <ul class="traits">${traits(t.cup).map(s => `<li>${esc(s)}</li>`).join("")}</ul>
+      <dl><dt>Key step</dt><dd>${esc(t.key)}</dd><dt>Route</dt><dd>${esc(t.route.join(" → "))}</dd><dt>Examples</dt><dd>${esc(t.examples)}</dd></dl>
+    </article>`).join("");
+}
+
+/** Footer with the evidence base and the detailed pages. */
+function renderFooter() {
+  document.getElementById("footer").innerHTML = `<span>From ${D.papers} open-access studies</span>`
+    + `<a href="${D.pages.report}" target="_blank" rel="noopener">Leaf to Cup report</a>`
+    + `<a href="${D.pages.map}" target="_blank" rel="noopener">Evidence map</a>`;
+}
+
+/** Choose a lever, optionally bringing its section into view. */
+function chooseLever(id, reveal) {
+  if (!LEVER.has(id)) return;
+  state.lever = id;
+  renderLever();
+  if (reveal) document.getElementById("lever").scrollIntoView({block: "start"});
+}
+
+document.getElementById("goals").addEventListener("click", e => {
+  const b = e.target.closest("[data-goal]");
+  if (!b) return;
+  const [o, d] = b.dataset.goal.split("|");
+  state.goal = [o, Number(d)];
+  state.open.clear();
+  renderGoals();
+  renderAnswer();
+});
+document.getElementById("answer").addEventListener("click", e => {
+  const more = e.target.closest("[data-open]");
+  if (more) {
+    const key = more.dataset.open;
+    if (state.open.has(key)) state.open.delete(key); else state.open.add(key);
+    return renderAnswer();
+  }
+  const item = e.target.closest("[data-lever]");
+  if (item) chooseLever(item.dataset.lever, true);
+});
+document.getElementById("compass").addEventListener("click", e => {
+  const dot = e.target.closest("[data-lever]");
+  if (dot) chooseLever(dot.dataset.lever, false);
+});
+document.getElementById("lever-pick").addEventListener("change", e => chooseLever(e.target.value, false));
+
+renderGoals();
+renderAnswer();
+renderPicker();
+renderLever();
+renderTeas();
+renderFooter();
+</script>

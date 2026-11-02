@@ -14,6 +14,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_matrix as bm
 import compact_matrix as cm
+import impact
 import relevance_matrix as rm
 
 ROOT = bm.ROOT
@@ -35,6 +36,17 @@ def members_text(gid, nodes):
     return "; ".join(nodes[m]["label"] + (" (inverted)" if s < 0 else "") for m, s in cm.GROUP_MEMBERS[gid])
 
 
+def drawn(effect):
+    """Return how the pages draw an impact: 1 for high, 0.5 for low, 0 for none, signed by direction.
+
+    Args:
+        effect: a value on the impact scale.
+    Returns:
+        The drawing strength the page templates use for colour and bar length.
+    """
+    return impact.RANK[effect] / 2
+
+
 def detailed_level(nodes, edges):
     """Level 1: every cause → effect link."""
     causes = bm.ordered({e["cause"] for e in edges}, nodes, bm.CAUSE_ORDER)
@@ -42,7 +54,7 @@ def detailed_level(nodes, edges):
     cells = {}
     for e in edges:
         cells[f"{e['cause']}|{e['effect']}"] = {
-            "v": float(e["value"]), "m": e["marker"], "off": False,
+            "v": drawn(e["impact"]), "s": impact.symbol(e["impact"]), "m": e["marker"], "off": False,
             "notes": [{"text": e["basis"], "src": e["source"], "tier": e["tier"], "chain": e["chain"]}]}
     return {"cols": [col_entry(c, nodes) for c in causes],
             "rows": [{"id": r, "label": nodes[r]["label"], "sub": nodes[r]["category"]} for r in effects],
@@ -63,7 +75,8 @@ def compact_level(nodes, edges, compact, mapping):
             notes.append({"text": f"{nodes[e['cause']]['label']} → {nodes[e['effect']]['label']}: "
                                   f"{bm.cell(e)}{flip}. {e['basis']}",
                           "src": e["source"], "tier": e["tier"], "chain": e["chain"]})
-        out[f"{c}|{r}"] = {"v": cell["v"], "m": cell["marker"], "off": False, "notes": notes}
+        out[f"{c}|{r}"] = {"v": drawn(cell["impact"]), "s": impact.symbol(cell["impact"]), "m": cell["marker"],
+                           "off": False, "notes": notes}
     return {"cols": [dict(col_entry(c, compact), members=members_text(c, nodes)) for c in causes],
             "rows": [{"id": r, "label": compact[r]["label"], "sub": members_text(r, nodes) or compact[r]["category"]}
                      for r in effects],
@@ -85,18 +98,19 @@ def relevance_level(nodes, edges, compact, mapping, outcomes, weights):
                 e, w = p["edge"], p["w"]
                 flip = " (inverted)" if m["sign"] < 0 else ""
                 notes.append({"text": f"{nodes[m['cause']]['label']}{flip} → {nodes[e['effect']]['label']} "
-                                      f"{bm.cell(e)} × weight {float(w['weight']):+g}{w['marker']} "
+                                      f"{bm.cell(e)}, then {impact.symbol(w['impact'], w['marker'])} "
                                       f"({w['basis']})",
                               "src": f"{e['source']}; {w['source']}", "tier": e["tier"], "chain": e["chain"]})
-        out[f"{c}|{o}"] = {"v": cell["v"], "m": cell["marker"], "off": cell["offsetting"], "notes": notes}
+        out[f"{c}|{o}"] = {"v": drawn(cell["impact"]), "s": impact.symbol(cell["impact"]), "m": cell["marker"],
+                           "off": cell["offsetting"], "notes": notes}
     for c in causes:
         parts = []
         for o in outcomes:
             cell = cells.get((c, o["id"]))
             if not cell:
                 continue
-            if cell["v"] != 0:
-                parts.append({"o": o["id"], "text": rm.phrase(o["label"], cell["v"]), "m": cell["marker"],
+            if impact.sign(cell["impact"]):
+                parts.append({"o": o["id"], "text": rm.phrase(o["label"], cell["impact"]), "m": cell["marker"],
                               "mixed": cell["offsetting"]})
             elif cell["offsetting"]:
                 parts.append({"o": o["id"], "text": f"{o['label'].lower()} roughly unchanged (opposing effects cancel)",
@@ -120,7 +134,8 @@ def compounds_table(nodes, edges, outcomes, weights):
     for n in bm.ordered({e["effect"] for e in edges}, nodes, bm.EFFECT_ORDER):
         ws = by.get(n, [])
         rows.append({"label": nodes[n]["label"], "cls": rm.node_class(ws).split(":")[0],
-                     "drives": [{"o": olab[w["outcome"]]["label"], "w": float(w["weight"]), "m": w["marker"]}
+                     "drives": [{"o": olab[w["outcome"]]["label"], "w": drawn(w["impact"]), "s": impact.symbol(w["impact"]),
+                                 "m": w["marker"]}
                                 for w in ws],
                      "basis": [{"text": w["basis"], "src": w["source"]} for w in ws]})
     return rows
@@ -185,18 +200,21 @@ def cup_level(nodes, edges, outcomes, weights, keys):
         for p in cell["paths"]:
             e, w = p["edge"], p["w"]
             paths.append({"n": e["effect"], "nl": short_label(nodes[e["effect"]]["label"]) if e["effect"] in nodes else e["effect"],
-                          "e": float(e["value"]), "em": e["marker"], "et": e["tier"], "es": e["source"],
-                          "eb": e["basis"][:260], "w": float(w["weight"]), "wm": w["marker"], "wt": w["tier"],
-                          "ws": w["source"], "wb": w["basis"][:200], "x": round(p["x"], 3)})
+                          "e": drawn(e["impact"]), "es_": impact.symbol(e["impact"]), "em": e["marker"], "et": e["tier"],
+                          "es": e["source"], "eb": e["basis"][:260], "w": drawn(w["impact"]),
+                          "ws_": impact.symbol(w["impact"]), "wm": w["marker"], "wt": w["tier"],
+                          "ws": w["source"], "wb": w["basis"][:200], "x": drawn(p["impact"])})
         docs = papers_in([p["es"] for p in paths] + [p["ws"] for p in paths], keys)
-        out_cells[f"{c}|{o}"] = {"v": cell["v"], "m": cell["marker"], "off": cell["offsetting"],
+        out_cells[f"{c}|{o}"] = {"v": drawn(cell["impact"]), "s": impact.symbol(cell["impact"]), "m": cell["marker"],
+                                 "off": cell["offsetting"],
                                  "docs": docs, "paths": sorted(paths, key=lambda p: -abs(p["x"]))}
     compounds = {}
     for w in weights:
         if nodes[w["node"]]["category"] == "brewing":
             continue
         compounds.setdefault(w["outcome"], []).append({
-            "n": w["node"], "nl": short_label(nodes[w["node"]]["label"]), "w": float(w["weight"]), "m": w["marker"],
+            "n": w["node"], "nl": short_label(nodes[w["node"]]["label"]), "w": drawn(w["impact"]),
+            "s": impact.symbol(w["impact"]), "m": w["marker"],
             "tier": w["tier"], "src": w["source"], "basis": w["basis"]})
     for v in compounds.values():
         v.sort(key=lambda r: -abs(r["w"]))
@@ -206,9 +224,9 @@ def cup_level(nodes, edges, outcomes, weights, keys):
     for c in bm.ordered(levers, nodes, bm.CAUSE_ORDER):
         parts = []
         for o in outcomes:
-            cell = out_cells.get(f"{c}|{o['id']}")
-            if cell and cell["v"] != 0:
-                parts.append(rm.phrase(o["label"], cell["v"]))
+            cell = cells.get((c, o["id"]))
+            if cell and impact.sign(cell["impact"]):
+                parts.append(rm.phrase(o["label"], cell["impact"]))
         name = nodes[c]["label"] if short_label(nodes[c]["label"]) in ambiguous else short_label(nodes[c]["label"])
         lever_rows.append({"id": c, "label": name, "full": nodes[c]["label"],
                            "group": lever_group(c, nodes[c]), "category": nodes[c]["category"],

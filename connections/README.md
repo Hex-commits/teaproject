@@ -136,5 +136,5 @@ Every disagreement in the evidence graph now has a verdict in [graph/conflicts.m
 | Ripe pu-erh ageing → bitterness | Falls (bo2026-9y, zheng2026-ra panels) | Rises at 10–15 yr (li2026-rs, electronic tongue) | Panel vs sensor |
 | Is older tea better? | Scores rise to 9 yr (raw) and 15–30 yr (ripe) | Dip at 3–5 yr (xu2025-raw); Kejia worse at 20 than 10 yr (wu2026-kj); umami lost after 15 yr | Ageing follows a hump |
 | Where oolong's taste forms | Tossing (li2023-six; hu2023-jgy) | Fixing, in Tieguanyin (li2024-tgy) | Cultivar: Tieguanyin reacts more to heat, Jinguanyin to tossing |
-| Sweetness after roasting oolong | Panel: sweet aftertaste rises (cao2021-roast) | Derived cup score: −0.25, because amino acids are destroyed | Roast products (gallic acid, Maillard compounds) are not in the compound weights |
+| Sweetness after roasting oolong | Panel: sweet aftertaste rises (cao2021-roast) | Derived cup effect: less sweet (low negative), because amino acids are destroyed | Roast products (gallic acid, Maillard compounds) are not in the compound weights |
 | Ya Shi Xiang's aroma family | Huangzhixiang (gardenia) | Xingrenxiang (almond) | The same paper states both (zheng2024-dc) |

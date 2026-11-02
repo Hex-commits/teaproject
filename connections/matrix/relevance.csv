@@ -1,64 +1,64 @@
-node,outcome,weight,marker,tier,source,basis
-caffeine,bitterness,1.0,,A,ye2025 Fig 4c,"Caffeine alone reproduces 46–58 % of infusion bitterness; single largest bitter compound (threshold 500 µM, li2022)"
-caffeine,astringency,0,,A,ye2025 Fig 4f,"Caffeine solutions had very low astringency and did not change astringency when added to the astringent compounds"
-caffeine,stimulant,1.0,,A,payne2025 Fig 2–4; dodd2015,"Caffeine drives the attention gains: 75 mg improved attention tasks and mood within 30 min (dodd2015); theanine + caffeine vs placebo SMD 0.20–0.71 on attention in hour 2, 'likely attributable to caffeine' (payne2025)"
-theobromine,bitterness,0,±,C,ye2025 Fig 4b vs zeng2022 §3.5,"Bitterness was fully reconstituted from caffeine + 6 polyphenols without theobromine (ye2025). But caffeine-free C. gymnogyna green tea (theobromine 2.2 %, no caffeine) was the most bitter of three wild-Camellia teas (zeng2022, 20 panelists); theobromine binds TAS2R bitter receptors (cited)"
-egcg,astringency,0.75,,A,ye2025 Table 2,"Astringency dose-over-threshold 1.19–1.43"
-egcg,bitterness,0.5,,A,ye2025 Table 2 & text,"Bitterness dose-over-threshold 0.86–1.04; adds bitterness in mixture"
-total_catechins,astringency,0.75,,B,ye2025; zhong2023,"Galloylated catechins dominate; catechins are 70–80 % of polyphenols"
-total_catechins,bitterness,0.5,,B,ye2025; zhong2023,"Catechins r > 0.5 with bitterness"
-polyphenols,astringency,0.75,,A,ye2025 correlation; zhong2023 Fig 6,"Total polyphenols r > 0.5 with astringency; highest-polyphenol tea most astringent"
-polyphenols,bitterness,0.5,,A,ye2025 correlation,"Total polyphenols r > 0.5 with bitterness"
-simple_catechins,astringency,0.25,,A,ye2025 Table 2,"EGC dose-over-threshold 0.52–0.69, EC 0.02–0.03: below threshold"
-simple_catechins,bitterness,0.25,?,C,ye2025 Introduction,"Claimed to enhance bitterness"
-flavonol_glycosides,astringency,1.0,,A,ye2025 Table 2,"Dose-over-threshold 1.2–5.9, the highest of all compounds measured ('velvety' astringency)"
-flavonol_glycosides,bitterness,0.5,,B,ye2025; niu2025,"Enhance caffeine bitterness"
-anthocyanins,leaf_colour,-0.5,?,C,fan2024 §2.3,"Purple pigment masks green in young leaves"
-free_aa,umami,1.0,,B,zhong2023 Fig 6e & 5d; li2022 Table 3,"Main umami / 'fresh-brisk' factor; highest-amino-acid tea had highest umami"
-free_aa,astringency,-0.25,,B,zhong2023 Fig 5c,"Umami vs astringency r = −0.56; amino acids buffer polyphenol astringency (phenol : amino-acid ratio)"
-theanine,umami,0.75,?,C,fan2024 §1,"Main sweet/umami compound (claim); > 60 % of free amino acids"
-theanine,sweetness,0.25,?,C,fan2024 §1,"Claimed sweet note"
-terpene_volatiles,floral,1.0,,A,wang2022-dancong Table 2,"Linalool odour activity 1,900–3,200 ×; geraniol 18–23 ×; (E)-nerolidol 16–62 ×"
-hotrienol,honey,0.75,,A,wang2022-dancong Table 2,"Odour activity 10–24 ×; the honey note"
-diendiol,honey,0.5,?,C,scott2020 Discussion,"Precursor that becomes hotrienol during processing"
-bound_aroma,floral,0.5,?,C,niu2025 §3.3; zhao2020,"Glycoside-bound linalool/benzyl alcohol, released during processing; size depends on processing"
-farnesene,floral,0.25,?,C,scott2020 Table 1,"Woody / sweet / floral descriptor; no odour-activity data"
-glv,grassy,0.75,,B,li2022 Table 2,"Leaf alcohol among the 'clean fragrance' odorants (high dilution factor)"
-chlorophyll,leaf_colour,1.0,,A,li2022 Table 1 & Fig 2,"Chlorophyll + chlorophyllide vs brown breakdown products tracked the colour ranking of dry tea; infusion colour differed little"
-leafhopper_pressure,pest,1.0,,D,definition,"Same thing"
-anthracnose,pest,1.0,,D,definition,"Same thing"
-free_aa,pest,0.5,?,C,kanu2025 §6,"Amino-acid-rich leaves attract leafhoppers"
-polyphenols,pest,-0.5,?,C,kanu2025 §6,"Polyphenol-rich leaves deter leafhoppers"
-leaf_thickness,pest,-0.5,?,C,kanu2025 §6,"Tough leaves are harder to pierce"
-callose,pest,-0.5,?,C,chen2020 Discussion,"Seals stylet insertion sites"
-lignin,pest,-0.25,?,C,chen2020 Discussion,"Physical barrier"
-shoot_growth,yield,1.0,,C,decosta2007,"Yield = shoot number × shoot weight"
-bud_break,yield,0.5,,C,decosta2007,"More active (non-dormant) shoots → more pluckable shoots"
-yield,yield,1.0,,D,definition,"Same thing"
-leaf_sugars,sweetness,0.25,?,C,han2024 Results vs zhong2023 Fig 6,"han2024 credits sugars for the sweeter taste of blister-blight tea (panel: 'strong sweetness'). zhong2023: soluble sugars in green tea sit below taste threshold. Derived: 44.7 mg/g × 3 g in 150 ml ≈ 0.9 g/l even at full extraction. Kept weak"
-total_volatiles,floral,0.25,?,D,inference from wan2023,"Less total volatile load = weaker overall aroma; no odour-activity data for the lost compounds"
-total_volatiles,grassy,0.25,?,D,inference from wan2023,"The largest single loss in blister blight was (Z)-3-hexenyl acetate, a green-leaf note"
-blister_blight,pest,1.0,,D,definition,"Same thing"
-leaf_spot,pest,1.0,,D,definition,"Same thing"
-grey_blight,pest,1.0,,D,definition,"Same thing"
-infusion_browning,liquor_colour,-1.0,,D,definition; cabrera2021 Fig 2,Browning replaces the yellow-green of a green tea infusion with brown
-infusion_turbidity,clarity,-1.0,,D,definition,Haze and film are the opposite of a clear liquor
-theaflavins,brightness,0.75,,A,zhu2022-fe §3.5,Theaflavin index (10TFRB) vs liquor brightness R² > 0.7; theaflavins give the bright orange-gold liquor
-theaflavins,astringency,0.5,?,C,li2023-six §3 (citing Okinda 2006),Theaflavin digallate is astringent and adds 'strength' / briskness (claim)
-thearubigins,brightness,-0.5,~,B,zhu2022-fe Eq. 11,More thearubigins → lower liquor lightness (TRs = 60.0 − 0.568 L)
-theabrownins,brightness,-0.75,,A,zhu2022-fe §3.5 & Eq. 12,"Theaflavin index negatively correlated with theabrownins and total liquor colour (R² > 0.7): dull, dark liquor"
-theanine,stimulant,0,±,A,payne2025 Table 3; matyus2025 Fig 2 vs dodd2015; baba2021 Table 4,"Theanine alone (≥50 mg) sped choice reaction time (SMD −0.35, payne2025) and visual reaction time (−15 ms; simple reaction time and Stroop n.s.; matyus2025); at tea-like doses (50 mg theanine + 75 mg caffeine) theanine cancelled caffeine's attention and mood gains (dodd2015); a single 100 mg dose showed no gain beyond the baseline gap (baba2021)"
-theanine,calm,0.25,~,B,hidese2019 Table 2; yoto2012 Fig 2–4; unno2018-matcha Fig 4; payne2025 Discussion; dashwood2025,"200 mg a day for 4 weeks: anxiety, depression and sleep scores improved within the theanine period, but not significantly vs placebo except sleep latency (hidese2019); 200 mg blunted the blood-pressure rise under a mental task and lowered tension-anxiety (yoto2012, n = 14); low-ratio matcha lowered anxiety vs a high-ratio matcha (unno2018-matcha, n = 39); relaxation and sleep evidence inconclusive (payne2025)"
-caffeine,calm,-0.25,~,B,unno2017-lcgt Fig 2; unno2017-eld Fig 1; unno2025 §1,"Green tea with a third of the caffeine lowered salivary α-amylase 73.9 → 64.7 U/mL (−12 %) and improved sleep reports in middle-aged adults (unno2017-lcgt); morning α-amylase fell in elderly drinkers (unno2017-eld, n = 10); caffeine counteracts theanine (claim behind the CE/TA ratio, unno2025)"
-egcg,calm,-0.25,?,C,unno2025 §1,EGCG counteracts theanine and arginine (claim behind the CE/TA ratio)
-polyphenols,iron_absorption,-1.0,,A,delimont2017 Table 4; buerkli2022 Fig 2,"Black tea with a meal: iron absorption 18.2 → 7.1 % (150 mL) and 19.7 → 5.6 % (300 mL), −61 to −72 %; other single-meal studies −20 % to −90 % (delimont2017); a black-tea-based polyphenol supplement cut fractional absorption 5.21 → 3.01 % (−42 %, stable isotopes, buerkli2022)"
-total_catechins,iron_absorption,-0.5,±,A,delimont2017 Table 5,"Green tea with a meal: 12.1 → 8.9 %, n.s. (−26 %)"
-thearubigins,iron_absorption,-1.0,~,D,delimont2017 Table 4 (inference),Black-tea tannins are mostly oxidised polymers (thearubigins); black tea inhibits iron absorption at least as much as green tea
-aged_aroma,aged_note,1.0,,D,definition,Same thing
-theabrownins,astringency,-0.25,?,C,wang2023-pe §3.2 citing Chen 2022,Theabrownins negatively associated with bitterness and astringency; give the mellow taste (claim)
-milk,astringency,-0.5,~,B,yang2022-mt Fig 1; alshabib2020 Fig 5; xu2023-tfw Fig 6; wijegunawardhana2024 §4.3,More milk per tea: less astringency (panel); casein and whey proteins bind catechins and theaflavins (binding studies); casein–theaflavin complexes (review citing Brown & Wright 1963)
-milk,bitterness,-0.5,~,B,"yang2022-mt Fig 1, Fig 5",Bitterness rose as the tea share rose (tea : milk 4 : 1 → 1 : 4); milk's L-cysteine masked bitterness
-milk,sweetness,0.5,~,B,yang2022-mt Fig 3d,Lighter (more milk) milk teas were sweeter (r = 0.52) and better liked (r = 0.54)
-glutathione,umami,0.25,~,B,lu2022-kok Fig 4,Added at 40 µg/mL (×4–6 the 6–10 µg/mL of a 1:50 green-tea infusion): kokumi (thickness) and umami up
-glutathione,astringency,0.25,~,B,lu2022-kok Fig 4,The same addition also raised astringency
-glutathione,bitterness,0.25,~,B,lu2022-kok Fig 4,The same addition also raised bitterness
+node,outcome,impact,marker,tier,source,basis
+caffeine,bitterness,high positive,,A,ye2025 Fig 4c,"Caffeine alone reproduces 46–58 % of infusion bitterness; single largest bitter compound (threshold 500 µM, li2022)"
+caffeine,astringency,none,,A,ye2025 Fig 4f,"Caffeine solutions had very low astringency and did not change astringency when added to the astringent compounds"
+caffeine,stimulant,high positive,,A,payne2025 Fig 2–4; dodd2015,"Caffeine drives the attention gains: 75 mg improved attention tasks and mood within 30 min (dodd2015); theanine + caffeine vs placebo SMD 0.20–0.71 on attention in hour 2, 'likely attributable to caffeine' (payne2025)"
+theobromine,bitterness,none,±,C,ye2025 Fig 4b vs zeng2022 §3.5,"Bitterness was fully reconstituted from caffeine + 6 polyphenols without theobromine (ye2025). But caffeine-free C. gymnogyna green tea (theobromine 2.2 %, no caffeine) was the most bitter of three wild-Camellia teas (zeng2022, 20 panelists); theobromine binds TAS2R bitter receptors (cited)"
+egcg,astringency,high positive,,A,ye2025 Table 2,"Astringency dose-over-threshold 1.19–1.43"
+egcg,bitterness,low positive,,A,ye2025 Table 2 & text,"Bitterness dose-over-threshold 0.86–1.04; adds bitterness in mixture"
+total_catechins,astringency,high positive,,B,ye2025; zhong2023,"Galloylated catechins dominate; catechins are 70–80 % of polyphenols"
+total_catechins,bitterness,low positive,,B,ye2025; zhong2023,"Catechins r > 0.5 with bitterness"
+polyphenols,astringency,high positive,,A,ye2025 correlation; zhong2023 Fig 6,"Total polyphenols r > 0.5 with astringency; highest-polyphenol tea most astringent"
+polyphenols,bitterness,low positive,,A,ye2025 correlation,"Total polyphenols r > 0.5 with bitterness"
+simple_catechins,astringency,low positive,,A,ye2025 Table 2,"EGC dose-over-threshold 0.52–0.69, EC 0.02–0.03: below threshold"
+simple_catechins,bitterness,low positive,?,C,ye2025 Introduction,"Claimed to enhance bitterness"
+flavonol_glycosides,astringency,high positive,,A,ye2025 Table 2,"Dose-over-threshold 1.2–5.9, the highest of all compounds measured ('velvety' astringency)"
+flavonol_glycosides,bitterness,low positive,,B,ye2025; niu2025,"Enhance caffeine bitterness"
+anthocyanins,leaf_colour,low negative,?,C,fan2024 §2.3,"Purple pigment masks green in young leaves"
+free_aa,umami,high positive,,B,zhong2023 Fig 6e & 5d; li2022 Table 3,"Main umami / 'fresh-brisk' factor; highest-amino-acid tea had highest umami"
+free_aa,astringency,low negative,,B,zhong2023 Fig 5c,"Umami vs astringency r = −0.56; amino acids buffer polyphenol astringency (phenol : amino-acid ratio)"
+theanine,umami,high positive,?,C,fan2024 §1,"Main sweet/umami compound (claim); > 60 % of free amino acids"
+theanine,sweetness,low positive,?,C,fan2024 §1,"Claimed sweet note"
+terpene_volatiles,floral,high positive,,A,wang2022-dancong Table 2,"Linalool odour activity 1,900–3,200 ×; geraniol 18–23 ×; (E)-nerolidol 16–62 ×"
+hotrienol,honey,high positive,,A,wang2022-dancong Table 2,"Odour activity 10–24 ×; the honey note"
+diendiol,honey,low positive,?,C,scott2020 Discussion,"Precursor that becomes hotrienol during processing"
+bound_aroma,floral,low positive,?,C,niu2025 §3.3; zhao2020,"Glycoside-bound linalool/benzyl alcohol, released during processing; size depends on processing"
+farnesene,floral,low positive,?,C,scott2020 Table 1,"Woody / sweet / floral descriptor; no odour-activity data"
+glv,grassy,high positive,,B,li2022 Table 2,"Leaf alcohol among the 'clean fragrance' odorants (high dilution factor)"
+chlorophyll,leaf_colour,high positive,,A,li2022 Table 1 & Fig 2,"Chlorophyll + chlorophyllide vs brown breakdown products tracked the colour ranking of dry tea; infusion colour differed little"
+leafhopper_pressure,pest,high positive,,D,definition,"Same thing"
+anthracnose,pest,high positive,,D,definition,"Same thing"
+free_aa,pest,low positive,?,C,kanu2025 §6,"Amino-acid-rich leaves attract leafhoppers"
+polyphenols,pest,low negative,?,C,kanu2025 §6,"Polyphenol-rich leaves deter leafhoppers"
+leaf_thickness,pest,low negative,?,C,kanu2025 §6,"Tough leaves are harder to pierce"
+callose,pest,low negative,?,C,chen2020 Discussion,"Seals stylet insertion sites"
+lignin,pest,low negative,?,C,chen2020 Discussion,"Physical barrier"
+shoot_growth,yield,high positive,,C,decosta2007,"Yield = shoot number × shoot weight"
+bud_break,yield,low positive,,C,decosta2007,"More active (non-dormant) shoots → more pluckable shoots"
+yield,yield,high positive,,D,definition,"Same thing"
+leaf_sugars,sweetness,low positive,?,C,han2024 Results vs zhong2023 Fig 6,"han2024 credits sugars for the sweeter taste of blister-blight tea (panel: 'strong sweetness'). zhong2023: soluble sugars in green tea sit below taste threshold. Derived: 44.7 mg/g × 3 g in 150 ml ≈ 0.9 g/l even at full extraction. Kept weak"
+total_volatiles,floral,low positive,?,D,inference from wan2023,"Less total volatile load = weaker overall aroma; no odour-activity data for the lost compounds"
+total_volatiles,grassy,low positive,?,D,inference from wan2023,"The largest single loss in blister blight was (Z)-3-hexenyl acetate, a green-leaf note"
+blister_blight,pest,high positive,,D,definition,"Same thing"
+leaf_spot,pest,high positive,,D,definition,"Same thing"
+grey_blight,pest,high positive,,D,definition,"Same thing"
+infusion_browning,liquor_colour,high negative,,D,definition; cabrera2021 Fig 2,Browning replaces the yellow-green of a green tea infusion with brown
+infusion_turbidity,clarity,high negative,,D,definition,Haze and film are the opposite of a clear liquor
+theaflavins,brightness,high positive,,A,zhu2022-fe §3.5,Theaflavin index (10TFRB) vs liquor brightness R² > 0.7; theaflavins give the bright orange-gold liquor
+theaflavins,astringency,low positive,?,C,li2023-six §3 (citing Okinda 2006),Theaflavin digallate is astringent and adds 'strength' / briskness (claim)
+thearubigins,brightness,low negative,~,B,zhu2022-fe Eq. 11,More thearubigins → lower liquor lightness (TRs = 60.0 − 0.568 L)
+theabrownins,brightness,high negative,,A,zhu2022-fe §3.5 & Eq. 12,"Theaflavin index negatively correlated with theabrownins and total liquor colour (R² > 0.7): dull, dark liquor"
+theanine,stimulant,none,±,A,payne2025 Table 3; matyus2025 Fig 2 vs dodd2015; baba2021 Table 4,"Theanine alone (≥50 mg) sped choice reaction time (SMD −0.35, payne2025) and visual reaction time (−15 ms; simple reaction time and Stroop n.s.; matyus2025); at tea-like doses (50 mg theanine + 75 mg caffeine) theanine cancelled caffeine's attention and mood gains (dodd2015); a single 100 mg dose showed no gain beyond the baseline gap (baba2021)"
+theanine,calm,low positive,~,B,hidese2019 Table 2; yoto2012 Fig 2–4; unno2018-matcha Fig 4; payne2025 Discussion; dashwood2025,"200 mg a day for 4 weeks: anxiety, depression and sleep scores improved within the theanine period, but not significantly vs placebo except sleep latency (hidese2019); 200 mg blunted the blood-pressure rise under a mental task and lowered tension-anxiety (yoto2012, n = 14); low-ratio matcha lowered anxiety vs a high-ratio matcha (unno2018-matcha, n = 39); relaxation and sleep evidence inconclusive (payne2025)"
+caffeine,calm,low negative,~,B,unno2017-lcgt Fig 2; unno2017-eld Fig 1; unno2025 §1,"Green tea with a third of the caffeine lowered salivary α-amylase 73.9 → 64.7 U/mL (−12 %) and improved sleep reports in middle-aged adults (unno2017-lcgt); morning α-amylase fell in elderly drinkers (unno2017-eld, n = 10); caffeine counteracts theanine (claim behind the CE/TA ratio, unno2025)"
+egcg,calm,low negative,?,C,unno2025 §1,EGCG counteracts theanine and arginine (claim behind the CE/TA ratio)
+polyphenols,iron_absorption,high negative,,A,delimont2017 Table 4; buerkli2022 Fig 2,"Black tea with a meal: iron absorption 18.2 → 7.1 % (150 mL) and 19.7 → 5.6 % (300 mL), −61 to −72 %; other single-meal studies −20 % to −90 % (delimont2017); a black-tea-based polyphenol supplement cut fractional absorption 5.21 → 3.01 % (−42 %, stable isotopes, buerkli2022)"
+total_catechins,iron_absorption,low negative,±,A,delimont2017 Table 5,"Green tea with a meal: 12.1 → 8.9 %, n.s. (−26 %)"
+thearubigins,iron_absorption,high negative,~,D,delimont2017 Table 4 (inference),Black-tea tannins are mostly oxidised polymers (thearubigins); black tea inhibits iron absorption at least as much as green tea
+aged_aroma,aged_note,high positive,,D,definition,Same thing
+theabrownins,astringency,low negative,?,C,wang2023-pe §3.2 citing Chen 2022,Theabrownins negatively associated with bitterness and astringency; give the mellow taste (claim)
+milk,astringency,low negative,~,B,yang2022-mt Fig 1; alshabib2020 Fig 5; xu2023-tfw Fig 6; wijegunawardhana2024 §4.3,More milk per tea: less astringency (panel); casein and whey proteins bind catechins and theaflavins (binding studies); casein–theaflavin complexes (review citing Brown & Wright 1963)
+milk,bitterness,low negative,~,B,"yang2022-mt Fig 1, Fig 5",Bitterness rose as the tea share rose (tea : milk 4 : 1 → 1 : 4); milk's L-cysteine masked bitterness
+milk,sweetness,low positive,~,B,yang2022-mt Fig 3d,Lighter (more milk) milk teas were sweeter (r = 0.52) and better liked (r = 0.54)
+glutathione,umami,low positive,~,B,lu2022-kok Fig 4,Added at 40 µg/mL (×4–6 the 6–10 µg/mL of a 1:50 green-tea infusion): kokumi (thickness) and umami up
+glutathione,astringency,low positive,~,B,lu2022-kok Fig 4,The same addition also raised astringency
+glutathione,bitterness,low positive,~,B,lu2022-kok Fig 4,The same addition also raised bitterness

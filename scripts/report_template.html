@@ -389,13 +389,13 @@ ol.paths .why { display: block; color: var(--muted); font-size: 12.5px; margin-t
       <div class="scale">
         <span class="legend-title">Effect of more of the cause</span>
         <div class="scale-bar" aria-hidden="true"></div>
-        <div class="scale-ticks"><span>−1</span><span>−0.5</span><span>0</span><span>+0.5</span><span>+1</span></div>
-        <div class="scale-words"><span>much less</span><span>much more</span></div>
+        <div class="scale-ticks"><span>↓↓</span><span>↓</span><span>0</span><span>↑</span><span>↑↑</span></div>
+        <div class="scale-words"><span>high negative</span><span>high positive</span></div>
       </div>
       <div class="marks">
         <span><b>—</b>size measured in the paper</span>
         <span><b>~</b>significant, size only in a figure</span>
-        <span><b>?</b>review claim or estimated weight</span>
+        <span><b>?</b>review claim or estimated impact</span>
         <span><b>±</b>sources disagree</span>
         <span id="mark-star"><b>*</b>opposing effects through different compounds</span>
       </div>
@@ -415,7 +415,7 @@ ol.paths .why { display: block; color: var(--muted); font-size: 12.5px; margin-t
     <div class="panel" id="sources"></div>
   </section>
 
-  <footer>Generated from <code>connections/matrix/*.csv</code> by <code>scripts/build_report.py</code>. Scores use a 0.25 grid; see the matrix documents for the scoring rules.</footer>
+  <footer>Generated from <code>connections/matrix/*.csv</code> by <code>scripts/build_report.py</code>. Impacts are high or low, positive or negative; the measured sizes are in each cell's basis.</footer>
 </div>
 
 <script>
@@ -432,7 +432,7 @@ const INTROS = {
   relevance: "<strong>The cup matrix.</strong> Each cause is traced through the compounds it changes to what a drinker notices or a grower cares about. Click a column header for a plain-language summary, a row name to sort causes by that outcome, or any cell for its evidence trail.",
   compact: "<strong>Related effects merged.</strong> Nested measurements (e.g. EGCG within catechins) and causes that act on the same axis are combined. Each cell keeps its best-evidenced member.",
   detailed: "<strong>Every link from the papers.</strong> One cause, one measured effect, one source. This is the reference layer the other two views are built from.",
-  compounds: "<strong>Which measured things actually matter.</strong> Every effect in the detailed matrix, ranked by how strongly it reaches taste, aroma, colour, caffeine, yield or pests. Weights come from taste and odour thresholds and reconstitution tests.",
+  compounds: "<strong>Which measured things actually matter.</strong> Every effect in the detailed matrix, ranked by how strongly it reaches taste, aroma, colour, caffeine, yield or pests. Impacts come from taste and odour thresholds and reconstitution tests.",
   sources: "<strong>Sources.</strong> Every paper cited in the matrices, grouped by theme. Keys match the source column of each cell."
 };
 const STOP = new Set(["tea","the","of","a","an","and","plant","plants","camellia","sinensis","content","level","in","on","to","vs"]);
@@ -446,7 +446,7 @@ function norm(text) {
   return new Set(toks);
 }
 function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-function fmtV(v) { return v === 0 ? "0" : (v > 0 ? "+" : "−") + String(Math.abs(v)).replace(/^0\./, "0."); }
+function fmtV(v) { return v === 0 ? "0" : (v > 0 ? "↑" : "↓").repeat(Math.abs(v) === 1 ? 2 : 1); }
 function evRank(m) { const plain = m.replace(/[±*]/g, ""); return EV_RANK[plain] ?? 0; }
 function cellColor(v) {
   if (v === 0) return "var(--cell-empty)";
@@ -543,7 +543,7 @@ function badgesFor(x) {
   const plain = x.m.replace(/[±*]/g, "");
   if (plain === "") b.push(`<span class="badge">Size measured</span>`);
   if (plain === "~") b.push(`<span class="badge">Significant; size from figure</span>`);
-  if (plain === "?") b.push(`<span class="badge warn">Rests on a review claim or estimated weight</span>`);
+  if (plain === "?") b.push(`<span class="badge warn">Rests on a review claim or estimated impact</span>`);
   if (x.m.includes("±")) b.push(`<span class="badge conf">Sources disagree</span>`);
   if (x.off) b.push(`<span class="badge conf">Opposing effects partly cancel</span>`);
   return b.join("");
@@ -631,7 +631,7 @@ function confChips(c) {
   const out = [];
   if (m === "") out.push(["measured", "measured", "Every step has a size measured in a paper"]);
   else if (m === "~") out.push(["figure", "figure only", "Weakest step: significant, size only in a figure"]);
-  else out.push(["claim", "claim", "Weakest step: a review claim or an estimated weight"]);
+  else out.push(["claim", "claim", "Weakest step: a review claim or an estimated impact"]);
   if (c.m.includes("±")) out.push(["disputed", "disputed", "Papers disagree on at least one step"]);
   if (c.off) out.push(["mixed", "opposing routes", "Routes through different compounds push in opposite directions"]);
   return out.map(([cls, t, title]) => `<span class="conf ${cls}" title="${esc(title)}">${esc(t)}</span>`).join("");
@@ -641,11 +641,11 @@ function trailHTML(cell, leverLabel, outLabel) {
   const steps = cell.paths.map(p => `<li>
     <span class="step"><b>${esc(leverLabel)}</b> → <b>${esc(p.nl)}</b> <span class="num">${fmtV(p.e)}${esc(p.em)}</span> <span class="src">tier ${esc(p.et || "–")} · ${esc(p.es)}</span></span>
     <span class="why">${esc(p.eb)}</span>
-    <span class="step" style="margin-top:4px"><b>${esc(p.nl)}</b> → ${esc(outLabel.toLowerCase())}: weight <span class="num">${fmtV(p.w)}${esc(p.wm)}</span> <span class="src">tier ${esc(p.wt || "–")} · ${esc(p.ws)}</span></span>
+    <span class="step" style="margin-top:4px"><b>${esc(p.nl)}</b> → ${esc(outLabel.toLowerCase())}: <span class="num">${fmtV(p.w)}${esc(p.wm)}</span> <span class="src">tier ${esc(p.wt || "–")} · ${esc(p.ws)}</span></span>
     <span class="why">${esc(p.wb)}</span></li>`).join("");
   const texts = cell.paths.flatMap(p => [p.es, p.ws]);
   return `<ol class="paths">${steps}</ol>
-    <p class="muted" style="margin:0;font-size:12.5px">Score ${fmtV(cell.v)}: each route multiplies the lever's effect on a compound by that compound's weight for ${esc(outLabel.toLowerCase())}; routes are combined without double counting. ${cell.docs.length} paper${cell.docs.length === 1 ? "" : "s"} behind it.</p>
+    <p class="muted" style="margin:0;font-size:12.5px">${cell.docs.length} paper${cell.docs.length === 1 ? "" : "s"}</p>
     ${citeBlock(texts)}`;
 }
 
@@ -691,11 +691,10 @@ function renderCup() {
 
   const comps = CUP.compounds[o.id] || [];
   document.getElementById("cup-compounds").innerHTML = `<h2>What carries it</h2>
-    <p class="muted" style="margin:0;font-size:12.5px">How strongly a change in each compound shows up as ${esc(plain(o.label).toLowerCase())}, from taste and odour thresholds and reconstitution tests (−1 to +1).</p>
     ${comps.length ? `<div class="cmp">${comps.map(c => `<div class="cmp-row${c.w === 0 ? " zero" : ""}">
       <div class="top"><b>${esc(c.nl)}</b>${meter(c.w)}<span class="v" style="color:${valColor(c.w)}">${fmtV(c.w)}${esc(c.m)}</span></div>
       <div class="why">${esc(c.basis)} <code>${esc(c.src)}${c.tier ? " · tier " + esc(c.tier) : ""}</code></div></div>`).join("")}</div>`
-      : `<p class="muted">No compound weight recorded for this outcome.</p>`}`;
+      : `<p class="muted">No compound impact recorded for this outcome.</p>`}`;
 }
 
 function renderLeverNav() {

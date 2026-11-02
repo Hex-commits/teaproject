@@ -59,6 +59,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_matrix as bm
+import impact
 
 ROOT = Path(__file__).resolve().parent.parent
 MATRIX = ROOT / "connections" / "matrix"
@@ -85,7 +86,7 @@ NODE_FIELDS = ["node_id", "kind", "label", "variable", "unit_or_levels", "polari
                "category", "groups", "variable_id", "qualifier_type", "qualifier", "polarity_vs_variable",
                "composite", "aliases", "note"]
 EDGE_FIELDS = ["claim_id", "source", "target", "edge_type", "document", "location", "sign", "sign_method",
-               "value", "direction_text", "magnitude", "contrast", "scope", "evidence_type", "tier", "marker",
+               "impact", "direction_text", "magnitude", "contrast", "scope", "evidence_type", "tier", "marker",
                "chain", "theme", "n_documents", "documents_agree", "basis", "note"]
 DEFAULT_EVIDENCE = {"A": "measured (primary study)", "B": "measured (primary study, figure only)",
                     "C": "review or cited claim", "D": "inference or definition"}
@@ -261,17 +262,16 @@ def clause(basis, key):
     return "; ".join(hit) if hit else basis
 
 
-def sign_of(value):
-    """Return the sign of a matrix value as +1, -1 or 0."""
-    v = float(value)
-    return 1 if v > 0 else (-1 if v < 0 else 0)
+def sign_of(effect):
+    """Return the direction of a matrix impact as +1, -1 or 0."""
+    return impact.sign(effect)
 
 
 def raw_claims():
     """Return matrix edges and relevance rows as raw claims, after applying retarget.csv."""
     rules = {(r["source"], r["target"]): r for r in read(GRAPH / "retarget.csv")}
     raw = [dict(e, edge_type="effect", target=e["effect"], note="") for e in read(MATRIX / "edges.csv")]
-    raw += [{"cause": r["node"], "target": "outcome:" + r["outcome"], "value": r["weight"], "marker": r["marker"],
+    raw += [{"cause": r["node"], "target": "outcome:" + r["outcome"], "impact": r["impact"], "marker": r["marker"],
              "tier": r["tier"], "chain": "", "source": r["source"], "basis": r["basis"],
              "edge_type": "relevance", "note": ""} for r in read(MATRIX / "relevance.csv")]
     out = []
@@ -321,7 +321,7 @@ def claims(nodes, keys):
             n += 1
             rec = dict.fromkeys(EDGE_FIELDS, "")
             rec.update(claim_id=f"C{n:04d}", source=e["cause"], target=e["target"], edge_type=e["edge_type"],
-                       document=doc, location=locate(e["source"], doc), value=e["value"], tier=e["tier"],
+                       document=doc, location=locate(e["source"], doc), impact=e["impact"], tier=e["tier"],
                        marker=e["marker"], chain=e["chain"], theme=chain_file.get(e["chain"], ""),
                        n_documents=len(docs),
                        note="; ".join(x for x in (e["note"], cited_note) if x),
@@ -343,7 +343,7 @@ def claims(nodes, keys):
             if "∩" in e["basis"] and e["marker"] == "±" and not disputed:
                 rec.update(sign="hump", sign_method="hump")
             elif not disputed:
-                rec.update(sign=sign_of(e["value"]), sign_method="edge")
+                rec.update(sign=sign_of(e["impact"]), sign_method="edge")
             else:
                 s = arrow_sign(hit["direction"]) if hit and role == "target" else None
                 method = "finding"

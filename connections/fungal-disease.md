@@ -284,7 +284,7 @@ Oxidised catechin products (theaflavins) normally form during black-tea fermenta
 | Topic | Source A | Source B | Likely reason |
 |---|---|---|---|
 | Taste of blister-blight tea | Sweeter, less bitter and astringent (han2024 panel; wan2023) | "Obvious bitter taste", fragile made tea (Guo 2005, Jayaswall 2016, cited in han2024 and wan2023) | Processing (fixed leaf vs made tea), infection stage, cultivar |
-| Sweetness mechanism | Sugars +132 % drive sweetness (han2024) | Soluble sugars in green tea below taste threshold (zhong2023); level-③ derivation gives slightly *less* sweet | Probably less bitterness and astringency unmasking sweetness, not the sugar itself |
+| Sweetness mechanism | Sugars +132 % drive sweetness (han2024) | Soluble sugars in green tea below taste threshold (zhong2023); level-③ derivation gives no net change (opposing routes cancel) | Probably less bitterness and astringency unmasking sweetness, not the sugar itself |
 | EGCG under blister blight | −35 % (han2024, field, measured) | ↑ C, EC, EGC, EGCG (zhang2024 review, citing Mur 2015) | Infection stage (Mur sampled early/middle/late blisters); Mur 2015 is paywalled |
 | Volatiles under blister blight | −42 % total (wan2023, small-leaf population) | More volatiles in infected Assam-type leaves (Zhang et al., cited in wan2023) | Variety and site |
 | Sugars under blister blight | ↑ in the whole shoot (han2024) | Sucrose and glucose ↓ inside lesions (Pius 1998, cited in han2024) | Tissue sampled |

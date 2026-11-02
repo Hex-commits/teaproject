@@ -4,7 +4,7 @@ excess_light,Light intensity above the photosynthetic optimum,PAR µmol m⁻² s
 uvb,UV-B exposure,UV-B dose or UV-B present vs filtered,+ = more UV-B,,,,,,,,,,terroir
 flush_growth,New flush growing over the older leaves,flush present vs absent,+ = flush present,,,,,,,,,,biology
 leaf_age,Leaf age / position on the shoot,leaf position (bud → 5th leaf) or days,+ = older / lower leaf,,older leaves|lower leaves|mature leaves,,,,,,,,biology
-chlorophyll,Chlorophyll content,mg/g FW,+ = more chlorophyll,,chlorophyll a|chlorophyll b,,,,,,,,biology
+chlorophyll,Chlorophyll content,mg/g FW,+ = more chlorophyll,,chlorophyll a|chlorophyll b,,,,,,,,chemistry
 photosynthesis,Net photosynthesis,µmol CO₂ m⁻² s⁻¹,+ = higher rate,,,,,,,,,net rate; capacity,biology
 bud_break,Bud break / active flushing,% buds broken or phenological stage,+ = more / earlier bud break,,,,,,,,,,biology
 leaf_thickness,Leaf thickness / toughness,µm or leaf mass per area (mg/cm²),+ = thicker / tougher,,,,,,,,,thickness; toughness,biology
@@ -64,7 +64,7 @@ glv,Green-leaf volatiles (C6),µg/g or relative peak area,+ = more,,"hexanal|hex
 bound_aroma,Glycosidically bound aroma precursors,nmol/g or relative,+ = more,,,,,,,,,,chemistry
 total_volatiles,Total volatiles,µg/g leaf or µg/L infusion,+ = more,,volatiles|aroma compounds|total aroma,,,,,,,,chemistry
 sa,Salicylic acid,ng/g FW,+ = more,,,,,,,,,,biology
-glutathione,Glutathione,µmol/g,+ = more,,,,,,,,,,biology
+glutathione,Glutathione,µmol/g,+ = more,,,,,,,,,,chemistry
 ppo,Polyphenol oxidase activity,U/g,+ = more active,,,,,,,,,,biology
 callose,Callose,relative,+ = more,,,,,,,,,,biology
 lignin,Lignin,% or mg/g DW,+ = more,,,,,,,,,,biology

@@ -298,7 +298,7 @@ Maocha + water (to ~20–40 %) --[pile ~1 m, 40–60 °C, turned every ~10 days,
 | Grassy aldehydes during tossing | Fall overall: "shaking … decreased the grassy odor" | Rise right after each shaking | Short-term vs overall trend, both in lin2016-shake |
 | Soluble sugars in pile fermentation | Rise ×2.2 (wang2023-pe) | Fall −44 % in 12 h (li2018-dark), and in all four lines of chen2026-rp | Pile length and microbes: early fungal cellulases free sugars, later microbes consume them (storage.md) |
 | Floral volatiles in roasting | Unchanged at 105 °C for 1–5 h (cao2021-roast) | Down after 120 °C for 6 h (sheibani2016) and at 130 °C (cao2021-roast) | A temperature threshold between 105 and 120 °C |
-| Sweetness after roasting | Tasting panels: sweet aftertaste rises with roasting (cao2021-roast) | The cup score derived from compounds (report, level ③): sweetness −0.25, because roasting destroys the sweet and umami amino acids | The panel's sweetness comes from roast products (gallic acid ×1.7, Maillard compounds) that the compound weights do not cover |
+| Sweetness after roasting | Tasting panels: sweet aftertaste rises with roasting (cao2021-roast) | The cup effect derived from compounds (report, level ③): less sweet (low negative), because roasting destroys the sweet and umami amino acids | The panel's sweetness comes from roast products (gallic acid ×1.7, Maillard compounds) that the compound weights do not cover |
 
 ---
 
