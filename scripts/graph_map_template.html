@@ -342,7 +342,7 @@ const VERDICT = {
   assoc: {glyph: "~", short: "varies with it", say: "", cls: "zero"},
 };
 const STRUCT = {part_of: "is part of", precursor_of: "turns into", implies: "implies", instance_of: "is a range of"};
-const COLUMNS = [["biology", "terroir", "farming"], ["cultivar", "harvest", "processing", "storage", "water"], ["chemistry"], ["cup", "drinker", "grower"]];
+const COLUMNS = [["biology", "terroir"], ["cultivar", "harvest", "processing", "storage", "water", "brewing"], ["chemistry"], ["cup", "drinker", "grower"]];
 const OUTCOME_LAYERS = new Set(["chemistry", "cup", "drinker", "grower"]);
 const TRY = ["shade", "leafhopper_long", "oxidation", "water_minerals", "outcome:umami", "outcome:iron_absorption"];
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1109,7 +1109,7 @@ function wire() {
 /** Fill in the header and footer counts. */
 function renderText() {
   const c = D.counts;
-  document.getElementById("lede").innerHTML = `${c.nodes} variables and ${c.claims} claims from ${c.papers} papers, boxed by the topics of the notes: biology, terroir, water, cultivar, farming, harvest, processing, storage and the drinker. The <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a> ranks what reaches the cup; the <a href="${D.links.stats}" target="_blank" rel="noopener">statistics page</a> counts the evidence.`;
+  document.getElementById("lede").innerHTML = `${c.nodes} variables and ${c.claims} claims from ${c.papers} papers, boxed by the topics of the notes: biology, terroir, water, cultivar, harvest, processing, storage, brewing and the drinker. The <a href="${D.links.report}" target="_blank" rel="noopener">Leaf to Cup report</a> ranks what reaches the cup; the <a href="${D.links.stats}" target="_blank" rel="noopener">statistics page</a> counts the evidence.`;
   document.getElementById("footer").textContent = `Built ${D.built} from connections/graph (nodes.csv, edges.csv, topics.csv): ${c.nodes} nodes, ${c.pairs} links, ${c.claims} claims, ${c.papers} papers. Drawn with Cytoscape.js and the fCoSE layout.`;
 }
 

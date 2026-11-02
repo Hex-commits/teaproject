@@ -18,8 +18,8 @@ Only open-access sources were used. See [README.md](README.md) for the legend. S
 | HV4 | Season → aroma | **Mixed** (floral terpenes ↓ in summer and autumn; total aroma load and hotrienol conflict) | Spring green tea: chestnut and fresh. Autumn Tieguanyin: stronger aroma, but a weaker taste |
 | HV5 | Season → which tea to make | Practice | Northern gardens make green tea in spring, black in summer, dark in autumn, turning bitter leaf into saleable tea |
 | HV6 | Plucking standard: coarser → caffeine ↓, floral ↓, fibre ↑; bud-only → most theanine; stems → theanine ↑↑, caffeine ↓ | **Strong** (caffeine ×0.61; stems ×2–7 theanine; keeping stems −14 % caffeine) | Finer plucking gives brighter, more aromatic tea. Keeping stems adds umami and sweetness and softens bitterness |
-| HV7 | Machine harvesting → catechins, flavonol glycosides ↓ ≥ 50 %; low grades ×7 | **Strong** (non-selective cutter), **weak** (hand-held shears) | Flatter, less rich oolong; the damage comes from a lack of selectivity, not from machines as such |
-| HV8 | Longer plucking rounds → coarser leaf, caffeine ↓, fibre ↑ | **Moderate** (fibre +52 %, caffeine −13 %) | Picking every 5–7 days gives better black tea than every 11 days |
+| HV7 | Machine harvesting → catechins, flavonol glycosides ↓ ≥ 50 %; low grades ×7; yield −46 to −63 % | **Strong** (non-selective cutter), **weak** (hand-held shears) | Flatter, less rich oolong and half the crop; the damage comes from a lack of selectivity, not from machines as such |
+| HV8 | Longer plucking rounds → coarser leaf, caffeine ↓, fibre ↑; annual yield −40 % (7 → 21 days) | **Moderate** (fibre +52 %, caffeine −13 %), **strong** (yield) | Picking every 5–7 days gives better black tea and more of it than every 11–21 days |
 | HV9 | Tree age → EGCG ↓; amino acids, theanine, caffeine depend on genotype and site (−19 to +9 % caffeine); panels: sweeter, mellower | **Weak–moderate** (EGCG −16 %; taste +4 to +7 points, total +1 to +3) | Ancient-tree tea is smoother, not stronger; its fragrance can be fainter |
 | HV10 | Unpruned (arbor) vs pruned bushes → amino acids ↑, EGCG and flavonols ↓ | **Moderate–strong** (amino acids +53 %) | Letting bushes grow into trees trades yield for a sweeter, less bitter cup |
 
@@ -161,10 +161,13 @@ Bud --> 1st leaf --> 2nd leaf --> 3rd–4th leaf (coarser plucking)
 | Hand vs hand-held **shears** | Theaflavin 0.78 vs 0.71–0.76 %; caffeine 3.3 vs 3.0–3.1 %; catechins 18.4 vs 17.8–18.2 % (**−1 to −3 %**); taster scores 33–36 vs 30–33; shears need longer rounds (24 vs 32 per year) | Black tea (Ravichandran & Parthiban 1998, in review) | aaqil2023, Table 1 (C) |
 | Speed and cost | Machine ~57 kg/h per person vs ~4.8 kg/h by hand (> 10×); plucking is > 70 % of the workforce and > 35 % of production cost | — | zhou2024-mech, §2.2 |
 | Industry practice | Reciprocating cutters leave broken shoots, old leaves and stems, so their leaf is fit only for bulk tea. Premium tea (bud, bud + 1 leaf) is still picked by hand. Optimised hand-held cutters reach > 80 % intact shoots | Review | liu2026-pick (C) |
+| Motorised harvester vs hand plucking → yield | 5,143 → 1,910 kg made tea/ha/yr (**−63 %**); shoot density 215 → 161 per bush, shoot weight 0.83 → 0.63 g | cv. TRI 2027, Ratnapura (low country, Sri Lanka), 1 year, 4 plots × 20 bushes | pathiranage2019, Tables 2–3 |
+| → which part of the loss | Removing immature (arimbu) shoots alone **−55 %**; cutting deeper −15 %; removing maintenance foliage −12 % (n.s. for yield; shoot density −12 %, shoot weight −10 %) | same, each effect simulated by hand with scissors | pathiranage2019, Tables 2–3 |
+| Three motorised harvesters vs hand → yield | 4,296 → 1,975–2,297 kg made tea/ha/yr (**−46 to −54 %**); coarse leaf (maintenance foliage) 7–15 % of the machine crop vs 0.01 % by hand; root starch and branch girth lower | cv. TRI 4042, Sri Lanka, 1 year | pathiranage2023, Table 1, Figs 4–5 |
 
 **What it means:** the loss comes from **selectivity**. A cutter takes whatever is at its height: old leaves, stems and broken shoots, which also leak their contents before processing. Shears held by a skilled plucker lose almost nothing. The earlier Xinyang Maojian work by the yin2022 group found no significant metabolite difference between manual and mechanical picking (cited in yin2022; closed access).
 
-**Tier:** B (relative MS, commercial samples) / C.
+**Tier:** B (relative MS, commercial samples) / A (yield) / C.
 
 ---
 
@@ -176,9 +179,16 @@ Bud --> 1st leaf --> 2nd leaf --> 3rd–4th leaf (coarser plucking)
 | Crude fibre (%) | 6.7 | 7.0 | 9.4 | 10.15 | same |
 | Taster rating | very good | good | good | fair | same |
 
+| Interval | 7 d | 14 d | 21 d | Source |
+|---|---|---|---|---|
+| Made tea, Kitabi (kg/ha/yr, no N) | 2,272 | 1,669 | 1,368 | dufitumukiza2020, Table 1 |
+| Made tea, Mulindi (kg/ha/yr, no N) | 1,649 | 1,384 | 957 | same |
+
+The Rwanda trial ran for eight years on clone TRFK 6/8; shorter rounds gave more yield every year at both sites, at every nitrogen rate (dufitumukiza2020, Fig 3). 7 → 21 days cost **40–42 %** of the annual crop. Plucking interval did not change soil pH or organic carbon (ombori2020).
+
 Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In the tropics they also do *not* raise yield, because fine, frequent plucking stimulates more axillary buds (aaqil2023, §3.1.3). The existing edge "longer interval → more shoot biomass" (flush-order.md F1) holds per round, not per year.
 
-**Tier:** C.
+**Tier:** A (yield) / C (quality).
 
 ---
 
@@ -226,6 +236,8 @@ Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In 
 5. **The ancient-garden advantage is partly soil and partly pruning.** TE7 (terroir.md) found more soil organic matter and phosphorus under ancient trees. HV10 shows that stopping pruning alone raises amino acids by half. (Tier A/D)
 6. **A dry autumn gives strong aroma.** Autumn Tieguanyin had more volatiles after a 4 mm rain season (zheng2025). This fits "dry spring, best tea" and drought-induced aroma (drought-heat.md DR1, DR6). (Tier D)
 7. **Machines and stems.** Non-selective cutters bring in stems (HV7), which are rich in theanine (HV6). The Tieguanyin results show that stems do not rescue the cup when broken shoots and old leaves come along with them. (Tier D)
+8. **Machines cut the source as well as the crop.** The maintenance foliage they remove feeds the next flush (flush-order.md F8); with the immature shoots they take, that halves the yield (HV7). (Tier A)
+9. **Nitrogen and plucking rounds act independently.** In eight years of Rwandan trials, shorter rounds raised yield at every nitrogen rate, with no interaction (HV8; terroir.md TE8). (Tier A)
 
 ---
 
@@ -288,4 +300,6 @@ Longer rounds give coarser leaf with fewer floral and more grassy volatiles. In 
 - **shi2025**: Shi, Z., Cai, Y., Tian, Y., Zhang, Y., Shao, J., Liu, J., & Zhang, Q. (2025). Determining the influence of tree age on tea quality-related metabolites in Camellia tachangensis var. remotiserrata by integrating metabolomic and transcriptomic analyses. *Frontiers in Plant Science*, *16*, 1701011. https://doi.org/10.3389/fpls.2025.1701011
 - **wei2026**: Wei, D., Wu, H., Yang, M., Sarathchandra, C., & Geng, Y. (2026). Comparative transcriptomic and metabolomic profiling of forest tea and terrace tea in Sandu, Guizhou, China. *Food Chemistry: Molecular Sciences*, *13*, 100429. https://doi.org/10.1016/j.fochms.2026.100429
 - **zhang2026**: Zhang, M., Wang, Y., Li, Q., Wang, Q., Ma, S., Jia, X., Zhang, Q., & Ye, J. (2026). Influence of Tea Stand Age on Leaf Biochemical Components, Mineral Elements, and Rhizosphere Soil Properties in Wuyi Rougui (Camellia sinensis (L.) Kuntze). *Horticulturae*, *12*(2), 217. https://doi.org/10.3390/horticulturae12020217
-- Also cited from earlier themes: **zhang2020**, **yang2022**, **wu2025** (see `sources/index.md`).
+- **pathiranage2019**: Pathiranage, S. R. W., Wijeratne, M. A., & De Costa, W. A. J. M. (2019). Evaluation of the impacts of mechanical harvesting on tea yield (cultivar TRI 2027) in the low country of Sri Lanka. *Sri Lanka Journal of Tea Science*, *84*(1–2), 22–30. https://doi.org/10.4038/sljts.v84i1-2.8
+- **pathiranage2023**: Pathiranage, S. R. W., Wijeratne, M. A., & De Costa, W. A. J. M. (2023). Impact of motorized tea harvesters on tea yield and yield determining parameters. *Tropical Agricultural Research*, *34*(4), 316–330. https://doi.org/10.4038/tar.v34i4.8672
+- Also cited from earlier themes: **zhang2020**, **yang2022**, **wu2025**, **dufitumukiza2020**, **ombori2020** (see `sources/index.md`).

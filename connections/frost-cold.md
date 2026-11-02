@@ -130,6 +130,7 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 | Relative humidity | Most important variable in the Zhejiang frost model (accuracy drops 0.29 without it); direction not stated | xu2021, Fig 9 (A) |
 | Wind | Breaks the night-time temperature inversion of radiation frost; the authors recommend **wind machines** | xu2021 §4 (C) |
 | Frost fans | Run when the minimum falls below **3 °C** in Japanese tea fields | kimura2021 §2.2 (C) |
+| Oscillating wind machine (4 kW, 9 m high) → canopy temperature | **+1.6 to +2.0 °C** at the canopy top within 10–20 m, +0.9 °C at 30 m, +0.5 °C at 40 m; the bottom of the canopy warms most; frost still settled on the top leaves. Control canopy top −3.3 °C, inversion 3.0 °C | sun2020-fan, Tables 3–5 (A; one radiation-frost night, Anji white tea, Zhenjiang; frost injury not measured) |
 | Water bodies | Coastal and river areas have milder frost (water buffers the minimum) | xu2021 §3 (B) |
 | Basins and hollows | Cold air drains into low ground, so basins get worse frost than plains | xu2021 §3 (B) |
 | Hard freeze tolerance | Choose var. *sinensis* cultivars for cold regions (FR4) | cheng2023 (C) |
@@ -170,6 +171,7 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 - **lou2023** (*European Journal of Agronomy*): bud injury rate vs temperature, Yuezhou Longjing.
 - **zheng2026** (*Plant Stress*, open access, ScienceDirect blocked the download): spring cold stress across severity grades.
 - **lu2019** (*Information Processing in Agriculture*, open access, blocked): leaf ultrastructure and critical damage temperature.
+- **pan2024-spr** (*Agriculture*, open access, MDPI blocked the download): sprinkler frost protection, air and soil temperature and chlorophyll fluorescence of tea plants.
 - **kotikot2020** (*Int. J. Appl. Earth Obs.*, open access, blocked): frost zones in the Kenyan highlands.
 
 ---
@@ -187,6 +189,7 @@ Chilling (0–10 °C) --[↑ ≥ 2×]--> sugars (sucrose, trehalose, raffinose) 
 - **samarina2020**: Samarina, L. S., et al. (2020). Physiological, biochemical and genetic responses of Caucasian tea (*Camellia sinensis* (L.) Kuntze) genotypes under cold and frost stress. *PeerJ*, *8*, e9787. https://doi.org/10.7717/peerj.9787
 - **wang2025-th**: Wang, Q., et al. (2025). L-Theanine Metabolism in Tea Plants: Biological Functions and Stress Tolerance Mechanisms. *Plants*, *14*(3), 492. https://doi.org/10.3390/plants14030492
 - **liu2025-cold**: Liu, Y., et al. (2025). Cold Stress-Induced (Z)-3-Hexenol and Thymol Enhance Cold Tolerance of Tea Plants by Activating Ca2+ Signalling. *Plant Biotechnology Journal*, *23*(12), 5833-5848. https://doi.org/10.1111/pbi.70346
+- **sun2020-fan**: Sun, K., Hu, Y., Hu, Z., Chen, Y., & Wei, W. (2020). Influence of frost protection windmachine with continuous oscillation on microclimate in tea fields. *Agricultural Science*, *2*(1), 236. https://doi.org/10.30560/as.v2n1p236
 - **ahmed2014a**, **zhang2020**: see [sources/index.md](../sources/index.md).
 
 Full author lists are in [sources/index.md](../sources/index.md).

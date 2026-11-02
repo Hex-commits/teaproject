@@ -1,0 +1,302 @@
+{
+ "temp_time": [
+  {
+   "doi": "10.3390/foods15203691",
+   "pmcid": "PMC13703686",
+   "title": "Effects of Brewing Temperature and Time on the Quality Attributes and Chemical Profiles of &lt;i&gt;Cyclocarya paliurus&lt;/i&gt; Tea Infusions.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102635",
+   "pmcid": "PMC12181020",
+   "title": "Elucidating the effect of brewing temperature on the sensory quality of Longjing tea based on multi-scale molecular sensory science.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1007/s12011-026-05299-9",
+   "pmcid": "PMC13714036",
+   "title": "Brewing Time and Lemon Juice as Factors Affecting the Elemental Composition in Commercial Tea Infusions.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Biological trace element research"
+  },
+  {
+   "doi": "10.3390/nu14122550",
+   "pmcid": "PMC9230889",
+   "title": "Fluoride Content of Matcha Tea Depending on Leaf Harvest Time and Brewing Conditions.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/foods11050684",
+   "pmcid": "PMC8909371",
+   "title": "Profiling Real-Time Aroma from Green Tea Infusion during Brewing.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "temp_sensory": [
+  {
+   "doi": "10.3390/foods15203691",
+   "pmcid": "PMC13703686",
+   "title": "Effects of Brewing Temperature and Time on the Quality Attributes and Chemical Profiles of &lt;i&gt;Cyclocarya paliurus&lt;/i&gt; Tea Infusions.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102635",
+   "pmcid": "PMC12181020",
+   "title": "Elucidating the effect of brewing temperature on the sensory quality of Longjing tea based on multi-scale molecular sensory science.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1038/s41598-026-54430-2",
+   "pmcid": "PMC13462970",
+   "title": "Effects of brewing conditions on the sensory and chemical properties of Turkish black tea and their interrelationships.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1038/s41538-022-00141-7",
+   "pmcid": "PMC9038793",
+   "title": "Optimization of brewing conditions for Tieguanyin oolong tea by quadratic orthogonal regression design.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.3390/nu11010080",
+   "pmcid": "PMC6356489",
+   "title": "The Influence of Water Composition on Flavor and Nutrient Extraction in Green and Black Tea.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/antiox2040206",
+   "pmcid": "PMC4665523",
+   "title": "Evaluation of Antioxidant Properties and Phenolic Composition of Fruit Tea Infusions.",
+   "year": "2013",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  }
+ ],
+ "steep_time": [
+  {
+   "doi": "10.3390/molecules31162934",
+   "pmcid": "PMC13515311",
+   "title": "Compositional Diversity and Functional Interactions of Bioactive Compounds in Japanese Green Tea: Focus on Matcha, Sencha, and Gyokuro.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-026-54430-2",
+   "pmcid": "PMC13462970",
+   "title": "Effects of brewing conditions on the sensory and chemical properties of Turkish black tea and their interrelationships.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/molecules28073030",
+   "pmcid": "PMC10095724",
+   "title": "Hot Water Extraction of Antioxidants from Tea Leaves-Optimization of Brewing Conditions for Preparing Antioxidant-Rich Tea Drinks.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-020-57623-5",
+   "pmcid": "PMC6976566",
+   "title": "Prediction of suitable brewing cuppages of Dahongpao tea based on chemical composition, liquor colour and sensory quality in different brewing.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/molecules200814985",
+   "pmcid": "PMC6331988",
+   "title": "Effect of Brewing Duration on the Antioxidant and Hepatoprotective Abilities of Tea Phenolic and Alkaloid Compounds in a t-BHP Oxidative Stress-Induced Rat Hepatocyte Model.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Molecules (Basel, Switzerland)"
+  }
+ ],
+ "cold_brew": [
+  {
+   "doi": "10.1016/j.fochx.2025.103473",
+   "pmcid": "PMC13216734",
+   "title": "Comparative evaluation of high-pressure processing and conventional pasteurization in cold brew green tea: &lt;i&gt;In vitro&lt;/i&gt; digestibility, bioavailability, and nutrient stability.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods15040757",
+   "pmcid": "PMC12939447",
+   "title": "Effects of High Pressure Processing and Ultrasound-Assisted Extraction on Physicochemical Properties, Antioxidant Activity and Flavor Compounds of Cold Brew Citri Reticulatae Pericarpium Beverage.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13193119",
+   "pmcid": "PMC11475540",
+   "title": "Comparison of Ultra-High-Pressure and Conventional Cold Brew Coffee at Different Roasting Degrees: Physicochemical Characteristics and Volatile and Non-Volatile Components.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12234231",
+   "pmcid": "PMC10705998",
+   "title": "High-Pressure Processing for Cold Brew Coffee: Safety and Quality Assessment under Refrigerated and Ambient Storage.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12203857",
+   "pmcid": "PMC10606293",
+   "title": "Evaluation of Physicochemical Characteristics and Sensory Properties of Cold Brew Coffees Prepared Using Ultrahigh Pressure under Different Extraction Conditions.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11192968",
+   "pmcid": "PMC9562860",
+   "title": "Comparative Profiling of Hot and Cold Brew Coffee Flavor Using Chromatographic and Sensory Approaches.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11162440",
+   "pmcid": "PMC9407127",
+   "title": "Sensory Analysis of Full Immersion Coffee: Cold Brew Is More Floral, and Less Bitter, Sour, and Rubbery Than Hot Brew.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2022.849811",
+   "pmcid": "PMC8973412",
+   "title": "Feasibility of Ultrasound-Assisted Extraction for Accelerated Cold Brew Coffee Processing: Characterization and Comparison With Conventional Brewing Methods.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 26,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fpsyg.2020.595788",
+   "pmcid": "PMC7744678",
+   "title": "A Dash of Virtual Milk: Altering Product Color in Virtual Reality Influences Flavor Perception of Cold-Brew Coffee.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Frontiers in psychology"
+  },
+  {
+   "doi": "10.3390/foods8080344",
+   "pmcid": "PMC6723667",
+   "title": "Cold Brew Coffee: Consumer Acceptability and Characterization Using the Check-All-That-Apply (CATA) Method.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 22,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods9121746",
+   "pmcid": "PMC7760992",
+   "title": "Analysis of Caffeine, Chlorogenic Acid, Trigonelline, and Volatile Compounds in Cold Brew Coffee Using High-Performance Liquid Chromatography and Solid-Phase Microextraction-Gas Chromatography-Mass Spectrometry.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 47,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41598-017-18247-4",
+   "pmcid": "PMC5740146",
+   "title": "The Effect of Time, Roasting Temperature, and Grind Size on Caffeine and Chlorogenic Acid Concentrations in Cold Brew Coffee.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 79,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/foods10102344",
+   "pmcid": "PMC8535012",
+   "title": "Evaluation of Sensory Quality for Taiwanese Specialty Teas with Cold Infusion Using CATA and Temporal CATA by Taiwanese Consumers.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "ratio": [
+  {
+   "doi": "10.3390/foods14162759",
+   "pmcid": "PMC12385594",
+   "title": "Development of Pretreatment Approaches for Authentic Representation of Tea Infusion Aroma.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ],
+ "multi_infusion": [
+  {
+   "doi": "10.1111/1750-3841.71082",
+   "pmcid": "PMC13147319",
+   "title": "Three Successive Infusions: Scientific Insights Into a Traditional Green Tea Drinking Custom.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of food science"
+  },
+  {
+   "doi": "10.3390/foods13020325",
+   "pmcid": "PMC10815122",
+   "title": "Non-Targeted Metabolomics Reveals the Effects of Different Rolling Methods on Black Tea Quality.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Foods (Basel, Switzerland)"
+  }
+ ]
+}

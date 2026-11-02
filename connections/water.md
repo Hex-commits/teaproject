@@ -92,9 +92,14 @@ Ca²⁺, Mg²⁺, dissolved solids --[↓ extraction]--> catechins stay in the l
 |---|---|---|
 | Fe³⁺ 0.1 mg/L → total aroma | Highest of all Fe levels; 0.2–0.4 mg/L progressively lower; more kinds of volatiles appear | bai2023, Fig 6A |
 | Fe²⁺ → loss of green, grassy volatiles | Claimed (Gao 2021, cited) | bai2023; ma2024 |
+| 2–4 µM Fe²⁺ (0.11–0.22 mg/L, below the 0.3 mg/L drinking-water limit) + 40 min at 100 °C → aroma score | 7.0 → 6.5 → **5.5** ('slightly dull' → 'dull'); without catechins Fe²⁺ had no effect | gao2021-fe, Tables 1, 3 (heat sterilisation of a 1:100 green-tea infusion) |
+| → green volatiles vs heat alone | (Z)-3-hexenyl hexanoate 1.27 → 0.79 and butanoate 1.22 → 0.76 (**−38 %**); trans-3-hexenol −18 %; 11 volatiles, mostly green, fell further; 9 new ones (fruity, minty, woody) appeared | gao2021-fe, Table 5 |
+| → catechins vs heat alone | Total 1,050 → 998 µg/mL (**−5 %**); EGCG 582 → 561 (−4 %); H₂O₂ rose with Fe²⁺ | gao2021-fe, Table 2, Fig 2 |
 | Iron in typical waters | 0.05 mg/L in all three waters tested | franks2019, Table 1 |
 
-**Tier:** B / C.
+Mechanism (gao2021-fe): Fe²⁺ speeds catechin breakdown, which makes H₂O₂; Fe²⁺ and H₂O₂ together (Fenton chemistry) destroy aroma compounds.
+**Cup relevance:** low for a freshly brewed cup (minutes, not 40 min at 100 °C); high for bottled tea and for tea kept hot.
+**Tier:** A / B / C.
 
 ---
 
@@ -143,4 +148,5 @@ Ca²⁺, Mg²⁺, dissolved solids --[↓ extraction]--> catechins stay in the l
 - **bai2023**: Bai, F., Chen, G., Niu, H., Zhu, H., Huang, Y., Zhao, M., Hou, R., Peng, C., Li, H., Wan, X., & Cai, H. (2023). The types of brewing water affect tea infusion flavor by changing the tea mineral dissolution. *Food Chemistry: X*, *18*, 100681. https://doi.org/10.1016/j.fochx.2023.100681
 - **ma2024**: Ma, Y. Y., Wang, J. Q., Gao, Y., Cao, Q. Q., Wang, F., Chen, J. X., Feng, Z. H., Yin, J. F., & Xu, Y. Q. (2024). Effect of the type of brewing water on the sensory and physicochemical properties of light-scented and strong-scented Tieguanyin oolong teas. *Food Chemistry: X*, *21*, 101099. https://doi.org/10.1016/j.fochx.2023.101099
 - **sanchez2020**: Sánchez‐López, J. A., Yener, S., Smrke, S., Märk, T. D., Bonn, G., Zimmermann, R., Biasioli, F., & Yeretzian, C. (2020). Extraction kinetics of tea aroma compounds as a function brewing temperature, leaf size and water hardness. *Flavour and Fragrance Journal*, *35*(4), 365-375. https://doi.org/10.1002/ffj.3571
+- **gao2021-fe**: Gao, Y., Wang, J. Q., Chen, J. X., Wang, F., Chen, G. S., Yin, J. F., & Xu, Y. Q. (2021). Effect of ferrous ion on heat-induced aroma deterioration of green tea infusion. *Molecules*, *26*(14), 4255. https://doi.org/10.3390/molecules26144255
 - **giacomin2023**: Giacomin, C. E., Chen, R. Y., Hack, E., & Fischer, P. (2023). Tea film formation in artificial tap water. *Soft Matter*, *19*(31), 5967-5977. https://doi.org/10.1039/d3sm00169e

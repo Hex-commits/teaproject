@@ -15,3 +15,4 @@ grey_blight,outcome:pest,,,drop,Identity ('Same thing'); replaced by a part_of e
 yield,outcome:yield,,,drop,Identity ('Same thing'): the yield node is itself the grower outcome
 shoot_growth,outcome:yield,shoot_growth,yield,relevance,Retargeted to the yield node (outcome:yield merged into it)
 bud_break,outcome:yield,bud_break,yield,relevance,Retargeted to the yield node (outcome:yield merged into it)
+leaf_temperature,polyphenols,leaf_temperature,polyphenols,association,Cross-cultivar and cross-season co-variation; not a mechanism. Excluded from causal paths

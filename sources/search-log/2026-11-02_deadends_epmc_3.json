@@ -1,0 +1,293 @@
+{
+ "blister_weather": [],
+ "humidity_quality": [
+  {
+   "doi": "10.1016/j.foodchem.2018.10.095",
+   "pmcid": "PMC6283014",
+   "title": "Spatial changes in leaf biochemical profile of two tea cultivars following cold storage under two different vapour pressure deficit (VPD) conditions.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Food chemistry"
+  }
+ ],
+ "frost_any": [
+  {
+   "doi": "10.3390/molecules23010165",
+   "pmcid": "PMC6017414",
+   "title": "Exogenous Melatonin Alleviates Cold Stress by Promoting Antioxidant Defense and Redox Homeostasis in Camellia sinensis L.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 107,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2022.786421",
+   "pmcid": "PMC8847693",
+   "title": "Color Shade Nets Affect Plant Growth and Seasonal Leaf Quality of <i>Camellia sinensis</i> Grown in Mississippi, the United States.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Frontiers in nutrition"
+  }
+ ],
+ "photoperiod_any": [
+  {
+   "doi": "10.3390/plants13131782",
+   "pmcid": "PMC11244327",
+   "title": "Effects of Photoperiod and Light Quality on Germination and Growth of <i>Camellia sinensis</i> 'HuangKui'.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12870-024-04958-0",
+   "pmcid": "PMC11044350",
+   "title": "Circadian rhythm response and its effect on photosynthetic characteristics of the Lhcb family genes in tea plant.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3390/plants12050988",
+   "pmcid": "PMC10005489",
+   "title": "A Novel LED Light Radiation Approach Enhances Growth in Green and Albino Tea Varieties.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2021.807514",
+   "pmcid": "PMC8829431",
+   "title": "Genome-Wide Identification of the <i>PMEI</i> Gene Family in Tea Plant and Functional Analysis of <i>CsPMEI2</i> and <i>CsPMEI4 T</i>hrough Ectopic Overexpression.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/ijms25010657",
+   "pmcid": "PMC10780195",
+   "title": "Differential Response of MYB Transcription Factor Gene Transcripts to Circadian Rhythm in Tea Plants (<i>Camellia sinensis</i>).",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "International journal of molecular sciences"
+  }
+ ],
+ "apical_any": [
+  {
+   "doi": "10.3390/plants11172243",
+   "pmcid": "PMC9460862",
+   "title": "Genome-Wide Identification and Expression Analysis of <i>Isopentenyl transferase</i> Family Genes during Development and Resistance to Abiotic Stresses in Tea Plant (<i>Camellia sinensis</i>).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "defoliation_any": [
+  {
+   "doi": "10.3390/s25071966",
+   "pmcid": "PMC11991281",
+   "title": "Estimating Tea Plant Physiological Parameters Using Unmanned Aerial Vehicle Imagery and Machine Learning Algorithms.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Sensors (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1093/hr/uhaf051",
+   "pmcid": "PMC12015473",
+   "title": "Integration of digital phenotyping, GWAS, and transcriptomic analysis revealed a key gene for bud size in tea plant (&lt;i&gt;Camellia sinensis&lt;/i&gt;).",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.3389/fmicb.2026.1788651",
+   "pmcid": "PMC13006631",
+   "title": "Nano-biochar-nano-calcium oxide synergies enhance yellow-brown soil health and tea productivity via microbial, enzymatic, and genetic pathways.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3390/plants12050988",
+   "pmcid": "PMC10005489",
+   "title": "A Novel LED Light Radiation Approach Enhances Growth in Green and Albino Tea Varieties.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1371/journal.pone.0275652",
+   "pmcid": "PMC9937487",
+   "title": "Study of Camellia sinensis diploid and triploid leaf development mechanism based on transcriptome and leaf characteristics.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3389/fpls.2021.705285",
+   "pmcid": "PMC8358608",
+   "title": "QTL Mapping for Leaf Area of Tea Plants (<i>Camellia sinensis</i>) Based on a High-Quality Genetic Map Constructed by Whole Genome Resequencing.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "leaftemp_photo": [
+  {
+   "doi": "10.1038/s41598-021-82454-3",
+   "pmcid": "PMC7854609",
+   "title": "Ecophysiological traits differentially modulate secondary metabolite accumulation and antioxidant properties of tea plant [Camellia sinensis (L.) O. Kuntze].",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Scientific reports"
+  }
+ ],
+ "chlab_colour": [
+  {
+   "doi": "10.1186/s12870-024-05149-7",
+   "pmcid": "PMC11127325",
+   "title": "Greenhouse covering cultivation promotes chlorophyll accumulation of tea plant (Camellia sinensis) by activating relevant gene expression and enzyme activity.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3390/ijms242015070",
+   "pmcid": "PMC10606798",
+   "title": "Transcriptome and Biochemical Analyses of a Chlorophyll-Deficient Bud Mutant of Tea Plant (<i>Camellia sinensis</i>).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1186/s40529-021-00329-2",
+   "pmcid": "PMC8665957",
+   "title": "Review: the effect of light on the key pigment compounds of photosensitive etiolated tea plant.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 35,
+   "venue": "Botanical studies"
+  }
+ ],
+ "budsugar_sprout": [
+  {
+   "doi": "10.3389/fpls.2026.1738399",
+   "pmcid": "PMC13158194",
+   "title": "PacBio full-length transcriptome and WGCNA reveal varietal co-expression networks and regulatory dynamics during tea plant (&lt;i&gt;Camellia sinensis&lt;/i&gt;) bud dormancy.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1263606",
+   "pmcid": "PMC10627156",
+   "title": "Uncovering the complex regulatory network of spring bud sprouting in tea plants: insights from metabolic, hormonal, and oxidative stress pathways.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2021.807514",
+   "pmcid": "PMC8829431",
+   "title": "Genome-Wide Identification of the <i>PMEI</i> Gene Family in Tea Plant and Functional Analysis of <i>CsPMEI2</i> and <i>CsPMEI4 T</i>hrough Ectopic Overexpression.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "plucking_interval_any": [
+  {
+   "doi": "10.3390/foods13193113",
+   "pmcid": "PMC11475861",
+   "title": "Comparison of Combined Dissipation Behaviors and Dietary Risk Assessments of Thiamethoxam, Bifenthrin, Dinotefuran, and Their Mixtures in Tea.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2023.e14051",
+   "pmcid": "PMC10011197",
+   "title": "Effect of seasonal variation on yield and leaf quality of tea clone (Camellia sinensis (L.) O. Kuntze) in South West Ethiopia.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Heliyon"
+  }
+ ],
+ "wax_function": [
+  {
+   "doi": "10.1016/j.fochx.2025.103347",
+   "pmcid": "PMC12719175",
+   "title": "Characterization of volatiles in tea leaf cuticular wax during white tea processing across distinct climatic regions.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/plants15142125",
+   "pmcid": "PMC13414789",
+   "title": "Effects of Optimized Key Processing Parameters on Macro-Compositions and Volatile Organic Compounds in High-Altitude Oolong Tea (&lt;i&gt;Camellia sinensis&lt;/i&gt; (L.) O. Kuntze).",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2021.751547",
+   "pmcid": "PMC8519587",
+   "title": "The Tea Plant Leaf Cuticle: From Plant Protection to Tea Quality.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2019.01705",
+   "pmcid": "PMC6978701",
+   "title": "Defensive Responses of Tea Plants (<i>Camellia sinensis</i>) Against Tea Green Leafhopper Attack: A Multi-Omics Study.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 78,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41598-020-63683-4",
+   "pmcid": "PMC7174317",
+   "title": "Drought stress modify cuticle of tender tea leaf and mature leaf for transpiration barrier enhancement through common and distinct modes.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 46,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3389/fpls.2020.00420",
+   "pmcid": "PMC7239270",
+   "title": "A Proposed Method for Simultaneous Measurement of Cuticular Transpiration From Different Leaf Surfaces in <i>Camellia sinensis</i>.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 13,
+   "venue": "Frontiers in plant science"
+  }
+ ]
+}

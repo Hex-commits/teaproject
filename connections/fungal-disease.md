@@ -22,7 +22,7 @@ See [README.md](README.md) for the legend.
 | FG7 | Shade trees, pruning ↑; lopping shade, hard plucking ↓ | Claimed | Garden practice shifts the risk. Fungicides control it but leave residues |
 | FG8 | Small leaf spot → theanine −51 %, amino acids −43 %, volatiles −63 % | **Strong** | Worse for the cup than blister blight: flat, less umami, less floral, relatively more bitter |
 | FG9 | Anthracnose → EGCG −30 %, anthocyanins ×30, yield −30–50 % | **Strong** (in the leaf) | A red "pink ring" defence around lesions. Costs yield mainly through leaf loss |
-| FG10 | Grey blight → EGCG, caffeine, theaflavins ↑ (≥ 2×) within 1–6 days | **Strong** (lesion only) | A short, local defence burst in wounded mature leaves, opposite to the field pattern of blister blight |
+| FG10 | Grey blight → EGCG, caffeine, theaflavins ↑ (≥ 2×) within 1–6 days; salicylic acid ×1.7–2.6, and less SA means larger lesions | **Strong** (lesion only) | A short, local defence burst in wounded mature leaves, opposite to the field pattern of blister blight |
 | FG11 | Catechins, caffeine, anthocyanins → less fungal growth | **Sig.** (in vitro) | The bitter and astringent compounds are also the plant's fungicides |
 | FG12 | Climate change → tea-suitable land −15 to −34 % by 2050 | Modelled | Warmer, wetter tea regions stay suitable for these fungi |
 
@@ -223,10 +223,13 @@ Colletotrichum --[↓ −30 %]--> EGCG (infected leaf)
 | → EC, C, proanthocyanidin oligomers | ↓ | ≥ 2× lower (EC sig. at 1 dpi) | same | zheng2023, Fig 3–4 |
 | → flavonol glycosides (13) | ↓ | ≥ 2× lower | same | zheng2023, Fig 3 |
 | → photosynthesis genes | ↓ | Enriched among down-regulated genes | same | zheng2023, Fig 6 |
+| *Pseudopestalotiopsis camelliae-sinensis* infection → salicylic acid | ↑ | **×1.7–2.6** vs water-inoculated plants, rising continuously over 48 h; SA glucose ester (SGE), near zero in healthy leaves, induced at every time point; SA glucoside rose only at 48 h | tea plants, LC–MS | hu2022-ugt, Fig 1D–F |
+| Less SA → grey blight lesions | ↑ | Leaves with *CsUGT87E7* silenced held less SA and SGE after infection and grew larger lesions at 4 and 7 dpi; size in figure | antisense silencing, same pathogen | hu2022-ugt, Fig 4 |
+| Normal SA level in tea leaves | — | **50–300 nmol/g FW** across 12 cultivars, an order of magnitude above most plants; higher in Sep–Nov than May–Jul; converted to SA glucoside and methyl salicylate (isotope feeding) | cv. Jinxuan, Yinghong 9 | li2021-sa, Figs 1–3 |
 
 Oxidised catechin products (theaflavins) normally form during black-tea fermentation. Here they form in the living lesion, probably through peroxidase and PPO (zheng2023 §3.3).
-**Cup relevance:** low. The effect is in wounded mature leaves and fades by 6 days (45 → 10 differential metabolites).
-**Tier:** A (lab).
+**Cup relevance:** low. The effect is in wounded mature leaves and fades by 6 days (45 → 10 differential metabolites). SA itself has no taste role; it matters as the switch for resistance.
+**Tier:** A (lab) / B (silencing).
 
 ---
 
@@ -299,6 +302,8 @@ Oxidised catechin products (theaflavins) normally form during black-tea fermenta
 - **deng2023** (Phytopathology): small leaf spot and tea quality.
 - **wang2016** (J. Agric. Food Chem.): caffeine as a defence against *C. fructicola*.
 - **visser1961**, **pandey2021**, **punyasiri2005**: epidemiology, global review, catechin-based resistance.
+- **xiang2026-rh** (*Environmental and Experimental Botany*, open access, ScienceDirect blocked the download): high air humidity raises catechin accumulation. The only primary humidity experiment found; humidity and leaf wetness otherwise rest on review thresholds (FG6).
+- No open-access field study relates blister-blight incidence to measured humidity or leaf-wetness hours. liu2022-iot (IEEE Access) trains a monthly prediction model but reports no per-factor effect, so it was not used.
 - **mahadevan2024**, **deweille1960**: free to read on the publisher site but without an open licence ("bronze"), so excluded under the open-access-only rule.
 
 ---
@@ -309,6 +314,8 @@ Oxidised catechin products (theaflavins) normally form during black-tea fermenta
 - **wan2023**: Wan, Y., et al. (2023). Metabolomics analysis reveals the effect of two alpine foliar diseases on the non-volatile and volatile metabolites of tea. *Foods*, *12*(8), 1568. https://doi.org/10.3390/foods12081568
 - **chen2026-bb**: Chen, Y., et al. (2026). Integrated transcriptomic and metabolomic analyses reveal the regulatory network of alkaloid metabolism in blister blight-infected tea plants. *Frontiers in Plant Science*, *17*, 1885792. https://doi.org/10.3389/fpls.2026.1885792
 - **sen2020**: Sen, S., et al. (2020). Blister blight a threatened problem in tea industry: A review. *Journal of King Saud University – Science*, *32*(8), 3265–3272. https://doi.org/10.1016/j.jksus.2020.09.008
+- **hu2022-ugt**: Hu, Y., Zhang, M., Lu, M., Wu, Y., Jing, T., Zhao, M., Zhao, Y., Feng, Y., Wang, J., Gao, T., Zhou, Z., Wu, B., Jiang, H., Wan, X., Schwab, W., & Song, C. (2022). Salicylic acid carboxyl glucosyltransferase UGT87E7 regulates disease resistance in *Camellia sinensis*. *Plant Physiology*, *188*(3), 1507–1520. https://doi.org/10.1093/plphys/kiab569
+- **li2021-sa**: Li, J., Xiao, Y., Fan, Q., Liao, Y., Wang, X., Fu, X., Gu, D., Chen, Y., Zhou, B., Tang, J., & Zeng, L. (2021). Transformation of salicylic acid and its distribution in tea plants (*Camellia sinensis*) at the tissue and subcellular levels. *Plants*, *10*(2), 282. https://doi.org/10.3390/plants10020282
 - **chaliha2021**: Chaliha, C., & Kalita, E. (2021). Blister blight disease of tea: An enigma. In *Diagnostics of Plant Diseases*. IntechOpen. https://doi.org/10.5772/intechopen.95362
 - **li2023**: Li, T., et al. (2023). Phosphate deficiency induced by infection promotes synthesis of anthracnose-resistant anthocyanin-3-O-galactoside phytoalexins in the *Camellia sinensis* plant. *Horticulture Research*, *10*(12), uhad222. https://doi.org/10.1093/hr/uhad222
 - **liu2023-cc**: Liu, S., et al. (2023). Tea plant (*Camellia sinensis*) lipid metabolism pathway modulated by tea field microbe (*Colletotrichum camelliae*) to promote disease. *Horticulture Research*, *10*(4), uhad028. https://doi.org/10.1093/hr/uhad028

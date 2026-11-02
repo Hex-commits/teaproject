@@ -47,8 +47,8 @@ legume_intercrop,LEGUME,"Legume intercropping / green manure (soybean, vetch)",m
 organic_fert,ORG-FERT,Organic instead of chemical fertiliser (long-term),management,organic fertiliser|organic fertilizer|manure|organic fertilisation
 frost_protection,FROST-PROT,Frost protection (fans / wind machines),management,frost protection|frost fans|frost protective fans|wind machines
 chl_ab_ratio,,Chlorophyll a/b ratio,physiology,chlorophyll a/b|chl a/b ratio
-leaf_temperature,,Leaf / canopy temperature,physiology,leaf temperature|canopy temperature
-old_leaf_share,,Overwintering-leaf share of canopy photosynthesis,physiology,overwintering leaf photosynthesis|maintenance foliage contribution
+leaf_temperature,LEAF-TEMP,Leaf / canopy temperature,physiology,leaf temperature|canopy temperature
+old_leaf_share,OLD-LEAF,Overwintering-leaf share of canopy photosynthesis,physiology,overwintering leaf photosynthesis|maintenance foliage contribution
 theanine,,Theanine,taste,l-theanine|theanine
 total_catechins,CATECH,Total catechins,taste,catechins|total catechins|flavanols
 egcg,,EGCG,taste,egcg|epigallocatechin gallate|esterified catechins|galloylated catechins
@@ -63,7 +63,7 @@ hotrienol,,Hotrienol (formed in processing),aroma,hotrienol
 glv,,Green-leaf volatiles (grassy),aroma,green leaf volatiles|glv|hexenol|hexanol|fatty acid derived volatiles
 bound_aroma,,Bound aroma precursors (glycosides),aroma,glycosidically bound volatiles|aroma glycosides|aroma precursors|primeverosides
 total_volatiles,,Total volatiles (overall aroma load),aroma,total volatiles|volatile content|aroma intensity|total aroma compounds
-sa,,Salicylic acid,signal,salicylic acid|sa
+sa,SA,Salicylic acid,signal,salicylic acid|sa
 glutathione,,Glutathione,defence,glutathione|gsh
 ppo,PPO,Polyphenol oxidase activity,defence,ppo|polyphenol oxidase
 callose,,Callose,defence,callose
@@ -74,7 +74,7 @@ anthracnose,ANTHRAC,Anthracnose / brown blight infection (Colletotrichum; mature
 blister_blight,BLISTER,"Blister blight infection (Exobasidium vexans; young shoot, field)",pest,blister blight|exobasidium vexans|exobasidium|tea blister
 leaf_spot,LEAFSPOT,"Small leaf spot infection (Didymella segeticola; young shoot, field)",pest,small leaf spot|didymella segeticola|didymella|pinhead leaf spot
 grey_blight,GREY-BLT,Grey blight infection (Pestalotiopsis-like fungi; wounded mature leaves),pest,grey blight|gray blight|pestalotiopsis|pseudopestalotiopsis theae|neopestalotiopsis
-bud_sugars,,Soluble sugars in the bud,phenology,bud sugars|soluble sugars|sugar reserves in bud
+bud_sugars,BUD-SUGAR,Soluble sugars in the bud,phenology,bud sugars|soluble sugars|sugar reserves in bud
 shoot_growth,,Shoot growth (rate / weight),phenology,shoot growth|shoot extension|shoot weight|shoot biomass|leaf appearance rate
 yield,,Yield,phenology,yield|leaf yield|harvest
 water_alkalinity,ALK-W,Brewing-water alkalinity / pH (bicarbonate),brewing,water alkalinity|water ph|alkaline water|bicarbonate|brewing water ph
@@ -111,3 +111,12 @@ fixing,FIX,"Fixing (kill-green: pan, drum or steam heat)",processing,fixing|fixa
 tossing,TOSS,Tossing and resting (oolong zuoqing),processing,tossing|zuoqing|yaoqing|turning over|turning-over|turnover|shaking|shaking and setting|rocking|green-making|bruising
 yellowing,YELLOW,Yellowing (menhuang: damp-heat heaping of yellow tea),processing,yellowing|menhuang|sealed yellowing|yellowing time|yellowing duration
 roasting,ROAST,Roasting (oolong re-firing over charcoal or in an oven),processing,roasting|roast|baking|re-firing|charcoal roasting|roasting degree|aroma-enhancing treatment
+brew_temperature,BREW-T,Brewing-water temperature (hotter; ~60–100 °C),brewing,brewing temperature|water temperature|infusion temperature|steeping temperature
+steep_time,STEEP,Steeping time (longer),brewing,steeping time|infusion time|brewing time|steep time
+leaf_ratio,LEAF-RATIO,Leaf-to-water ratio (more leaf per cup),brewing,tea to water ratio|leaf to water ratio|water/tea ratio|tea:water ratio|leaf dose
+infusion_number,RESTEEP,Later infusions of the same leaves (re-steeping),brewing,second infusion|multiple infusions|successive infusions|re-steeping|brewing times|cuppages
+cold_brew,COLD-BREW,Cold brewing (hours in cold water instead of a hot steep),brewing,cold brew|cold brewing|cold infusion|cold water extraction|cold-brewed
+tea_bag,BAG,Tea bag (broken leaf) instead of loose leaf,brewing,tea bag|teabag|cup bag|broken leaf|leaf size
+teapot_steel,POT-STEEL,Chrome-steel instead of porcelain teapot,brewing,steel teapot|chrome-steel teapot|metal teapot
+clay_teapot,POT-CLAY,Purple-clay (zisha / Yixing) teapot,brewing,yixing|zisha|purple clay|purple sand|clay teapot
+milk,MILK,Milk added to the tea (more milk per tea),brewing,milk|milk tea|tea with milk|tea:milk ratio

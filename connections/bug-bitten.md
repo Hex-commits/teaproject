@@ -15,7 +15,7 @@ See [README.md](README.md) for the legend.
 | B5 | Damage → EGCG, polyphenols ↓ (4 days) | **Sig.**, dose-dependent | Slightly less bitter/astringent, browner, fewer antioxidants. Reverses after weeks (B5 conflict) |
 | B6 | Leafhoppers → amino acids −59 % | **Strong** | Much less umami/brothy; bug-bitten tea tastes less "savoury-sweet" than shade-grown |
 | B7 | Saliva → salicylic acid ↑ | **Strong** (2,876 genes changed) | Plant goes into full defence mode; not explained by wounding |
-| B8 | Leafhoppers → wax C29 alkanes +44 % | **Moderate** | Tougher, more water-proof surface; total wax unchanged |
+| B8 | Leafhoppers → wax C29 alkanes +44 % | **Moderate** | Tougher surface; total wax unchanged. Alkanes do not set the water barrier and have no shown effect on the cup |
 | B9 | Heavy feeding → hopperburn | **Strong** (15–50 % yield loss) | Curled, yellow, thickened, burnt-edged leaves; lower yield |
 | B10 | Wounding → α-farnesene → neighbours alerted | **Sig.** | Neighbouring leaves pre-arm defences; no proven pest reduction |
 | B11 | Nerolidol vapour → defence | **Moderate–strong** (survival −34 %, feeding −43 %) | Primed plants are clearly less edible for leafhoppers and fungus |
@@ -117,10 +117,13 @@ Visible damage --[↑]--> polyphenol oxidase activity --[oxidises catechins]--> 
 | Feeding → total amino acids | ↓ | **−59 %** | as B3 | zhao2020, Results & Discussion |
 | Feeding → glutathione | ↓ | to ≈ detection limit | as B3 | zhao2020 |
 | Feeding → caffeine | ≠ | "no dramatic increase" | as B3 | zhao2020, Suppl. Table S3 |
+| Glutathione in the cup | — | **6–10 µg/mL** in 1:50 green-tea infusions; 8.5–9.8 in high-kokumi vs 6.0–7.0 in low-kokumi teas | 6 commercial green teas | lu2022-kok, Table 2 |
+| Glutathione added to green tea → taste | ↑ | At 40 µg/mL: kokumi (thickness, mouthfulness) and umami up, and also astringency and bitterness; γ-Glu-Gln is the other main kokumi peptide; theanine strengthens kokumi | Sensory reconstitution, trained panel; size in figure | lu2022-kok, Fig 4 |
 
 **Proposed reason:** a growth–defence trade-off, and fewer nutrients for the sap-sucking insect (zhao2020, Discussion). Photosynthesis genes were also down-regulated.
+**Glutathione and the cup:** losing glutathione costs some of the thickness (kokumi) of green tea, but the test dose was 4–6 times the natural level, so the cup effect of the leafhopper loss is probably small.
 **Conflict:** kanu2025 (review, Table 2) claims leafhopper stress *boosts* theanine. It gives no data, and it contradicts this measurement. Treat it as unsupported.
-**Tier:** A.
+**Tier:** A / B (glutathione taste).
 
 ---
 
@@ -153,8 +156,10 @@ Leafhopper feeding --[CER1 gene ×22]--> C29 alkanes ↑ 44 %, primary alcohols 
 | → C29 alkanes | ↑ | **+43.6 %** | as B3 | zhao2020, Fig. 5 |
 | → primary alcohols | ↑ | 1.17 → 1.79 per cm² (**+53 %**, derived) | as B3 | zhao2020, Table 3 |
 | → total wax per area | ≠ | 7.16 vs 7.25 per cm² | as B3 | zhao2020, Table 3 (unit printed as "mg/cm²"; possibly µg, unverified) |
+| Alkanes → cuticular water barrier | ≈ | R² −0.13 to +0.06 with cuticular transpiration; aldehydes, triterpenoids and total coverage carry the barrier instead | Three germplasms, greenhouse drought (Zhang 2020, in review) | chen2021-cut, Table 2 (C) |
+| Cuticle → pests, pathogens, aroma | — | Claimed only: cuticular caffeine and triterpenoids may deter insects and fungi; ester-bound benzyl and phenethyl alcohols in young-leaf wax may add aroma; "concrete experimental evidence is lacking" | Review | chen2021-cut (C) |
 
-**Tier:** A.
+**Tier:** A / C.
 
 ---
 
@@ -232,6 +237,8 @@ Wounding (any herbivore) --> JA ↑ --> CsAFS gene ↑ --> α-farnesene ↑ --[a
 - **kanu2025**: Kanu, U. C., et al. (2025). Redefining the tea green leafhopper: *Empoasca onukii* Matsuda as a vital asset in premium tea production. *Life*, *15*(1), 133. https://doi.org/10.3390/life15010133
 - **wang2019**: Wang, X., et al. (2019). Formation of α-farnesene in tea (*Camellia sinensis*) leaves induced by herbivore-derived wounding and its effect on neighboring tea plants. *International Journal of Molecular Sciences*, *20*(17), 4151. https://doi.org/10.3390/ijms20174151
 - **chen2020**: Chen, S., et al. (2020). (*E*)-Nerolidol is a volatile signal that induces defenses against insects and pathogens in tea plants. *Horticulture Research*, *7*(1), 52. https://doi.org/10.1038/s41438-020-0275-7
+- **lu2022-kok**: Lu, J., Cao, Y., Pan, Y., Mei, S., Zhang, G., Chu, Q., & Chen, P. (2022). Sensory-guided identification and characterization of kokumi-tasting compounds in green tea (*Camellia sinensis* L.). *Molecules*, *27*(17), 5677. https://doi.org/10.3390/molecules27175677
+- **chen2021-cut**: Chen, M. (2021). The tea plant leaf cuticle: From plant protection to tea quality. *Frontiers in Plant Science*, *12*, 751547. https://doi.org/10.3389/fpls.2021.751547
 - **wu2025**: Wu, T., et al. (2025). Influencing factors and regulatory mechanisms of fresh tea leaf quality: A review. *Foods*, *14*(18), 3268. https://doi.org/10.3390/foods14183268
 
 Full author lists are in [sources/index.md](../sources/index.md).

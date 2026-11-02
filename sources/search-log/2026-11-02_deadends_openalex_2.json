@@ -1,0 +1,534 @@
+{
+ "bb_incidence": [
+  {
+   "doi": "https://doi.org/10.1515/fhort-2017-0019",
+   "title": "Environmental and nutritional requirements for tea cultivation",
+   "year": 2017,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 117,
+   "venue": "Folia Horticulturae"
+  },
+  {
+   "doi": "https://doi.org/10.70917/ijcisim-2026-2700",
+   "title": "An IoT Driven HTM Based Predictive Model for Early Detection of Sheath Blight Disease in Paddy Crops",
+   "year": 2026,
+   "oa": "diamond",
+   "lic": null,
+   "cites": 0,
+   "venue": "International Journal of Computer Information Systems and Industrial Management Applications"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fmicb.2024.1379879",
+   "title": "Understanding and exploring the diversity of soil microorganisms in tea (Camellia sinensis) gardens: toward sustainable tea production",
+   "year": 2024,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 39,
+   "venue": "Frontiers in Microbiology"
+  },
+  {
+   "doi": "https://doi.org/10.3844/jcssp.2025.2557.2569",
+   "title": "Internet of Things and Human Neocortex Inspired Algorithms for the Plant Disease Prediction-Sheath Blight for Paddy Plant",
+   "year": 2025,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 0,
+   "venue": "Journal of Computer Science"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fcimb.2021.610567",
+   "title": "Climate-Fungal Pathogen Modeling Predicts Loss of Up to One-Third of Tea Growing Areas",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 36,
+   "venue": "Frontiers in Cellular and Infection Microbiology"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s44372-024-00035-w",
+   "title": "Priming of plant\u2019s immune system: the future sustainable approach for tea improvement",
+   "year": 2024,
+   "oa": "diamond",
+   "lic": "cc-by-nc-nd",
+   "cites": 10,
+   "venue": "Discover Plants."
+  },
+  {
+   "doi": "https://doi.org/10.1007/s10343-026-01394-y",
+   "title": "Epidemics of Northern Leaf Blight (Exserohilum turcicum) as Influenced by Epidemiological Drivers and Agronomic Factors in the Major Maize-Growing Agro-Ecologies of Ethiopia",
+   "year": 2026,
+   "oa": "green",
+   "lic": "cc-by",
+   "cites": 0,
+   "venue": "Journal of Plant Diseases and Protection"
+  },
+  {
+   "doi": "https://doi.org/10.1038/s41598-021-82454-3",
+   "title": "Ecophysiological traits differentially modulate secondary metabolite accumulation and antioxidant properties of tea plant [Camellia sinensis (L.) O. Kuntze]",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 17,
+   "venue": "Scientific Reports"
+  },
+  {
+   "doi": "https://doi.org/10.3390/agronomy15092217",
+   "title": "Leguminous Cover Crops Promote Microbial Community Diversity in the Rhizosphere Soil of Tea Plants: Insights from 16S rRNA Microbiome Analysis",
+   "year": 2025,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 5,
+   "venue": "Agronomy"
+  },
+  {
+   "doi": null,
+   "title": "The effect of plant mineral nutrition on yield and quality of green tea (Camellia sinensis L.) under field conditions",
+   "year": 2006,
+   "oa": "green",
+   "lic": null,
+   "cites": 6,
+   "venue": "Multimedialen Archiv und Publikationsserver der Christian-Albrechts-Universit\u00e4t zu Kiel (Christian-Albrechts-Universit\u00e4t zu Kiel)"
+  },
+  {
+   "doi": null,
+   "title": "Molecular, biochemical and physiological characteristics associated with quality and tolerance to drought and low temperature in tea (Camellia sinensis (L) O. Kuntze)",
+   "year": 2017,
+   "oa": "green",
+   "lic": "public-domain",
+   "cites": 0,
+   "venue": "UpSpace Institutional Repository (University of Pretoria)"
+  },
+  {
+   "doi": "https://doi.org/10.5897/ajmr2014.7141",
+   "title": "Induction of defense-related proteins and growth promotion in tomato by mixture of Trichoderma harzianum OTPB3 and Bacillus subtilis OTPB1 and Pseudomonas putida OPf1 against Phytophthora infestans",
+   "year": 2015,
+   "oa": "diamond",
+   "lic": "cc-by",
+   "cites": 11,
+   "venue": "African Journal of Microbiology Research"
+  },
+  {
+   "doi": "https://doi.org/10.1094/pdis-09-18-1534-re",
+   "title": "Epidemiology of Exobasidium Leaf and Fruit Spot of Rabbiteye Blueberry: Pathogen Overwintering, Primary Infection, and Disease Progression on Leaves and Fruit",
+   "year": 2019,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 19,
+   "venue": "Plant Disease"
+  },
+  {
+   "doi": null,
+   "title": "Epidemiology and molecular characterization of Pseudomonas species on blueberry plants",
+   "year": 2012,
+   "oa": "green",
+   "lic": null,
+   "cites": 0,
+   "venue": "Summit (Simon Fraser University)"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci17373-23",
+   "title": "Evaluation of Spinach Cultivars for Resistance to Stemphylium Leaf Spot (Stemphylium vesicarium) and White Rust (Albugo occidentalis)",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 4,
+   "venue": "HortScience"
+  }
+ ],
+ "bb_spore": [
+  {
+   "doi": "https://doi.org/10.18174/njas.v8i3.17647",
+   "title": "Blister blight (Exobasidium vexans) in tea and its relationship with environmental conditions.",
+   "year": 1960,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 11,
+   "venue": "Netherlands Journal of Agricultural Science"
+  },
+  {
+   "doi": "https://doi.org/10.32473/edis-pp389-2026",
+   "title": "Strange Fruits: Gall and Leaf Spot Diseases Caused by Exobasidium Fungi",
+   "year": 2026,
+   "oa": "diamond",
+   "lic": "cc-by-nc-nd",
+   "cites": 0,
+   "venue": "EDIS"
+  },
+  {
+   "doi": "https://doi.org/10.5772/intechopen.95362",
+   "title": "Blister Blight Disease of Tea: An Enigma",
+   "year": 2021,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 13,
+   "venue": "IntechOpen eBooks"
+  },
+  {
+   "doi": "https://doi.org/10.1002/agj2.70060",
+   "title": "High\u2010performance hyperspectral remote sensing and machine learning algorithms for detection of blister blight in Camellia sinensis",
+   "year": 2025,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "Agronomy Journal"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fmicb.2023.1215024",
+   "title": "Research progress and management strategies of fungal diseases in Camellia oleifera",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 37,
+   "venue": "Frontiers in Microbiology"
+  },
+  {
+   "doi": "https://doi.org/10.4038/sljts.v85i1-2.12",
+   "title": "Variation in Blister Blight Disease Resistance among TRI 5000 Series Tea Accessions and some Underlying Biochemical Factors",
+   "year": 2020,
+   "oa": "hybrid",
+   "lic": "cc-by-nc-nd",
+   "cites": 0,
+   "venue": "Sri Lanka Journal of Tea Science"
+  },
+  {
+   "doi": "https://doi.org/10.1128/aem.67.12.5488-5496.2001",
+   "title": "Effect of Solar UV-B Radiation on a Phyllosphere Bacterial Community",
+   "year": 2001,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 169,
+   "venue": "Applied and Environmental Microbiology"
+  },
+  {
+   "doi": "https://doi.org/10.24831/ija.v51i2.47081",
+   "title": "Climate change and its adaptation strategies on tea plantation in West Java, Indonesia",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 2,
+   "venue": "Jurnal Agronomi Indonesia (Indonesian Journal of Agronomy)"
+  }
+ ],
+ "bb_sunshine": [
+  {
+   "doi": "https://doi.org/10.5772/intechopen.95362",
+   "title": "Blister Blight Disease of Tea: An Enigma",
+   "year": 2021,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 13,
+   "venue": "IntechOpen eBooks"
+  },
+  {
+   "doi": "https://doi.org/10.56093/ijas.v86i2.55868",
+   "title": "Tea mosquito bug (Helopeltis spp.) \u2013 A devastating pest of cashew plantations in India: A review",
+   "year": 2016,
+   "oa": "diamond",
+   "lic": "cc-by-nc-sa",
+   "cites": 33,
+   "venue": "The Indian Journal of Agricultural Sciences"
+  },
+  {
+   "doi": "https://doi.org/10.18174/121950",
+   "title": "Productivity and resource use in ageing tea plantations",
+   "year": 2008,
+   "oa": "green",
+   "lic": null,
+   "cites": 20,
+   "venue": null
+  },
+  {
+   "doi": "https://doi.org/10.31742/isgpb.82.3.9",
+   "title": "Utilization of within location non-replicated multi-locational yield trials and GGE biplot methods for testing adaptability of tea [(Camellia sinensis (L.) O. Kuntze)] over diverse environments",
+   "year": 2022,
+   "oa": "hybrid",
+   "lic": "cc-by-nc-nd",
+   "cites": 2,
+   "venue": "Indian Journal of Genetics and Plant Breeding (The)"
+  },
+  {
+   "doi": null,
+   "title": "Molecular, biochemical and physiological characteristics associated with quality and tolerance to drought and low temperature in tea (Camellia sinensis (L) O. Kuntze)",
+   "year": 2017,
+   "oa": "green",
+   "lic": "public-domain",
+   "cites": 0,
+   "venue": "UpSpace Institutional Repository (University of Pretoria)"
+  }
+ ],
+ "mist_tea": [
+  {
+   "doi": "https://doi.org/10.3390/agriculture16010125",
+   "title": "Effects of Photovoltaic-Integrated Tea Plantation on Tea Field Productivity and Tea Leaf Quality",
+   "year": 2026,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 6,
+   "venue": "Agriculture"
+  },
+  {
+   "doi": "https://doi.org/10.1590/s1677-04202007000400005",
+   "title": "Ecophysiology of tea",
+   "year": 2007,
+   "oa": "diamond",
+   "lic": "cc-by-nc",
+   "cites": 152,
+   "venue": "Brazilian Journal of Plant Physiology"
+  },
+  {
+   "doi": "https://doi.org/10.17660/ejhs.2019/84.6.2",
+   "title": "Response of fruit quality of table grape (Vitis vinifera L.) to foliar selenium fertilizer under different cultivation microclimates",
+   "year": 2019,
+   "oa": "diamond",
+   "lic": null,
+   "cites": 9,
+   "venue": "European Journal of Horticultural Science"
+  },
+  {
+   "doi": "https://doi.org/10.1186/s12870-021-02841-w",
+   "title": "Non-targeted and targeted metabolomics profiling of tea plants (Camellia sinensis) in response to its intercropping with Chinese chestnut",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 56,
+   "venue": "BMC Plant Biology"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1134",
+   "title": "FRUIT QUALITY DEVELOPMENT OF `GRANNY SMITH' APPLES IN RESPONSE TO TREE CANOPY LIGHT MICROCLIMATE.",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 2,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1134g",
+   "title": "FRUIT QUALITY DEVELOPMENT OF `GRANNY SMITH' APPLES IN RESPONSE TO TREE CANOPY LIGHT MICROCLIMATE.",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 1,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.39.4.886c",
+   "title": "Effects of Reduced Fall and Winter Irrigation on Citrus Fruit Quality",
+   "year": 2004,
+   "oa": "gold",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1167a",
+   "title": "UTILIZATION OF POSTHARVEST GIBBERELLIC ACID SPRAYS TO REDUCE HAND THINNING IN `PATTERSON' APRICOT",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1109f",
+   "title": "INFLUENCE OF A SOIL-INCORPORATED HYDROGEL ON IRRIGATION REQUIREMENTS AND QUALITY OF TRANSPLANTED SOD",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.3390/f14040843",
+   "title": "Influence of Different Planting Combinations on the Amino Acid Concentration in Pericarp of Zanthoxylum planispinum \u2018Dintanensis\u2019 and Soil",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 5,
+   "venue": "Forests"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1084h",
+   "title": "HEATED IRRIGATION FOR FROST PROTECTION",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 1,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.40.4.1061e",
+   "title": "(399) Amino Levulinic Acid Effects on Basil Competition with Slender Amaranth",
+   "year": 2005,
+   "oa": "gold",
+   "lic": "public-domain",
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1084",
+   "title": "HEATED IRRIGATION FOR FROST PROTECTION",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1147e",
+   "title": "EFFECT OF MID-SUMMER FOLIAR BORON SPRAYS ON QUALITY OF `DELICIOUS' APPLE FRUIT",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  },
+  {
+   "doi": "https://doi.org/10.21273/hortsci.25.9.1072d",
+   "title": "IRRIGATION. SCHEDULING PROGRAM FOR ZUCCHINI SQUASH",
+   "year": 1990,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 0,
+   "venue": "HortScience"
+  }
+ ],
+ "humid_catechin": [
+  {
+   "doi": "https://doi.org/10.1016/j.envexpbot.2025.106280",
+   "title": "High air humidity enhances catechin accumulation in tea plants (Camellia sinensis L.) through a specific molecular pathway",
+   "year": 2025,
+   "oa": "gold",
+   "lic": "cc-by-nc-nd",
+   "cites": 4,
+   "venue": "Environmental and Experimental Botany"
+  },
+  {
+   "doi": "https://doi.org/10.1007/s13197-016-2406-6",
+   "title": "Screening and purification of catechins from underutilized tea plant parts and their bioactivity studies",
+   "year": 2016,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 28,
+   "venue": "Journal of Food Science and Technology"
+  },
+  {
+   "doi": "https://doi.org/10.3390/horticulturae11060624",
+   "title": "Response of Shoot Growth to Ecological Factors Highlights a Synergistic Relationship Between Yield and Catechin Accumulation in Tea Plant (Camellia sinensis L.)",
+   "year": 2025,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 2,
+   "venue": "Horticulturae"
+  },
+  {
+   "doi": "https://doi.org/10.3390/antiox10010117",
+   "title": "Effect-Directed Profiling of Powdered Tea Extracts for Catechins, Theaflavins, Flavonols and Caffeine",
+   "year": 2021,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 43,
+   "venue": "Antioxidants"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2016.00728",
+   "title": "Subcellular Localization of Galloylated Catechins in Tea Plants [Camellia sinensis (L.) O. Kuntze] Assessed via Immunohistochemistry",
+   "year": 2016,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 27,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.3389/fpls.2025.1532880",
+   "title": "Identifying meteorological factors influencing catechin biosynthesis and optimizing cultivation conditions of tea plant (Camellia sinensis)",
+   "year": 2025,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 12,
+   "venue": "Frontiers in Plant Science"
+  },
+  {
+   "doi": "https://doi.org/10.1051/matecconf/201815902025",
+   "title": "A study of tea leaves drying using dehumidification process and regeneration of liquid desiccant in a closed-cycle dehumidification-humidification",
+   "year": 2018,
+   "oa": "diamond",
+   "lic": "cc-by",
+   "cites": 5,
+   "venue": "MATEC Web of Conferences"
+  },
+  {
+   "doi": "https://doi.org/10.3390/foods12081726",
+   "title": "Effect of Fermentation Humidity on Quality of Congou Black Tea",
+   "year": 2023,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 27,
+   "venue": "Foods"
+  },
+  {
+   "doi": "https://doi.org/10.22146/ijp.22118",
+   "title": "Effect of Catechin and Phenolic Composition on the Antioxidant Capacities of Different Types of Tea (Camellia sinensis)",
+   "year": 2026,
+   "oa": "gold",
+   "lic": "cc-by",
+   "cites": 0,
+   "venue": "INDONESIAN JOURNAL OF PHARMACY"
+  },
+  {
+   "doi": "https://doi.org/10.20425/ijts1418",
+   "title": "Seasonal Variations in Catechins and Caffeine Profiles among Tea Cultivars Grown in Kenya",
+   "year": 2018,
+   "oa": "diamond",
+   "lic": "cc-by-nc-nd",
+   "cites": 6,
+   "venue": "International Journal of Tea Science"
+  },
+  {
+   "doi": "https://doi.org/10.5376/jtsr.2024.14.0001",
+   "title": "Effect of Microorganisms on Catechin Synthesis in Biluochun Tea",
+   "year": 2024,
+   "oa": "diamond",
+   "lic": "cc-by",
+   "cites": 0,
+   "venue": "Journal of Tea Science Research"
+  },
+  {
+   "doi": "https://doi.org/10.1093/treephys/tpaa127",
+   "title": "Metabolomics reveals the within-plant spatial effects of shading on tea plants",
+   "year": 2020,
+   "oa": "green",
+   "lic": null,
+   "cites": 29,
+   "venue": "Tree Physiology"
+  },
+  {
+   "doi": "https://doi.org/10.1002/fsn3.71277",
+   "title": "Biosynthesis and Application of Catechins and Their Derivatives in Camellia sinensis",
+   "year": 2025,
+   "oa": "hybrid",
+   "lic": "cc-by",
+   "cites": 20,
+   "venue": "Food Science & Nutrition"
+  },
+  {
+   "doi": "https://doi.org/10.1631/jzus.b1600044",
+   "title": "Tea polyphenols dominate the short-term tea (Camellia sinensis) leaf litter decomposition",
+   "year": 2017,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 42,
+   "venue": "Journal of Zhejiang University SCIENCE B"
+  },
+  {
+   "doi": "https://doi.org/10.5307/jbe.2016.41.2.085",
+   "title": "Fermentation: The Key Step in the Processing of Black Tea",
+   "year": 2016,
+   "oa": "bronze",
+   "lic": null,
+   "cites": 88,
+   "venue": "Journal of Biosystems Engineering"
+  }
+ ]
+}

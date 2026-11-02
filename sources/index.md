@@ -692,6 +692,146 @@ Sourced 2026-09-30, open access only, via Europe PMC's open-access subset (`scri
 
 ---
 
+## 19. Brewing beyond water: temperature, steep time, leaf ratio, re-steeping, cold brew, vessel, milk
+
+Sourced 2026-11-01, open access only, via Europe PMC's open-access subset (`scripts/epmc_search.py`; logs: `search-log/2026-11-01_brewing_epmc.json`, `_epmc_2.json`, `_epmc_3.json` and `_epmc_4.json`, title then abstract queries). Full texts as JATS XML via NCBI efetch. sanchez2020 (section 11) is reused for temperature and leaf size. The human studies on milk and catechin absorption or vascular function (Lorenz 2007, Kyle 2007, Hollman 2001, Leenen 2000, Egert 2013) are closed access and excluded. qin2023-oat (oat milk model) was downloaded and dropped as off-topic.
+
+| Key | Status | File |
+|---|---|---|
+| deng2025-lj | ✓ | `deng2025-lj_longjing-brewing-temperature.xml` |
+| cho2026-tk | ✓ | `cho2026-tk_turkish-black-tea-brewing.xml` |
+| cao2022-tgy | ✓ | `cao2022-tgy_tieguanyin-brewing-ratio.xml` |
+| cheng2023-hw | ✓ | `cheng2023-hw_brewing-temperature-time-extraction.xml` |
+| ayakdas2025 | ✓ | `ayakdas2025_theanine-caffeine-brewing.xml` |
+| sun2022-rta | ✓ | `sun2022-rta_green-tea-aroma-during-brewing.xml` |
+| zheng2026-top | ✓ | `zheng2026-top_top-vs-bottom-brewing.xml` |
+| zimmermann2025 | ✓ | `zimmermann2025_green-tea-second-infusion.xml` |
+| zhang2026-gt3 | ✓ | `zhang2026-gt3_three-successive-infusions.xml` |
+| zhang2020-dhp | ✓ | `zhang2020-dhp_dahongpao-multiple-infusions.xml` |
+| orita2023 | ✓ | `orita2023_cold-vs-hot-catechin-extraction.xml` |
+| carloni2023 | ✓ | `carloni2023_hot-cold-brews-european-teas.xml` |
+| liu2021-tw | ✓ | `liu2021-tw_taiwan-teas-cold-infusion-sensory.xml` |
+| guo2024-ut | ✓ | `guo2024-ut_tea-utensils-sensory.xml` |
+| chung2015-clay | ✓ | `chung2015-clay_clay-teapot-surface-film.xml` |
+| yang2022-mt | ✓ | `yang2022-mt_milk-tea-brewing-conditions.xml` |
+| alshabib2020 | ✓ | `alshabib2020_catechin-beta-lactoglobulin.xml` |
+| xu2023-tfw | ✓ | `xu2023-tfw_theaflavin-whey-protein.xml` |
+| wijegunawardhana2024 | ✓ | `wijegunawardhana2024_milk-tea-interactions-review.xml` (review) |
+
+- **deng2025-lj**: Deng, S., Cao, Q. Q., Gao, Y., Wu, W., Chen, J. X., Wang, F., Zou, Q., Xu, F., Cao, X., Sun, W., Yin, J. F., & Xu, Y. Q. (2025). Elucidating the effect of brewing temperature on the sensory quality of Longjing tea based on multi-scale molecular sensory science. *Food Chemistry: X*, *28*, 102635. https://doi.org/10.1016/j.fochx.2025.102635
+- **cho2026-tk**: Cho, J. M., Abanoz, Y. Y., Boyraz, A., Demir, A., Çavuş, D., Çapoğlu, H. E., Kıyak, A. K., Cam, Ş., Mehdizadehtapeh, L., & Basaran, B. (2026). Effects of brewing conditions on the sensory and chemical properties of Turkish black tea and their interrelationships. *Scientific Reports*, *16*(1), 24961. https://doi.org/10.1038/s41598-026-54430-2
+- **cao2022-tgy**: Cao, Q. Q., Wang, J. Q., Chen, J. X., Wang, F., Gao, Y., Granato, D., Zhang, X., Yin, J. F., & Xu, Y. Q. (2022). Optimization of brewing conditions for Tieguanyin oolong tea by quadratic orthogonal regression design. *npj Science of Food*, *6*(1), 25. https://doi.org/10.1038/s41538-022-00141-7
+- **cheng2023-hw**: Cheng, Y., Xue, F., & Yang, Y. (2023). Hot Water Extraction of Antioxidants from Tea Leaves—Optimization of Brewing Conditions for Preparing Antioxidant-Rich Tea Drinks. *Molecules*, *28*(7), 3030. https://doi.org/10.3390/molecules28073030
+- **ayakdas2025**: Ayakdaş, G., & Ağagündüz, D. (2025). Determination of L-Theanine and Caffeine Contents in Tea Infusions with Different Fermentation Degrees and Brewing Conditions Using the Chromatographic Method. *Foods*, *14*(13), 2313. https://doi.org/10.3390/foods14132313
+- **sun2022-rta**: Sun, L., Dong, X., Ren, Y., Agarwal, M., Ren, A., & Ding, Z. (2022). Profiling Real-Time Aroma from Green Tea Infusion during Brewing. *Foods*, *11*(5), 684. https://doi.org/10.3390/foods11050684
+- **zheng2026-top**: Zheng, M., Mao, Z., Yang, Y., Qi, G., Li, P., Luo, Y., Zhang, D., Xie, J., & Sun, S. (2026). Revealing the influence of top-brewing and bottom-brewing methods on the flavor of green tea based on the interaction between EGCG and aroma compounds. *Current Research in Food Science*, *12*, 101371. https://doi.org/10.1016/j.crfs.2026.101371
+- **zimmermann2025**: Zimmermann, B. F., & Drees, L. (2025). Let's have another cup of green tea!. *Heliyon*, *11*(4), e42651. https://doi.org/10.1016/j.heliyon.2025.e42651
+- **zhang2026-gt3**: Zhang, X., Yusuf, A., Xu, M., & Isah, M. B. (2026). Three Successive Infusions: Scientific Insights Into a Traditional Green Tea Drinking Custom. *Journal of Food Science*, *91*(5), e71082. https://doi.org/10.1111/1750-3841.71082
+- **zhang2020-dhp**: Zhang, S., Yang, Y., Cheng, X., Thangaraj, K., Arkorful, E., Chen, X., & Li, X. (2020). Prediction of suitable brewing cuppages of Dahongpao tea based on chemical composition, liquor colour and sensory quality in different brewing. *Scientific Reports*, *10*(1), 945. https://doi.org/10.1038/s41598-020-57623-5
+- **orita2023**: Orita, T., Chogahara, S., Okuda, M., Sakao, K., Miyata, T., & Hou, D. X. (2023). Extraction Efficiency and Alpha-Glucosidase Inhibitory Activities of Green Tea Catechins by Different Infusion Methods. *Foods*, *12*(13), 2611. https://doi.org/10.3390/foods12132611
+- **carloni2023**: Carloni, P., Albacete, A., Martínez-Melgarejo, P. A., Girolametti, F., Truzzi, C., & Damiani, E. (2023). Comparative Analysis of Hot and Cold Brews from Single-Estate Teas (Camellia sinensis) Grown across Europe: An Emerging Specialty Product. *Antioxidants*, *12*(6), 1306. https://doi.org/10.3390/antiox12061306
+- **liu2021-tw**: Liu, S. L., Jaw, Y. M., Wang, L. F., Chuang, G. C. C., Zhuang, Z. Y., Chen, Y. S., & Liou, B. K. (2021). Evaluation of Sensory Quality for Taiwanese Specialty Teas with Cold Infusion Using CATA and Temporal CATA by Taiwanese Consumers. *Foods*, *10*(10), 2344. https://doi.org/10.3390/foods10102344
+- **guo2024-ut**: Guo, H., Pan, Y., Li, C., Fu, Y., Cao, Y., Chu, Q., & Chen, P. (2024). Influence of Various Tea Utensils on Sensory and Chemical Quality of Different Teas. *Plants*, *13*(5), 669. https://doi.org/10.3390/plants13050669
+- **chung2015-clay**: Chung, T. Y., Kuo, P. C., Liao, Z. H., Shih, Y. E., Yang, M. L., Cheng, M. L., Wu, C. C., & Tzen, J. T. (2015). Analysis of lipophilic compounds of tea coated on the surface of clay teapots. *Journal of Food and Drug Analysis*, *23*(1), 71-81. https://doi.org/10.1016/j.jfda.2014.05.005
+- **yang2022-mt**: Yang, C., Cui, C., Zhu, Y., Xia, X., Jin, G., Liu, C., Li, Y., Xue, X., & Hou, R. (2022). Effect of brewing conditions on the chemical and sensory profiles of milk tea. *Food Chemistry: X*, *16*, 100453. https://doi.org/10.1016/j.fochx.2022.100453
+- **alshabib2020**: Al-Shabib, N. A., Khan, J. M., Malik, A., Tabish Rehman, M., AlAjmi, M. F., Husain, F. M., Hisamuddin, M., & Altwaijry, N. (2020). Molecular interaction of tea catechin with bovine β-lactoglobulin: A spectroscopic and in silico studies. *Saudi Pharmaceutical Journal*, *28*(3), 238-245. https://doi.org/10.1016/j.jsps.2020.01.002
+- **xu2023-tfw**: Xu, J., Huang, Y., Wei, Y., Weng, X., & Wei, X. (2023). Study on the Interaction Mechanism of Theaflavin with Whey Protein: Multi-Spectroscopy Analysis and Molecular Docking. *Foods*, *12*(8), 1637. https://doi.org/10.3390/foods12081637
+- **wijegunawardhana2024**: Wijegunawardhana, D., Wijesekara, I., Liyanage, R., Truong, T., Silva, M., & Chandrapala, J. (2024). Process-Induced Molecular-Level Protein–Carbohydrate–Polyphenol Interactions in Milk–Tea Blends: A Review. *Foods*, *13*(16), 2489. https://doi.org/10.3390/foods13162489
+
+---
+
+## 20. Effects on the drinker, second pass: theanine and tea trials, stress and sleep, brewing and the CE/TA ratio, iron absorption and iron status
+
+Sourced 2026-11-01, open access only, via Europe PMC's open-access subset (`scripts/epmc_search.py`; logs: `search-log/2026-11-01_drinker_epmc.json` and `_epmc_2.json`, abstract queries). Full texts as JATS XML via NCBI efetch. Adds to section 15. Not open access and excluded: Rao 2015 (theanine and sleep), Einöther 2013 (tea and attention review), Zijp 2000 (tea and iron status review). A meta-analysis of anaemia in Egyptian pregnancies was screened and dropped because it does not report tea.
+
+| Key | Status | File |
+|---|---|---|
+| hidese2019 | ✓ | `hidese2019_theanine-stress-sleep-rct.xml` |
+| baba2021 | ✓ | `baba2021_theanine-cognition-older-adults.xml` |
+| unno2017-lcgt | ✓ | `unno2017-lcgt_low-caffeine-green-tea-stress-sleep.xml` |
+| unno2017-eld | ✓ | `unno2017-eld_low-caffeine-green-tea-elderly-sleep.xml` |
+| unno2018-matcha | ✓ | `unno2018-matcha_matcha-stress-ceta.xml` |
+| unno2024-ceta | ✓ | `unno2024-ceta_green-tea-ceta-infusion-conditions.xml` |
+| uchida2024 | ✓ | `uchida2024_matcha-12-month-cognition-sleep.xml` |
+| baba2024-eeg | ✓ | `baba2024-eeg_matcha-sleep-eeg.xml` |
+| yoto2012 | ✓ | `yoto2012_theanine-caffeine-blood-pressure-stress.xml` |
+| vanderlinden2023 | ✓ | `vanderlinden2023_coffee-tea-caffeine-sleep-older-adults.xml` |
+| matyus2025 | ✓ | `matyus2025_theanine-cognition-meta-analysis.xml` (meta-analysis) |
+| alanazi2026 | ✓ | `alanazi2026_ceta-stratified-review.xml` (systematic review) |
+| buerkli2022 | ✓ | `buerkli2022_polyphenol-supplement-iron-absorption.xml` |
+| aguree2026 | ✓ | `aguree2026_egcg-iron-status-rct.xml` |
+| nyakundi2024 | ✓ | `nyakundi2024_tea-pattern-ferritin-kenya.xml` |
+| delimont2017-tan | ✓ | `delimont2017-tan_condensed-tannin-iron-status.xml` |
+| sadiq2024 | ✓ | `sadiq2024_tea-anaemia-balochistan.xml` |
+| gibore2021 | ✓ | `gibore2021_dietary-habits-anaemia-pregnancy.xml` |
+| alzaheb2017 | ✓ | `alzaheb2017_iron-deficiency-risk-factors-tabuk.xml` |
+
+- **hidese2019**: Hidese, S., Ogawa, S., Ota, M., Ishida, I., Yasukawa, Z., Ozeki, M., & Kunugi, H. (2019). Effects of L-Theanine Administration on Stress-Related Symptoms and Cognitive Functions in Healthy Adults: A Randomized Controlled Trial. *Nutrients*, *11*(10), 2362. https://doi.org/10.3390/nu11102362
+- **baba2021**: Baba, Y., Inagaki, S., Nakagawa, S., Kaneko, T., Kobayashi, M., & Takihara, T. (2021). Effects of l -Theanine on Cognitive Function in Middle-Aged and Older Subjects: A Randomized Placebo-Controlled Study. *Journal of Medicinal Food*, *24*(4), 333-341. https://doi.org/10.1089/jmf.2020.4803
+- **unno2017-lcgt**: Unno, K., Noda, S., Kawasaki, Y., Yamada, H., Morita, A., Iguchi, K., & Nakamura, Y. (2017). Reduced Stress and Improved Sleep Quality Caused by Green Tea Are Associated with a Reduced Caffeine Content. *Nutrients*, *9*(7), 777. https://doi.org/10.3390/nu9070777
+- **unno2017-eld**: Unno, K., Noda, S., Kawasaki, Y., Yamada, H., Morita, A., Iguchi, K., & Nakamura, Y. (2017). Ingestion of green tea with lowered caffeine improves sleep quality of the elderly via suppression of stress. *Journal of Clinical Biochemistry and Nutrition*, *61*(3), 210-216. https://doi.org/10.3164/jcbn.17-6
+- **unno2018-matcha**: Unno, K., Furushima, D., Hamamoto, S., Iguchi, K., Yamada, H., Morita, A., Horie, H., & Nakamura, Y. (2018). Stress-Reducing Function of Matcha Green Tea in Animal Experiments and Clinical Trials. *Nutrients*, *10*(10), 1468. https://doi.org/10.3390/nu10101468
+- **unno2024-ceta**: Unno, K., Taguchi, K., Matsuda, T., & Nakamura, Y. (2024). Stress-Relieving Effects of Green Tea Depend on the Ratio of Its Special Ingredients and the Infusion Conditions. *Molecules*, *29*(19), 4553. https://doi.org/10.3390/molecules29194553
+- **uchida2024**: Uchida, K., Meno, K., Korenaga, T., Liu, S., Suzuki, H., Baba, Y., Tagata, C., Araki, Y., Tsunemi, S., Aso, K., Inagaki, S., Nakagawa, S., Kobayashi, M., Kakuma, T., Asada, T., Ota, M., Takihara, T., & Arai, T. (2024). Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months. *PLOS ONE*, *19*(8), e0309287. https://doi.org/10.1371/journal.pone.0309287
+- **baba2024-eeg**: Baba, Y., Takihara, T., & Okamura, N. (2024). Matcha Does Not Affect Electroencephalography during Sleep but May Enhance Mental Well-Being: A Randomized Placebo-Controlled Clinical Trial. *Nutrients*, *16*(17), 2907. https://doi.org/10.3390/nu16172907
+- **yoto2012**: Yoto, A., Motoki, M., Murao, S., & Yokogoshi, H. (2012). Effects of L-theanine or caffeine intake on changes in blood pressure under physical and psychological stresses. *Journal of Physiological Anthropology*, *31*(1), 28. https://doi.org/10.1186/1880-6805-31-28
+- **vanderlinden2023**: van der Linden, M., Olthof, M. R., & Wijnhoven, H. A. H. (2023). The Association between Caffeine Consumption from Coffee and Tea and Sleep Health in Male and Female Older Adults: A Cross-Sectional Study. *Nutrients*, *16*(1), 131. https://doi.org/10.3390/nu16010131
+- **matyus2025**: Mátyus, R. O., Szikora, Z., Bodó, D., Vargáné Szabó, B., Csupor, É., Csupor, D., & Tóth, B. (2025). Promising, but Not Completely Conclusive—The Effect of l-Theanine on Cognitive Performance Based on the Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Clinical Trials. *Journal of Clinical Medicine*, *14*(21), 7710. https://doi.org/10.3390/jcm14217710
+- **alanazi2026**: Alanazi, A., Alanzi, R., & Abdo, A. A. A. (2026). A CE/TA-stratified systematic review and evidence map of matcha and green tea bioactives in endocrine stress regulation: testosterone, cortisol, and the T:C ratio. *Frontiers in Nutrition*, *13*, 1925871. https://doi.org/10.3389/fnut.2026.1925871
+- **buerkli2022**: Buerkli, S., Salvioni, L., Koller, N., Zeder, C., Teles, M. J., Porto, G., Habermann, J. H., Dubach, I. L., Vallelian, F., Frey, B. M., Moretti, D., Baumgartner, J., & Zimmermann, M. B. (2022). The effect of a natural polyphenol supplement on iron absorption in adults with hereditary hemochromatosis. *European Journal of Nutrition*, *61*(6), 2967-2977. https://doi.org/10.1007/s00394-022-02829-8
+- **aguree2026**: Aguree, S., Turi, K. N., Handt, A. R., Kohut, M., & Reddy, M. B. (2026). Effect of Epigallocatechin Gallate Supplementation on Inflammation, Iron Status, and Metabolomic Profiles in Women With Obesity: A Pilot Randomized Controlled Trial. *Molecular Nutrition & Food Research*, *70*(16), e70575. https://doi.org/10.1002/mnfr.70575
+- **nyakundi2024**: Nyakundi, P. N., Kiio, J., Munyaka, A. W., Galgalo, D. A., & Lohner, S. (2024). Consumption Pattern of Tea Is Associated with Serum Ferritin Levels of Women of Childbearing Age in Nandi County, Kenya: A Cross-Sectional Study. *Annals of Nutrition and Metabolism*, *80*(2), 109-116. https://doi.org/10.1159/000536196
+- **delimont2017-tan**: Delimont, N. M., Fiorentino, N. M., Kimmel, K. A., Haub, M. D., Rosenkranz, S. K., & Lindshield, B. L. (2017). Long-Term Dose-Response Condensed Tannin Supplementation Does Not Affect Iron Status or Bioavailability. *Current Developments in Nutrition*, *1*(10), e001081. https://doi.org/10.3945/cdn.117.001081
+- **sadiq2024**: Sadiq, N., Gul, Y., Bilal, M. M., Afzal, M., Mumtaz, N., & Wahid, A. (2024). Association Between Tea Drinking and Anemia in Women of Reproductive Age: A Cross-Sectional Study From the Mekran Division, Balochistan, Pakistan. *Cureus*. https://doi.org/10.7759/cureus.64801
+- **gibore2021**: Gibore, N. S., Ngowi, A. F., Munyogwa, M. J., & Ali, M. M. (2021). Dietary Habits Associated with Anemia in Pregnant Women Attending Antenatal Care Services. *Current Developments in Nutrition*, *5*(1), nzaa178. https://doi.org/10.1093/cdn/nzaa178
+- **alzaheb2017**: Alzaheb, R. A., & Al-Amer, O. (2017). The Prevalence of Iron Deficiency Anemia and its Associated Risk Factors Among a Sample of Female University Students in Tabuk, Saudi Arabia. *Clinical Medicine Insights: Women's Health*, *10*, 1179562X1774508. https://doi.org/10.1177/1179562x17745088
+
+---
+
+## 21. Dead ends and weak drivers: nitrogen, plucking rounds, machine harvesting, maintenance foliage, photoperiod, pruning, frost fans, iron in water, salicylic acid, glutathione, leaf temperature, chlorophyll a/b, cuticle
+
+Sourced 2026-11-02, open access only, to give a route to an outcome to the graph's marker nodes and measured evidence to the drivers that reached outcomes only through claims. Europe PMC open-access subset (`scripts/epmc_search.py`; logs: `search-log/2026-11-02_deadends_epmc.json` to `_epmc_4.json`) and OpenAlex open-access works (`scripts/oa_search.py`; logs: `search-log/2026-11-02_deadends_openalex.json` and `_openalex_2.json`). Full texts as JATS XML via NCBI efetch, PDFs from the journal sites. Not retrieved (open access, but MDPI or ScienceDirect blocked the download): pan2024-spr (sprinkler frost protection, *Agriculture* 14, 2302), zheng2026-pv (photovoltaic tea field, *Agriculture* 16, 125), xiang2026-rh (high air humidity and catechins, *Environmental and Experimental Botany*, 10.1016/j.envexpbot.2025.106280). Read but not used: liu2022-iot (blister-blight prediction model without per-factor effects), benti2023 (seasons, no interval treatment), zhang2022-ipt (gene family only), chen2020-dro and qi2025-wax (wax composition, no route to the cup), ma2024-gh (greenhouse chlorophyll), ban2017 and qian2018 (sugars and cold tolerance in leaves and in Arabidopsis, not buds).
+
+| Key | Status | File |
+|---|---|---|
+| chen2021-ltn | ✓ | `chen2021-ltn_long-term-nitrogen-quality-metabolites.xml` |
+| cai2024-n | ✓ | `cai2024-n_nitrogen-levels-yield-quality-jinxuan.xml` |
+| benti2022 | ✓ | `benti2022_clone-nitrogen-green-tea-quality.xml` |
+| dufitumukiza2020 | ✓ | `dufitumukiza2020_nitrogen-plucking-interval-yields-rwanda.pdf` |
+| ombori2020 | ✓ | `ombori2020_nitrogen-plucking-interval-soil-ph-east-africa.pdf` |
+| pathiranage2019 | ✓ | `pathiranage2019_mechanical-harvesting-yield-impacts.pdf` |
+| pathiranage2023 | ✓ | `pathiranage2023_motorized-harvesters-yield.pdf` |
+| hu2024-photo | ✓ | `hu2024-photo_photoperiod-light-quality-huangkui.xml` |
+| zhang2021-ipt | ✓ | `zhang2021-ipt_ipt5-shoot-branching-pruning.xml` |
+| sun2020-fan | ✓ | `sun2020-fan_frost-windmachine-microclimate.pdf` |
+| gao2021-fe | ✓ | `gao2021-fe_ferrous-ion-aroma-deterioration.xml` |
+| hu2022-ugt | ✓ | `hu2022-ugt_ugt87e7-salicylic-acid-grey-blight.xml` |
+| li2021-sa | ✓ | `li2021-sa_salicylic-acid-transformation-distribution.xml` |
+| lu2022-kok | ✓ | `lu2022-kok_kokumi-compounds-green-tea.xml` |
+| hazra2021 | ✓ | `hazra2021_ecophysiology-secondary-metabolites.xml` |
+| herrera2022 | ✓ | `herrera2022_chlorophylls-green-tea-varieties.xml` |
+| chen2021-cut | ✓ | `chen2021-cut_tea-leaf-cuticle-review.xml` (review) |
+
+- **chen2021-ltn**: Chen, Y., Wang, F., Wu, Z., Jiang, F., Yu, W., Yang, J., Chen, J., Jian, G., You, Z., & Zeng, L. (2021). Effects of Long-Term Nitrogen Fertilization on the Formation of Metabolites Related to Tea Quality in Subtropical China. *Metabolites*, *11*(3), 146. https://doi.org/10.3390/metabo11030146
+- **cai2024-n**: Cai, J., Qiu, Z., Liao, J., Li, A., Chen, J., Wu, Z., Khan, W., Sun, B., Liu, S., & Zheng, P. (2024). Comprehensive Analysis of the Yield and Leaf Quality of Fresh Tea (Camellia sinensis cv. Jin Xuan) under Different Nitrogen Fertilization Levels. *Foods*, *13*(13), 2091. https://doi.org/10.3390/foods13132091
+- **benti2022**: Benti, T., Debela, A., Bekele, Y., & Suleman, S. (2022). Influence of clone and nitrogen application level on quality of green tea in some selected tea (Camellia sinensis (L.)O. Kuntze) in Southwest Ethiopia. *Heliyon*, *8*(8), e10179. https://doi.org/10.1016/j.heliyon.2022.e10179
+- **dufitumukiza2020**: Dufitumukiza, W., Owuor, P. O., Bigirimana, J., Akingeneye, A. R., & Murenzi, B. (2020). Influence of Nitrogenous Fertilizer Rates and Plucking Intervals on Tea in Peatland and Highland Ultisol Soils of Rwanda: 1 Tea Yields. *International Journal of Tea Science*, *15*(01), 46-51. https://doi.org/10.20425/ijts1516
+- **ombori2020**: Ombori, R. O., Owuor, P. O., Kamau, D. M., Kwach, B. O., Dufitumukiza, W., & Msomba, S. W. (2020). Nitrogenous Fertilizer Rates and Plucking Intervals Effects on Soil Organic Carbon, pH and Tea Yields and Their Relationships in Eastern Africa Tea Growing Regions. *International Journal of Tea Science*, *15*(01), 16-30. https://doi.org/10.20425/ijts1513
+- **pathiranage2019**: Pathiranage, S. R. W., Wijeratne, M. A., & De Costa, W. A. J. M. (2019). Evaluation of the Impacts of Mechanical Harvesting on Tea Yield (Cultivar TRI 2027) in the Low Country of Sri Lanka. *Sri Lanka Journal of Tea Science*, *84*(1-2), 22-30. https://doi.org/10.4038/sljts.v84i1-2.8
+- **pathiranage2023**: Pathiranage, S. R. W., Wijeratne, M. A., & De Costa, W. A. J. M. (2023). Impact of Motorized Tea Harvesters on Tea Yield and Yield Determining Parameters. *Tropical Agricultural Research*, *34*(4), 316-330. https://doi.org/10.4038/tar.v34i4.8672
+- **hu2024-photo**: Hu, G., Li, X., Yang, J., Yuan, Q., Yang, S., Fu, W., Zhang, X., Li, Y., Shen, Z., & Jiang, J. (2024). Effects of Photoperiod and Light Quality on Germination and Growth of Camellia sinensis ‘HuangKui’. *Plants*, *13*(13), 1782. https://doi.org/10.3390/plants13131782
+- **zhang2021-ipt**: Zhang, L., Li, M., Yan, P., Fu, J., Zhang, L., Li, X., & Han, W. (2021). A novel adenylate isopentenyltransferase 5 regulates shoot branching via the ATTTA motif in Camellia sinensis. *BMC Plant Biology*, *21*(1), 521. https://doi.org/10.1186/s12870-021-03254-5
+- **sun2020-fan**: Sun, K., Hu, Y., Hu, Z., Chen, Y., & Wei, W. (2020). Influence of Frost Protection Windmachine with Continuous Oscillation on Microclimate in Tea Fields. *Agricultural Science*, *2*(1), p236. https://doi.org/10.30560/as.v2n1p236
+- **gao2021-fe**: Gao, Y., Wang, J. Q., Chen, J. X., Wang, F., Chen, G. S., Yin, J. F., & Xu, Y. Q. (2021). Effect of Ferrous Ion on Heat-Induced Aroma Deterioration of Green Tea Infusion. *Molecules*, *26*(14), 4255. https://doi.org/10.3390/molecules26144255
+- **hu2022-ugt**: Hu, Y., Zhang, M., Lu, M., Wu, Y., Jing, T., Zhao, M., Zhao, Y., Feng, Y., Wang, J., Gao, T., Zhou, Z., Wu, B., Jiang, H., Wan, X., Schwab, W., & Song, C. (2022). Salicylic acid carboxyl glucosyltransferase UGT87E7 regulates disease resistance in Camellia sinensis. *Plant Physiology*, *188*(3), 1507-1520. https://doi.org/10.1093/plphys/kiab569
+- **li2021-sa**: Li, J., Xiao, Y., Fan, Q., Liao, Y., Wang, X., Fu, X., Gu, D., Chen, Y., Zhou, B., Tang, J., & Zeng, L. (2021). Transformation of Salicylic Acid and Its Distribution in Tea Plants (Camellia sinensis) at the Tissue and Subcellular Levels. *Plants*, *10*(2), 282. https://doi.org/10.3390/plants10020282
+- **lu2022-kok**: Lu, J., Cao, Y., Pan, Y., Mei, S., Zhang, G., Chu, Q., & Chen, P. (2022). Sensory-Guided Identification and Characterization of Kokumi-Tasting Compounds in Green Tea (Camellia sinensis L.). *Molecules*, *27*(17), 5677. https://doi.org/10.3390/molecules27175677
+- **hazra2021**: Hazra, A., Saha, S., Dasgupta, N., Kumar, R., Sengupta, C., & Das, S. (2021). Ecophysiological traits differentially modulate secondary metabolite accumulation and antioxidant properties of tea plant [Camellia sinensis (L.) O. Kuntze]. *Scientific Reports*, *11*(1), 2795. https://doi.org/10.1038/s41598-021-82454-3
+- **herrera2022**: Herrera, M., Viera, I., & Roca, M. (2022). HPLC–MS2 Analysis of Chlorophylls in Green Teas Establishes Differences among Varieties. *Molecules*, *27*(19), 6171. https://doi.org/10.3390/molecules27196171
+- **chen2021-cut**: Chen, M. (2021). The Tea Plant Leaf Cuticle: From Plant Protection to Tea Quality. *Frontiers in Plant Science*, *12*, 751547. https://doi.org/10.3389/fpls.2021.751547
+
+---
+
 ## Gaps to fill in a later pass
 - Thick leaves is the thinnest theme: there are few tea-specific anatomy papers. Consider searching "tea leaf mass per area" and "sclerophylly Camellia".
 - Theobromine has no taste-threshold data in any retrieved source; scharbert2005 would settle it.

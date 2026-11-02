@@ -26,11 +26,11 @@ Source: decosta2007, "Periodicity of shoot growth" and Fig. 4 (citing Wijeratne 
 | F1 | Plucking → apical dominance removed → bud below pluck breaks first → scale → fish → 3–4 leaves → banjhi | Fixed sequence | Every harvest resets the shoot. The fish leaf and scale leaves are "throwaway" first leaves, not quality leaves |
 | F2 | Bud maturity (leaf primordia count) → speed of bud break | **Moderate** (3 vs 5 extra primordia needed) | Older, fuller axillary buds restart faster than the youngest ones |
 | F3 | Temperature → leaf appearance rate | **Strong** (shoot cycle 65 d warm vs 95 d cool; up to 180 d unirrigated) | Warm, wet weather = fast flushes; cool / dry = slow, sparse |
-| F4 | Short days, cold, drought → banjhi (dormant shoots) | **Strong** (dormancy below ~11 h 15 min daylight) | Lean season full of dormant shoots; after rain, a synchronized "rush" crop |
+| F4 | Short days, cold, drought → banjhi (dormant shoots); 12 h vs 16 h days: sprouting 4 days later, photosynthesis −17 % | **Strong** (dormancy below ~11 h 15 min daylight), **moderate** (12 vs 16 h) | Lean season full of dormant shoots; after rain, a synchronized "rush" crop |
 | F5 | Winter → dormancy phases → spring flush | Calendar | Hangzhou: dormant Nov–Feb, bud → first leaf in ~8 days in mid-March |
 | F6 | Bud break burns stored sugars; zeatin, GA, auxin ↑ | **Sig.** | First flush runs on winter reserves at first, then on its own photosynthesis |
 | F7 | Genetics → flush date | **Strong** (> 1 month between early and late cultivars; one QTL = 16 % of variation) | Early cultivars (e.g. 'Longjing 43') give the earliest, premium spring pickings |
-| F8 | Old leaves feed the flush first → flush feeds itself by harvest | **Strong** (100 % → 10 % of canopy photosynthesis from old leaves) | Maintenance foliage matters early in the flush, not at harvest |
+| F8 | Old leaves feed the flush first → flush feeds itself by harvest; cutting maintenance leaves → shoot density −12 %, shoot weight −10 % | **Strong** (100 % → 10 % of canopy photosynthesis from old leaves), **weak** (leaf removal) | Maintenance foliage matters early in the flush, not at harvest |
 | F9 | Younger leaf → more theanine, EGCG, caffeine, monoterpenes | **Strong** (theanine falls linearly with age) | Bud + 1st leaf are the sweetest, most aromatic, most caffeinated; older leaves blander and coarser |
 | F10 | Season → taste | **Moderate–strong** ("spring freshness, summer bitterness") | Spring: more theanine and freshness. Summer: most catechins and caffeine, more astringent |
 | F11 | Theanine made in roots → sent to growing tips | **Strong** (theanine 82–90 % of free amino acids in young organs of seedlings) | New flush is a nitrogen sink; its sweetness is delivered from the roots |
@@ -111,8 +111,10 @@ Drought ends with rain --> many dormant buds break together --> "rush crop" (For
 | Dormant shoot density high in lean months, low during rush crop | Cyclic | decosta2007 |
 | Cool periods: carbohydrates go to roots; warm periods: moved back to shoots | Qualitative | decosta2007 |
 | Warming → earlier budburst | Modelled from 1981–2020 temperatures: initial budburst advanced **0.18–0.30 d/yr** in the plains and **0.33 d/yr** in the hills of Japanese tea areas | kimura2021, Fig 8 (model; see frost-cold.md FR7) |
+| 12 h vs 16 h days → sprouting | Budding 10 vs 8 days, first leaf 16 vs 12 days after the start (**rate −25 %**); 14 h in between; 18 h no better than 16 h | hu2024-photo, Table 1 (2-year albino 'HuangKui' seedlings, 25 °C, constant 200 µmol m⁻² s⁻¹, so the daily light sum also differs) |
+| 12 h vs 16 h days → photosynthesis, chlorophyll | Net photosynthesis 20.7 % higher at 16 h; chlorophyll a + b 0.699 vs 0.838 mg/g FW (**−17 %**); new leaf area and shoot length highest at 16 h | hu2024-photo, Fig 2C, Table 2, Fig 3 |
 
-**Tier:** C.
+**Tier:** C / A (chamber, 12 vs 16 h).
 
 ---
 
@@ -142,6 +144,7 @@ Drought ends with rain --> many dormant buds break together --> "rush crop" (For
 | Dormancy: free GA and auxin very low; ABA high; high putrescine | — | Claimed | hao2017, Introduction (C) |
 | Dormancy: callose plugs cell-to-cell channels (plasmodesmata); release reopens them (1,3-β-glucanase) | — | Gene sets | hao2017 (B), tang2023 (C) |
 | Exogenous GA3 releases dormant tea buds | ↑ | Claimed | tang2023, Discussion (C) |
+| Sugar reserves → bud break | ↑ | Claimed: reserves built before sprouting fuel the transition; Hakamata & Sakai (cited) found them used mainly as respiratory substrate, while the flush's carbon comes from overwintering-leaf photosynthesis (F8) | tang2023, Discussion; okano1996, Introduction (C) |
 
 **ABA (resolved):** the graph used to read tang2023's higher ABA in bursting buds as "ABA → bud break ↑", against the literature that ABA holds buds dormant (hao2017). tang2023 measured ABA *content*; in the same buds the ABA-signalling genes were down-regulated, and the authors link sprouting to the zeatin:ABA ratio. So it is not evidence that ABA promotes bud break. The edge now reads ABA → bud break −0.5 (claim, tier C), with tang2023 recorded as no effect ([graph/conflicts.md](graph/conflicts.md)).
 
@@ -178,6 +181,8 @@ Bud break: 100 % of canopy photosynthesis from overwintering leaves
 | Immature leaves keep their carbon (catechins, amino acids); mature leaves export sugars; carbon reaches shoot tips within ~24 h | Qualitative | Sri Lanka ¹⁴C | decosta2007, citing Sanderson & Sivapalan 1966 (C) |
 | Leaf photosynthetic efficiency rises until ~half final size (~36 days old) | Timing | — | decosta2007 (C) |
 | Winter: old leaves keep photosynthesising → carbohydrate reserves build up → used up quickly by the first flush | Qualitative | — | okano1996, Introduction (C) |
+| Cutting maintenance foliage (30 half-leaves = 15 leaves per bush per fortnight) → shoots | Shoot density 215 → 190 per bush (**−12 %**), shoot weight 0.83 → 0.75 g (**−10 %**); yield −12 % (n.s.) | cv. TRI 2027, Sri Lanka low country, 1 year, simulated with scissors | pathiranage2019, Tables 2–3 (A) |
+| Maintenance leaves send 11 % of their photosynthate to the harvestable shoots, keep 19 %, 25 % to branches, 31 % to roots | Partition | ¹⁴C, unpruned tea | decosta2007, citing Barman & Saikia 2005 (C) |
 
 ---
 
@@ -251,6 +256,7 @@ lignin / toughness: low --------------> high
 | Unpruned (ancient) gardens → EGCG ↓, amino acids, chlorophyll, aroma ↑ → mellow | Claimed | wu2025 §4.3 (C) |
 | Pruned bushes: fewer but longer shoots, more leaves before dormancy | Claimed | decosta2007 (C) |
 | Frost damage acts like pruning (breaks apical dominance) → more lateral shoots next spring | +66 % growth index | zhang2020 (B) |
+| Pruning → axillary bud below the cut grows out; trans-zeatin and its riboside rise in the node and the bud | Visible outgrowth at 16 days; cytokinins sig. higher at 8 days (figure) | zhang2021-ipt, Fig 5 (B; cv. LJ43, second pruning in July) |
 
 ---
 
@@ -268,6 +274,9 @@ lignin / toughness: low --------------> high
 - **tang2023**: Tang, J., et al. (2023). Uncovering the complex regulatory network of spring bud sprouting in tea plants: Insights from metabolic, hormonal, and oxidative stress pathways. *Frontiers in Plant Science*, *14*, 1263606. https://doi.org/10.3389/fpls.2023.1263606
 - **liu2023**: Liu, Y., et al. (2023). Combined QTL mapping, GWAS and transcriptomic analysis revealed a candidate gene associated with the timing of spring bud flush in tea plant (*Camellia sinensis*). *Horticulture Research*, *10*(9), uhad149. https://doi.org/10.1093/hr/uhad149
 - **okano1996**: Okano, K., Matsuo, K., Hirose, D., & Tatsumi, J. (1996). Photosynthesis and productive structure of mature tea (*Camellia sinensis* L.) bush during growth of the first flush. *Japanese Journal of Crop Science*, *65*(1), 108–113. https://doi.org/10.1626/jcs.65.108
+- **hu2024-photo**: Hu, G., Li, X., Yang, J., Yuan, Q., Yang, S., Fu, W., Zhang, X., Li, Y., Shen, Z., & Jiang, J. (2024). Effects of photoperiod and light quality on germination and growth of *Camellia sinensis* 'HuangKui'. *Plants*, *13*(13), 1782. https://doi.org/10.3390/plants13131782
+- **zhang2021-ipt**: Zhang, L., Li, M., Yan, P., Fu, J., Zhang, L., Li, X., & Han, W. (2021). A novel adenylate isopentenyltransferase 5 regulates shoot branching via the ATTTA motif in *Camellia sinensis*. *BMC Plant Biology*, *21*(1), 521. https://doi.org/10.1186/s12870-021-03254-5
+- **pathiranage2019**: see harvest.md.
 - **fu2024**: Fu, M., et al. (2024). Visualization of metabolite distribution based on matrix-assisted laser desorption/ionization–mass spectrometry imaging of tea seedlings (*Camellia sinensis*). *Horticulture Research*, *11*(10), uhae218. https://doi.org/10.1093/hr/uhae218
 - **wang2022**, **zhang2020**, **chy2022**: see leaf-structure.md.
 - **wu2025**, **niu2025**: see shade.md.

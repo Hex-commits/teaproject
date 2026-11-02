@@ -9,8 +9,8 @@ Method:
     1. relevance.csv weights how strongly each detailed effect node drives an outcome
        (taste thresholds, odour activity, reconstitution tests).
     2. Each detailed cause → node link is multiplied by that node's outcome weight.
-       A cause in the 'pest' category (a pest or disease) also counts as itself: its own
-       weights (e.g. blister blight → pest pressure) enter as a direct path.
+       A pest or disease, and a brewing addition with its own weights (milk), also counts as
+       itself: its own weights (e.g. blister blight → pest pressure) enter as a direct path.
     3. Paths into one cause–outcome cell are merged separately by direction,
        pos = 1 − Π(1 − x) for x > 0 and neg likewise, and the cell is pos − neg,
        rounded half-away-from-zero to the 0.25 grid. Opposing paths both ≥ 0.25 are flagged '*' (offsetting).
@@ -65,11 +65,14 @@ def weakest(markers):
     return max(plain, key=WEAKNESS.get) if plain else ""
 
 
-def self_edges(edges, nodes):
-    """Return identity links (cause → itself, +1) for causes that are pests or diseases."""
-    causes = sorted({e["cause"] for e in edges if nodes[e["cause"]]["category"] == "pest"})
+def self_edges(edges, nodes, weights):
+    """Return identity links (cause → itself, +1) for pests, diseases and brewing additions with own weights."""
+    pests = {e["cause"] for e in edges if nodes[e["cause"]]["category"] == "pest"}
+    additions = {w["node"] for w in weights if nodes[w["node"]]["category"] == "brewing"}
+    self_basis = {c: "The pest or disease itself" for c in pests}
+    self_basis.update({c: "The addition itself" for c in additions})
     return [{"cause": c, "effect": c, "value": "1.0", "marker": "", "tier": "D", "chain": "—",
-             "source": "definition", "basis": "The pest or disease itself"} for c in causes]
+             "source": "definition", "basis": self_basis[c]} for c in sorted(self_basis)]
 
 
 def propagate(edges, weights, nodes):
@@ -83,7 +86,7 @@ def propagate(edges, weights, nodes):
     for w in weights:
         by_node[w["node"]].append(w)
     paths = defaultdict(list)
-    for e in edges + self_edges(edges, nodes):
+    for e in edges + self_edges(edges, nodes, weights):
         post_harvest = nodes[e["cause"]]["category"] in POST_HARVEST
         for w in by_node.get(e["effect"], []):
             if post_harvest and w["outcome"] in grower:

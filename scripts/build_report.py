@@ -193,6 +193,8 @@ def cup_level(nodes, edges, outcomes, weights, keys):
                                  "docs": docs, "paths": sorted(paths, key=lambda p: -abs(p["x"]))}
     compounds = {}
     for w in weights:
+        if nodes[w["node"]]["category"] == "brewing":
+            continue
         compounds.setdefault(w["outcome"], []).append({
             "n": w["node"], "nl": short_label(nodes[w["node"]]["label"]), "w": float(w["weight"]), "m": w["marker"],
             "tier": w["tier"], "src": w["source"], "basis": w["basis"]})

@@ -47,12 +47,18 @@ theaflavins,brightness,0.75,,A,zhu2022-fe §3.5,Theaflavin index (10TFRB) vs liq
 theaflavins,astringency,0.5,?,C,li2023-six §3 (citing Okinda 2006),Theaflavin digallate is astringent and adds 'strength' / briskness (claim)
 thearubigins,brightness,-0.5,~,B,zhu2022-fe Eq. 11,More thearubigins → lower liquor lightness (TRs = 60.0 − 0.568 L)
 theabrownins,brightness,-0.75,,A,zhu2022-fe §3.5 & Eq. 12,"Theaflavin index negatively correlated with theabrownins and total liquor colour (R² > 0.7): dull, dark liquor"
-theanine,stimulant,0,±,A,payne2025 Table 3 vs dodd2015,Theanine alone (≥50 mg) sped choice reaction time (SMD −0.35) in payne2025; at tea-like doses (50 mg theanine + 75 mg caffeine) theanine cancelled caffeine's attention and mood gains (dodd2015)
-theanine,calm,0.25,?,B,payne2025 Discussion; unno2025; dashwood2025,Relaxation and sleep evidence inconclusive; resting alpha waves up at 50–200 mg; stress relief claimed at ≥100 mg/day and CE/TA ratio < 3
-caffeine,calm,-0.25,?,C,unno2025 §1 (citing animal and clinical work),Caffeine counteracts theanine's stress-reducing effect (claim behind the CE/TA ratio)
+theanine,stimulant,0,±,A,payne2025 Table 3; matyus2025 Fig 2 vs dodd2015; baba2021 Table 4,"Theanine alone (≥50 mg) sped choice reaction time (SMD −0.35, payne2025) and visual reaction time (−15 ms; simple reaction time and Stroop n.s.; matyus2025); at tea-like doses (50 mg theanine + 75 mg caffeine) theanine cancelled caffeine's attention and mood gains (dodd2015); a single 100 mg dose showed no gain beyond the baseline gap (baba2021)"
+theanine,calm,0.25,~,B,hidese2019 Table 2; yoto2012 Fig 2–4; unno2018-matcha Fig 4; payne2025 Discussion; dashwood2025,"200 mg a day for 4 weeks: anxiety, depression and sleep scores improved within the theanine period, but not significantly vs placebo except sleep latency (hidese2019); 200 mg blunted the blood-pressure rise under a mental task and lowered tension-anxiety (yoto2012, n = 14); low-ratio matcha lowered anxiety vs a high-ratio matcha (unno2018-matcha, n = 39); relaxation and sleep evidence inconclusive (payne2025)"
+caffeine,calm,-0.25,~,B,unno2017-lcgt Fig 2; unno2017-eld Fig 1; unno2025 §1,"Green tea with a third of the caffeine lowered salivary α-amylase 73.9 → 64.7 U/mL (−12 %) and improved sleep reports in middle-aged adults (unno2017-lcgt); morning α-amylase fell in elderly drinkers (unno2017-eld, n = 10); caffeine counteracts theanine (claim behind the CE/TA ratio, unno2025)"
 egcg,calm,-0.25,?,C,unno2025 §1,EGCG counteracts theanine and arginine (claim behind the CE/TA ratio)
-polyphenols,iron_absorption,-1.0,,A,delimont2017 Table 4,"Black tea with a meal: iron absorption 18.2 → 7.1 % (150 mL) and 19.7 → 5.6 % (300 mL), −61 to −72 %; other single-meal studies −20 % to −90 %"
+polyphenols,iron_absorption,-1.0,,A,delimont2017 Table 4; buerkli2022 Fig 2,"Black tea with a meal: iron absorption 18.2 → 7.1 % (150 mL) and 19.7 → 5.6 % (300 mL), −61 to −72 %; other single-meal studies −20 % to −90 % (delimont2017); a black-tea-based polyphenol supplement cut fractional absorption 5.21 → 3.01 % (−42 %, stable isotopes, buerkli2022)"
 total_catechins,iron_absorption,-0.5,±,A,delimont2017 Table 5,"Green tea with a meal: 12.1 → 8.9 %, n.s. (−26 %)"
 thearubigins,iron_absorption,-1.0,~,D,delimont2017 Table 4 (inference),Black-tea tannins are mostly oxidised polymers (thearubigins); black tea inhibits iron absorption at least as much as green tea
 aged_aroma,aged_note,1.0,,D,definition,Same thing
 theabrownins,astringency,-0.25,?,C,wang2023-pe §3.2 citing Chen 2022,Theabrownins negatively associated with bitterness and astringency; give the mellow taste (claim)
+milk,astringency,-0.5,~,B,yang2022-mt Fig 1; alshabib2020 Fig 5; xu2023-tfw Fig 6; wijegunawardhana2024 §4.3,More milk per tea: less astringency (panel); casein and whey proteins bind catechins and theaflavins (binding studies); casein–theaflavin complexes (review citing Brown & Wright 1963)
+milk,bitterness,-0.5,~,B,"yang2022-mt Fig 1, Fig 5",Bitterness rose as the tea share rose (tea : milk 4 : 1 → 1 : 4); milk's L-cysteine masked bitterness
+milk,sweetness,0.5,~,B,yang2022-mt Fig 3d,Lighter (more milk) milk teas were sweeter (r = 0.52) and better liked (r = 0.54)
+glutathione,umami,0.25,~,B,lu2022-kok Fig 4,Added at 40 µg/mL (×4–6 the 6–10 µg/mL of a 1:50 green-tea infusion): kokumi (thickness) and umami up
+glutathione,astringency,0.25,~,B,lu2022-kok Fig 4,The same addition also raised astringency
+glutathione,bitterness,0.25,~,B,lu2022-kok Fig 4,The same addition also raised bitterness

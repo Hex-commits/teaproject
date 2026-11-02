@@ -17,7 +17,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend. N
 | ST4 | Years of storage, raw pu-erh and white tea → amino acids, polyphenols ↓; caffeine ≈; liquor darkens | **Moderate** (amino acids −37 % in 6 yr) | Young raw pu-erh is harsh; aged raw pu-erh is mellow and sweet, but only after an awkward middle phase |
 | ST5 | Years of storage, ripe pu-erh → polyphenols ×0.57, thearubigins ×2.8; bitterness 2.5 → 1.2 | **Moderate** | Ripe pu-erh keeps softening for 10–15 years, then loses umami |
 | ST6 | Ageing → floral terpenes ↓, woody / stale "aged" aroma ↑ | **Strong** (linalool −62 %; aged note recombined from 18 compounds) | Fresh-floral turns into woody, herbal, camphor, "stale" (chen xiang); prized in pu-erh, a fault in green tea |
-| ST7 | Green tea on the shelf → catechins ×0.40–0.45 in a year; warmth adds only a little; green colour kept only frozen | **Strong** (time) / **weak** (temperature) | Green tea stales within months even sealed; the fridge slows it less than expected |
+| ST7 | Green tea on the shelf → catechins fall within the first 90 days (size only as a range across samples); warmth adds only a little; green colour kept only frozen | **Strong** (time) / **weak** (temperature) | Green tea stales within months even sealed; the fridge slows it less than expected |
 | ST8 | Containers, pressing, light | Mostly qualitative | Pottery kept Liupao brighter than glass; loose Fu tea had 56 % more golden-flower fungus than pressed; UV-C mimicked ageing in 8 h |
 
 ---
@@ -163,10 +163,10 @@ Source: xu2025-raw, Table 2 (one producer and origin, Wenshan; stored locally; t
 
 | Link | Magnitude | Conditions | Source |
 |---|---|---|---|
-| 360 days in sealed foil → total catechins | 187 → **85** mg/g at 4 °C (×0.45); 187 → **74** mg/g at 25 °C (×0.40); most of the loss in the first 90 days; caffeine and C unchanged | Lu'an Guapian | li2024-hs, §3 |
+| 360 days in sealed foil → total catechins | Significant fall in the first 90 days at 4 °C and 25 °C (figure). The paper gives only the range across all stored samples, 187 to 85 mg/g at 4 °C and 187 to 74 mg/g at 25 °C, not the mean change; caffeine and C stable by the authors' reading | Lu'an Guapian | li2024-hs, Fig 2 |
 | 12 months at −20 °C vs ~25 °C vs 40 °C | Only frozen tea kept its **emerald colour**, tender aroma and fresh taste. Amino acids 3.18 vs 3.11 / 3.15 %, water extract 40.8 vs 38.4 %: small differences. EC, ECG and GCG lower when warm; EGCG not (6.68 / 6.81 / 6.96 %) | 20 panellists | zhao2024-gt |
 
-**What it means:** green tea loses its catechins within months even when sealed, and warmth adds only a little extra loss. The colour, a quarter of the green-tea grading score, holds only in the freezer. **Caveat:** li2024-hs gives ranges from figures, and a 55–60 % catechin loss in sealed foil is larger than the older literature suggests; treat it as tier B.
+**What it means:** green tea loses its catechins within months even when sealed, and warmth adds only a little extra loss. The colour, a quarter of the green-tea grading score, holds only in the freezer. **Caveat:** li2024-hs reports the spread of all its samples, not a start-to-end change. An earlier version of this file read that spread as a 55–60 % loss in a year; the size of the mean loss is shown only in a figure, so the matrix now scores it −0.5 (~, tier B).
 
 **Tier:** B.
 

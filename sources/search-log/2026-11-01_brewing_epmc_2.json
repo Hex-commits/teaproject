@@ -1,0 +1,256 @@
+{
+ "cold_brew_tea": [
+  {
+   "doi": "10.3390/foods15203661",
+   "pmcid": "PMC13703727",
+   "title": "An Integrated Framework for Green Tea Infusion Chemical Characterization: Process Optimization, PCA-Based Chemometric Evaluation, and Untargeted Metabolomic Profiling.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/foods12132611",
+   "pmcid": "PMC10340592",
+   "title": "Extraction Efficiency and Alpha-Glucosidase Inhibitory Activities of Green Tea Catechins by Different Infusion Methods.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/pathogens9090763",
+   "pmcid": "PMC7558711",
+   "title": "In Vitro Growth- and Encystation-Inhibitory Efficacies of Matcha Green Tea and Epigallocatechin Gallate Against <i>Acanthameoba Castellanii</i>.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Pathogens (Basel, Switzerland)"
+  }
+ ],
+ "infusion_number": [
+  {
+   "doi": "10.1016/j.heliyon.2025.e42651",
+   "pmcid": "PMC11908554",
+   "title": "Let's have another cup of green tea!",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1111/1750-3841.71082",
+   "pmcid": "PMC13147319",
+   "title": "Three Successive Infusions: Scientific Insights Into a Traditional Green Tea Drinking Custom.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of food science"
+  },
+  {
+   "doi": "10.3390/foods14132313",
+   "pmcid": "PMC12248710",
+   "title": "Determination of L-Theanine and Caffeine Contents in Tea Infusions with Different Fermentation Degrees and Brewing Conditions Using the Chromatographic Method.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102758",
+   "pmcid": "PMC12281027",
+   "title": "Effect of hydrogen carbonate in brewing water on the aroma of tea infusions.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1002/fsn3.3782",
+   "pmcid": "PMC10804100",
+   "title": "Characterization of phenolic components of black teas of different origins and the effect of brewing duration on quality properties.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food science & nutrition"
+  }
+ ],
+ "temp_extraction": [
+  {
+   "doi": "10.1007/s11947-018-2199-x",
+   "pmcid": "PMC6394324",
+   "title": "Pulsed Electric Field as an Alternative Pre-treatment for Drying to Enhance Polyphenol Extraction from Fresh Tea Leaves.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 29,
+   "venue": "Food and bioprocess technology"
+  }
+ ],
+ "yixing": [
+  {
+   "doi": "10.3390/foods15142477",
+   "pmcid": "PMC13408923",
+   "title": "Zisha Ceramics Modulate Metal-Ion Cycling and Volatile Aroma Evolution During Sauce-Flavor Baijiu Aging.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ma18081804",
+   "pmcid": "PMC12029109",
+   "title": "Assessing the Potential of Lateritic Clayey Soils for Road Infrastructure in Tropical Regions.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Materials (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1080/22221751.2025.2528536",
+   "pmcid": "PMC12272670",
+   "title": "Clinical features of a fatal case of acute encephalitis associated with a novel influenza H3N2 recombinant virus possessing human-origin H7N9 internal genes: a descriptive study.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 2,
+   "venue": "Emerging microbes & infections"
+  },
+  {
+   "doi": "10.3389/fmicb.2026.1782552",
+   "pmcid": "PMC13006217",
+   "title": "Integrated analysis of MALDI-TOF MS and whole-genome sequencing for subtyping &lt;i&gt;Salmonella&lt;/i&gt;.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.1186/s12913-026-14926-z",
+   "pmcid": "PMC13474955",
+   "title": "Data-driven network diagnostics for optimizing POCUS management: an actionable hospital analytical approach.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "BMC health services research"
+  },
+  {
+   "doi": "10.12688/wellcomeopenres.22868.1",
+   "pmcid": "PMC11413557",
+   "title": "The genome sequence of the Purple Clay moth, &lt;i&gt;Diarsia brunnea&lt;/i&gt; (Denis &amp; Schifferm\u00fcller) 1775.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Wellcome open research"
+  },
+  {
+   "doi": "10.3389/fpubh.2026.1891236",
+   "pmcid": "PMC13503573",
+   "title": "Component-specific effects of PM&lt;sub&gt;2.5&lt;/sub&gt; on endoscopically identified erosive gastric mucosal lesions: a time-series study in Yixing, China.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in public health"
+  },
+  {
+   "doi": "10.1177/03000605251404769",
+   "pmcid": "PMC12705972",
+   "title": "Comparison of flow diverter devices and endovascular coiling to treat intracranial aneurysms with an incorporated branch: A retrospective cohort study.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "The Journal of international medical research"
+  },
+  {
+   "doi": "10.3389/fcimb.2026.1777911",
+   "pmcid": "PMC13066312",
+   "title": "Genomic similarity to quantitatively evaluate the reassortment potential of H7N9 with other subtypes of avian influenza viruses.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in cellular and infection microbiology"
+  },
+  {
+   "doi": "10.3390/bios15110707",
+   "pmcid": "PMC12650137",
+   "title": "Double-Layer Simplified Complex Interval Neural Network Stacking for Blood Glucose Prediction of Continuous Glucose Monitoring System.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Biosensors"
+  },
+  {
+   "doi": "10.3390/ani15010077",
+   "pmcid": "PMC11718898",
+   "title": "Whole-Genome Sequencing Reveals the Progress of Genetic Breeding in <i>Eriocheir sinensis</i>.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Animals : an open access journal from MDPI"
+  },
+  {
+   "doi": "10.1186/s12884-025-08162-2",
+   "pmcid": "PMC12506368",
+   "title": "Prediction of preeclampsia by evaluating the RI of placental second villi in the third trimester with HR-Flow ultrasound.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "BMC pregnancy and childbirth"
+  },
+  {
+   "doi": "10.1371/journal.pone.0317784",
+   "pmcid": "PMC11753657",
+   "title": "How telepresence and perceived enjoyment mediate the relationship between interaction quality and continuance intention: Evidence from China Zisha-ware Digital Museum.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.2147/jmdh.s486270",
+   "pmcid": "PMC11911817",
+   "title": "Knowledge, Attitude, and Practice Towards Rehabilitation in Patients with Breast Cancer: A Cross-Sectional Study.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 2,
+   "venue": "Journal of multidisciplinary healthcare"
+  },
+  {
+   "doi": "10.3390/plants13050669",
+   "pmcid": "PMC10933942",
+   "title": "Influence of Various Tea Utensils on Sensory and Chemical Quality of Different Teas.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "teapot": [
+  {
+   "doi": "10.1038/s41598-026-54430-2",
+   "pmcid": "PMC13462970",
+   "title": "Effects of brewing conditions on the sensory and chemical properties of Turkish black tea and their interrelationships.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/plants13050669",
+   "pmcid": "PMC10933942",
+   "title": "Influence of Various Tea Utensils on Sensory and Chemical Quality of Different Teas.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "vessel_material": []
+}

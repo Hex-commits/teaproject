@@ -1,0 +1,736 @@
+{
+ "nitrogen_title": [
+  {
+   "doi": "10.1111/pbi.70491",
+   "pmcid": "PMC13140199",
+   "title": "Foliar Application of Nano-Selenium Enhances Tea Quality and Selenium Biofortification by Promoting Theanine Synthesis and Nitrogen Metabolism.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Plant biotechnology journal"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1852312",
+   "pmcid": "PMC13395992",
+   "title": "Metagenomic insights into rhizosphere microbial communities and functional gene profiles associated with the responses of tea yield and quality to nitrogen-zinc co-fertilization.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/foods13132091",
+   "pmcid": "PMC11241149",
+   "title": "Comprehensive Analysis of the Yield and Leaf Quality of Fresh Tea (<i>Camellia sinensis</i> cv. Jin Xuan) under Different Nitrogen Fertilization Levels.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2024.1450999",
+   "pmcid": "PMC11446107",
+   "title": "Arbuscular mycorrhizal fungi enhance nitrogen assimilation and drought adaptability in tea plants by promoting amino acid accumulation.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2022.e10179",
+   "pmcid": "PMC9404259",
+   "title": "Influence of clone and nitrogen application level on quality of green tea in some selected tea (<i>Camellia sinensis</i> (L.)O. Kuntze) in Southwest Ethiopia.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1093/hr/uhac267",
+   "pmcid": "PMC9909507",
+   "title": "Theanine, a tea-plant-specific non-proteinogenic amino acid, is involved in the regulation of lateral root development in response to nitrogen status.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1038/s41598-020-63835-6",
+   "pmcid": "PMC7176667",
+   "title": "Transcriptional regulation of amino acid metabolism in response to nitrogen deficiency and nitrogen forms in tea plant root (Camellia sinensis L.).",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 58,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1038/s41438-020-0290-8",
+   "pmcid": "PMC7192918",
+   "title": "Integrative transcriptome, proteome, and microRNA analysis reveals the effects of nitrogen sufficiency and deficiency conditions on theanine metabolism in the tea plant (<i>Camellia sinensis</i>).",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 51,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.3390/plants9091218",
+   "pmcid": "PMC7569990",
+   "title": "Transcriptome-Wide Analysis of Nitrogen-Regulated Genes in Tea Plant (<i>Camellia sinensis</i> L. O. Kuntze) and Characterization of Amino Acid Transporter <i>CsCAT9.1</i>.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/plants12010122",
+   "pmcid": "PMC9824488",
+   "title": "Effects of Long-Term Use of Organic Fertilizer with Different Dosages on Soil Improvement, Nitrogen Transformation, Tea Yield and Quality in Acidified Tea Plantations.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/ijms241914538",
+   "pmcid": "PMC10572165",
+   "title": "Analysis of Functional Single-Nucleotide Polymorphisms (SNPs) and Leaf Quality in Tea Collection under Nitrogen-Deficient Conditions.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/molecules24030415",
+   "pmcid": "PMC6385162",
+   "title": "Characteristics of Free Amino Acids (the Quality Chemical Components of Tea) under Spatial Heterogeneity of Different Nitrogen Forms in Tea (<i>Camellia sinensis</i>) Plants.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/metabo11030146",
+   "pmcid": "PMC8000315",
+   "title": "Effects of Long-Term Nitrogen Fertilization on the Formation of Metabolites Related to Tea Quality in Subtropical China.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Metabolites"
+  },
+  {
+   "doi": "10.3389/fpls.2021.756433",
+   "pmcid": "PMC8636729",
+   "title": "Accumulation of Amino Acids and Flavonoids in Young Tea Shoots Is Highly Correlated With Carbon and Nitrogen Metabolism in Roots and Mature Leaves.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fmicb.2019.02521",
+   "pmcid": "PMC6839139",
+   "title": "Changes in the Biotransformation of Green Tea Catechins Induced by Different Carbon and Nitrogen Sources in <i>Aspergillus niger</i> RAF106.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "Frontiers in microbiology"
+  }
+ ],
+ "blister_title": [
+  {
+   "doi": "10.3389/fpls.2026.1885792",
+   "pmcid": "PMC13486230",
+   "title": "Integrated transcriptomic and metabolomic analyses reveal the regulatory network of alkaloid metabolism in blister blight-infected tea plants.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1916713",
+   "pmcid": "PMC13503560",
+   "title": "From plant disease to protective agent: tea blister blight aqueous extract restore copper-induced oxidative and inflammatory damage in zebrafish model.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1186/s12870-025-06996-8",
+   "pmcid": "PMC12317584",
+   "title": "Analysis of thaumatin-like protein (TLP) gene family in tea plant revealed that CsTLP8 contributes to tea blister blight resistance.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.101077",
+   "pmcid": "PMC10788223",
+   "title": "Effect of blister blight disease caused by <i>Exobasidium</i> on tea quality.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/ijms241210225",
+   "pmcid": "PMC10298858",
+   "title": "Field Control Effect and Initial Mechanism: A Study of Isobavachalcone against Blister Blight Disease.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/ijms23031292",
+   "pmcid": "PMC8836084",
+   "title": "Genome-Wide Characterization and Expression Analysis of Pathogenesis-Related 1 (<i>PR-1</i>) Gene Family in Tea Plant (<i>Camellia sinensis</i> (L.) O. Kuntze) in Response to Blister-Blight Disease Stress.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 30,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1038/srep30412",
+   "pmcid": "PMC4964330",
+   "title": "Transcriptome Analysis Reveals Candidate Genes involved in Blister Blight defense in Tea (Camellia sinensis (L) Kuntze).",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 55,
+   "venue": "Scientific reports"
+  }
+ ],
+ "frost_title": [],
+ "dormancy_title": [
+  {
+   "doi": "10.1186/s12870-026-08817-y",
+   "pmcid": "PMC13359426",
+   "title": "CsDRMH3 in tea plant (Camellia sinensis): functional study on mediating caffeine biosynthesis in relation to bud dormancy status.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1747538",
+   "pmcid": "PMC12903278",
+   "title": "Quantifying the effects of cultivation mode and sprouting stage on tea bud morphology and chemical quality.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1738399",
+   "pmcid": "PMC13158194",
+   "title": "PacBio full-length transcriptome and WGCNA reveal varietal co-expression networks and regulatory dynamics during tea plant (&lt;i&gt;Camellia sinensis&lt;/i&gt;) bud dormancy.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1186/s12870-023-04221-y",
+   "pmcid": "PMC10116778",
+   "title": "Comprehensive analysis and expression profiles of the AP2/ERF gene family during spring bud break in tea plant (Camellia sinensis).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1263606",
+   "pmcid": "PMC10627156",
+   "title": "Uncovering the complex regulatory network of spring bud sprouting in tea plants: insights from metabolic, hormonal, and oxidative stress pathways.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2021.753086",
+   "pmcid": "PMC8553938",
+   "title": "Foliar N Application on Tea Plant at Its Dormancy Stage Increases the N Concentration of Mature Leaves and Improves the Quality and Yield of Spring Tea.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/ijms232415711",
+   "pmcid": "PMC9779283",
+   "title": "A Tea Plant (<i>Camellia sinensis</i>) <i>FLOWERING LOCUS C-like</i> Gene, <i>CsFLC1</i>, Is Correlated to Bud Dormancy and Triggers Early Flowering in <i>Arabidopsis</i>.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "International journal of molecular sciences"
+  }
+ ],
+ "plucking_title": [
+  {
+   "doi": "10.3390/s25237204",
+   "pmcid": "PMC12694440",
+   "title": "Bulk Tea Shoot Detection and Profiling Method for Tea Plucking Machines Using an RGB-D Camera.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Sensors (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1211279",
+   "pmcid": "PMC10598852",
+   "title": "Continuous identification of the tea shoot tip and accurate positioning of picking points for a harvesting from standard plantations.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2022.962391",
+   "pmcid": "PMC9414667",
+   "title": "Identification and picking point positioning of tender tea shoots based on MR3P-TS model.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/insects11060338",
+   "pmcid": "PMC7348997",
+   "title": "Susceptibility of Selected Tea Shoots to Oviposition by <i>Empoasca onukii</i> (Hemiptera: Cicadellidae) and Feasibility of Egg Removal with Harvesting.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Insects"
+  }
+ ],
+ "sa_resist": [
+  {
+   "doi": "10.3389/fpls.2026.1952868",
+   "pmcid": "PMC13716769",
+   "title": "Density-dependent olfactory responses of &lt;i&gt;Ectropis obliqua&lt;/i&gt; to tea plant volatiles induced by &lt;i&gt;Empoasca pirisuga&lt;/i&gt;.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/biom16101447",
+   "pmcid": "PMC13702587",
+   "title": "Phytohormone Crosstalk Under Elevated CO&lt;sub&gt;2&lt;/sub&gt;: Linking Sugar Signaling, Stress Resilience, and Metabolic Quality in Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Biomolecules"
+  },
+  {
+   "doi": "10.3390/plants15030491",
+   "pmcid": "PMC12899875",
+   "title": "Utilizing Tea Plant Synomones to Attract &lt;i&gt;Encarsia smithi&lt;/i&gt; for Suppressing &lt;i&gt;Aleurocanthus spiniferus&lt;/i&gt; in Tea Plantations.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1093/hr/uhaf009",
+   "pmcid": "PMC11908824",
+   "title": "UGT74B5-mediated glucosylation at &lt;i&gt;ortho&lt;/i&gt; hydroxyl groups of benzoic acid derivatives regulating plant immunity to anthracnose in tea plants.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.3390/foods13101548",
+   "pmcid": "PMC11121314",
+   "title": "Tea Quality of the Mysterious \"Dahongpao Mother Tree\" (<i>Camellia sinensis</i>).",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/plants13010100",
+   "pmcid": "PMC10780744",
+   "title": "Analysis of the Genetic Diversity in Tea Plant Germplasm in Fujian Province Based on Restriction Site-Associated DNA Sequencing.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/plants10020282",
+   "pmcid": "PMC7912924",
+   "title": "Transformation of Salicylic Acid and Its Distribution in Tea Plants (<i>Camellia sinensis</i>) at the Tissue and Subcellular Levels.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12870-023-04651-8",
+   "pmcid": "PMC10712147",
+   "title": "Transcriptomic and metabolomic analyses reveals keys genes and metabolic pathways in tea (Camellia sinensis) against six-spotted spider mite (Eotetranychus Sexmaculatus).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.1093/hr/uhae362",
+   "pmcid": "PMC11891476",
+   "title": "Genome-wide association study of salicylic acid provides genetic insights for tea plant selective breeding.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1093/hr/uhac144",
+   "pmcid": "PMC9463459",
+   "title": "Enhanced volatile emissions and anti-herbivore functions mediated by the synergism between jasmonic acid and salicylic acid pathways in tea plants.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 23,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1038/s41598-018-37424-7",
+   "pmcid": "PMC6349920",
+   "title": "A Disease Resistance Elicitor Laminarin Enhances Tea Defense against a Piercing Herbivore Empoasca (Matsumurasca) onukii Matsuda.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 26,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1093/plphys/kiab569",
+   "pmcid": "PMC8896648",
+   "title": "Salicylic acid carboxyl glucosyltransferase UGT87E7 regulates disease resistance in Camellia sinensis.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 58,
+   "venue": "Plant physiology"
+  },
+  {
+   "doi": "10.1038/s41438-019-0208-5",
+   "pmcid": "PMC6856355",
+   "title": "Duplication and transcriptional divergence of three Kunitz protease inhibitor genes that modulate insect and pathogen defenses in tea plant (<i>Camellia sinensis</i>).",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.3389/fpls.2019.01096",
+   "pmcid": "PMC6751461",
+   "title": "Identification of Regulatory Networks of MicroRNAs and Their Targets in Response to <i>Colletotrichum gloeosporioides</i> in Tea Plant (<i>Camellia sinensis</i> L.).",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 41,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/molecules24020362",
+   "pmcid": "PMC6359712",
+   "title": "Methyl Salicylate Enhances Flavonoid Biosynthesis in Tea Leaves by Stimulating the Phenylpropanoid Pathway.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 50,
+   "venue": "Molecules (Basel, Switzerland)"
+  }
+ ],
+ "wax_tea": [
+  {
+   "doi": "10.1016/j.fochx.2025.103347",
+   "pmcid": "PMC12719175",
+   "title": "Characterization of volatiles in tea leaf cuticular wax during white tea processing across distinct climatic regions.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods12102011",
+   "pmcid": "PMC10217411",
+   "title": "Genome-Wide Investigation and Functional Analysis Reveal That <i>CsKCS3</i> and <i>CsKCS18</i> Are Required for Tea Cuticle Wax Formation.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2019.01705",
+   "pmcid": "PMC6978701",
+   "title": "Defensive Responses of Tea Plants (<i>Camellia sinensis</i>) Against Tea Green Leafhopper Attack: A Multi-Omics Study.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 78,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fpls.2020.00420",
+   "pmcid": "PMC7239270",
+   "title": "A Proposed Method for Simultaneous Measurement of Cuticular Transpiration From Different Leaf Surfaces in <i>Camellia sinensis</i>.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 13,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41598-018-33344-8",
+   "pmcid": "PMC6175935",
+   "title": "Tender leaf and fully-expanded leaf exhibited distinct cuticle structure and wax lipid composition in Camellia sinensis cv Fuyun 6.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 29,
+   "venue": "Scientific reports"
+  }
+ ],
+ "leaftemp_tea": [
+  {
+   "doi": "10.1038/s41598-021-82454-3",
+   "pmcid": "PMC7854609",
+   "title": "Ecophysiological traits differentially modulate secondary metabolite accumulation and antioxidant properties of tea plant [Camellia sinensis (L.) O. Kuntze].",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Scientific reports"
+  }
+ ],
+ "carb_reserve": [
+  {
+   "doi": "10.1111/pbi.70491",
+   "pmcid": "PMC13140199",
+   "title": "Foliar Application of Nano-Selenium Enhances Tea Quality and Selenium Biofortification by Promoting Theanine Synthesis and Nitrogen Metabolism.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Plant biotechnology journal"
+  },
+  {
+   "doi": "10.1371/journal.pone.0297686",
+   "pmcid": "PMC10954143",
+   "title": "External aluminium supply regulates photosynthesis and carbon partitioning in the Al-accumulating tropical shrub Melastoma malabathricum.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "PloS one"
+  }
+ ],
+ "glutathione_taste": [
+  {
+   "doi": "10.3389/fpls.2026.1938406",
+   "pmcid": "PMC13561936",
+   "title": "Roasting-driven flavor reconstruction in Wuyi Rougui tea: a dual mechanism of pectin-mediated thickening and metabolite remodeling.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/foods14071284",
+   "pmcid": "PMC11989215",
+   "title": "Improvement of Summer Green Tea Quality Through an Integrated Shaking and Piling Process.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102234",
+   "pmcid": "PMC11833447",
+   "title": "Quantitative descriptive analysis, non-targeted metabolomics and molecular docking reveal the dynamic aging and taste formation mechanism in raw Pu-erh tea during the storage.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 15,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100943",
+   "pmcid": "PMC10740047",
+   "title": "Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.103755",
+   "pmcid": "PMC13000720",
+   "title": "Decoding long-term aging of ripened Pu-erh tea: sensory equilibrium, metabolic pathways, and chemical markers.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 3,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/molecules27175677",
+   "pmcid": "PMC9458127",
+   "title": "Sensory-Guided Identification and Characterization of Kokumi-Tasting Compounds in Green Tea (<i>Camellia sinensis</i> L.).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1873674",
+   "pmcid": "PMC13344118",
+   "title": "Cultivar-specific responses to organic selenium treatment in tea plants: insights into selenium metabolism and quality traits.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1735183",
+   "pmcid": "PMC12854071",
+   "title": "Non-volatile metabolomics analysis of heating withering method for processing white tea from Longjing 43 tea variety by UHPLC-Q-TOF/MS.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/plants12213707",
+   "pmcid": "PMC10648715",
+   "title": "Decoding the Chemical Signatures and Sensory Profiles of Enshi Yulu: Insights from Diverse Tea Cultivars.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.jare.2025.10.078",
+   "pmcid": "PMC13453879",
+   "title": "New insights into optimal storage conditions for raw Pu-erh tea: modulating post-fermentation flavor via microbial metabolism under controlled water activity.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Journal of advanced research"
+  },
+  {
+   "doi": "10.3390/foods11152289",
+   "pmcid": "PMC9368528",
+   "title": "Molecular Link in Flavonoid and Amino Acid Biosynthesis Contributes to the Flavor of Changqing Tea in Different Seasons.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/metabo15020074",
+   "pmcid": "PMC11857630",
+   "title": "Effect of Four Different Initial Drying Temperatures on Biochemical Profile and Volatilome of Black Tea.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Metabolites"
+  },
+  {
+   "doi": "10.1016/j.fochx.2024.101342",
+   "pmcid": "PMC11043817",
+   "title": "Study on flavor quality formation in green and yellow tea processing by means of UPLC-MS approach.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 6,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fpls.2023.1235687",
+   "pmcid": "PMC10538532",
+   "title": "Analysis of the effect of different withering methods on tea quality based on transcriptomics and metabolomics.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3389/fnut.2022.1017693",
+   "pmcid": "PMC9558131",
+   "title": "Unpruning improvement the quality of tea through increasing the levels of amino acids and reducing contents of flavonoids and caffeine.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in nutrition"
+  }
+ ],
+ "maintenance_leaf": [
+  {
+   "doi": "10.5511/plantbiotechnology.25.0109a",
+   "pmcid": "PMC12622896",
+   "title": "Damage in old leaves of shade-treated tea trees induced by high light after shade removal and shoot harvest.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Plant biotechnology (Tokyo, Japan)"
+  },
+  {
+   "doi": "10.1186/s13007-026-01518-5",
+   "pmcid": "PMC13107895",
+   "title": "Coleaf, an image recognition-driven approach facilitates the genome-wide association study with tea leaf morphology.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Plant methods"
+  },
+  {
+   "doi": "10.1093/hr/uhaf261",
+   "pmcid": "PMC12861478",
+   "title": "Amino acid transporter CsBAT links GABA accumulation to flavonoid metabolism in &lt;i&gt;Camellia sinensis&lt;/i&gt;.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1093/hr/uhad028",
+   "pmcid": "PMC10117433",
+   "title": "Tea plant (<i>Camellia sinensis</i>) lipid metabolism pathway modulated by tea field microbe (<i>Colletotrichum camelliae</i>) to promote disease.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1186/s12870-017-1111-6",
+   "pmcid": "PMC5644128",
+   "title": "Lipidomics analysis unravels the effect of nitrogen fertilization on lipid metabolism in tea plant (Camellia sinensis L.).",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 74,
+   "venue": "BMC plant biology"
+  }
+ ],
+ "chl_ab": [
+  {
+   "doi": "10.3389/fpls.2023.1114988",
+   "pmcid": "PMC9931901",
+   "title": "Effect of shading on physiological attributes and comparative transcriptome analysis of <i>Camellia sinensis</i> cultivar reveals tolerance mechanisms to low temperatures.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/plants13020207",
+   "pmcid": "PMC10820999",
+   "title": "Influence of Organic and Inorganic Fertilizers on Tea Growth and Quality and Soil Properties of Tea Orchards' Top Rhizosphere Soil.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.jare.2023.12.017",
+   "pmcid": "PMC11674787",
+   "title": "The light-harvesting chlorophyll a/b-binding proteins of photosystem II family members are responsible for temperature sensitivity and leaf color phenotype in albino tea plant.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 17,
+   "venue": "Journal of advanced research"
+  }
+ ]
+}

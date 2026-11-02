@@ -13,6 +13,7 @@ Correlation chains built from the papers in `sources/downloads/`. Every link nam
 | [terroir.md](terroir.md) | Terroir: soil pH and fertility, soil sickness, soil-building practices, altitude, UV-B, ancient gardens (with a wine comparison) |
 | [fungal-disease.md](fungal-disease.md) | Fungal disease: blister blight and small leaf spot (young shoot, field); anthracnose and grey blight (mature leaf, lab); weather and garden practice |
 | [water.md](water.md) | Brewing water: hardness, alkalinity, minerals and iron; catechin loss, browning, haze and film, aroma optimum, consumer panels |
+| [brewing.md](brewing.md) | Brewing beyond water: water temperature, steep time, leaf-to-water ratio, re-steeping, cold brew, tea bags and pour order, teapot material (steel, porcelain, tin, purple clay), milk |
 | [cultivar.md](cultivar.md) | Cultivar and genetics: Assam vs China type, albino and yellow cultivars, purple tea, caffeine-free relatives, cultivar spread in the cup |
 | [harvest.md](harvest.md) | Harvest decisions: spring vs summer vs autumn, first pickings, plucking standard and stems, hand vs machine, plucking interval, ancient trees and unpruned bushes |
 | [processing.md](processing.md) | Processing: withering degree and light, oxidation extent and temperature (theaflavins, thearubigins, theabrownins), fixing and drying |
@@ -86,7 +87,7 @@ Numbers marked **(derived)** were calculated by me from values the paper reports
 20. **Sweeter because less bitter, a third time.** Fermented and aged pu-erh is tasted as clearly sweeter although sugars move inconsistently, like blister-blight tea and tap-water green tea (storage.md ST2; fungal-disease.md FG3; water.md WA6). (Tier D)
 21. **Oolong tossing copies the leafhopper.** Both wound the leaf, raise jasmonic acid (×10.7 in oolong) and release (E)-nerolidol, α-farnesene and indole; Oriental Beauty combines the two (bug-bitten.md; tea-types.md OOLONG1). (Tier A/C)
 22. **Heat after fixing costs umami in every type.** Black-tea drying removes 45 % of the theanine, oolong roasting 52–81 %; a high-theanine shaded or albino leaf keeps its advantage only as green or white tea (processing.md PR5; tea-types.md OOLONG2; shade.md; cultivar.md CV2). (Tier A/D)
-23. **Fixing decides what survives.** Green, yellow and dark tea are fixed before oxidation and keep their catechins; black tea is fixed last and loses 96 % of them (tea-types.md SIX1, BLACK1). (Tier A)
+23. **Fixing decides what survives.** Green, yellow and dark tea are fixed before oxidation and keep their catechins; black tea is fixed last and loses most of them, 96 % in Assam CTC tea (tea-types.md SIX1, BLACK1). (Tier A)
 24. **"Duck Shit" smells of honey.** Ya Shi Xiang's top volatile is hotrienol (22.8 %), the honey compound that leafhopper bites induce in Oriental Beauty (famous-teas.md FAMOUS3; bug-bitten.md B2). (Tier A/C)
 25. **Famous teas are levers with names.** Gyokuro and matcha are shade (theanine ×4.8 in authentic matcha), Anji Bai Cha is an albino cultivar, Oriental Beauty is leafhopper feeding, Laocong Shuixian is tree age, Dong Ding and Da Hong Pao are roasting (famous-teas.md). (Tier A/C)
 

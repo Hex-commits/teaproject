@@ -1,0 +1,579 @@
+{
+ "thea_caf_rct": [
+  {
+   "doi": "10.3389/fnut.2026.1922819",
+   "pmcid": "PMC13587617",
+   "title": "Effects of L-theanine on cognition, mood and sleep: evidence from human trials.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1017/s0007114525104169",
+   "pmcid": "PMC12491391",
+   "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "The British journal of nutrition"
+  },
+  {
+   "doi": "10.1080/15502783.2025.2564238",
+   "pmcid": "PMC12456047",
+   "title": "Performance-enhancing effects of caffeine and L-Theanine among Iranian elite wrestlers: a focus on cognitive and specific physical performance.",
+   "year": "2025",
+   "lic": "cc by-nc",
+   "cites": 4,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.3389/fnut.2025.1751673",
+   "pmcid": "PMC12884062",
+   "title": "Acute effects of combined and isolated caffeine and theanine supplementation on physical and cognitive performance in competitive athletes: a randomized, double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fnint.2025.1745274",
+   "pmcid": "PMC12894388",
+   "title": "Kiperin Mind Focus supplement mitigates chronic stress-induced neuroinflammation and molecular dysregulation and improves stress-related affective and exploratory behaviors in rats.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in integrative neuroscience"
+  },
+  {
+   "doi": "10.1038/s41598-020-70037-7",
+   "pmcid": "PMC7403383",
+   "title": "Effects of L-theanine-caffeine combination on sustained attention and inhibitory control among children with ADHD: a proof-of-concept neuroimaging RCT.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 28,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3390/nu16172907",
+   "pmcid": "PMC11397442",
+   "title": "Matcha Does Not Affect Electroencephalography during Sleep but May Enhance Mental Well-Being: A Randomized Placebo-Controlled Clinical Trial.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1080/15502783.2023.2267536",
+   "pmcid": "PMC10566444",
+   "title": "Effect of single or combined caffeine and L-Theanine supplementation on shooting and cognitive performance in elite curling athletes: a double-blind, placebo-controlled study.",
+   "year": "2023",
+   "lic": "cc by-nc",
+   "cites": 14,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1007/s00213-015-3895-0",
+   "pmcid": "PMC4480845",
+   "title": "A double-blind, placebo-controlled study evaluating the effects of caffeine and L-theanine both alone and in combination on cerebral blood flow, cognition and mood.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 65,
+   "venue": "Psychopharmacology"
+  },
+  {
+   "doi": "10.1186/1880-6805-31-28",
+   "pmcid": "PMC3518171",
+   "title": "Effects of L-theanine or caffeine intake on changes in blood pressure under physical and psychological stresses.",
+   "year": "2012",
+   "lic": "cc by",
+   "cites": 64,
+   "venue": "Journal of physiological anthropology"
+  },
+  {
+   "doi": "10.2196/16362",
+   "pmcid": "PMC6996754",
+   "title": "Factors Associated With Trial Completion and Adherence in App-Based N-of-1 Trials: Protocol for a Randomized Trial Evaluating Study Duration, Notification Level, and Meaningful Engagement in the Brain Boost Study.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "JMIR research protocols"
+  }
+ ],
+ "tea_acute": [
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3390/jcm14217710",
+   "pmcid": "PMC12609247",
+   "title": "Promising, but Not Completely Conclusive-The Effect of l-Theanine on Cognitive Performance Based on the Systematic Review and Meta-Analysis of Randomized Placebo-Controlled Clinical Trials.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Journal of clinical medicine"
+  },
+  {
+   "doi": "10.3389/fnrgo.2023.1136362",
+   "pmcid": "PMC10790935",
+   "title": "Acute effects of (-)-gallocatechin gallate-rich green tea extract on the cerebral hemodynamic response of the prefrontal cortex in healthy humans.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Frontiers in neuroergonomics"
+  },
+  {
+   "doi": "10.1080/15502783.2023.2211958",
+   "pmcid": "PMC10173796",
+   "title": "Effects of a ready-to-drink thermogenic beverage on resting energy expenditure, hemodynamic function, and subjective outcomes.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.3390/nu17172849",
+   "pmcid": "PMC12430597",
+   "title": "Effects of Raspberry Leaf Tea Polyphenols on Postprandial Glucose and Insulin Responses in Healthy Adults.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3389/fnut.2022.935001",
+   "pmcid": "PMC9355406",
+   "title": "A Combination of Green Tea, Rhodiola, Magnesium, and B Vitamins Increases Electroencephalogram Theta Activity During Attentional Task Performance Under Conditions of Induced Social Stress.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1089/jmf.2020.4803",
+   "pmcid": "PMC8080935",
+   "title": "Effects of l-Theanine on Cognitive Function in Middle-Aged and Older Subjects: A Randomized Placebo-Controlled Study.",
+   "year": "2021",
+   "lic": "cc by-nc",
+   "cites": 28,
+   "venue": "Journal of medicinal food"
+  },
+  {
+   "doi": "10.3390/sports8100132",
+   "pmcid": "PMC7600984",
+   "title": "Effects of a Multi-Ingredient Preworkout Supplement Versus Caffeine on Energy Expenditure and Feelings of Fatigue during Low-Intensity Treadmill Exercise in College-Aged Males.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Sports (Basel, Switzerland)"
+  },
+  {
+   "doi": null,
+   "pmcid": "PMC5677327",
+   "title": "A comparative study of the effect of green tea and sour tea on blood pressure and lipid profile in healthy adult men.",
+   "year": "2017",
+   "lic": "cc by-nc",
+   "cites": 28,
+   "venue": "ARYA atherosclerosis"
+  },
+  {
+   "doi": "10.1186/s12970-015-0105-8",
+   "pmcid": "PMC4660661",
+   "title": "Acute effectiveness of a \"fat-loss\" product on substrate utilization, perception of hunger, mood state and rate of perceived exertion at rest and during exercise.",
+   "year": "2015",
+   "lic": "cc by",
+   "cites": 25,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1186/2008-2231-20-39",
+   "pmcid": "PMC3555773",
+   "title": "The effect of Camellia Sinensis (green tea) mouthwash on plaque-induced gingivitis: a single-blinded randomized controlled clinical trial.",
+   "year": "2012",
+   "lic": "cc by",
+   "cites": 24,
+   "venue": "Daru : journal of Faculty of Pharmacy, Tehran University of Medical Sciences"
+  }
+ ],
+ "thea_stress": [
+  {
+   "doi": "10.3389/fnut.2026.1922819",
+   "pmcid": "PMC13587617",
+   "title": "Effects of L-theanine on cognition, mood and sleep: evidence from human trials.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1080/15502783.2026.2740227",
+   "pmcid": "PMC13644447",
+   "title": "Modulating stress and sleep through a multi-compound dietary supplement: a randomized, double-blind, placebo-controlled trial.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Journal of the International Society of Sports Nutrition"
+  },
+  {
+   "doi": "10.1017/s0007114525104169",
+   "pmcid": "PMC12491391",
+   "title": "High-dose L-theanine-caffeine combination improves neurobehavioural and neurophysiological measures of selective attention in acutely sleep-deprived young adults: a double-blind, placebo-controlled crossover study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "The British journal of nutrition"
+  },
+  {
+   "doi": "10.1093/nutrit/nuaf054",
+   "pmcid": "PMC12422004",
+   "title": "Effects of Tea (Camellia sinensis) or its Bioactive Compounds l-Theanine or l-Theanine plus Caffeine on Cognition, Sleep, and Mood in Healthy Participants: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 5,
+   "venue": "Nutrition reviews"
+  },
+  {
+   "doi": "10.1007/s40120-024-00624-7",
+   "pmcid": "PMC11263523",
+   "title": "Safety and Efficacy of AlphaWave<sup>\u00ae</sup> L-Theanine Supplementation for 28\u00a0Days in Healthy Adults with Moderate Stress: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 11,
+   "venue": "Neurology and therapy"
+  },
+  {
+   "doi": "10.3390/biomedicines13071656",
+   "pmcid": "PMC12292568",
+   "title": "The Impact of Green Tea and Its Bioactive Compounds on Mood Disorder Symptomology and Brain Derived Neurotrophic Factor: A Systematic Review of Randomized Controlled Trials.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Biomedicines"
+  },
+  {
+   "doi": "10.3389/fnut.2026.1925871",
+   "pmcid": "PMC13595566",
+   "title": "A CE/TA-stratified systematic review and evidence map of matcha and green tea bioactives in endocrine stress regulation: testosterone, cortisol, and the T:C ratio.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.20463/pan.2024.0034",
+   "pmcid": "PMC11811612",
+   "title": "Effects of supplement L-theanine on cognitive anxiety, salivary alpha-amylase, and cortisol in archery competition.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "Physical activity and nutrition"
+  },
+  {
+   "doi": "10.1038/s41598-024-58661-z",
+   "pmcid": "PMC10997602",
+   "title": "Effect of a nutraceutical combination on sleep quality among people with impaired sleep: a randomised, placebo-controlled trial.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/nu16172907",
+   "pmcid": "PMC11397442",
+   "title": "Matcha Does Not Affect Electroencephalography during Sleep but May Enhance Mental Well-Being: A Randomized Placebo-Controlled Clinical Trial.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1211321",
+   "pmcid": "PMC10469327",
+   "title": "Assessing brain function in stressed healthy individuals following the use of a combination of green tea, Rhodiola, magnesium, and B vitamins: an fMRI study.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3390/nu14091863",
+   "pmcid": "PMC9102162",
+   "title": "Effect of a Combination of Magnesium, B Vitamins, Rhodiola, and Green Tea (L-Theanine) on Chronically Stressed Healthy Individuals-A Randomized, Placebo-Controlled Study.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 22,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3389/fnut.2024.1419978",
+   "pmcid": "PMC11215043",
+   "title": "Dietary supplementation with Lactium and L-theanine alleviates sleep disturbance in adults: a double-blind, randomized, placebo-controlled clinical study.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1007/s40120-021-00284-x",
+   "pmcid": "PMC8475422",
+   "title": "A Randomized, Triple-Blind, Placebo-Controlled, Crossover Study to Investigate the Efficacy of a Single Dose of AlphaWave<sup>\u00ae</sup> L-Theanine on Stress in a Healthy Adult Population.",
+   "year": "2021",
+   "lic": "cc by-nc",
+   "cites": 16,
+   "venue": "Neurology and therapy"
+  }
+ ],
+ "lowcaf_tea": [
+  {
+   "doi": "10.3389/fnut.2026.1925871",
+   "pmcid": "PMC13595566",
+   "title": "A CE/TA-stratified systematic review and evidence map of matcha and green tea bioactives in endocrine stress regulation: testosterone, cortisol, and the T:C ratio.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fmed.2026.1813454",
+   "pmcid": "PMC13290547",
+   "title": "Oral whole-leaf matcha partially attenuates UV-induced dermoepidermal disruption and collagen phenotype alterations in a rat model of repeated photoaging.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in medicine"
+  },
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3390/ijms262110631",
+   "pmcid": "PMC12609458",
+   "title": "Natural Products in Alzheimer's Disease: A Systematic Review of Clinical Trials and Underlying Molecular Mechanisms.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3290/j.ohpd.c_2268",
+   "pmcid": "PMC12427095",
+   "title": "Does Daily Intake of Matcha Tea Enhance The Periodontal Health of Patients With Localised Gingivitis: A Control Study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Oral health & preventive dentistry"
+  },
+  {
+   "doi": "10.1002/fsn3.71856",
+   "pmcid": "PMC13135109",
+   "title": "Dietary Polyphenols in Non-Communicable Chronic Diseases: Neuro-Enteric Mechanisms, Multi-Omics Biomarkers and Translational Opportunities.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Food science & nutrition"
+  },
+  {
+   "doi": "10.2196/63078",
+   "pmcid": "PMC11668982",
+   "title": "Feasibility and Efficacy of a Novel Mindfulness App Used With Matcha Green Tea in Generally Healthy Adults: Randomized Controlled Trial.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "JMIR mHealth and uHealth"
+  },
+  {
+   "doi": "10.3389/fnins.2024.1419181",
+   "pmcid": "PMC11224469",
+   "title": "<i>Ad libitum</i> caffeine consumption, cognitive performance, and sleep in special forces soldiers during a 96-h combat exercise.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in neuroscience"
+  },
+  {
+   "doi": "10.1186/s12937-023-00859-4",
+   "pmcid": "PMC10320999",
+   "title": "Matcha green tea beverage moderates fatigue and supports resistance training-induced adaptation.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Nutrition journal"
+  },
+  {
+   "doi": "10.3390/molecules29194553",
+   "pmcid": "PMC11477503",
+   "title": "Stress-Relieving Effects of Green Tea Depend on the Ratio of Its Special Ingredients and the Infusion Conditions.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1007/s11130-022-00998-9",
+   "pmcid": "PMC9362463",
+   "title": "A Prospective Non-Randomized Open-Label Comparative Study of The Effects of Matcha Tea on Overweight and Obese Individuals: A Pilot Observational Study.",
+   "year": "2022",
+   "lic": null,
+   "cites": 11,
+   "venue": "Plant foods for human nutrition (Dordrecht, Netherlands)"
+  },
+  {
+   "doi": "10.1016/j.crfs.2022.11.015",
+   "pmcid": "PMC9792400",
+   "title": "The therapeutic potential of matcha tea: A critical review on human and animal studies.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 22,
+   "venue": "Current research in food science"
+  },
+  {
+   "doi": "10.3164/jcbn.17-6",
+   "pmcid": "PMC5703787",
+   "title": "Ingestion of green tea with lowered caffeine improves sleep quality of the elderly via suppression of stress.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 27,
+   "venue": "Journal of clinical biochemistry and nutrition"
+  },
+  {
+   "doi": "10.3390/nu10101468",
+   "pmcid": "PMC6213777",
+   "title": "Stress-Reducing Function of Matcha Green Tea in Animal Experiments and Clinical Trials.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 49,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2019.e01653",
+   "pmcid": "PMC6512570",
+   "title": "Stress-reducing effect of cookies containing matcha green tea: essential ratio among theanine, arginine, caffeine and epigallocatechin gallate.",
+   "year": "2019",
+   "lic": "cc by-nc-nd",
+   "cites": 23,
+   "venue": "Heliyon"
+  }
+ ],
+ "caffeine_tea_sleep": [
+  {
+   "doi": "10.1186/s40795-026-01312-5",
+   "pmcid": "PMC13245018",
+   "title": "Caffeine intake from different dietary sources and its association with sleep quality in employed adults.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "BMC nutrition"
+  },
+  {
+   "doi": "10.1093/sleepadvances/zpag031",
+   "pmcid": "PMC13106951",
+   "title": "The effect of caffeinated beverage consumption on the relationship between sleep quality and major adverse cardiovascular events: Sleep Heart Health Study.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Sleep advances : a journal of the Sleep Research Society"
+  },
+  {
+   "doi": "10.7759/cureus.81117",
+   "pmcid": "PMC12019889",
+   "title": "Prevalence and Risk Factors of Hypertension Among Adults in Ernakulam District, Kerala: A Cross-Sectional Study.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Cureus"
+  },
+  {
+   "doi": "10.3390/nu16010131",
+   "pmcid": "PMC10780846",
+   "title": "The Association between Caffeine Consumption from Coffee and Tea and Sleep Health in Male and Female Older Adults: A Cross-Sectional Study.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1371/journal.pone.0309287",
+   "pmcid": "PMC11364242",
+   "title": "Effect of matcha green tea on cognitive functions and sleep quality in older adults with cognitive decline: A randomized controlled study over 12 months.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.3390/nu14081661",
+   "pmcid": "PMC9029267",
+   "title": "Caffeine Intake among Undergraduate Students: Sex Differences, Sources, Motivations, and Associations with Smoking Status and Self-Reported Sleep Quality.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 38,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.1097/ico.0000000000002979",
+   "pmcid": "PMC9797200",
+   "title": "The Relationship Between Caffeine Intake and Dry Eye Disease.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Cornea"
+  },
+  {
+   "doi": "10.3164/jcbn.17-6",
+   "pmcid": "PMC5703787",
+   "title": "Ingestion of green tea with lowered caffeine improves sleep quality of the elderly via suppression of stress.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 27,
+   "venue": "Journal of clinical biochemistry and nutrition"
+  },
+  {
+   "doi": "10.3390/nu9070777",
+   "pmcid": "PMC5537891",
+   "title": "Reduced Stress and Improved Sleep Quality Caused by Green Tea Are Associated with a Reduced Caffeine Content.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 51,
+   "venue": "Nutrients"
+  }
+ ]
+}

@@ -1,0 +1,686 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="jfds71082" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Food Sci</journal-id><journal-id journal-id-type="iso-abbrev">J Food Sci</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0014052</journal-id><journal-id journal-id-type="publisher-id">JFDS</journal-id><journal-title-group><journal-title>Journal of Food Science</journal-title></journal-title-group><issn pub-type="ppub">0022-1147</issn><issn pub-type="epub">1750-3841</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13147319</article-id><article-id pub-id-type="pmcid-ver">PMC13147319.1</article-id><article-id pub-id-type="pmcaid">13147319</article-id><article-id pub-id-type="pmcaiid">13147319</article-id><article-id pub-id-type="pmid">42089331</article-id><article-id pub-id-type="doi">10.1111/1750-3841.71082</article-id><article-id pub-id-type="publisher-id">JFDS71082</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>ORIGINAL ARTICLE</subject><subj-group subj-group-type="heading"><subject>Food Chemistry</subject></subj-group></subj-group></article-categories><title-group><article-title>Three Successive Infusions: Scientific Insights Into a Traditional Green Tea Drinking Custom</article-title></title-group><contrib-group><contrib id="jfds71082-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xiaoying</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0055-7322</contrib-id><xref rid="jfds71082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jfds71082-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="jfds71082-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>zhang@bio.uminho.pt</email></address></contrib><contrib id="jfds71082-cr-0002" contrib-type="author"><name name-style="western"><surname>Yusuf</surname><given-names initials="A">Anas</given-names></name><xref rid="jfds71082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jfds71082-cr-0003" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="M">Man</given-names></name><xref rid="jfds71082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jfds71082-cr-0004" contrib-type="author"><name name-style="western"><surname>Isah</surname><given-names initials="MB">Murtala Bindawa</given-names></name><xref rid="jfds71082-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jfds71082-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib></contrib-group><aff id="jfds71082-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Chinese‐German Joint Institute for Natural Product Research, Shaanxi International Cooperation Demonstration Base</named-content>
+<institution>Shaanxi University of Technology</institution>
+<city>Hanzhong</city>
+<country country="CN">China</country>
+</aff><aff id="jfds71082-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Centre of Molecular and Environmental Biology (CBMA), Department of Biology</named-content>
+<institution>University of Minho, Campus de Gualtar</institution>
+<city>Braga</city>
+<country country="PT">Portugal</country>
+</aff><aff id="jfds71082-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biomedical Sciences, Ontario Veterinary College</named-content>
+<institution>University of Guelph</institution>
+<city>Guelph</city>
+<country country="CA">Canada</country>
+</aff><aff id="jfds71082-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Biochemistry</named-content>
+<institution>Umaru Musa Yar'adua University</institution>
+<city>Katsina</city>
+<country country="NG">Nigeria</country>
+</aff><pub-date pub-type="epub"><day>06</day><month>5</month><year>2026</year></pub-date><pub-date pub-type="ppub"><month>5</month><year>2026</year></pub-date><volume>91</volume><issue-id pub-id-type="pmc-issue-id">513091</issue-id><elocation-id>e71082</elocation-id><history><date date-type="rev-recd"><day>01</day><month>4</month><year>2026</year></date><date date-type="received"><day>02</day><month>12</month><year>2025</year></date><date date-type="accepted"><day>12</day><month>4</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>06</day><month>05</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>07</day><month>05</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-05-09 11:25:16.820"><day>09</day><month>05</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Journal of Food Science</italic> published by Wiley Periodicals LLC on behalf of Institute of Food Technologists.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="JFDS-91-0.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:JFDS-91-0.pdf"/><abstract><title>ABSTRACT</title><p>This study examines the scientific basis of a traditional multi‐infusion tea‐brewing practice common in Asia by evaluating compositional changes, antioxidant capacity, and sensory attributes across successive green tea infusions. Using UPLC‐MS, GC‐IMS, and elemental profiling, we characterized how repeated extractions alter key tea constituents. Although flavonoids, polyphenols, polysaccharides, and amino acids remained detectable across all infusions, the concentrations of major bioactive compounds including gallic acid, its esters, and L‐theanine declined progressively from the first to the third infusion (GT1–GT3), corresponding with reduced in vivo radical‐scavenging activity. Changes in volatile profiles and sensory evaluation further indicated noticeable shifts in flavor and taste with each infusion. Pearson correlation analysis revealed that most quantified compounds were positively associated with puckery, bitter, and acidic attributes, and negatively associated with sweetness and freshness. Variable Importance in Projection (VIP) analysis identified L‐lysine, L‐tyrosine, epicatechin, myricetin, theophylline, quercetin, and epigallocatechin as key contributors to sensory perception. These findings demonstrate that multiple infusions diversify flavor characteristics while modulating the bioactive profile of green tea, offering insights relevant to product development and consumer brewing practices.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="jfds71082-kwd-0001">antioxidant capacity</kwd><kwd id="jfds71082-kwd-0002">bioactive compounds</kwd><kwd id="jfds71082-kwd-0003">brewing times</kwd><kwd id="jfds71082-kwd-0004">green tea</kwd><kwd id="jfds71082-kwd-0005">tea drinking customs</kwd><kwd id="jfds71082-kwd-0006">tea flavors</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Talent Initiative Project</institution></institution-wrap>
+</funding-source><award-id>X20240142</award-id></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="14"/><word-count count="9470"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>May 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.7.6 mode:remove_FC converted:06.05.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="jfds71082-sec-0020"><label>1</label><title>Introduction</title><p>Tea, the infusion product of various parts of the plant <italic toggle="yes">Camellia sinensis</italic>, is the most consumed beverage in the world, second only to water (Venditti et al. <xref rid="jfds71082-bib-0045" ref-type="bibr">2010</xref>). There has been an increase in tea production and tea consumption has grown by 3.5% each year over the past decade, reaching an estimated volume of approximately 6.4 million tons in 2021 (FAO <xref rid="jfds71082-bib-0016" ref-type="bibr">2022</xref>). For over 3000 years, tea has stood as a cultural hallmark in China. Its spread across the globe gave rise to various tea drinking customs and the emergence of well‐recognized terminologies such as Chinese tea culture, Japanese tea culture, British tea culture and others, to capture the uniqueness of tea drinking patterns. In addition, the preferred type of tea and preparation methods also vary across countries. In China, green tea is highly favored, with a traditional preparation method that involves infusing the leaves in hot water for short durations, followed by multiple reinfusions. This practice, known as Gong Fu Cha, is not merely cultural—it modulates the flavor, aroma, and chemical profile of the beverage, and has deep roots in Chinese tea culture and cherished for generations (d'Abbs <xref rid="jfds71082-bib-0013" ref-type="bibr">2019</xref>). Over time, Gong Fu Cha has transcended borders, spreading to neighboring countries like Japan and gaining popularity among the American population (Hendren <xref rid="jfds71082-bib-0019" ref-type="bibr">2012</xref>). On the other hand, in most other countries, including the United Kingdom, Ireland, and Canada, black tea, prepared with boiling water and typically complemented with milk and sugar, is predominantly favored (Venditti et al. <xref rid="jfds71082-bib-0045" ref-type="bibr">2010</xref>; Xiao et al. <xref rid="jfds71082-bib-0051" ref-type="bibr">2023</xref>).</p><p>Beyond being a recreational drink, scientific evidence supports the health benefits of drinking tea. Human studies indicate that tea consumption is inversely associated with the risk of developing diabetes mellitus, and its complications (Martin et al. <xref rid="jfds71082-bib-0031" ref-type="bibr">2017</xref>; Meng et al. <xref rid="jfds71082-bib-0032" ref-type="bibr">2019</xref>; Asbaghi et al. <xref rid="jfds71082-bib-0003" ref-type="bibr">2020</xref>). Tea has also demonstrated beneficial effects in managing nonalcoholic liver disease (Tang et al. <xref rid="jfds71082-bib-0044" ref-type="bibr">2021</xref>) and is associated with a decreased risk of breast cancer in women (M. Zhang et al. <xref rid="jfds71082-bib-0061" ref-type="bibr">2006</xref>). The health benefits of tea consumption are attributable to active ingredients belonging to mainly polyphenol, flavonoid and carbohydrate chemical classes (Xiao et al. <xref rid="jfds71082-bib-0050" ref-type="bibr">2011</xref>; Tan et al. <xref rid="jfds71082-bib-0043" ref-type="bibr">2017</xref>; Koláčková et al. <xref rid="jfds71082-bib-0027" ref-type="bibr">2020</xref>). More specifically, (‐)‐epicatechin (EC), (‐)‐epicatechin gallate (ECG), (‐)‐epigallocatechin (EGC), and (‐)‐epigallocatechin gallate (EGCG) (Cabrera et al. <xref rid="jfds71082-bib-0004" ref-type="bibr">2003</xref>; Dai et al. <xref rid="jfds71082-bib-0011" ref-type="bibr">2017</xref>), known for their strong antioxidant properties, have received considerable research attention. These compounds demonstrated the potential to manage human ailments associated with reactive oxygen species (ROS), such as inflammatory diseases and reproductive problems (Roychoudhury et al. <xref rid="jfds71082-bib-0038" ref-type="bibr">2017</xref>). In addition to radical scavenging activities, tea extracts have been shown to activate nuclear factor erythroid 2–related factor 2 (NRF2) signaling and induce the production of antioxidant defenses (Li et al. <xref rid="jfds71082-bib-0029" ref-type="bibr">2016</xref>), relevant for managing cardiovascular diseases, neurodegenerative disorders, and pulmonary diseases (Forman and Zhang <xref rid="jfds71082-bib-0017" ref-type="bibr">2021</xref>). Tea also contains other beneficial compounds including fluoride, caffeine, and essential minerals and nutritious trace minerals (Cabrera et al. <xref rid="jfds71082-bib-0004" ref-type="bibr">2003</xref>). Green tea may be regarded as a functional food and a nutraceutical to be a recommended supplement for lifestyle related diseases (Chacko et al. <xref rid="jfds71082-bib-0006" ref-type="bibr">2010</xref>).</p><p>Tea‐drinking culture holds importance at many levels in the tea value chain. Tea contains nonvolatile and volatile compounds derived from precursors including carotenoids, lipids, and glycosides. The compositions and proportions of these compounds confer varying pleasant aromas to tea (Ho et al. <xref rid="jfds71082-bib-0020" ref-type="bibr">2015</xref>). Tea flavor has garnered significant interest from food chemists, with preservation of aroma being a routine measure of tea quality. Various aroma classifications and their characteristic volatile compounds have been reported, including woody, floral, flowery, and fruity aromas attributed to carotenoids; fresh and greenish aromas attributed to lipid derivatives; and sweet, smoky, coffee‐like, green, and chestnut odors attributed to glycosides and products of the Maillard reaction (Ho et al. <xref rid="jfds71082-bib-0020" ref-type="bibr">2015</xref>; Wang et al. <xref rid="jfds71082-bib-0047" ref-type="bibr">2022</xref>). On the other hand, nonvolatile compounds in tea, such as carbohydrates, polyphenols, alkaloids, amino acids, and organic acids, contribute to the sweet and bitter tastes of tea popular among tea drinkers (Wang et al. <xref rid="jfds71082-bib-0047" ref-type="bibr">2022</xref>). Therefore, understanding these diverse chemical compositions is essential for appreciating the multifaceted sensory experience of tea, a quality that tea consumers valued. However, it should be noted that the aroma of this delicate beverage is significantly influenced by the brewing method employed during its preparation.</p><p>Brewing, fundamentally, is the process of dissolving soluble components from tea leaves into a solvent, typically water. This process is highly variable, influenced by a range of techniques employed across cultures and for different tea varieties. These different preparation methods significantly impact the taste and phytoconstituents of the final tea product. Previous studies have shown that factors including temperature, time and water/tea material ratio affect the phytoconstituents and sensory properties of green tea (Sharpe et al. <xref rid="jfds71082-bib-0041" ref-type="bibr">2016</xref>; Liu et al. <xref rid="jfds71082-bib-0030" ref-type="bibr">2018</xref>; Cao et al. <xref rid="jfds71082-bib-0005" ref-type="bibr">2021</xref>), Furthermore, key parameters like steeping duration and agitation significantly affect the efficiency and selectivity of compounds extraction (Chong and Nyam <xref rid="jfds71082-bib-0009" ref-type="bibr">2022</xref>; Winiarska‐Mieczan and Baranowska‐Wójcik <xref rid="jfds71082-bib-0048" ref-type="bibr">2024</xref>). For instance, elevated water temperatures generally facilitate the extraction of a broader spectrum of compounds, including both desirable flavor compounds and less desirable bitter components, whereas shorter steeping times may result in a lighter infusion with a higher concentration of volatile aromatics (Chen et al. <xref rid="jfds71082-bib-0007" ref-type="bibr">2022</xref>; Lee and Chambers <xref rid="jfds71082-bib-0028" ref-type="bibr">2009</xref>). Different tea types often require specific brewing protocols to optimize their unique characteristics. Green teas are frequently brewed at lower temperatures to preserve their delicate flavors and minimize the extraction of excessive tannins, which can impart bitterness (Kılıç et al. <xref rid="jfds71082-bib-0025" ref-type="bibr">2017</xref>). Traditional brewing methods, like the Gong Fu Cha and the precise techniques of the Japanese tea ceremony, highlight the cultural importance and sophisticated understanding of how brewing parameters can be manipulated to achieve specific sensory outcomes.</p><p>In China, it is culturally known that the different stages of green tea brewing process present different flavors and tastes. Moreover, scientific evidence suggests that the level of mineral and trace elements in tea prepared via this popular preparation method varies across successive infusions (Xiao et al. <xref rid="jfds71082-bib-0051" ref-type="bibr">2023</xref>). However, the effects of multiple infusions on phytoconstituents, organoleptic properties and antioxidant activities of tea infusions has not been explored. Empirical evidence and clinical trials have proven the safety of multiple and sustained tea‐drinking behaviors. Coupled to the aforementioned beneficial phytoconstituents in tea, the multiple brewing method of preparing tea may be a good way to add value to tea products, especially in preventing related diseases among the general populace. The practice of multiple tea infusions is deeply rooted in the culture of Chinese and other East Asian countries, with a focus on enhancing drinking comfort. While it is evident that multiple infusions offer advantages such as resource optimization and optimal tea utilization, the scientific validity and potential health benefits underlying this practice remain unclear. This study aimed to explain whether the traditional “three successive infusions” tea drinking habit has scientific rationality and potential health benefits by investigating the phytochemical, antioxidant, and sensory properties throughout the preparation process. Such understanding is important and meaningful in exploring the value of tea products and promoting rational tea consumption for better health benefits.</p></sec><sec id="jfds71082-sec-0030"><label>2</label><title>Materials and Methods</title><sec id="jfds71082-sec-0040"><label>2.1</label><title>Preparation of Tea Infusions and Extracts</title><p>Freshly processed Hanzhong “Xianhao” green tea leaves with particle size of about 180–250 µM were purchased from Xiaoli Tea Shop (Hanzhong, Shaanxi, China). Three successive tea infusions were prepared following the procedure illustrated in Figure <xref rid="jfds71082-fig-0001" ref-type="fig">1</xref>. Briefly, about 4 g of the tea leaves were infused with pure water (100 mL, 85°C) for 2 min. The infusion was separated from the leaves and clarified by centrifugation (1000 rpm, 4°C, 5 min) to obtain GTI1. The residual leaves were allowed to rest for 5 min before being reinfused with fresh pure water under identical conditions to generate GTI2 and GTI3, each followed by centrifugation. Each tea infusion was prepared from independent batches of tea leaves, with each batch subjected to the same infusion protocol. Unless otherwise stated, three independent replicates (<italic toggle="yes">n</italic> = 3) were prepared for each infusion.</p><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>The procedure for the preparation of the tea infusions. This preparation mimics green‐tea making in most parts of China. GTI1, GTI2, and GTI3 represent the teas obtained after the first, second, and third infusions, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="JFDS-91-0-g001.jpg"/></fig><p>To compare the traditional infusion method with standard laboratory extraction, two additional extracts were prepared: a water extract (WE) and an ethanol extract (EE). For each extract, 1 g of tea was mixed with 25 mL of either double‐distilled water or 70% ethanol and subjected to ultrasonication at 60°C for 40 min (Ultrasonic Cleaner, KunShan Ultrasonic Instruments, Jiangsu, China). To account for batch effects, all tea infusions were prepared in triplicate independently. The mixtures were then centrifuged at 8600 rpm for 5 min at 4°C, after which the supernatants were collected, filtered, and stored at −20°C until further analysis.</p></sec><sec id="jfds71082-sec-0050"><label>2.2</label><title>Ultra‐High‐Performance Liquid Chromatography‐Mass Spectrometry (UHPLC‐MS/MS) Analysis</title><p>Chromatographic separations were achieved using an ultra‐high‐performance liquid chromatograph quadrupole‐high field Orbitrap high‐resolution mass spectrometry (UHPLC‐Q‐Orbitrap‐MS/MS) equipped with a Hypersil GOLD Vanquish C18 column (25002‐052130‐V, 2.1 mm × 150 mm, 1.9 µm, Thermo Scientific, Waltham, MA, USA). Ten microliters of each sample were injected into the liquid chromatograph system. Mobile Phase A was ultrapure water containing 0.1% formic acid. Mobile Phase B was acetonitrile, and the gradient elution program was set as follows: 95%–50% (B) for 0–7 min, 50%–5% (B) for 7–9 min, and 5% (B) held for 9–10 min, at a flow rate of 0.5 mL/min at a column temperature of 35°C. Data acquisition of mass spectrometry was performed in the negative ionization mode, and the spray voltage was 3.1 kV. The flow rates of sheath gas and auxiliary gas were 45 and 10 (in arbitrary units), respectively. The capillary and auxiliary gas heater temperature were 320°C and 300°C, respectively. The S‐lens RF level was 50. Full‐scan MS and data‐dependent MS/MS (ddMS<sup>2</sup>) acquisition were performed with resolutions of 70,000 and 35,000, respectively. The top five most intense precursor ions per full scan were selected for ddMS<sup>2</sup> with an intensity threshold of 1 × 10<sup>4</sup>. Dynamic exclusion was enabled with an exclusion duration of 10 s. The normalized collision energy was 30%, and the mass scan range was mass‐to‐charge ratio (<italic toggle="yes">m</italic>/<italic toggle="yes">z</italic>) 66.7–1000 (Zeng et al. <xref rid="jfds71082-bib-0058" ref-type="bibr">2022</xref>). For each infusion replicate, analysis was performed with two technical injections, and averaged values were used for statistical analysis. Statistical comparisons were conducted using the replicates as the unit of replication.</p><p>Raw data generated from the analysis were converted to the mz/ML format using MS‐Convert (Version: 3.0.24187‐d5e931e). The data were then imported into MZmine (4.2.0) software for mass detection, chromatogram building, deconvolution, noise filtering, peak identification, peak alignment, and peak annotations using an imported spectral library. Further identification and annotation of the compounds were performed using an in‐house database, leveraging average retention time and <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> values. This process was supplemented with references from the published literatures.</p></sec><sec id="jfds71082-sec-0060"><label>2.3</label><title>Gas Chromatography‐Ion Mobility Spectroscopy</title><p>The gas chromatography‐ion mobility spectroscopy (GC‐IMS) analysis was conducted using a FlavourSpec flavor analyzer (GAS GmbH, Dortmund, Germany) equipped with an MXT‐5 column (15 m × 0.53 mm × 1 µm). The headspace incubation temperature was set at 80°C, with an incubation time of 15 min and an incubation speed of 500 rpm. The injection needle temperature was maintained at 85°C, with an injection volume of 500 µL, and high‐purity N2 was used as the carrier gas in non‐split mode. Throughout the 30‐min analysis, the chromatographic column was held at a constant temperature of 60°C. The carrier gas flow rate started at 2 mL/min for 2 min and linearly increased to 100 mL/min over 18 min, remaining constant for 10 min. For qualitative analysis, the analytical software VOCal was utilized to view the spectra and qualitative data, utilizing the built‐in NIST and IMS databases. The Reporter plug‐in was employed to compare spectral differences between samples, while the Gallery Plot plug‐in generated fingerprints of volatile compounds. In addition, the Dynamic Principal Component Analysis (PCA) plug‐in facilitated cluster analysis and generated PCA spectra of volatile compounds.</p></sec><sec id="jfds71082-sec-0070"><label>2.4</label><title>Determination of Total Polyphenol Content</title><p>The total polyphenols in the samples were determined using the Folin‐phenol colorimetry method (Chu et al. <xref rid="jfds71082-bib-0010" ref-type="bibr">2002</xref>). Gallic acid served as the standard, and a standard curve was constructed using different concentrations of gallic acid (20, 40, 60, 80, and 100 µg/mL). The absorbance was measured at 760 nm using the Epoch 2 Microplate Reader Spectrophotometer. The total polyphenol content in the sample was expressed as milligrams of Gallic Acid Equivalents per gram (mg GAE/g).</p></sec><sec id="jfds71082-sec-0080"><label>2.5</label><title>Determination of Total Polysaccharide Content</title><p>The total polysaccharide content of the samples was determined using the phenol–sulfuric acid method (Fan et al. <xref rid="jfds71082-bib-0014" ref-type="bibr">2022</xref>). Glucose served as the standard, and standard curves were generated using various concentrations of glucose solutions (20, 40, 60, 80, and 100 µg/mL). The absorbance was measured at 490 nm using the Epoch 2 Microplate Reader Spectrophotometer. The total polysaccharide content in the sample was expressed as milligrams of glucose equivalents per gram (mg GE/g).</p></sec><sec id="jfds71082-sec-0090"><label>2.6</label><title>Determination of Total Flavonoid Content</title><p>The total flavonoid content was assessed using sodium nitrite‐aluminum nitrate colorimetry (Xi et al. <xref rid="jfds71082-bib-0049" ref-type="bibr">2017</xref>). Rutin was employed as the standard, and a standard curve was created using various concentrations of rutin (0–250 µg/mL). The absorbance was measured at 510 nm using the Epoch 2 Microplate Reader Spectrophotometer. The total flavonoid content in the sample was expressed as milligrams of rutin equivalents per gram (mg RE/g).</p></sec><sec id="jfds71082-sec-0100"><label>2.7</label><title>Determination of Free Amino Acids</title><p>Amino acid content was determined with reference to the Chinese national standard GB/T 8314‐2013 “Tea‐ Determination of free amino acids content.” Tea samples (1 mL) were pipetted into a 25 mL colorimeter tube, followed by the addition of 0.5 mL of phosphate buffer pH 8.0 and 0.5 mL of a 2% ninhydrin solution. The solutions were heated in a boiling water bath for 15 min. After cooling, the volume of the samples was made up to 25 mL with water and allowed to stand for 10 min. The absorbance of the samples was measured at 570 nm using a 5 mm colorimetric cup with a reagent blank solution as a reference. Three samples of each tea preparation were analyzed in parallel and the results were expressed as (µg/mg dry weight).</p></sec><sec id="jfds71082-sec-0110"><label>2.8</label><title>Determination of Mineral and Trace Elements</title><p>To determine the mineral ion content of the sample, 100 mg of the sample was placed in a nitro boiling tube and digested by open‐vessel nitric acid digestion with 2 mL of nitric acid solution for 1 h at 95°C under atmospheric pressure. Ultrapure water was subsequently added, and the volume was adjusted to 20 mL with dd H<sub>2</sub>O. All samples were prepared in triplicate, and mineral ion content was analyzed using an inductively coupled plasma emission spectrometer (ICP‐OES; PerkinElmer Avio200, MA, USA) to identify the mineral and trace elements present in the samples.</p></sec><sec id="jfds71082-sec-0120"><label>2.9</label><title>Zebrafish Husbandry, Embryo Collection, and Determination of Antioxidant Activity</title><p>Adult wild‐type zebrafish (both male and female) were maintained under standard laboratory conditions. Embryos were obtained through natural spawning, rinsed with embryo medium E3 (5 mM NaCl, 0.17 mM KCl, 0.33 mM CaCl<sub>2</sub>, and 0.33 mM MgSO<sub>4</sub>, pH 7.5), and incubated at 28 ± 1°C. The medium was replaced, and the embryos were washed every 24 h to maintain optimal conditions. All experimental procedures were conducted in compliance with the NIH Guide for the Care and Use of Laboratory Animals (No. 8023, revised in 1996), and approved by the institutional ethical committee, Shaanxi University of Technology (2025‐04).</p><p>The antioxidant activity of tea infusions was evaluated based on their effects on paraquat‐induced oxidative stress. Zebrafish larvae at 5 days postfertilization (dpf) were incubated in E3 medium containing either 25 µM paraquat (oxidative stress group) or 25 µM paraquat supplemented with GT1, GT2, or GT3 (treatment groups) (Kim et al. <xref rid="jfds71082-bib-0026" ref-type="bibr">2022</xref>). A control group was maintained in embryo medium alone. The medium was refreshed, and larvae were washed every 24 h. At 8 dpf, ROS levels in the larvae were assessed using 10 µM 2′,7′‐dichlorofluorescein diacetate (DCFH<sub>2</sub>‐DA). The larvae were incubated with the dye for 1 h at 28 ± 1°C in the dark, followed by three washes with E3 medium to remove excess dye (Kim et al. <xref rid="jfds71082-bib-0026" ref-type="bibr">2022</xref>). Fluorescence images of all embryos were captured using an inverted phase‐contrast microscope (OLYMPUS CKX53, Tokyo, Japan). The pixel intensity of the fluorescence images, indicative of ROS levels, was quantified using ImageJ Pro Plus software (Rawak Software Inc., Stuttgart, Germany). Each treatment group consisted of four independent wells, with 15 larvae per well. Larvae within each well were considered subsamples, and statistical analyses were performed using wells as the unit of replication.</p></sec><sec id="jfds71082-sec-0130"><label>2.10</label><title>Electronic Tongue Analysis</title><p>The tea infusions were evaluated using an electronic tongue (SA402B, Insent Intelligent Sensor Technology, Inc., Japan). The electronic tongue was sampled every 1 s, with a 5‐s sample preparation time, 150 s of continuous sampling, 30 s allocated for cleaning, 10 s for return to 0, and internal and injection flows set at 260 mL/min. All analysis were conducted in technical triplicates for each infusion replicate.</p></sec><sec id="jfds71082-sec-0140"><label>2.11</label><title>Statistical Analysis</title><p>All data were presented as mean ± SD. Variations among different groups were compared using analysis of variance (ANOVA) with a significance threshold of *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, and ***<italic toggle="yes">p</italic> &lt; 0.001, conducted using GraphPad Prism software version 8 (GraphPad Software, Boston, USA), followed by Tukey's post hoc test. Partial least squares regression (PLSR) analysis was used to analyze the dynamic changes of sensory characteristics of the tea infusions with changes in chemical components using SIMCA 14.1.</p></sec></sec><sec id="jfds71082-sec-0150"><label>3</label><title>Results</title><sec id="jfds71082-sec-0160"><label>3.1</label><title>UHPLC Analysis and Quantification of TPC, TFC, TPS, and FAA Revealed Compositional Variations Across Successive Infusions</title><p>Relative abundance was used to assess the major compounds in green tea (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2</xref>). Caffeine content was significantly higher in GTI2 than in other infusions, with GTI3 showing the lowest level. The relative caffeine levels in the WE and GTI1 were similar, with no significant difference (<italic toggle="yes">p </italic>&gt; 0.05) observed between the two infusions, while the ethanolic extract had the highest caffeine level (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2A</xref>). Although there was no significant difference in the relative amount of epicatechin gallate between GTI1 and GTI2, GTI2 had a slightly higher level, while GTI3 showed the lowest content. The ethanolic extract contained the highest level of epicatechin gallate (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2B</xref>). Gallic acid content was significantly higher in GTI1 than in all other infusions and was undetectable in GTI3, suggesting it was either absent or below the detection limit (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2C</xref>).</p><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Changes in relative content of key bioactive compound levels across successive infusions of green tea. (A–G) show the relative contents of major bioactive compounds across different green tea infusions and extracts: ethanolic extract (70%) (EE), water extract (WE), and three successive green tea infusions (GTI1, GTI2, and GTI3). The compounds analyzed include: (A) caffeine, (B) epicatechin gallate, (C) gallic acid, (D) epicatechin, (E) epigallocatechin gallate, (F) epigallocatechin, and (G) L‐theanine. The data presented as mean ± SD, with different letters above bars indicating statistically significant differences (<italic toggle="yes">p</italic> &lt; 0.05) among the groups. (H) Demonstrate changes in relative content for each bioactive compound across the successive extractions. (I) and (J) are the principal component analysis (PCA) and partial least squares discriminant (PLS‐DA) plots that illustrate the clustering of samples based on compound composition, with clear separation of between the groups, indicating distinct biochemical profiles among EE, WE, and GTI samples. Quality control (QC) samples demonstrate the consistency of the UHPLC analytical process. (K) Heatmap showing normalized (auto‐scaled) intensity values of other compounds detected across the tea infusions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="JFDS-91-0-g002.jpg"/></fig><p>EC showed a decreasing trend across the infusions (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2D</xref>). Epigallocatechin gallate was significantly higher in GTI2 than in the WE, GTI1, and GTI3, while the ethanolic extract had relatively higher levels than all infusions (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2E</xref>). The relative composition of EGC was significantly higher in GTI1 (<italic toggle="yes">p </italic>&lt; 0.05) compared to GTI2 and GTI3, though similar to the WE (<italic toggle="yes">p </italic>&gt; 0.05); the ethanolic extract showed a significantly higher content than all infusions (<italic toggle="yes">p </italic>&lt; 0.05) (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2F</xref>). GTI1 exhibited a significantly higher amount of L‐theanine than the ethanolic and WEs, GTI2, and GTI3 (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2G</xref>). Overall, the major green tea compounds demonstrated distinct patterns across the infusions and comparative extracts (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2H</xref>).</p><p>Principal component analysis (PCA) and partial least squares discriminant analysis (PLS‐DA) of the major tea bioactive components (gallic acid, EC, epicatechin gallate, EGC, epigallocatechin gallate, L‐theanine, and caffeine) revealed compositional variations among the different preparations. The WE and GTI1 showed similar compositions of the analyzed compounds (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2I,J</xref>, respectively), with the exception of L‐theanine and gallic acid in GTI1. Heatmap was used to visualize the distribution and changes of other compounds across the successive tea infusions (Figure <xref rid="jfds71082-fig-0002" ref-type="fig">2K</xref>). GT2 exhibited high abundance of L‐aspartic acid, and L‐phenylalanine, consistent with the result of the analysis of free amino acid (FAA) content (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S1D</xref>). Furthermore, GTI1 had the highest total polyphenol content among the three teas, although not significantly different from the water and EEs (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S1A</xref>). GTI2 and GTI3 contained 73% and 42% of GTI1's total polyphenol content, respectively. Total polysaccharide and flavonoid contents followed a similar trend, with significant differences among all samples, ordered as: EE &gt; WE &gt; GTI1&gt; GTI2&gt; GTI3 (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S1B,C</xref>). GTI2 had the highest total FAA content, closely followed by GTI1 (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S1D</xref>). A single hot water infusion was as effective as, or even more effective than, ultrasonic water extraction in extracting these phytochemicals, particularly FAAs.</p></sec><sec id="jfds71082-sec-0170"><label>3.2</label><title>Antioxidant Effects of Tea Infusions on Paraquat‐Induced Oxidative Stress in Zebrafish Larvae</title><p>To evaluate the antioxidant activity of different tea infusions, zebrafish larvae were exposed to paraquat (25 µM) to induce oxidative stress, followed by treatment with varying amounts (10, 20, and 30 µL) of each tea infusion. A significant increase in fluorescence intensity was observed in the paraquat treated group compared with control and tea treated groups (<italic toggle="yes">p </italic>&lt; 0.05), indicating elevated level of ROS (Figure <xref rid="jfds71082-fig-0003" ref-type="fig">3A</xref>). In contrast, treatment with all three tea infusions resulted in a dose‐dependent reduction in ROS levels (Figure <xref rid="jfds71082-fig-0003" ref-type="fig">3B</xref>). Treatment with 10 µL of GT1 in a total volume of 1 mL E3 medium resulted in a significant reduction in the level of ROS compared to the paraquat‐treated group (<italic toggle="yes">p </italic>&lt; 0.05). increasing the tea infusion to 20 or 30 µL reduced ROS compared to the paraquat‐treated group, but the reduction was less pronounced than with 10 µL and not statistically significant (<italic toggle="yes">p </italic>&gt; 0.05). These findings suggest the presence of some constituents in GT1 that may exert pro‐oxidant effects, influencing the overall antioxidant activity of the tea and potentially leading to the loss of ROS scavenging efficiency at higher concentrations. On the other hand, GT2 and GT3 showed a significant reduction in ROS levels only when the amount was increased to 30 µL, further highlighting the dose‐dependent effects of the tea. This observation is consistent with the reduction in phytochemical constituents across the successive tea infusions.</p><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Antioxidant effects of tea infusions on paraquat‐induced oxidative stress in zebrafish larvae. (A) Representative images of zebrafish larvae at 8 days postfertilization treated with paraquat (25 µM) alone or in combination with varying amounts (10, 20, and 30 µL/mL) of GT1, GT2, or GT3 tea infusions. (B) Quantitative analysis of ROS level in zebrafish larvae. Bars with different letters indicate statistically significant differences between groups (<italic toggle="yes">p</italic> &lt; 0.05). Values are expressed as mean ± standard deviation (<italic toggle="yes">n</italic> = 3).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="JFDS-91-0-g006.jpg"/></fig></sec><sec id="jfds71082-sec-0180"><label>3.3</label><title>Teas From Successive Infusions Displayed Varying Aromas and Flavors</title><p>The sensory profile of green tea across successive infusions revealed notable differences in flavor and aroma characteristics as assessed through both electronic tongue. The electronic tongue evaluation indicated significant differences in the five primary taste dimensions of umami, sweetness, bitterness, saltiness, and freshness (Figure <xref rid="jfds71082-fig-0004" ref-type="fig">4A</xref>). Among these, umami and bitterness scored the highest across all infusions, with GTI1 displaying a significantly higher sweetness score (<italic toggle="yes">p </italic>&lt; 0.05) compared to other infusions. The radar plot (Figure <xref rid="jfds71082-fig-0004" ref-type="fig">4B</xref>) illustrated the sensory attributes including umami, sweet, bitter, salty, and freshness of the three successive tea infusions and the WE. A distinct variation in the intensity of these attributes was observed across the samples, highlighting the progressive changes in sensory characteristics during successive infusions. GT1 exhibited the highest scores for umami, sweet, and fresh attributes, reflecting a rich flavor profile in the first infusion. These attributes gradually diminished in GT2, consistent with the depletion of key flavor‐contributing compounds across successive infusions. Conversely, bitterness increased slightly in GT2 likely driven by the observed rise in caffeine, EGCG, and ECG (P. Yu et al. <xref rid="jfds71082-bib-0057" ref-type="bibr">2014</xref>). These findings suggest that the first infusion captures the most taste substances, while successive infusions show a shift in flavor dynamics due to the reduction in polyphenols and the relative dominance of amino acids. The sensory variations among the infusions aligned with changes in volatile compound profiles, as observed in the chemical analysis. PCA (Figure <xref rid="jfds71082-fig-0004" ref-type="fig">4C</xref>) further supports these findings, showing clear clustering patterns for WE, GT1, GT2, and GT3, reflecting distinct sensory and compositional differences. GT1 exhibited partial overlap with WE, indicating shared flavor profiles, while GT2 and GT3 showed significant divergence, representing the depletion of flavor‐related compounds across successive infusions. The first two principal components explained 93.27% and 2.87% of the variance, respectively, confirming the distinctiveness of each infusion's flavor profile. Overall, successive infusions influenced the sensory attributes of green tea, with GTI1 characterized by stronger sweetness and freshness.</p><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Sensory evaluation of the tea infusions using electronic tongue. Analysis of five flavor attributes using an electronic tongue (A and B) and a 2D PCA plot demonstrating the separation of tea infusions based on sensory attributes (C). Values are expressed as mean ± SD (<italic toggle="yes">n</italic> = 5 for the electronic tongue).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="JFDS-91-0-g004.jpg"/></fig></sec><sec id="jfds71082-sec-0190"><label>3.4</label><title>Fingerprints Analysis of Volatile Compounds Across the Tea Infusions</title><p>To observe the changes in the relative abundance of volatile compounds across successive tea infusions, a gallery plot was utilized (Figure <xref rid="jfds71082-fig-0005" ref-type="fig">5</xref>). The signal intensity of each compound across three successive infusions is represented by spots in the same row, while spots in the same column indicate the relative abundance of compounds within the same sample. Brighter colors correspond to stronger signal peaks and higher relative content. Variations in volatile compounds were further analyzed using two‐dimensional (2D) spectra and three‐dimensional (3D) topographic plots (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S2A,B</xref>). In the 3D plot, the <italic toggle="yes">x</italic>, <italic toggle="yes">y</italic>, and <italic toggle="yes">z</italic>‐axes represent drift time, retention time, and ionic signal intensity, respectively, with each point corresponding to a volatile compound, including monomers or dimers. The analyses highlight significant variations in signal intensities and volatile compound content across successive tea infusions. The identified compounds belong to classes such as alcohols, aldehydes, alkenes, ketones, ethers, esters, and other volatile classes (Table <xref rid="jfds71082-supinfo-0001" ref-type="">S2</xref>). The relative abundance of most compounds was higher in GT1, except for 1‐(1H‐pyrrol‐2‐yl)‐ethanone, sarin, furan‐2‐ylmethyl acetate, pentanal, and 2‐hexanol, which showed higher relative abundance in GT2 and GT3. Ketones displayed the highest relative abundance and proportion, followed by aldehydes and then alcohols, with a decreasing trend from GT1 to GT3 (Figure <xref rid="jfds71082-fig-0006" ref-type="fig">6C,D</xref>). These differences in the relative abundance of volatile compounds across successive infusions contribute to the observed variations in the aroma and sensory profiles of the tea infusions. The WE and GT1 displayed similar volatile compound profiles, highlighting the compositional overlap between these two samples</p><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Fingerprints of volatile compounds across the tea infusions. Gallery plot showing the distribution and relative intensities of volatile compounds in three successive tea infusions (GT1, GT2, and GT3) and the water extract (WE). Each row corresponds to a specific volatile compound, while the columns represent different samples. The color intensity reflects the abundance of each compound, with warmer color (yellow to red) indicating higher abundance and cooler colors (blue) representing lower abundance. Where (d) and (m) signify dimer and monomer, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="JFDS-91-0-g003.jpg"/></fig><fig position="float" fig-type="FIGURE" id="jfds71082-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Correlation‐based sensory and relative abundance of volatile compounds across the three infusions. (A) Pearson correlations between key flavor compounds and five sensory attributes (puckery, sweet, bitter, fresh, and acid) across successive tea infusions (GT1, GT2, and GT3). (B) PLSR biplot illustrating dynamic correlations between sensory attributes and chemical compounds across sequential tea infusions (GT1–GT3), highlighting the progressive shifts from bitter‐astringent compounds toward sweet‐fresh. (C) Relative abundance of volatile compounds across the tea infusions (GT1, GT2, and GT3). (D) Percentage distribution of volatile compound classes across the tea infusions.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="JFDS-91-0-g005.jpg"/></fig><p>The volatile compound profiles of WE and GT1 were notably similar, indicating compositional overlap between these two samples. The PCA plot (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S3</xref>) visualizes the distribution of volatile compounds across three successive tea infusions and the WE. Principal Component 1 (PC1) and Principal Component 4 (PC4) explain 90% and 1% of the variance, respectively, capturing both major and subtle data variability. The clear separation among successive infusions in the PCA plot highlights significant differences in volatile compound profiles. PC1 primarily reflects the progressive depletion of volatile compounds from GT1 to GT3, while PC4, accounting for minor variance, likely represents subtle differences in specific compounds, as evidenced by the distinct clustering of the WE. The unique clustering of WE confirm its different volatile composition compared to the infusions. These results highlight the dynamic changes in chemical composition across infusions, which influence the tea's aroma sensory attributes.</p></sec><sec id="jfds71082-sec-0200"><label>3.5</label><title>Analysis of Key Flavor Compounds and Dynamic Changes in Sensory Attributes Across the Tea Infusions</title><p>Pearson correlation were employed to evaluate the general associations between key flavor compounds and each sensory attribute across successive tea infusions (Figure <xref rid="jfds71082-fig-0006" ref-type="fig">6A</xref>). The result revealed that the majority of compounds exhibited positive correlations with puckery, bitter, and acidic taste attributes, while demonstrating negative correlations with sweetness and freshness. PLSR analysis effectively captured the progressive sensory transformations occurring over sequential tea infusions. The sensory attributes displayed distinct, infusion‐dependent trends. The two‐component PLSR model explained variations in both sensory attributes and compound concentrations. The first two latent variables accounted for 60.5% (PC1) and 39.4% (PC2) of the variation in the compounds data, confirming effective dimensionality reduction while retaining essential compounds information. Furthermore, the separation of infusions along PC1 demonstrated systematic and statistically significant differences in sensory profiles related directly to changes in chemical compositions (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S4A,B</xref>). Hotelling's T<sup>2</sup> ellipse confirmed no statistical outliers, highlighting the model reliability. The Variable Importance in Projection (VIP) scores further validated model stability, highlighting specific compounds significantly influencing sensory perceptions (VIP ≥ 1), including L‐lysine, L‐tyrosine, EC, myricetin, theophylline, quercetin, and EGC (Figure <xref rid="jfds71082-supinfo-0001" ref-type="">S4C</xref>). PLSR biplot analysis (Figure <xref rid="jfds71082-fig-0006" ref-type="fig">6B</xref>) further provided an integrative visualization of how sensory attributes dynamically correlated with specific chemical compounds across the three tea infusions. GT1 was distinctly characterized by its pronounced bitterness and puckery, correlating strongly with elevated levels of catechins (epigallocatechin gallate, epicatechin gallate), gallic acid, caffeine, and certain amino acids (L‐theanine, L‐glutamic acid, and L‐lysine). GT2 occupied an intermediate position, reflecting transitional chemical profiles as certain compounds were moderately depleted resulting in a pronounce effect of other compounds. In contrast, GT3 was closely associated with enhanced sweetness and freshness, attributable to higher relative concentrations of kaempferol, quercetin, D‐fructose, L‐phenylalanine, and L‐aspartic acid. This clear clustering highlights systematic chemical and sensory transitions among infusions.</p></sec></sec><sec id="jfds71082-sec-0210"><label>4</label><title>Discussion</title><p>The sensory differentiation observed across the tea infusions (GT1–GT3) arises from a synergistic interaction between nonvolatile and volatile metabolites, as revealed by the integrated analysis of e‐tongue measurements, GC‐IMS profiling, and multivariate statistics. The pronounced bitter and puckery profile characteristic of GT1–GT2 could be primarily associated with the dominance of nonvolatile polyphenolic compounds, including total tea polyphenols, EC, and EGC, which showed strong positive correlations with bitterness and astringency in the correlation heatmap (Figure <xref rid="jfds71082-fig-0006" ref-type="fig">6A</xref>). In contrast, the progressive shift toward the fresher and sweeter sensory profile observed in GT3 coincides with a reduced relative contribution of polyphenols and an increased influence of amino acids and volatile aroma compounds. GC‐IMS analysis further indicate that volatile ketones and related aroma‐active compounds could be associated with freshness perception in the GT3, while VIP analysis (VIP &gt; 1.0) identifies L‐lysine, L‐tyrosine, and myricetin as key discriminators driving sensory variance among infusions. Together, these results demonstrate that the transition from the bitter and puckery profile of GT1 through GT2 to the fresher and sweeter profile of GT3 is driven not by a single compound class, but by a coordinated shift in nonvolatile composition and aroma‐active volatiles that collectively shape taste perception.</p><p>While green tea is well‐recognized for its abundance of phytoconstituents, the efficiency of tea preparation methods significantly influences the extraction of beneficial compounds (Xu et al. <xref rid="jfds71082-bib-0053" ref-type="bibr">2018</xref>). In this study, multiple infusions yielded higher total polyphenol content compared to ethanol and water extractions performed under laboratory conditions. This finding aligns with the study by D.‐J. Yang et al. (<xref rid="jfds71082-bib-0054" ref-type="bibr">2007</xref>), who demonstrated that multiple infusions extract greater quantities of bioactive compounds compared to a single brewing procedure corresponding to the total time of multiple infusions, consistent with our initial findings (data not shown). This phenomenon may be explained by mass transfer kinetics and concentration gradient–driven diffusion. During a single long‐duration steeping, the extraction process rapidly approaches chemical equilibrium, at which point the concentration gradient between the tea leaf matrix and the surrounding solvent diminishes, limiting further solute diffusion (Khan et al. <xref rid="jfds71082-bib-0024" ref-type="bibr">2025</xref>). In contrast to successive infusions, where fresh solvent is introduced at each brewing step, thereby reestablishing a steep concentration gradient that promotes continued diffusion of secondary metabolites from the leaf matrix. As a result, compounds that may remain partially retained within the leaves under steady‐state conditions can be progressively extracted across multiple infusions. Our findings here provide a mechanistic basis for traditional multi‐infusion practices, and supporting their effectiveness in maximizing the recovery of tea phytoconstituents under real‐world consumption condition.</p><p>The multiple infusion method employed here efficiently extracted major phytoconstituents of tea, including GA, L‐theanine, EC, EGC, ECG, and EGCG, along with polyphenols, polysaccharides, flavonoids, and amino acids, aligning with findings from previous studies (Pérez‐Burillo <xref rid="jfds71082-bib-0037" ref-type="bibr">2018</xref>; Liu et al. <xref rid="jfds71082-bib-0030" ref-type="bibr">2018</xref>; Cao et al. <xref rid="jfds71082-bib-0005" ref-type="bibr">2021</xref>). However, the current results diverge from those of Horžić et al. (<xref rid="jfds71082-bib-0021" ref-type="bibr">2009</xref>), who reported sequential 50% reductions in caffeine content with each successive infusion at temperatures ranging from 80°C–100°C and a 3‐min infusion duration. In contrast, this study observed an increase in caffeine content during the second infusion (GT2), which may be attributed to the shorter 2‐min infusion time employed here. This observation aligns with the mechanistic findings of Sharif et al. (<xref rid="jfds71082-bib-0040" ref-type="bibr">2013</xref>), who demonstrated a positive correlation between caffeine extraction and prolonged infusion times, suggesting that the increase in GT2 could reflect an extended effective extraction period, given that the same temperature and tea leaves used in the first infusion (GT1) were maintained. Interestingly, D.‐J. Yang et al. (<xref rid="jfds71082-bib-0054" ref-type="bibr">2007</xref>) reported an increase in caffeine content in the second infusion at 70°C, whereas raising the temperature to 85°C resulted in higher caffeine yields in the first infusion compared to subsequent infusions. It should be noted that the extraction of caffeine and other compounds in tea infusions is influenced by additional factors, including surface area and tea leaf‐to‐water ratio, as highlighted by Deka et al. <xref rid="jfds71082-bib-0012" ref-type="bibr">2020</xref>. In addition, previous studies have shown that green tea yields approximately 24 mg, 29, and 39 of caffeine in 230 mL of tea brewed for 1, 3, and 5 min, respectively (Chin et al. <xref rid="jfds71082-bib-0008" ref-type="bibr">2008</xref>).</p><p>Nawrot et al. (<xref rid="jfds71082-bib-0035" ref-type="bibr">2003</xref>) provided evidence‐based recommendations for daily caffeine intake across different population groups. For healthy adults, a moderate daily caffeine consumption of up to 400 mg/day (equivalent to approximately 6 mg/kg body weight/day for a 65‐kg individual) is considered safe. The recommended daily caffeine intake in women is slightly lower, at ≤ 300 mg/day (equivalent to approximately 4.6 mg/kg body weight/day for a 65‐kg individual). Given the positive correlation between caffeine content and brewing time, consuming green tea prepared using this traditional may contribute significantly to daily intake, especially with heavy consumption. This raises potential health concerns, as excessive caffeine consumption may have detrimental effects on health. Caffeine may impair glucose tolerance (Johnston et al. <xref rid="jfds71082-bib-0023" ref-type="bibr">2003</xref>) and extended caffeine consumption has been associated with migraine (L. Zhang et al. <xref rid="jfds71082-bib-0059" ref-type="bibr">2023</xref>). Despite the lower caffeine content in green tea relative to other widely consumed beverages such as black tea and coffee, the benefit of consuming green tea must also be advocated with due consideration of the level of other ingredients present. In addition, some mineral and trace elements may accumulate in teas above their safe levels for human consumption, as reported in a recent study (Xiao et al. <xref rid="jfds71082-bib-0051" ref-type="bibr">2023</xref>). However, in this study, the levels of all mineral and trace elements investigated are found to be within their safe limits as identified by the Chinese National Standard GB 2762–2017 (Table <xref rid="jfds71082-supinfo-0001" ref-type="">S1</xref>).</p><p>Compared to other types of tea (white, yellow, oolong, black, and dark tea), green tea stands out for possessing the highest antioxidant activity due to its elevated levels of relevant phytochemicals (Pastoriza et al. <xref rid="jfds71082-bib-0036" ref-type="bibr">2017</xref>). Active ingredients like polyphenols and flavonoids, particularly EGCG, exhibit potent antioxidant properties, which play a critical role in mitigating inflammatory diseases and oxidative stress‐related conditions (Cabrera et al. <xref rid="jfds71082-bib-0004" ref-type="bibr">2003</xref>; Xiao et al. <xref rid="jfds71082-bib-0050" ref-type="bibr">2011</xref>). In a previous study, the antioxidant properties of green tea showed an increasing trend as the brewing temperature and time increased, indicating the heat stability of the responsible phytochemicals (Liu et al. <xref rid="jfds71082-bib-0030" ref-type="bibr">2018</xref>). The antioxidant properties of the successive tea infusions showed a declining trend, similar to previous studies (Han et al. <xref rid="jfds71082-bib-0018" ref-type="bibr">2018</xref>; J. Yu and Li <xref rid="jfds71082-bib-0056" ref-type="bibr">2021</xref>), and this could be explained by the decreasing trend of the major components of tea with high antioxidant properties, namely: ECG, EGCG, GA, and EC, as well as other polyphenols and flavonoids (Figure <xref rid="jfds71082-fig-0003" ref-type="fig">3</xref>). A volume of 10 µL of the first infusion effectively reduced oxidative stress induced by paraquat in treated animals. In contrast, comparable effects were only achieved with the second and third infusions when the volume was increased to 30 µL, indicating a reduction in the total antioxidant compounds. Despite this decline, it is noteworthy that significant levels of these essential phytochemicals persist even in the third infusion, suggesting that multiple infusions of green tea continue to provide antioxidative benefits. It should be emphasized that the antioxidant assays were conducted using fixed infusion volumes, a design intended to reflect real‐world tea consumption patterns in which intake is determined by volume rather than standardized phytochemical doses. While this approach enhances translational relevance, it limits direct pharmacological comparisons based on equimolar concentrations of individual compounds among GT1, GT2, and GT3. Accordingly, the observed differences in ROS modulation likely arise from variations in overall infusion composition and effective phytochemical exposure. Future studies aimed at assessing relative efficacy or dose–response relationships may therefore benefit from normalizing treatment concentrations using total polyphenol content or representative marker compounds like EGCG.</p><p>The amino acid content in tea infusion has been shown to depend on several factors, including temperature, extraction time, the water‐to‐tea ratio, and tea particle size (Vuong et al. <xref rid="jfds71082-bib-0046" ref-type="bibr">2011</xref>). Notably, around 50% of the total amino acid content in the tea infusion can only be extracted after the first 2 min of infusion (Horanni and Engelhardt <xref rid="jfds71082-bib-0022" ref-type="bibr">2013</xref>). These findings align with the results of the current study, where the maximum amino acid content was observed after the first infusion. This phenomenon can be attributed to several factors, particularly the solubility of amino acids. In GT1, the L‐theanine content was higher than in GT2 and GT3, likely due to its high solubility. In contrast, other amino acids may remain trapped within the leaf matrix and are not fully released. The higher amino acid content observed in GT2 can be explained by the structural relaxation of the tea leaves during prolonged soaking and exposure to hot water, which facilitates the further diffusion of amino acids. Moreover, protein hydrolysis in tea, which releases FAAs, may be hindered by interactions between proteins and polyphenols. Previous research suggests that optimal hydrolysis occurs only when the polyphenol concentration is below 5 mg/mL (Xu et al. <xref rid="jfds71082-bib-0052" ref-type="bibr">2013</xref>). This finding is consistent with the current study, where the polyphenol concentration in GT2 was lower compared to GT1, potentially enabling a greater release of amino acids.</p><p>Although there are significant taste interactions among constituents of green tea to produce the bitterness, astringency, and sweet aftertaste (P. Yu et al. <xref rid="jfds71082-bib-0057" ref-type="bibr">2014</xref>; Y. Zhang <xref rid="jfds71082-bib-0060" ref-type="bibr">2016</xref>), catechins, have been found to be the major contributors to the puckery and bitterness (Narukawa et al. <xref rid="jfds71082-bib-0033" ref-type="bibr">2011</xref>). The bitterness and puckery of GTI1 reflect the higher content of catechins compared to the other infusions (Scharbert and Hofmann <xref rid="jfds71082-bib-0039" ref-type="bibr">2005</xref>). Furthermore, amino acids contribute to the fresh and sweet taste of tea, playing a key role in enhancing the overall refreshing quality of tea and mitigating its bitterness. Most of the identified compounds positively correlated with puckery, bitter, and acid, while exhibiting negative correlations with sweetness and freshness, with notable exceptions including L‐aspartic acid, D‐fructose, and L‐phenylalanine, which showed positive correlations with sweetness and freshness. The absence or lack of perception of sweetness and freshness in GT1 and relatively in GT2 indicate suppression of these attributes, likely due to the dominance of compounds caffeine and catechins (Scharbert and Hofmann <xref rid="jfds71082-bib-0039" ref-type="bibr">2005</xref>), which negatively correlate with these attributes. Furthermore, the observed significant improvement in sweetness and freshness scores from GT1 to GT3, suggests a reduction in suppression, potentially driven by decreasing concentrations of negatively correlated compounds. Overall, the key substances driving sensory quality differences across the infusions include L‐lysine, L‐tyrosine, EC, myricetin, theophylline quercetin, and EGC.</p><p>Tea nonvolatile and volatile compounds are derived from carotenoids, lipids, and glycosides, contributing to its diverse aroma ranging from woody to fruity, while nonvolatile compounds, including carbohydrates and polyphenols, offer sweet and bitter tastes (Wang et al. <xref rid="jfds71082-bib-0047" ref-type="bibr">2022</xref>). These compounds' composition varies based on factors such as cultivation, processing, storage, and preparation methods (Fang et al. <xref rid="jfds71082-bib-0015" ref-type="bibr">2024</xref>) and their interaction influences tea aroma perception. Thus, as the volatile constituents of tea are dynamically changed with successive infusions, varying flavors were obtained, yielding favorable and unique aromas for the tea obtained at each infusion stage.</p><p>Tea is widely recognized for its health benefits, primarily attributed to its polysaccharide and polyphenol content. Tea polysaccharides have demonstrated significant antidiabetic properties (Xiao et al. <xref rid="jfds71082-bib-0050" ref-type="bibr">2011</xref>), while tea extracts have been shown to activate NRF2 signaling, a pathway critical in combating cardiovascular and neurodegenerative disorders (Li et al. <xref rid="jfds71082-bib-0029" ref-type="bibr">2016</xref>; Forman and Zhang <xref rid="jfds71082-bib-0017" ref-type="bibr">2021</xref>). In addition, tea contains fluoride, caffeine, and essential minerals, further establishing its role as a functional food and a valuable supplement for managing lifestyle‐related diseases (Cabrera et al. <xref rid="jfds71082-bib-0004" ref-type="bibr">2003</xref>; Chacko et al. <xref rid="jfds71082-bib-0006" ref-type="bibr">2010</xref>). This study highlights the advantages of multiple infusions of tea, demonstrating a notable benefit: the cumulative extraction of polyphenols, flavonoids, and polysaccharides surpasses the total content obtained through conventional laboratory extraction methods. This shows the potential of traditional tea preparation methods to maximize the health‐promoting properties of tea.</p></sec><sec id="jfds71082-sec-0220"><label>5</label><title>Conclusion</title><p>This study provides a mechanistic and sensory‐based evaluation of the traditional multiple successive infusion method for green tea preparation, demonstrating that repeated infusions do not merely dilute tea constituents but instead drive a dynamic redistribution of bioactive and aroma‐active compounds. Through the integrated application of electronic tongue analysis, GC‐IMS profiling, and multivariate statistical modeling, we show that successive infusions induce a systematic transition from a bitter and puckery sensory profile dominated by polyphenols, to a more balanced chemical extraction in the GT2, and ultimately toward a fresher and sweeter sensory perception in the GT3, characterized by a relatively greater contribution of amino acids and volatile compounds.</p><p>Notably, GT2 exhibited the highest overall extraction efficiency for key bioactive constituents, including caffeine, EGCG, ECG, and total amino acids, highlighting the second infusion as a critical stage for maximizing chemical yield. In contrast, GT3 with lower total polyphenol levels and higher ketone composition, demonstrated enhanced sensory freshness and sweetness, highlighting the importance of volatile and nonvolatile interactions in shaping tea flavor beyond absolute compound concentrations. These findings challenge the conventional emphasis on single‐infusion brewing by revealing that optimal sensory quality and bioactive delivery emerge from the collective effects of successive infusions rather than from a single preparation step.</p><p>Some limitations should be acknowledged. First, this study was conducted using a single green tea cultivar under standardized water conditions; therefore, variations in water mineral composition, pH, and leaf processing methods like steaming or pan‐firing may significantly influence extraction kinetics and sensory outcomes. In addition, the cumulative caffeine intake associated with multiple infusions warrants further investigation to inform evidence‐based guidelines for functional tea consumption and safety evaluation.</p><p>Overall, this work bridges traditional tea‐brewing practices with modern sensory science and chemical profiling, positioning multiple successive infusions as a scientifically grounded model for optimizing both sensory experience and bioactive compound delivery. Future studies integrating diverse tea varieties, brewing parameters, and physiological endpoints will further clarify how traditional preparation methods can be harnessed to maximize health‐relevant benefits.</p></sec><sec id="jfds71082-sec-0230"><title>Author Contributions</title><p>
+<bold>Xiaoying Zhang</bold>: conceptualization, methodology, data curation, supervision, writing – review and editing, writing – original draft. <bold>Anas Yusuf</bold>: writing – original draft. <bold>Man Xu</bold>: investigation, validation, formal analysis. <bold>Murtala Bindawa Isah</bold>: writing – original draft, validation.</p></sec><sec id="jfds71082-sec-0250"><title>Funding</title><p>This work was supported by the Talent Initiative Project (X20240142) and the Special Project for Scientific Research and Capacity Building (X20240022) at Shaanxi University of Technology, China. Incubation Project on State Key Laboratory of Biological Resources and Ecological Environment of Qinba Areas (SLGPT2019KF04‐04), China.</p></sec><sec sec-type="COI-statement" id="jfds71082-sec-0260"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jfds71082-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="jfds71082-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supplementary materials</bold>: jfds71082‐sup‐0001‐SuppMat.docx</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="JFDS-91-0-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="jfds71082-sec-0240"><title>Acknowledgments</title><p>We thank Dr. Patricia Morgan, University of Galway, Ireland, for reviewing an earlier draft of this manuscript. We thank Ben Li and Dr. Xiaozhou Yang for their supports during data collection. We thank the volunteers joined this research.</p><p>Open access publication funding provided by FCT (b‐on).</p></ack><ref-list id="jfds71082-bibl-0001"><title>References</title><ref id="jfds71082-bib-0003"><mixed-citation publication-type="journal" id="jfds71082-cite-0003">
+<string-name name-style="western">
+<surname>Asbaghi</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Fouladvand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Moradi</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Effect of Green Tea Extract on Lipid Profile in Patients With Type 2 Diabetes Mellitus: A Systematic Review and Meta‐Analysis</article-title>.” <source>Diabetes &amp; Metabolic Syndrome: Clinical Research &amp; Reviews</source>
+<volume>14</volume>, no. <issue>4</issue>: <fpage>293</fpage>–<lpage>301</lpage>. <pub-id pub-id-type="doi">10.1016/j.dsx.2020.03.018</pub-id>.<pub-id pub-id-type="pmid">32289742</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0004"><mixed-citation publication-type="journal" id="jfds71082-cite-0004">
+<string-name name-style="western">
+<surname>Cabrera</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Giménez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>López</surname>
+</string-name>. <year>2003</year>. “<article-title>Determination of Tea Components With Antioxidant Activity</article-title>.” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>51</volume>, no. <issue>15</issue>: <fpage>4427</fpage>–<lpage>4435</lpage>. <pub-id pub-id-type="doi">10.1021/jf0300801</pub-id>.<pub-id pub-id-type="pmid">12848521</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0005"><mixed-citation publication-type="journal" id="jfds71082-cite-0005">
+<string-name name-style="western">
+<surname>Cao</surname>, <given-names>Q.‐Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐Q.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Effects of Brewing Water on the Sensory Attributes and Physicochemical Properties of Tea Infusions</article-title>.” <source>Food Chemistry</source>
+<volume>364</volume>: <elocation-id>130235</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2021.130235</pub-id>.<pub-id pub-id-type="pmid">34175625</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0006"><mixed-citation publication-type="journal" id="jfds71082-cite-0006">
+<string-name name-style="western">
+<surname>Chacko</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. T.</given-names>
+<surname>Thambi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Kuttan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Nishigaki</surname>
+</string-name>. <year>2010</year>. “<article-title>Beneficial Effects of Green Tea: A Literature Review</article-title>.” <source>Chinese Medicine</source>
+<volume>5</volume>, no. <issue>1</issue>: <elocation-id>13</elocation-id>. <pub-id pub-id-type="doi">10.1186/1749-8546-5-13</pub-id>.<pub-id pub-id-type="pmid">20370896</pub-id>
+<pub-id pub-id-type="pmcid">PMC2855614</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0007"><mixed-citation publication-type="journal" id="jfds71082-cite-0007">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>D.‐Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐B.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Granato</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Effects of Dynamic Extraction Conditions on the Chemical Composition and Sensory Quality Traits of Green Tea</article-title>.” <source>LWT</source>
+<volume>169</volume>: <elocation-id>113972</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.lwt.2022.113972</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0008"><mixed-citation publication-type="journal" id="jfds71082-cite-0008">
+<string-name name-style="western">
+<surname>Chin</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Merves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. A.</given-names>
+<surname>Goldberger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Sampson‐Cone</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E. J.</given-names>
+<surname>Cone</surname>
+</string-name>. <year>2008</year>. “<article-title>Caffeine Content of Brewed Teas</article-title>.” <source>Journal of Analytical Toxicology</source>
+<volume>32</volume>, no. <issue>8</issue>: <fpage>702</fpage>–<lpage>704</lpage>. <pub-id pub-id-type="doi">10.1093/jat/32.8.702</pub-id>.<pub-id pub-id-type="pmid">19007524</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0009"><mixed-citation publication-type="journal" id="jfds71082-cite-0009">
+<string-name name-style="western">
+<surname>Chong</surname>, <given-names>Y.‐K.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>K.‐L.</given-names>
+<surname>Nyam</surname>
+</string-name>. <year>2022</year>. “<article-title>Effect of Brewing Time and Temperature on the Physical Properties, Antioxidant Activities and Sensory of the Kenaf Leaves Tea</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>59</volume>, no. <issue>2</issue>: <fpage>510</fpage>–<lpage>517</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-021-05034-3</pub-id>.<pub-id pub-id-type="pmid">35185172</pub-id>
+<pub-id pub-id-type="pmcid">PMC8814219</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0010"><mixed-citation publication-type="journal" id="jfds71082-cite-0010">
+<string-name name-style="western">
+<surname>Chu</surname>, <given-names>Y. F.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. H.</given-names>
+<surname>Liu</surname>
+</string-name>. <year>2002</year>. “<article-title>Antioxidant and Antiproliferative Activities of Common Vegetables</article-title>.” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>50</volume>, no. <issue>23</issue>: <fpage>6910</fpage>–<lpage>6916</lpage>. <pub-id pub-id-type="doi">10.1021/jf020665f</pub-id>.<pub-id pub-id-type="pmid">12405796</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0011"><mixed-citation publication-type="journal" id="jfds71082-cite-0011">
+<string-name name-style="western">
+<surname>Dai</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lu</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Characterization of White Tea Metabolome: Comparison Against Green and Black Tea by a Nontargeted Metabolomics Approach</article-title>.” <source>Food Research International</source>
+<volume>96</volume>: <fpage>40</fpage>–<lpage>45</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodres.2017.03.028</pub-id>.<pub-id pub-id-type="pmid">28528106</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0012"><mixed-citation publication-type="journal" id="jfds71082-cite-0012">
+<string-name name-style="western">
+<surname>Deka</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Barman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. P.</given-names>
+<surname>Sarmah</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Quality Characteristics of Infusion and Health Consequences: A Comparative Study Between Orthodox and CTC Green Teas</article-title>.” <source>RSC Advances</source>
+<volume>10</volume>, no. <issue>54</issue>: <fpage>32833</fpage>–<lpage>32842</lpage>. <pub-id pub-id-type="doi">10.1039/D0RA06254E</pub-id>.<pub-id pub-id-type="pmid">35516505</pub-id>
+<pub-id pub-id-type="pmcid">PMC9056637</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0013"><mixed-citation publication-type="journal" id="jfds71082-cite-0013">
+<string-name name-style="western">
+<surname>d'Abbs</surname>, <given-names>P.</given-names>
+</string-name>
+<year>2019</year>. “<article-title>Tea Art as Everyday Practice: Gongfu Tea in Chaoshan, Guangdong, Today</article-title>.” <source>Asia Pacific Journal of Anthropology</source>
+<volume>20</volume>: <fpage>213</fpage>–<lpage>231</lpage>. <pub-id pub-id-type="doi">10.1080/14442213.2019.1611908</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0014"><mixed-citation publication-type="journal" id="jfds71082-cite-0014">
+<string-name name-style="western">
+<surname>Fan</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Tian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Evaluation of the Changes in Active Substances and Their Effects on Intestinal Microflora During Simulated Digestion of <italic toggle="yes">Gastrodia elata</italic>
+</article-title>.” <source>LWT</source>
+<volume>169</volume>: <elocation-id>113924</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.lwt.2022.113924</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0015"><mixed-citation publication-type="journal" id="jfds71082-cite-0015">
+<string-name name-style="western">
+<surname>Fang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Jiang</surname>
+</string-name>, et al. <year>2024</year>. “<article-title>Monitoring the Dynamic Changes in Aroma During the Whole Processing of Qingzhuan Tea at an Industrial Scale: From Fresh Leaves to Finished Tea</article-title>.” <source>Food Chemistry</source>
+<volume>439</volume>: <elocation-id>137810</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2023.137810</pub-id>.<pub-id pub-id-type="pmid">38043275</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0016"><mixed-citation publication-type="miscellaneous" id="jfds71082-cite-0016">
+<collab collab-type="authors">FAO</collab>
+. <year>2022</year>. "<article-title>International Tea Market: Market Situation, Prospects and Emerging Issues</article-title>." <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://openknowledge.fao.org/server/api/core/bitstreams/e1d8588a-ddba-4b49-9897-311611391a76/content" ext-link-type="uri">https://openknowledge.fao.org/server/api/core/bitstreams/e1d8588a‐ddba‐4b49‐9897‐311611391a76/content</ext-link>.</mixed-citation></ref><ref id="jfds71082-bib-0017"><mixed-citation publication-type="journal" id="jfds71082-cite-0017">
+<string-name name-style="western">
+<surname>Forman</surname>, <given-names>H. J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhang</surname>
+</string-name>. <year>2021</year>. “<article-title>Targeting Oxidative Stress in Disease: Promise and Limitations of Antioxidant Therapy</article-title>.” <source>Nature Reviews Drug Discovery</source>
+<volume>20</volume>, no. <issue>9</issue>: <fpage>689</fpage>–<lpage>709</lpage>. <pub-id pub-id-type="doi">10.1038/s41573-021-00233-1</pub-id>.<pub-id pub-id-type="pmid">34194012</pub-id>
+<pub-id pub-id-type="pmcid">PMC8243062</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0018"><mixed-citation publication-type="journal" id="jfds71082-cite-0018">
+<string-name name-style="western">
+<surname>Han</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Fang</surname>
+</string-name>. <year>2018</year>. “<article-title>Effect of the Brewing Conditions on Antioxidant Characteristics of Xihu Longjing Tea and Correlation Analysis</article-title>.” <source>Journal of Chinese Institute of Food Science and Technology</source>
+<volume>18</volume>: <fpage>128</fpage>–<lpage>136</lpage>. <pub-id pub-id-type="doi">10.16429/j.1009-7848.2018.10.017</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0019"><mixed-citation publication-type="journal" id="jfds71082-cite-0019">
+<string-name name-style="western">
+<surname>Hendren</surname>, <given-names>J.</given-names>
+</string-name>
+<year>2012</year>. “<article-title>Gongfu cha: A New American Luxury</article-title>.” <source>Colorado Journal of Asian Studies</source>
+<volume>57</volume>: <fpage>57</fpage>–<lpage>77</lpage>.</mixed-citation></ref><ref id="jfds71082-bib-0020"><mixed-citation publication-type="journal" id="jfds71082-cite-0020">
+<string-name name-style="western">
+<surname>Ho</surname>, <given-names>C.‐T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zheng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>. <year>2015</year>. “<article-title>Tea Aroma Formation</article-title>.” <source>Food Science and Human Wellness</source>
+<volume>4</volume>, no. <issue>1</issue>: <fpage>9</fpage>–<lpage>27</lpage>. <pub-id pub-id-type="doi">10.1016/j.fshw.2015.04.001</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0021"><mixed-citation publication-type="journal" id="jfds71082-cite-0021">
+<string-name name-style="western">
+<surname>Horžić</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Draženka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ana</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Ganić</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Damir</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Damir</surname>
+</string-name>. <year>2009</year>. “<article-title>The Composition of Polyphenols and Methylxanthines in Teas and Herbal Infusions</article-title>.” <source>Food Chemistry</source>
+<volume>115</volume>, no. <issue>2</issue>: <fpage>441</fpage>–<lpage>448</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2008.12.022</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0022"><mixed-citation publication-type="journal" id="jfds71082-cite-0022">
+<string-name name-style="western">
+<surname>Horanni</surname>, <given-names>R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>U. H.</given-names>
+<surname>Engelhardt</surname>
+</string-name>. <year>2013</year>. “<article-title>Determination of Amino Acids in White, Green, Black, Oolong, pu‐erh Teas and Tea Products</article-title>.” <source>Journal of Food Composition and Analysis</source>
+<volume>31</volume>, no. <issue>1</issue>: <fpage>94</fpage>–<lpage>100</lpage>. <pub-id pub-id-type="doi">10.1016/j.jfca.2013.03.005</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0023"><mixed-citation publication-type="journal" id="jfds71082-cite-0023">
+<string-name name-style="western">
+<surname>Johnston</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. N.</given-names>
+<surname>Clifford</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Morgan</surname>
+</string-name>. <year>2003</year>. “<article-title>Coffee Acutely Modifies Gastrointestinal Hormone Secretion and Glucose Tolerance in Humans: Glycemic Effects of Chlorogenic Acid and Caffeine</article-title>.” <source>American Journal of Clinical Nutrition</source>
+<volume>78</volume>, no. <issue>4</issue>: <fpage>728</fpage>–<lpage>733</lpage>. <pub-id pub-id-type="doi">10.1093/ajcn/78.4.728</pub-id>.<pub-id pub-id-type="pmid">14522730</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0024"><mixed-citation publication-type="journal" id="jfds71082-cite-0024">
+<string-name name-style="western">
+<surname>Khan</surname>, <given-names>S. U.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. U.</given-names>
+<surname>Khan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Alissa</surname>
+</string-name>, et al. <year>2025</year>. “<article-title>Comparative Analysis of Polyphenol Contents in Green Tea Infusions Extracted by Conventional and Modern Extraction Techniques and Optimization of the Ultrasonic‐Assisted Extraction Parameters by Response Surface Methodology</article-title>.” <source>Microchemical Journal</source>
+<volume>208</volume>: <elocation-id>112380</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.microc.2024.112380</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0025"><mixed-citation publication-type="journal" id="jfds71082-cite-0025">
+<string-name name-style="western">
+<surname>Kılıç</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Can</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Yılmaz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yıldız</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Turna</surname>
+</string-name>. <year>2017</year>. “<article-title>Antioxidant Properties of Some Herbal Teas (Green Tea, Senna, Corn Silk, Rosemary) Brewed at Different Temperatures</article-title>.” <source>International Journal of Secondary Metabolite</source>
+<volume>4</volume>, no. <issue>3</issue>: <fpage>142</fpage>–<lpage>148</lpage>. <pub-id pub-id-type="doi">10.21448/ijsm.369273</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0026"><mixed-citation publication-type="journal" id="jfds71082-cite-0026">
+<string-name name-style="western">
+<surname>Kim</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.‐S.</given-names>
+<surname>Hwang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kan</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Neurotoxicological Profiling of Paraquat in Zebrafish Model</article-title>.” <source>Neurochemical Research</source>
+<volume>47</volume>, no. <issue>8</issue>: <fpage>2294</fpage>–<lpage>2306</lpage>. <pub-id pub-id-type="doi">10.1007/s11064-022-03615-y</pub-id>.<pub-id pub-id-type="pmid">35562624</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0027"><mixed-citation publication-type="journal" id="jfds71082-cite-0027">
+<string-name name-style="western">
+<surname>Koláčková</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kolofiková</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Sytařová</surname>
+</string-name>, et al. <year>2020</year>. “<article-title>Matcha Tea: Analysis of Nutritional Composition, Phenolics and Antioxidant Activity</article-title>.” <source>Plant Foods for Human Nutrition</source>
+<volume>75</volume>: <fpage>48</fpage>–<lpage>53</lpage>. <pub-id pub-id-type="doi">10.1007/s11130-019-00777-z</pub-id>.<pub-id pub-id-type="pmid">31832980</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0028"><mixed-citation publication-type="journal" id="jfds71082-cite-0028">
+<string-name name-style="western">
+<surname>Lee</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Chambers</surname>
+</string-name>. <year>2009</year>. “<article-title>Sensory Descriptive Evaluation: Brewing Methods Affect Flavour of Green Tea</article-title>.” <source>Asian Journal of Food and Agro‐Industry</source>
+<volume>2</volume>: <fpage>427</fpage>–<lpage>439</lpage>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.semanticscholar.org/paper/Sensory-descriptive-evaluation%3A-brewing-methods-of-Lee" ext-link-type="uri">https://www.semanticscholar.org/paper/Sensory‐descriptive‐evaluation%3A‐brewing‐methods‐of‐Lee</ext-link>‐.</mixed-citation></ref><ref id="jfds71082-bib-0029"><mixed-citation publication-type="journal" id="jfds71082-cite-0029">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T. N.</given-names>
+<surname>Sapper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Mah</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Green Tea Extract Provides Extensive Nrf2‐Independent Protection Against Lipid Accumulation and NFκB Pro‐Inflammatory Responses During Nonalcoholic Steatohepatitis in Mice Fed a High‐Fat Diet</article-title>.” <source>Molecular Nutrition &amp; Food Research</source>
+<volume>60</volume>, no. <issue>4</issue>: <fpage>858</fpage>–<lpage>870</lpage>. <pub-id pub-id-type="doi">10.1002/mnfr.201500814</pub-id>.<pub-id pub-id-type="pmid">26679056</pub-id>
+<pub-id pub-id-type="pmcid">PMC4828297</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0030"><mixed-citation publication-type="journal" id="jfds71082-cite-0030">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Liao</surname>
+</string-name>, et al. <year>2018</year>. “<article-title>Effects of Brewing Conditions on the Phytochemical Composition, Sensory Qualities and Antioxidant Activity of Green Tea Infusion: A Study Using Response Surface Methodology</article-title>.” <source>Food Chemistry</source>
+<volume>269</volume>: <fpage>24</fpage>–<lpage>34</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2018.06.130</pub-id>.<pub-id pub-id-type="pmid">30100430</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0031"><mixed-citation publication-type="journal" id="jfds71082-cite-0031">
+<string-name name-style="western">
+<surname>Martin</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Goya</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Ramos</surname>
+</string-name>. <year>2017</year>. “<article-title>Protective Effects of Tea, Red Wine and Cocoa in Diabetes. Evidences From Human Studies</article-title>.” <source>Food and Chemical Toxicology</source>
+<volume>109</volume>: <fpage>302</fpage>–<lpage>314</lpage>. <pub-id pub-id-type="doi">10.1016/j.fct.2017.09.015</pub-id>.<pub-id pub-id-type="pmid">28893620</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0032"><mixed-citation publication-type="journal" id="jfds71082-cite-0032">
+<string-name name-style="western">
+<surname>Meng</surname>, <given-names>J.‐M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐Y.</given-names>
+<surname>Cao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐L.</given-names>
+<surname>Wei</surname>
+</string-name>, et al. <year>2019</year>. “<article-title>Effects and Mechanisms of Tea for the Prevention and Management of Diabetes Mellitus and Diabetic Complications</article-title>.” <source>Antioxidants</source>
+<volume>8</volume>, no. <issue>6</issue>: <elocation-id>170</elocation-id>. <pub-id pub-id-type="doi">10.3390/antiox8060170</pub-id>.<pub-id pub-id-type="pmid">31185622</pub-id>
+<pub-id pub-id-type="pmcid">PMC6617012</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0033"><mixed-citation publication-type="journal" id="jfds71082-cite-0033">
+<string-name name-style="western">
+<surname>Narukawa</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Noga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ueno</surname>
+</string-name>, et al. <year>2011</year>. “<article-title>Evaluation of the Bitterness of Green Tea Catechins by a Cell‐Based Assay With the Human Bitter Taste Receptor hTAS2R39</article-title>.” <source>Biochemical and Biophysical Research Communications</source>
+<volume>405</volume>, no. <issue>4</issue>: <fpage>620</fpage>–<lpage>625</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbrc.2011.01.079</pub-id>.<pub-id pub-id-type="pmid">21272567</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0035"><mixed-citation publication-type="journal" id="jfds71082-cite-0035">
+<string-name name-style="western">
+<surname>Nawrot</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jordan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Eastwood</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Rotstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Hugenholtz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Feeley</surname>
+</string-name>. <year>2003</year>. “<article-title>Effects of Caffeine on Human Health</article-title>.” <source>Food Additives and Contaminants</source>
+<volume>20</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1080/0265203021000007840</pub-id>.<pub-id pub-id-type="pmid">12519715</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0036"><mixed-citation publication-type="journal" id="jfds71082-cite-0036">
+<string-name name-style="western">
+<surname>Pastoriza</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mesías</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Cabrera</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Rufián‐Henares</surname>
+</string-name>. <year>2017</year>. “<article-title>Healthy Properties of Green and White Teas: An Update</article-title>.” <source>Food &amp; Function</source>
+<volume>8</volume>, no. <issue>8</issue>: <fpage>2650</fpage>–<lpage>2662</lpage>. <pub-id pub-id-type="doi">10.1039/c7fo00611j</pub-id>.<pub-id pub-id-type="pmid">28640307</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0037"><mixed-citation publication-type="journal" id="jfds71082-cite-0037">
+<string-name name-style="western">
+<surname>Pérez‐Burillo</surname>, <given-names>S.</given-names>
+</string-name>
+<year>2018</year>. “<article-title>Effect of Brewing Time and Temperature on Antioxidant Capacity and Phenols of White Tea: Relationship With Sensory Properties</article-title>.” <source>Food Chemistry</source>
+<volume>248</volume>: <fpage>111</fpage>–<lpage>118</lpage>.<pub-id pub-id-type="pmid">29329833</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.foodchem.2017.12.056</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0038"><mixed-citation publication-type="journal" id="jfds71082-cite-0038">
+<string-name name-style="western">
+<surname>Roychoudhury</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Agarwal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Virk</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.‐L.</given-names>
+<surname>Cho</surname>
+</string-name>. <year>2017</year>. “<article-title>Potential Role of Green Tea Catechins in the Management of Oxidative Stress‐Associated Infertility</article-title>.” <source>Reproductive BioMedicine Online</source>
+<volume>34</volume>, no. <issue>5</issue>: <fpage>487</fpage>–<lpage>498</lpage>. <pub-id pub-id-type="doi">10.1016/j.rbmo.2017.02.006</pub-id>.<pub-id pub-id-type="pmid">28285951</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0039"><mixed-citation publication-type="journal" id="jfds71082-cite-0039">
+<string-name name-style="western">
+<surname>Scharbert</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hofmann</surname>
+</string-name>. <year>2005</year>. “<article-title>Molecular Definition of Black Tea Taste by Means of Quantitative Studies, Taste Reconstitution, and Omission Experiments</article-title>.” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>53</volume>, no. <issue>13</issue>: <fpage>5377</fpage>–<lpage>5384</lpage>. <pub-id pub-id-type="doi">10.1021/jf050294d</pub-id>.<pub-id pub-id-type="pmid">15969522</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0040"><mixed-citation publication-type="journal" id="jfds71082-cite-0040">
+<string-name name-style="western">
+<surname>Sharif</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Ahmad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Anjum</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ramzan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Malik</surname>
+</string-name>. <year>2013</year>. “<article-title>Effect of Infusion Time and Temperature on Decaffeination of Tea Using Liquid–Liquid Extraction Technique</article-title>.” <source>Journal of Food Process Engineering</source>
+<volume>37</volume>: <fpage>46</fpage>–<lpage>52</lpage>. <pub-id pub-id-type="doi">10.1111/jfpe.12058</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0041"><mixed-citation publication-type="journal" id="jfds71082-cite-0041">
+<string-name name-style="western">
+<surname>Sharpe</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Hua</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schuckers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Andreescu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Bradley</surname>
+</string-name>, et al. <year>2016</year>. “<article-title>Effects of Brewing Conditions on the Antioxidant Capacity of Twenty‐Four Commercial Green Tea Varieties</article-title>.” <source>Food Chemistry</source>
+<volume>192</volume>: <fpage>380</fpage>–<lpage>387</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2015.07.005</pub-id>.<pub-id pub-id-type="pmid">26304363</pub-id>
+<pub-id pub-id-type="pmcid">PMC4549831</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0043"><mixed-citation publication-type="journal" id="jfds71082-cite-0043">
+<string-name name-style="western">
+<surname>Tan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Cheng</surname>
+</string-name>, et al. <year>2017</year>. “<article-title>Green Tea Polyphenols Ameliorate Non‐Alcoholic Fatty Liver Disease Through Upregulating AMPK Activation in High Fat Fed Zucker Fatty Rats</article-title>.” <source>World Journal of Gastroenterology</source>
+<volume>23</volume>, no. <issue>21</issue>: <elocation-id>3805</elocation-id>. <pub-id pub-id-type="doi">10.3748/wjg.v23.i21.3805</pub-id>.<pub-id pub-id-type="pmid">28638220</pub-id>
+<pub-id pub-id-type="pmcid">PMC5467066</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0044"><mixed-citation publication-type="journal" id="jfds71082-cite-0044">
+<string-name name-style="western">
+<surname>Tang</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al. <year>2021</year>. “<article-title>Green Tea and Epigallocatechin Gallate (EGCG) for the Management of Nonalcoholic Fatty Liver Diseases (NAFLD): Insights Into the Role of Oxidative Stress and Antioxidant Mechanism</article-title>.” <source>Antioxidants</source>
+<volume>10</volume>, no. <issue>7</issue>: <elocation-id>1076</elocation-id>. <pub-id pub-id-type="doi">10.3390/antiox10071076</pub-id>.<pub-id pub-id-type="pmid">34356308</pub-id>
+<pub-id pub-id-type="pmcid">PMC8301033</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0045"><mixed-citation publication-type="journal" id="jfds71082-cite-0045">
+<string-name name-style="western">
+<surname>Venditti</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Bacchetti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Tiano</surname>
+</string-name>, et al. <year>2010</year>. “<article-title>Hot vs. Cold Water Steeping of Different Teas: Do They Affect Antioxidant Activity?</article-title>” <source>Food Chemistry</source>
+<volume>119</volume>, no. <issue>4</issue>: <fpage>1597</fpage>–<lpage>1604</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2009.09.049</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0046"><mixed-citation publication-type="journal" id="jfds71082-cite-0046">
+<string-name name-style="western">
+<surname>Vuong</surname>, <given-names>Q. V.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. E.</given-names>
+<surname>Stathopoulos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Golding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Nguyen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. D.</given-names>
+<surname>Roach</surname>
+</string-name>. <year>2011</year>. “<article-title>Optimum Conditions for the Water Extraction of L‐Theanine From Green Tea</article-title>.” <source>Journal of Separation Science</source>
+<volume>34</volume>, no. <issue>18</issue>: <fpage>2468</fpage>–<lpage>2474</lpage>. <pub-id pub-id-type="doi">10.1002/jssc.201100401</pub-id>.<pub-id pub-id-type="pmid">21735551</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0047"><mixed-citation publication-type="journal" id="jfds71082-cite-0047">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>C.‐M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.‐N.</given-names>
+<surname>Nie</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>Evaluation of Sensory and Safety Quality Characteristics of “High Mountain Tea”</article-title>.” <source>Food Science &amp; Nutrition</source>
+<volume>10</volume>, no. <issue>10</issue>: <fpage>3338</fpage>–<lpage>3354</lpage>. <pub-id pub-id-type="doi">10.1002/fsn3.2923Chambers/e822f09e3ed5eda83d93417fec94f7aaa2b3b32c</pub-id>.<pub-id pub-id-type="pmid">36249988</pub-id>
+<pub-id pub-id-type="pmcid">PMC9548367</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0048"><mixed-citation publication-type="journal" id="jfds71082-cite-0048">
+<string-name name-style="western">
+<surname>Winiarska‐Mieczan</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Baranowska‐Wójcik</surname>
+</string-name>. <year>2024</year>. “<article-title>The Effect of Brewing Time on the Antioxidant Activity of Tea Infusions</article-title>.” <source>Applied Sciences</source>
+<volume>14</volume>, no. <issue>5</issue>: <elocation-id>2014</elocation-id>. <pub-id pub-id-type="doi">10.3390/app14052014</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0049"><mixed-citation publication-type="journal" id="jfds71082-cite-0049">
+<string-name name-style="western">
+<surname>Xi</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Qun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jiao</surname>
+</string-name>. <year>2017</year>. “<article-title>Characterization of Phenolic Profile and Antioxidant Capacity of Different Fruit Part From Lemon (<italic toggle="yes">Citrus limon</italic> Burm.) Cultivars</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>54</volume>, no. <issue>5</issue>: <fpage>1108</fpage>–<lpage>1118</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-017-2544-5</pub-id>.<pub-id pub-id-type="pmid">28416860</pub-id>
+<pub-id pub-id-type="pmcid">PMC5380627</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0050"><mixed-citation publication-type="journal" id="jfds71082-cite-0050">
+<string-name name-style="western">
+<surname>Xiao</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Jiang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Yang</surname>
+</string-name>. <year>2011</year>. “<article-title>Chemical Compositions and Bioactivities of Crude Polysaccharides From Tea Leaves Beyond Their Useful Date</article-title>.” <source>International Journal of Biological Macromolecules</source>
+<volume>49</volume>, no. <issue>5</issue>: <fpage>1143</fpage>–<lpage>1151</lpage>. <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2011.09.013</pub-id>.<pub-id pub-id-type="pmid">21946077</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0051"><mixed-citation publication-type="journal" id="jfds71082-cite-0051">
+<string-name name-style="western">
+<surname>Xiao</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Shen</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Trace Elements in Successive Tea Infusions Made via a Brewing Method Widespread in China: Implications for Human Exposure</article-title>.” <source>Journal of Food Composition and Analysis</source>
+<volume>115</volume>: <elocation-id>104989</elocation-id>. <pub-id pub-id-type="doi">10.1016/j.jfca.2022.104989</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0052"><mixed-citation publication-type="journal" id="jfds71082-cite-0052">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Y.‐Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>X.‐Y.</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.‐Q.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Yin</surname>
+</string-name>. <year>2013</year>. “<article-title>Hydrolysis of Green Tea Residue Protein Using Proteolytic Enzyme Derived From <italic toggle="yes">Aspergillus oryzae</italic>
+</article-title>.” <source>Journal of Food Science and Technology</source>
+<volume>50</volume>, no. <issue>1</issue>: <fpage>171</fpage>–<lpage>175</lpage>. <pub-id pub-id-type="doi">10.1007/s13197-011-0239-x</pub-id>.<pub-id pub-id-type="pmid">24425904</pub-id>
+<pub-id pub-id-type="pmcid">PMC3550956</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0053"><mixed-citation publication-type="journal" id="jfds71082-cite-0053">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>Y.‐Q.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.‐B.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.‐F.</given-names>
+<surname>Yin</surname>
+</string-name>. <year>2018</year>. “<article-title>Effect of Extraction Methods on the Chemical Components and Taste Quality of Green Tea Extract</article-title>.” <source>Food Chemistry</source>
+<volume>248</volume>: <fpage>146</fpage>–<lpage>154</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2017.12.060</pub-id>.<pub-id pub-id-type="pmid">29329838</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0054"><mixed-citation publication-type="journal" id="jfds71082-cite-0054">
+<string-name name-style="western">
+<surname>Yang</surname>, <given-names>D.‐J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. S.</given-names>
+<surname>Hwang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.‐T.</given-names>
+<surname>Lin</surname>
+</string-name>. <year>2007</year>. “<article-title>Effects of Different Steeping Methods and Storage on Caffeine, Catechins and Gallic Acid in Bag Tea Infusions</article-title>.” <source>Journal of Chromatography A</source>
+<volume>1156</volume>, no. <issue>1–2</issue>: <fpage>312</fpage>–<lpage>320</lpage>. <pub-id pub-id-type="doi">10.1016/j.chroma.2006.11.088</pub-id>.<pub-id pub-id-type="pmid">17161409</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0056"><mixed-citation publication-type="journal" id="jfds71082-cite-0056">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>. <year>2021</year>. “<article-title>Influence of Brewing Conditions on Antioxidant Activity of Duyun Maojian Tea</article-title>.” <source>Guangzhou Chemical Industry</source>
+<volume>49</volume>: <fpage>85</fpage>–<lpage>88</lpage>.</mixed-citation></ref><ref id="jfds71082-bib-0057"><mixed-citation publication-type="journal" id="jfds71082-cite-0057">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. S.‐L.</given-names>
+<surname>Yeo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.‐Y.</given-names>
+<surname>Low</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhou</surname>
+</string-name>. <year>2014</year>. “<article-title>Identifying Key Non‐Volatile Compounds in Ready‐to‐Drink Green Tea and Their Impact on Taste Profile</article-title>.” <source>Food Chemistry</source>
+<volume>155</volume>: <fpage>9</fpage>–<lpage>16</lpage>. <pub-id pub-id-type="doi">10.1016/j.foodchem.2014.01.046</pub-id>.<pub-id pub-id-type="pmid">24594147</pub-id>
+</mixed-citation></ref><ref id="jfds71082-bib-0058"><mixed-citation publication-type="journal" id="jfds71082-cite-0058">
+<string-name name-style="western">
+<surname>Zeng</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fu</surname>
+</string-name>, et al. <year>2022</year>. “<article-title>A Targeted and Untargeted Metabolomics Analysis of “Oriental Beauty” Oolong Tea During Processing</article-title>.” <source>Beverage Plant Research</source>
+<volume>2</volume>, no. <issue>1</issue>: <fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.48130/BPR-2022-0020</pub-id>.</mixed-citation></ref><ref id="jfds71082-bib-0059"><mixed-citation publication-type="journal" id="jfds71082-cite-0059">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Yin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Li</surname>
+</string-name>, et al. <year>2023</year>. “<article-title>Association Between Dietary Caffeine Intake and Severe Headache or Migraine in US Adults</article-title>.” <source>Scientific Reports</source>
+<volume>13</volume>, no. <issue>1</issue>: <elocation-id>10220</elocation-id>. <pub-id pub-id-type="doi">10.1038/s41598-023-36325-8</pub-id>.<pub-id pub-id-type="pmid">37353507</pub-id>
+<pub-id pub-id-type="pmcid">PMC10290098</pub-id></mixed-citation></ref><ref id="jfds71082-bib-0060"><mixed-citation publication-type="book" id="jfds71082-cite-0060">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>
+<year>2016</year>. <source>Study on the Taste Characteristics of the Main Catechins in Green Tea Infusion</source>. <publisher-name>Chinese Academy of Agricultural Sciences</publisher-name>.</mixed-citation></ref><ref id="jfds71082-bib-0061"><mixed-citation publication-type="journal" id="jfds71082-cite-0061">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C. D. J.</given-names>
+<surname>Holman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.‐p.</given-names>
+<surname>Huang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Xie</surname>
+</string-name>. <year>2006</year>. “<article-title>Green Tea and the Prevention of Breast Cancer: A Case‐Control Study in Southeast China</article-title>.” <source>Carcinogenesis</source>
+<volume>28</volume>, no. <issue>5</issue>: <fpage>1074</fpage>–<lpage>1078</lpage>. <pub-id pub-id-type="doi">10.1093/carcin/bgl252</pub-id>.<pub-id pub-id-type="pmid">17183063</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

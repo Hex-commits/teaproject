@@ -1,0 +1,805 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Curr Dev Nutr</journal-id><journal-id journal-id-type="iso-abbrev">Curr Dev Nutr</journal-id><journal-id journal-id-type="pmc-domain-id">3465</journal-id><journal-id journal-id-type="pmc-domain">cdn</journal-id><journal-id journal-id-type="nlm-id">101717957</journal-id><journal-id journal-id-type="publisher-id">cdn</journal-id><journal-title-group><journal-title>Current Developments in Nutrition</journal-title></journal-title-group><issn pub-type="epub">2475-2991</issn><publisher><publisher-name>American Society for Nutrition</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7809361</article-id><article-id pub-id-type="pmcid-ver">PMC7809361.1</article-id><article-id pub-id-type="pmcaid">7809361</article-id><article-id pub-id-type="pmcaiid">7809361</article-id><article-id pub-id-type="pmid">33501404</article-id><article-id pub-id-type="doi">10.1093/cdn/nzaa178</article-id><article-id pub-id-type="publisher-id">nzaa178</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>ORIGINAL RESEARCH</subject><subj-group subj-group-type="category-toc-heading"><subject>Maternal and Pediatric Nutrition</subject></subj-group></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/MED00060</subject></subj-group></article-categories><title-group><article-title>Dietary Habits Associated with Anemia in Pregnant Women Attending
+Antenatal Care Services</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-0078-4621</contrib-id><name name-style="western"><surname>Gibore</surname><given-names initials="NS">Nyasiro S</given-names></name><email>nyasiro2@gmail.com</email><aff><institution>Department of Public Health, School of Medicine and Dentistry,
+College of Health Sciences, The University of Dodoma</institution>,
+Dodoma, <country country="TZ">Tanzania</country></aff><xref ref-type="corresp" rid="cor1"/></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ngowi</surname><given-names initials="AF">Agatha F</given-names></name><aff><institution>Department of Public Health, School of Medicine and Dentistry,
+College of Health Sciences, The University of Dodoma</institution>,
+Dodoma, <country country="TZ">Tanzania</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Munyogwa</surname><given-names initials="MJ">Mariam J</given-names></name><aff><institution>Department of Public Health, School of Medicine and Dentistry,
+College of Health Sciences, The University of Dodoma</institution>,
+Dodoma, <country country="TZ">Tanzania</country></aff></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ali</surname><given-names initials="MM">Mwanaisha M</given-names></name><aff><institution>Department of Obstetrics and Gynaecology, Kivunge Cottage
+Hospital Unguja, Ministry of Health Zanzibar</institution>, Zanzibar,
+<country country="TZ">Tanzania</country></aff></contrib></contrib-group><author-notes><corresp id="cor1">Address correspondence to NSG (e-mail: <email>nyasiro2@gmail.com</email>)</corresp></author-notes><pub-date pub-type="epub" iso-8601-date="2020-12-11"><day>11</day><month>12</month><year>2020</year></pub-date><pub-date pub-type="collection"><month>1</month><year>2021</year></pub-date><volume>5</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">372660</issue-id><elocation-id>nzaa178</elocation-id><history><date date-type="received"><day>30</day><month>6</month><year>2020</year></date><date date-type="rev-recd"><day>08</day><month>10</month><year>2020</year></date><date date-type="accepted"><day>07</day><month>12</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>12</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>25</day><month>01</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-19 14:25:12.980"><day>19</day><month>02</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2020. Published by Oxford University
+Press on behalf of the American Society for Nutrition.</copyright-statement><copyright-year>2020</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an Open Access article distributed under the terms of the
+Creative Commons Attribution-NonCommercial License (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link>), which
+permits non-commercial re-use, distribution, and reproduction in any medium,
+provided the original work is properly cited. For commercial re-use, please
+contact <email>journals.permissions@oup.com</email></license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="nzaa178.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nzaa178.pdf"/><abstract><title>ABSTRACT</title><p>Anemia is a major cause of morbidity and mortality of pregnant women and
+increases the risks of fetal and neonatal morbidity and mortality. Approximately
+50% of all anemia is estimated to be caused by low dietary intake of
+iron, poor absorption of dietary iron, or blood loss. The objective of the
+present study was to determine the prevalence of and assess the dietary habits
+associated with anemia in pregnant women receiving antenatal care (ANC) in
+Unguja Island, Tanzania. A cross-sectional study was conducted to select 338
+pregnant women at Kivunge, Mwembeladu, and Mnazimmoja hospitals from March to
+June 2018. Hemoglobin concentration was measured using a HemoCue photometer on
+capillary blood. Sociodemographic data and dietary habits were collected using a
+structured questionnaire. Multivariate logistic regression analysis was carried
+out to determine the predictors of anemia in pregnant women. The overall
+prevalence of anemia was 80.8%. Of these 68.64% had mild anemia,
+11.24% had moderate anemia, and 0.89% had severe anemia. Anemia
+was significantly associated with inadequate dietary diversity [adjusted OR
+(AOR): 1.16; 95% CI: 0.57, 2.36;
+<italic toggle="yes">P </italic>&lt; 0.05], drinking tea or coffee with a
+meal (AOR: 0.06; 95% CI: 0.03, 0.13;
+<italic toggle="yes">P </italic>&lt; 0.001), consuming &lt;3
+meals/d (AOR: 2.92; 95% CI: 1.60, 5.84;
+<italic toggle="yes">P </italic>&lt; 0.001), higher education level
+(AOR: 3.4; 95% CI: 1.6, 7.2;
+<italic toggle="yes">P </italic>&lt; 0.0001), birth interval &lt;2 y
+(AOR: 3.6; 95% CI: 1.1, 11.9;
+<italic toggle="yes">P </italic>&lt; 0.05), and multigravida status
+(AOR: 1.2; 95% CI: 0.3, 4.4;
+<italic toggle="yes">P </italic>&lt; 0.0001). The prevalence of anemia in
+this study demonstrates a severe public health problem among pregnant women.
+Inadequate dietary diversity coupled with inadequate daily meal intake and
+consumption of tea or coffee were the dietary habits predicting anemia in
+pregnant women. Other predictors of anemia were higher education level,
+multigravida status, and birth interval &lt;2 y. Nutrition policy
+interventions are needed to complement ANC services by providing important
+information on healthy eating habits during pregnancy.</p></abstract><kwd-group kwd-group-type="keywords"><kwd>dietary practices</kwd><kwd>maternal anemia</kwd><kwd>dietary factors</kwd><kwd>dietary diversity</kwd><kwd>eating patterns</kwd></kwd-group><counts><page-count count="8"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec sec-type="intro" id="sec1"><title>Introduction</title><p>Anemia is a condition in which the number of RBCs (and consequently their
+oxygen-carrying capacity) is insufficient to meet the body's physiological
+needs (<xref rid="bib1" ref-type="bibr">1</xref>). The body's physiological
+needs vary with a person's age, gender, altitude, smoking behavior, and
+different stages of pregnancy (<xref rid="bib1" ref-type="bibr">1</xref>). Anemia is
+a global health problem affecting both developed and developing countries, and has
+an overwhelming impact on pregnant women (<xref rid="bib2" ref-type="bibr">2</xref>,
+<xref rid="bib3" ref-type="bibr">3</xref>). Anemia during pregnancy is
+associated with adverse outcomes including increased maternal and perinatal
+morbidity and mortality. It is also associated with preterm birth and low birth
+weight, impaired cognitive development in children, and reduced adult work
+productivity (<xref rid="bib4" ref-type="bibr">4</xref>, <xref rid="bib5" ref-type="bibr">5</xref>).</p><p>The Global Burden of Diseases, Injuries, and Risk Factors Study for 1990–2015,
+estimated that across the globe, 2.36 billion people were anemic (<xref rid="bib6" ref-type="bibr">6</xref>). The most current estimates for 2016
+indicate that worldwide 33% of women of reproductive age were anemic (<xref rid="bib7" ref-type="bibr">7</xref>), and the prevalence was highest at
+35% in Asia and Africa (<xref rid="bib8" ref-type="bibr">8</xref>). The WHO
+report of 2008 on the prevalence of anemia indicated that 57.1% of pregnant
+women in Africa were anemic (<xref rid="bib9" ref-type="bibr">9</xref>). Tanzania
+shares the burden of the problems associated with anemia. According to the
+2015–16 Tanzania Demographic and Health Surveys (TDHS) report, 60% of
+Tanzanian women in Zanzibar were anemic (<xref rid="bib10" ref-type="bibr">10</xref>). Nutritionally related iron deficiency is the main cause of anemia
+throughout the world (<xref rid="bib11" ref-type="bibr">11</xref>). It occurs at all
+stages of the life cycle but is common in young children and women of reproductive
+age, particularly during pregnancy (<xref rid="bib12" ref-type="bibr">12</xref>).
+Women commonly become anemic during pregnancy because the requirement for iron and
+other vitamins increases due to the physiological burden of pregnancy (<xref rid="bib13" ref-type="bibr">13</xref>). The inability to meet the demand for
+these nutrients is a result of either dietary deficiency or infection, which gives
+rise to anemia (<xref rid="bib13" ref-type="bibr">13</xref>).</p><p>Good dietary habits during pregnancy play a significant role in determining the
+long-term nutritional status of both the mother and the unborn baby. Studies have
+shown that dietary inadequacy due to dietary habits and patterns is higher during
+pregnancy than at any other stage of the life cycle (<xref rid="bib14" ref-type="bibr">14</xref>–<xref rid="bib16" ref-type="bibr">16</xref>).
+Researchers have found that many women in developing countries restrict their food
+intake during pregnancy, for fear of having a large-for-gestational-age baby, which
+they think can predispose them to birth complications (<xref rid="bib17" ref-type="bibr">17</xref>), as well as for cultural reasons (<xref rid="bib18" ref-type="bibr">18</xref>). Poor dietary habits during pregnancy can result in low
+intake of essential nutrients like protein, vitamin C, vitamin A, and iron (<xref rid="bib14" ref-type="bibr">14</xref>). Absence of these nutrients in the diet
+can result in anemia, which can contribute to increased rates of stillbirths,
+premature birth, low birth weight, and maternal and prenatal death (<xref rid="bib17" ref-type="bibr">17</xref>). Poor dietary habits and patterns include
+consuming excess tea, coffee, or cocoa during meal times, reducing the number of
+meals per day (&lt;3 meals), and lack of dietary diversity (<xref rid="bib14" ref-type="bibr">14</xref>). A study of nutritional habits in
+pregnant women revealed that the average nutrient intake was deficient in some
+important nutrients, resulting in anemia (<xref rid="bib19" ref-type="bibr">19</xref>), and that the prevalence of anemia was higher in pregnant women with
+a meal frequency of ≤2 times/d (<xref rid="bib20" ref-type="bibr">20</xref>).</p><p>In Tanzania, efforts to reduce the burden of anemia during pregnancy have been
+varied. They include preventive strategies to increase iron supplementation, food
+fortification, and nutritional education. Deworming, antimalarial prophylaxis, and
+free insecticide-treated bed nets are routine components of antenatal care (ANC) in
+Tanzania (<xref rid="bib10" ref-type="bibr">10</xref>). Despite the above
+interventions to reduce the burden of anemia, still the prevalence of anemia in
+pregnant women is high (<xref rid="bib10" ref-type="bibr">10</xref>). Limited
+studies have been conducted in Unguja Island to assess dietary practices of women
+during pregnancy. Understanding different dietary habits of women during pregnancy
+is important in designing interventions to address the problem. Therefore, the aim
+of this study was to assess dietary habits associated with anemia in pregnant women
+attending ANC in Unguja Island, Tanzania.</p></sec><sec sec-type="methods" id="sec2"><title>Methods</title><sec id="sec2-1"><title>Study design, area, and population</title><p>An analytical cross-sectional study involving pregnant women attending ANC
+services in 3 hospitals of Kivinge, Mwembeladu, and Mnazimmoja in Unguja Island,
+Zanizibar, was carried out during March to June 2018. ANC is the routine care of
+pregnant women provided between conception and the onset of labor (<xref rid="bib21" ref-type="bibr">21</xref>). Unguja was selected due to its high
+prevalence of anemia in pregnancy and limited information on dietary habits
+associated with anemia during pregnancy. The total population of Unguja was
+896,721 persons according to the 2012 national census, mostly concentrated in
+the Zanzibar urban region, with 463,137 being women (<xref rid="bib22" ref-type="bibr">22</xref>). The typical diet consists of cassava, bread, and
+rice mixed with occasionally available vegetables and fish. Due to its high cost
+and poor availability, meat is consumed irregularly (<xref rid="bib23" ref-type="bibr">23</xref>).</p><p>Kivinge and Mwembeladu hospitals are secondary-level healthcare facilities
+whereas Mnazimmoja hospital is a tertiary-level healthcare facility. The 3
+hospitals are the only government institutions that provide ANC services, to
+∼9288 pregnant women annually. The average monthly attendance for ANC
+services in each of these hospitals was ∼258 women (<xref rid="bib24" ref-type="bibr">24</xref>), with 342 attendees at Mwembeladu hospital, 229 at
+Kivunge hospital, and 202 at Mnazimmoja hospital. During ANC visits the standard
+assessment and follow-up care is provided based on gestational age. The care
+provided includes assessment of maternal and fetal well-being such as screening
+for anemia and provision of preventive measures and assessment of blood pressure
+to screen for pregnancy-induced hypertension. The care providers also screen for
+multiple pregnancy and malpresentation and assist clients to develop a birth
+preparedness and emergency plan in the event of complications. Pregnant women in
+Unguja Island who attended ANC in Kivunge, Mwembeladu, and Mnazimmoja Hospitals
+were the target population of this study.</p><p>The study was approved by the University of Dodoma Institutional Research Review
+Committee. Permission to collect data was obtained from Zanzibar Ministry for
+Health and Social Welfare and Hospital directors of Kivunge, Mwembeladu, and
+Mnazimmoja hospitals. Free and informed consent, written or verbal, was obtained
+from each individual participant at the start of the study. Participants were
+told that their names would not be written anywhere to ensure
+confidentiality.</p></sec><sec id="sec2-2"><title>Sample size and sampling technique</title><p>Sample size was estimated using the Leslie Kish formula based on the following
+assumptions: 95% CI, 27.8% estimated anemia prevalence, findings
+from a previous study in Tanzania (<xref rid="bib25" ref-type="bibr">25</xref>),
+and a 5% margin of error; the sample was further increased by 10%
+to account for nonresponse or recording error (<xref rid="bib26" ref-type="bibr">26</xref>). Therefore, the estimated total sample size was 338 respondents.
+The total sample size (338) was proportionally allocated to the 3 hospitals
+based on monthly attendance (<xref rid="bib24" ref-type="bibr">24</xref>).
+Consequently 151 participants were selected from Mwembeladu hospital, 99 from
+Kivunge hospital, and 88 from Mnazimmoja hospital. A systematic random sampling
+technique was used to select pregnant women in each hospital. The sampling
+interval was calculated by dividing the total number of pregnant women attending
+ANC for a period of 1 mo in a particular hospital to the respective allocated
+sample size. For example, at Kivunge hospital the total number of pregnant women
+attending ANC for a period of 1 mo was 202, divided by current allocated sample
+size of 99, which gave the sampling interval of 2 (<xref rid="bib2" ref-type="bibr">2</xref>). The lottery method was employed to assign the first
+participant at random on each day of data collection. All pregnant women who
+attended on 1 d were assigned a number on a piece of paper and these numbers
+were mixed together in a box; then the researcher picked 1 paper randomly to get
+the first participant. For instance, on the first day of data collection at
+Kivinge hospital the randomly selected starting point was number 4. The
+interview started from the fourth pregnant woman, and then the sampling interval
+of 2 was added to select the next participant. The same technique was used daily
+in all hospitals until the required sample was achieved. Participants who
+resided in Unguja Island for &lt;6 mo and who came for ANC during the time
+of data collection were included in the study. Pregnant women who were seriously
+ill during the time of data collection were excluded from the study.</p></sec><sec id="sec2-3"><title>Data collection technique and procedure</title><p>A structured, interviewer-administered questionnaire containing open and closed
+questions was used to collect data. The questionnaire was adapted from previous
+work (<xref rid="bib27" ref-type="bibr">27</xref>) based on the objective of
+this study, literature review, and relevant local factors related to the
+research question. The questionnaire was divided into 3 parts
+(<bold>Supplemental appendix 1</bold>). The first part captured information
+on household social demographic variables. The second part assessed the dietary
+habits, and the third part assessed the dietary diversity using a 24-h food
+recall questionnaire adapted from the FAO (<xref rid="bib28" ref-type="bibr">28</xref>). Prior to data collection, the questionnaire was pretested with
+34 pregnant women at Makunduchi District Hospital, which has similar
+characteristics to the 3 hospitals selected for the study. The questionnaire was
+modified accordingly and translated into Swahili (Tanzania's national
+language) before being used in the study. It was administered by 2 research
+assistants who were Swahili-speaking midwifery nurses with diploma level of
+education and were trained by the principal investigator for 2 d before the
+start of data collection. The interviews were conducted in Swahili. Secondary
+data were collected by a documental review of Reproductive and Child Health Card
+Number 4, which is the ANC card used in this setting.</p><p>In assessing the 24-h dietary recall, respondents were asked to mention all the
+foods (meals and snacks) eaten the previous day during the day and night. The
+food items mentioned were recorded in the spaces provided at the top of the
+questionnaire. Using this information, it was determined whether they ate from
+the following 9 food groups: <italic toggle="yes">1</italic>) starchy staples;
+<italic toggle="yes">2</italic>) dark-green vegetables; <italic toggle="yes">3</italic>) other fruit
+and vegetables; <italic toggle="yes">4</italic>) organ meats; <italic toggle="yes">5</italic>) meat and
+fish; <italic toggle="yes">6</italic>) eggs; <italic toggle="yes">7</italic>) legumes, nuts, and seeds;
+<italic toggle="yes">8</italic>) milk and milk products; and <italic toggle="yes">9</italic>) oil and
+fats (<xref rid="bib28" ref-type="bibr">28</xref>). Hemoglobin concentration was
+measured for each participant using the portable HemoCue B-Hb photometer. One
+drop of capillary blood via finger prick was obtained to test hemoglobin
+concentration. Testing was performed by a laboratory technician.</p></sec><sec id="sec2-4"><title>Measurement of variables</title><sec id="sec2-4-1"><title>Women's dietary diversity scores</title><p>After the respondent recalled all the foods and beverages consumed, the foods
+were underlined with the corresponding foods in the list under the
+appropriate food group. Number “1” was assigned in the column
+next to the food group if ≥1 food in this group had been underlined,
+and “0” was assigned in the righthand column of the
+questionnaire when it was certain that no foods in that group were eaten.
+Women's dietary diversity scores (WDDSs) were calculated by summing
+the number of food groups consumed by the individual respondent over the
+24-h recall period (<xref rid="bib28" ref-type="bibr">28</xref>). Total
+scores ranged from 0 to 9. The mean score was calculated based on the number
+of food groups to indicate adequate or inadequate dietary diversity (<xref rid="bib28" ref-type="bibr">28</xref>). Therefore, a score from 0 to 4
+was categorized as inadequate dietary diversity, whereas a score &gt;4
+was categorized as adequate dietary diversity. The WDDS is an indicator
+variable for whether a woman has eaten from ≥5 food groups out of 9
+designated food groups within the last 24 h and is a measure of adequacy of
+micronutrients.</p></sec><sec id="sec2-4-2"><title>Anemia</title><p>Anemia was defined as a hemoglobin concentration &lt;11.0 g/dL
+(<xref rid="bib29" ref-type="bibr">29</xref>). The reference values of
+hemoglobin were categorized according to the WHO criteria as: normal
+(hemoglobin ≥11 g/dL), mild
+(hemoglobin = 10.0–10.9 g/dL), moderate
+(hemoglobin = 7.0–9.9 g/dL), and severe
+(hemoglobin &lt;7.0 g/dL) (<xref rid="bib29" ref-type="bibr">29</xref>). Therefore, mild, moderate, and severe concentrations
+(&lt;11 g/dL) of hemoglobin were defined as anemia.</p></sec></sec><sec id="sec2-5"><title>Data analysis</title><p>The Statistical Package for Social Science (SPSS) version 21 (IBM) was used for
+both data entry and analysis. Descriptive statistics were used to analyze
+demographic characteristic and presented by using frequency, percentage, and
+tables. Bivariate and multivariate analyses were employed to predict dietary
+habits associated with anemia. Variables that were significant in bivariate
+analysis with a χ<sup>2</sup> test were entered into a multivariate
+logistic regression model to find the independent determinants of anemia. The
+variables (parity, gravidity, and birth interval) that could confound the
+outcome variable were controlled in the model during analysis. The strength of
+association was estimated in terms of OR, <italic toggle="yes">P</italic> value, and its
+95% CI; a <italic toggle="yes">P</italic> value &lt;0.05 was considered
+statistically significant.</p></sec></sec><sec sec-type="results" id="sec3"><title>Results</title><sec id="sec3-1"><title>Demographic characteristics of the study respondents</title><p>A total of 338 pregnant women participated in the study. The mean age of
+respondents was 28 y. The minimum and maximum ages were 18 y and 45 y,
+respectively. Most respondents were 20–30 y of age (45.6%), from
+an urban area (84.6%), were married (98.1%), and were not employed
+outside the home (85.2%). Most women listed domestic work as their main
+activity within their own homes and did not earn any salary. With regard to
+education level, most (51.4%) of the respondents had secondary school
+education, and less than half (44.4%) of the respondents had higher
+education level. About 41.1% of respondents had child spacing interval of
+&lt;2 y. Most of the respondents were living on &lt;US$1/d
+(89.1%) (<xref rid="tbl1" ref-type="table"><bold>Table
+1</bold></xref>).</p><table-wrap id="tbl1" orientation="portrait" position="float"><label>TABLE 1</label><caption><p>Sociodemographic characteristics of participants</p></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="1" colspan="1">Variable</th><th align="left" rowspan="1" colspan="1"><italic toggle="yes">n</italic></th><th align="left" rowspan="1" colspan="1">%</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Age, y</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> &lt;20</td><td rowspan="1" colspan="1">77</td><td rowspan="1" colspan="1">22.8</td></tr><tr><td rowspan="1" colspan="1"> 20–30</td><td rowspan="1" colspan="1">154</td><td rowspan="1" colspan="1">45.6</td></tr><tr><td rowspan="1" colspan="1"> &gt;30</td><td rowspan="1" colspan="1">107</td><td rowspan="1" colspan="1">31.7</td></tr><tr><td rowspan="1" colspan="1">Residence</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Urban</td><td rowspan="1" colspan="1">286</td><td rowspan="1" colspan="1">84.6</td></tr><tr><td rowspan="1" colspan="1"> Rural</td><td rowspan="1" colspan="1">52</td><td rowspan="1" colspan="1">15.4</td></tr><tr><td rowspan="1" colspan="1">Marital status</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Married</td><td rowspan="1" colspan="1">332</td><td rowspan="1" colspan="1">98.2</td></tr><tr><td rowspan="1" colspan="1"> Unmarried</td><td rowspan="1" colspan="1">6</td><td rowspan="1" colspan="1">1.8</td></tr><tr><td rowspan="1" colspan="1">Occupation status</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Employed</td><td rowspan="1" colspan="1">50</td><td rowspan="1" colspan="1">14.8</td></tr><tr><td rowspan="1" colspan="1"> Unemployed</td><td rowspan="1" colspan="1">288</td><td rowspan="1" colspan="1">85.2</td></tr><tr><td rowspan="1" colspan="1">Child spacing interval</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1">  No child</td><td rowspan="1" colspan="1">90</td><td rowspan="1" colspan="1">26.6</td></tr><tr><td rowspan="1" colspan="1"> &lt;2 y</td><td rowspan="1" colspan="1">139</td><td rowspan="1" colspan="1">41.1</td></tr><tr><td rowspan="1" colspan="1"> ≥2 y</td><td rowspan="1" colspan="1">109</td><td rowspan="1" colspan="1">32.2</td></tr><tr><td rowspan="1" colspan="1">Education level</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> No education</td><td rowspan="1" colspan="1">14</td><td rowspan="1" colspan="1">4.1</td></tr><tr><td rowspan="1" colspan="1"> Primary school</td><td rowspan="1" colspan="1">45</td><td rowspan="1" colspan="1">13.3</td></tr><tr><td rowspan="1" colspan="1"> Secondary school</td><td rowspan="1" colspan="1">174</td><td rowspan="1" colspan="1">51.5</td></tr><tr><td rowspan="1" colspan="1"> Higher education</td><td rowspan="1" colspan="1">105</td><td rowspan="1" colspan="1">31.1</td></tr><tr><td rowspan="1" colspan="1">Individual income per day, US$</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> &lt;1</td><td rowspan="1" colspan="1">301</td><td rowspan="1" colspan="1">89.1</td></tr><tr><td rowspan="1" colspan="1"> ≥1</td><td rowspan="1" colspan="1">37</td><td rowspan="1" colspan="1">10.9</td></tr></tbody></table></table-wrap></sec><sec id="sec3-2"><title>Prevalence of anemia in pregnant women</title><p>The overall prevalence of anemia was 80.8%. With respect to its severity,
+68.64% of the pregnant womenwere mildly anemic
+(hemoglobin = 10.0–10.9 g/dL), 11.24%
+had moderate anemia
+(hemoglobin = 7.0–9.9 g/dL), and 0.89%
+were severely anemic.</p></sec><sec id="sec3-3"><title>Dietary habits of pregnant women and food craving</title><p>A majority (70.4%, <italic toggle="yes">n </italic>= 234) of the
+pregnant women reported drinking tea or coffee during pregnancy, with
+81.4% consuming them during meal times. More than half (54.7%,
+<italic toggle="yes">n </italic>= 185) of the pregnant women had
+&lt;3 meals/d. The vast majority (90.8%,
+<italic toggle="yes">n </italic>= 307) of the pregnant women did not
+avoid foods during the current pregnancy. However, 41.1%
+(<italic toggle="yes">n</italic> = 139) craved nonfood substances
+including soil (33.8%, <italic toggle="yes">n </italic>= 47),
+stone (44.6%, <italic toggle="yes">n </italic>= 62), and charcoal
+(21.6%, <italic toggle="yes">n </italic>= 30) (<xref rid="tbl2" ref-type="table"><bold>Table 2</bold></xref>).</p><table-wrap id="tbl2" orientation="portrait" position="float"><label>TABLE 2</label><caption><p>Dietary habits of pregnant women and food craving</p></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="1" colspan="1">Food habit</th><th align="left" rowspan="1" colspan="1"><italic toggle="yes">n</italic></th><th align="left" rowspan="1" colspan="1">%</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Consuming tea or coffee</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">238</td><td rowspan="1" colspan="1">70.4</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">100</td><td rowspan="1" colspan="1">29.6</td></tr><tr><td rowspan="1" colspan="1">Time tea or coffee taken</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> During meals</td><td rowspan="1" colspan="1">275</td><td rowspan="1" colspan="1">81.4</td></tr><tr><td rowspan="1" colspan="1"> &lt;2 h before/after meals</td><td rowspan="1" colspan="1">55</td><td rowspan="1" colspan="1">16.3</td></tr><tr><td rowspan="1" colspan="1"> ≥2 h before/after meals</td><td rowspan="1" colspan="1">8</td><td rowspan="1" colspan="1">2.4</td></tr><tr><td rowspan="1" colspan="1">Meals per day</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> &lt;3</td><td rowspan="1" colspan="1">185</td><td rowspan="1" colspan="1">54.7</td></tr><tr><td rowspan="1" colspan="1"> ≥3</td><td rowspan="1" colspan="1">153</td><td rowspan="1" colspan="1">45.3</td></tr><tr><td rowspan="1" colspan="1">Avoiding food during pregnancy</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">31</td><td rowspan="1" colspan="1">9.2</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">307</td><td rowspan="1" colspan="1">90.8</td></tr><tr><td rowspan="1" colspan="1">Foods avoided during the current pregnancy</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Meat</td><td rowspan="1" colspan="1">25</td><td rowspan="1" colspan="1">7.4</td></tr><tr><td rowspan="1" colspan="1"> Beans</td><td rowspan="1" colspan="1">6</td><td rowspan="1" colspan="1">1.8</td></tr><tr><td rowspan="1" colspan="1"> None</td><td rowspan="1" colspan="1">307</td><td rowspan="1" colspan="1">90.8</td></tr><tr><td rowspan="1" colspan="1">Reasons for avoiding the foods</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Vomiting</td><td rowspan="1" colspan="1">18</td><td rowspan="1" colspan="1">58.1</td></tr><tr><td rowspan="1" colspan="1"> Diarrhea</td><td rowspan="1" colspan="1">13</td><td rowspan="1" colspan="1">41.9</td></tr><tr><td rowspan="1" colspan="1">Craving for nonfood substances</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">139</td><td rowspan="1" colspan="1">41.1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">199</td><td rowspan="1" colspan="1">58.9</td></tr><tr><td rowspan="1" colspan="1">Type of craving</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Soil</td><td rowspan="1" colspan="1">47</td><td rowspan="1" colspan="1">33.8</td></tr><tr><td rowspan="1" colspan="1"> Stones</td><td rowspan="1" colspan="1">62</td><td rowspan="1" colspan="1">44.6</td></tr><tr><td rowspan="1" colspan="1"> Charcoal</td><td rowspan="1" colspan="1">30</td><td rowspan="1" colspan="1">21.6</td></tr></tbody></table></table-wrap></sec><sec id="sec3-4"><title>Foods consumed by pregnant women based on 24-h recall</title><p>A majority of the pregnant women (95.9%,
+<italic toggle="yes">n </italic>= 324) ate food from starchy staples
+such as rice, bread, and porridge (<xref rid="tbl3" ref-type="table"><bold>Table
+3</bold></xref>). A majority of the respondents (81.4%) had eaten
+dark-green leafy vegetables such as amaranth, cassava leaves, spinach, and
+Chinese cabbage within the past 24 h
+(<italic toggle="yes">n </italic>= 275). Likewise, most women reported
+eating fruits and vegetables (72.5%,
+<italic toggle="yes">n </italic>= 245) and animal meat protein
+(79.6%, <italic toggle="yes">n </italic>= 269) in the past 24 h.
+One-third (33.4%, <italic toggle="yes">n </italic>= 113) of
+respondents reported that they had consumed organ meat; 24.3%
+(<italic toggle="yes">n </italic>= 82) had consumed eggs;
+41.1% (<italic toggle="yes">n </italic>= 139) had consumed
+legumes, nuts, and seeds; 31.4%
+(<italic toggle="yes">n </italic>= 106) had consumed milk and milk
+products; and 33.1% (<italic toggle="yes">n </italic>= 112)
+reported consumption of oils and fats. Based on this 24-h diet recall, more than
+half (62.1%, <italic toggle="yes">n </italic>= 210) of the
+pregnant women had adequate dietary diversity scores.</p><table-wrap id="tbl3" orientation="portrait" position="float"><label>TABLE 3</label><caption><p>Foods consumed by pregnant women based on 24-h recall before the survey
+day</p></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="1" colspan="1">Food groups</th><th align="left" rowspan="1" colspan="1"><italic toggle="yes">n</italic></th><th align="left" rowspan="1" colspan="1">%</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Starchy staples</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">324</td><td rowspan="1" colspan="1">95.9</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">14</td><td rowspan="1" colspan="1">4.1</td></tr><tr><td rowspan="1" colspan="1">Dark-green leafy vegetables</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">275</td><td rowspan="1" colspan="1">81.4</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">63</td><td rowspan="1" colspan="1">18.6</td></tr><tr><td rowspan="1" colspan="1">Other fruits and vegetables</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">245</td><td rowspan="1" colspan="1">72.5</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">93</td><td rowspan="1" colspan="1">27.5</td></tr><tr><td rowspan="1" colspan="1">Organ meat</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">113</td><td rowspan="1" colspan="1">33.4</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">225</td><td rowspan="1" colspan="1">66.6</td></tr><tr><td rowspan="1" colspan="1">Meat and fish</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">269</td><td rowspan="1" colspan="1">79.6</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">69</td><td rowspan="1" colspan="1">20.4</td></tr><tr><td rowspan="1" colspan="1">Eggs</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">82</td><td rowspan="1" colspan="1">24.3</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">256</td><td rowspan="1" colspan="1">75.7</td></tr><tr><td rowspan="1" colspan="1">Legumes, nuts, and seeds</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">139</td><td rowspan="1" colspan="1">41.1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">199</td><td rowspan="1" colspan="1">58.9</td></tr><tr><td rowspan="1" colspan="1">Milk and milk products</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">106</td><td rowspan="1" colspan="1">31.4</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">232</td><td rowspan="1" colspan="1">68.6</td></tr><tr><td rowspan="1" colspan="1">Oils and fats</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">112</td><td rowspan="1" colspan="1">33.1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">226</td><td rowspan="1" colspan="1">66.9</td></tr><tr><td rowspan="1" colspan="1">Women's dietary diversity score</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Adequate</td><td rowspan="1" colspan="1">210</td><td rowspan="1" colspan="1">62.1</td></tr><tr><td rowspan="1" colspan="1"> Inadequate</td><td rowspan="1" colspan="1">128</td><td rowspan="1" colspan="1">37.9</td></tr></tbody></table></table-wrap></sec><sec id="sec3-5"><title>The association between anemia and selected characteristics of pregnant
+women</title><p>Bivariate and multivariate logistic regression analysis was performed to
+establish the association between respondents’ selected characteristics
+and anemia. It was found that a birth interval of &lt;2 y, higher education
+level, and multigravida status were associated with anemia. After adjusting for
+the confounding variables (parity, gravidity, and birth interval) the same
+variables (birth interval &lt;2 y, higher education level, and multigravida
+status) remained significantly associated with anemia. The odds of being anemic
+were 3 times greater when pregnant women had a birth interval of &lt;2 y
+[adjusted odds ratio (AOR): 3.6; 95% CI: 1.1, 11.9;
+<italic toggle="yes">P </italic>&lt; 0.05]. Pregnant women who had
+higher education level (college and university) were 3 times more likely to be
+anemic compared with their counterparts having no higher education (AOR: 3.4;
+95% CI: 1.6, 7.2; <italic toggle="yes">P </italic>&lt; 0.001).
+Multigravidas were more likely to be anemic than primigravidas (AOR: 1.2;
+95% CI: 0.3, 4.4; <italic toggle="yes">P </italic>&lt; 0.001)
+(<xref rid="tbl4" ref-type="table"><bold>Table 4</bold></xref>).</p><table-wrap id="tbl4" orientation="portrait" position="float"><label>TABLE 4</label><caption><p>Bivariate and multivariate logistic regression analysis of selected
+characteristics of pregnant women associated with anemia<xref ref-type="table-fn" rid="tb4fn1"><sup>1</sup></xref></p></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="1" colspan="1"/><th colspan="2" align="center" rowspan="1">Anemia</th><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/></tr><tr><th rowspan="1" colspan="1">Variable</th><th align="left" rowspan="1" colspan="1">Yes, <italic toggle="yes">n</italic> (%)</th><th align="left" rowspan="1" colspan="1">No, <italic toggle="yes">n</italic> (%)</th><th align="left" rowspan="1" colspan="1">COR<xref ref-type="table-fn" rid="tb4fn2"><sup>2</sup></xref> (95% CI)</th><th align="left" rowspan="1" colspan="1">AOR<xref ref-type="table-fn" rid="tb4fn2"><sup>2</sup></xref> (95% CI)</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Age, y</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> &lt;20</td><td rowspan="1" colspan="1">59 (76.6)</td><td rowspan="1" colspan="1">18 (23.4)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> 20–30</td><td rowspan="1" colspan="1">129 (83.8)</td><td rowspan="1" colspan="1">25 (16.2)</td><td rowspan="1" colspan="1">1.2 (0.6, 2.4)</td><td rowspan="1" colspan="1">0.9 (0.4, 1.8)</td></tr><tr><td rowspan="1" colspan="1"> &gt;30</td><td rowspan="1" colspan="1">85 (79.4)</td><td rowspan="1" colspan="1">22 (20.6)</td><td rowspan="1" colspan="1">0.8 (0.4, 1.4)</td><td rowspan="1" colspan="1">0.8 (0.5, 1.5)</td></tr><tr><td rowspan="1" colspan="1">Residence</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Urban</td><td rowspan="1" colspan="1">229 (80.1)</td><td rowspan="1" colspan="1">57 (19.9)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> Rural</td><td rowspan="1" colspan="1">44 (84.6)</td><td rowspan="1" colspan="1">8 (15.4)</td><td rowspan="1" colspan="1">1.4 (0.6, 3.1)</td><td rowspan="1" colspan="1">1.1 (0.5, 2.2)</td></tr><tr><td rowspan="1" colspan="1">Marital status</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Married</td><td rowspan="1" colspan="1">269 (81.0)</td><td rowspan="1" colspan="1">63 (19.0)</td><td align="center" rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Unmarried</td><td rowspan="1" colspan="1">4 (66.7)</td><td rowspan="1" colspan="1">2 (33.3)</td><td rowspan="1" colspan="1">0.5 (0.1, 2.6)</td><td rowspan="1" colspan="1">0.4 (0.1, 2.5)</td></tr><tr><td rowspan="1" colspan="1">Occupation status</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Employed</td><td rowspan="1" colspan="1">41 (82.0)</td><td rowspan="1" colspan="1">9 (18.0)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> Unemployed</td><td rowspan="1" colspan="1">232 (80.6)</td><td rowspan="1" colspan="1">56 (19.4)</td><td rowspan="1" colspan="1">0.9 (0.4, 2.0)</td><td rowspan="1" colspan="1">1.1 (0.5, 2.2)</td></tr><tr><td colspan="5" align="left" rowspan="1">Individual income per day, US$</td></tr><tr><td rowspan="1" colspan="1"> &lt;1</td><td rowspan="1" colspan="1">240 (79.7)</td><td rowspan="1" colspan="1">61 (20.3)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> ≥1</td><td rowspan="1" colspan="1">33 (89.2)</td><td rowspan="1" colspan="1">4 (10.8)</td><td rowspan="1" colspan="1">2.1 (0.7, 6.1)</td><td rowspan="1" colspan="1">1.8 (0.6, 5.0)</td></tr><tr><td rowspan="1" colspan="1">Birth interval</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> No child</td><td rowspan="1" colspan="1">75 (83.3)</td><td rowspan="1" colspan="1">15 (19.7)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> &lt;2 y</td><td rowspan="1" colspan="1">123 (88.5)</td><td rowspan="1" colspan="1">16 (11.5)</td><td rowspan="1" colspan="1">2.3 (1.1, 4.5)***</td><td rowspan="1" colspan="1">3.6 (1.1, 11.9)*</td></tr><tr><td rowspan="1" colspan="1"> ≥2 y</td><td rowspan="1" colspan="1">75 (68.8)</td><td rowspan="1" colspan="1">34 (31.2)</td><td rowspan="1" colspan="1">0.7 (0.3, 1.4)</td><td rowspan="1" colspan="1">1.4 (0.4, 5.2)</td></tr><tr><td rowspan="1" colspan="1">Education level</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> No education</td><td rowspan="1" colspan="1">14 (100)</td><td rowspan="1" colspan="1">0 (0)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> Primary school</td><td rowspan="1" colspan="1">39 (86.7)</td><td rowspan="1" colspan="1">6 (13.3)</td><td rowspan="1" colspan="1">0.6 (0.2, 5.2)</td><td rowspan="1" colspan="1">0.3 (0.1, 2.3)</td></tr><tr><td rowspan="1" colspan="1"> Secondary school</td><td rowspan="1" colspan="1">126 (72.4)</td><td rowspan="1" colspan="1">48 (27.6)</td><td rowspan="1" colspan="1">1.3 (0.5, 3.8)</td><td rowspan="1" colspan="1">1.3 (0.4, 3.9)</td></tr><tr><td rowspan="1" colspan="1"> Higher education</td><td rowspan="1" colspan="1">94 (89.5)</td><td rowspan="1" colspan="1">11 (10.5)</td><td rowspan="1" colspan="1">3.3 (1.6, 6.6)***</td><td rowspan="1" colspan="1">3.4 (1.6, 7.2)***</td></tr><tr><td rowspan="1" colspan="1">Gravidity</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Primigravida</td><td rowspan="1" colspan="1">94 (34.4)</td><td rowspan="1" colspan="1">37 (56.9)</td><td align="center" rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Multigravida</td><td rowspan="1" colspan="1">179 (65.9)</td><td rowspan="1" colspan="1">28 (43.1)</td><td rowspan="1" colspan="1">2.5 (1.5, 4.4)***</td><td rowspan="1" colspan="1">1.2 (0.3, 4.4)***</td></tr><tr><td rowspan="1" colspan="1">Parity</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Primiparous</td><td rowspan="1" colspan="1">137 (78.3)</td><td rowspan="1" colspan="1">38 (21.7)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> Multiparous</td><td rowspan="1" colspan="1">136 (83.4)</td><td rowspan="1" colspan="1">27 (16.6)</td><td rowspan="1" colspan="1">1.4 (0.8, 2.4)</td><td rowspan="1" colspan="1">1.3 (0.8, 2.3)</td></tr></tbody></table><table-wrap-foot><fn id="tb4fn1"><p><sup>1*,**,***</sup>Statistically significant association:
+*<italic toggle="yes">P</italic> &lt; 0.05,
+**<italic toggle="yes">P</italic> &lt; 0.001,
+***<italic toggle="yes">P</italic> &lt; 0.0001.
+AOR, adjusted odds ratio; COR, crude odds ratio.</p></fn><fn id="tb4fn2"><p><sup>2</sup>1 = reference.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec3-6"><title>Association between dietary habits of pregnant women and anemia</title><p>To establish the association between the dietary habits of pregnant women and
+anemia, the variables of interest were subjected to bivariate and multivariate
+logistic regression analysis. After adjusting (for food avoided, craving for
+nonfood substances) for OR the variables that remained associated with anemia
+were drinking tea or coffee with meals, consuming &lt;3 meals/d, and an
+inadequate dietary diversity score (<xref rid="tbl5" ref-type="table"><bold>Table 5</bold></xref>). Pregnant women who had inadequate dietary
+diversity scores were more likely to be anemic compared with those who had
+adequate dietary diversity scores (AOR: 1.16; 95% CI: 0.57,
+2.36; <italic toggle="yes">P </italic>&lt; 0.05). Pregnant women who were
+not drinking tea or coffee with meals were less likely to be anemic than those
+who consumed tea or coffee with meals (AOR: 0.06; 95%
+CI: 0.03, 0.13; <italic toggle="yes">P </italic>&lt; 0.001), and
+those who ate &lt;3 meals/d were more likely to be anemic compared
+with those who ate ≥3 times/d (AOR: 2.92; 95%
+CI: 1.60, 5.84; <italic toggle="yes">P </italic>&lt; 0.0001) (<xref rid="tbl5" ref-type="table">Table 5</xref>).</p><table-wrap id="tbl5" orientation="portrait" position="float"><label>TABLE 5</label><caption><p>Bivariate and multivariate logistic regression analysis of dietary habits
+associated with anemia in pregnant women (<italic toggle="yes">n</italic> =
+338)<xref ref-type="table-fn" rid="tb5fn1"><sup>1</sup></xref></p></caption><table frame="hsides" rules="groups"><thead><tr><th rowspan="1" colspan="1"/><th colspan="2" align="center" rowspan="1">Anemia</th><th align="center" rowspan="1" colspan="1"/><th align="center" rowspan="1" colspan="1"/></tr><tr><th rowspan="1" colspan="1">Variables</th><th align="left" rowspan="1" colspan="1">Yes, <italic toggle="yes">n</italic> (%)</th><th align="left" rowspan="1" colspan="1">No, <italic toggle="yes">n</italic> (%)</th><th align="left" rowspan="1" colspan="1">COR<xref ref-type="table-fn" rid="tb5fn2"><sup>2</sup></xref> (95% CI)</th><th align="left" rowspan="1" colspan="1">AOR<xref ref-type="table-fn" rid="tb5fn2"><sup>2</sup></xref> (95% CI)</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Drinking tea or coffee with meal</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">223 (93.7)</td><td rowspan="1" colspan="1">15 (6.3)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">50 (50.0)</td><td rowspan="1" colspan="1">50 (50.0)</td><td rowspan="1" colspan="1">0.07 (0.04, 0.13)***</td><td rowspan="1" colspan="1">0.06 (0.03, 0.13)**</td></tr><tr><td rowspan="1" colspan="1">Numbers of meals per day</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> ≥3</td><td rowspan="1" colspan="1">107 (69.9)</td><td rowspan="1" colspan="1">46 (30.1)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> &lt;3</td><td rowspan="1" colspan="1">166 (89.7)</td><td rowspan="1" colspan="1">19 (10.3)</td><td rowspan="1" colspan="1">2.57 (1.47, 5.28)***</td><td rowspan="1" colspan="1">2.92 (1.60, 5.84)***</td></tr><tr><td rowspan="1" colspan="1">Avoiding food during pregnancy</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">26 (83.9)</td><td rowspan="1" colspan="1">5 (16.1)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">247 (80.5)</td><td rowspan="1" colspan="1">60 (19.5)</td><td rowspan="1" colspan="1">1.26 (0.47, 3.43)</td><td rowspan="1" colspan="1">0.90 (0.31, 2.92)</td></tr><tr><td rowspan="1" colspan="1">Craving for nonfood substances</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Yes</td><td rowspan="1" colspan="1">117 (84.2)</td><td rowspan="1" colspan="1">22 (15.8)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> No</td><td rowspan="1" colspan="1">156 (78.4)</td><td rowspan="1" colspan="1">43 (21.6)</td><td rowspan="1" colspan="1">1.47 (0.83, 2.58)</td><td rowspan="1" colspan="1">1.25 (0.64, 2.27)</td></tr><tr><td rowspan="1" colspan="1">WDDS</td><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1"/></tr><tr><td rowspan="1" colspan="1"> Adequate</td><td rowspan="1" colspan="1">97 (75.8)</td><td rowspan="1" colspan="1">31 (24.2)</td><td align="center" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">1</td></tr><tr><td rowspan="1" colspan="1"> Inadequate</td><td rowspan="1" colspan="1">176 (83.8)</td><td rowspan="1" colspan="1">34 (16.2)</td><td rowspan="1" colspan="1">1.65 (1.00, 2.90)*</td><td rowspan="1" colspan="1">1.16 (0.57, 2.36)*</td></tr></tbody></table><table-wrap-foot><fn id="tb5fn1"><p><sup>1*,**,***</sup>Statistically significant association:
+*<italic toggle="yes">P</italic> &lt; 0.05,
+**<italic toggle="yes">P</italic> &lt; 0.001,
+***<italic toggle="yes">P</italic> &lt; 0.0001.
+AOR, adjusted odds ratio; COR, crude odds ratio; WDDS,
+women's dietary diversity score.</p></fn><fn id="tb5fn2"><label>2</label><p>1 = reference.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec sec-type="discussion" id="sec4"><title>Discussion</title><p>According to the WHO classification, the prevalence of anemia in pregnant women in
+this study area denotes a severe public health problem (<xref rid="bib29" ref-type="bibr">29</xref>, <xref rid="bib30" ref-type="bibr">30</xref>). A similar
+prevalence (81.8%) was reported in a study by Bansal et al. (<xref rid="bib31" ref-type="bibr">31</xref>). The prevalence of anemia in this study
+is higher than the national anemia prevalence in pregnant women (48% in
+Mainland and 60% in Zanzibar) (<xref rid="bib10" ref-type="bibr">10</xref>),
+and higher than a study conducted in northern Tanzania, which found a prevalence of
+47.4% (<xref rid="bib32" ref-type="bibr">32</xref>).</p><p>The differences in the prevalence of anemia might be due to socioeconomic variations
+and differences in dietary habits across regions within the same country. For
+instance, the majority of people in Zanzibar are clustered around the poverty line
+and could easily fall back into poverty (<xref rid="bib33" ref-type="bibr">33</xref>). This is supported by the finding of this study that 89.1% of
+respondents were living on &lt;US$1/d. Based on the international poverty line
+of US$1.90/person/d this indicates that these communities live below the
+international poverty line. Poverty is a marker for likely food insecurity and can
+prevent pregnant women from consuming adequate, good-quality, and nutritious food,
+which predisposes them to the risk of developing anemia. However, in this study
+nearly 80% of pregnant women reportedly had eaten protein-dense foods such as
+fish or meat in the past 24 h, which might not truly reflect their usual diet. A
+more typical diet of local people in Unguja consists of mainly cassava, bread, and
+rice mixed with seasonally available vegetables and fish. Meat is eaten only
+occasionally due to its high cost and poor availability (<xref rid="bib34" ref-type="bibr">34</xref>).</p><p>Another possible explanation for the observed prevalence of anemia in this study
+could be that the high consumption of tea and coffee at meal times by pregnant women
+could reduce the bioavailability of iron from foods they ate. It has been shown that
+drinking tea with a meal can decrease iron absorption by ≥50% (<xref rid="bib35" ref-type="bibr">35</xref>), and that can increase the chances of
+iron deficiency (<xref rid="bib35" ref-type="bibr">35</xref>, <xref rid="bib36" ref-type="bibr">36</xref>). However, other studies stress that tea reduces iron
+absorption but does not influence iron status in people with adequate iron stores
+(<xref rid="bib36" ref-type="bibr">36</xref>, <xref rid="bib37" ref-type="bibr">37</xref>). Studies conducted elsewhere have reported the association between
+drinking tea or coffee at meal times and anemia in pregnancy (<xref rid="bib37" ref-type="bibr">37</xref>, <xref rid="bib38" ref-type="bibr">38</xref>). The
+prevalence of anemia in this study is not in line with the studies conducted in
+Ethiopia, Ghana, and Morocco, which showed lower prevalences of anemia
+(32.8%, 50.8%, and 57.6%, respectively) (<xref rid="bib39" ref-type="bibr">39</xref>–<xref rid="bib41" ref-type="bibr">41</xref>).</p><p>The variation in prevalence of anemia among these studies could be due to difference
+in methods used to measure hemoglobin concentration: capillary blood samples have a
+higher average hemoglobin concentration than venous blood samples, which can result
+in overestimation of hemoglobin concentration (<xref rid="bib42" ref-type="bibr">42</xref>). Socioeconomic factors, differences in preventive health practices,
+and cultural dietary habits in pregnant women can also explain the variation in the
+prevalence of anemia. However, this study did not assess the socioeconomic factors
+and preventive health practices factors.</p><p>Although craving of nonfood substances in pregnant women was not associated with
+anemia in this study, the proportion of women who reported this food habit was high
+compared with a study done in Kenya, which found only 19.8% of pregnant women
+reported such nonfood cravings (<xref rid="bib27" ref-type="bibr">27</xref>). The
+finding of this study is consistent with a study conducted in the Kilimanjaro Region
+in Tanzania (<xref rid="bib32" ref-type="bibr">32</xref>) and in Ghana (<xref rid="bib40" ref-type="bibr">40</xref>), in which 38% and 41.6% of
+pregnant women, respectively, had pica practices. None of these studies found an
+association between food craving habit and prevalence of anemia. It is important
+that pregnant women are educated on the dangers of eating nonfood substances such as
+stones, soil, and charcoal, which can predispose them to intestinal worms and other
+infections that can contribute in development of anemia or other unwanted
+outcomes.</p><p>Surprisingly, this study revealed a negative association between level of education
+and anemia, whereby women with higher levels of education were more likely to be
+anemic than women with little or no education. This finding was unexpected but could
+imply that higher education is not a marker for income because most women in this
+study were living on &lt;US$1 daily. Income is a marker for food security, which
+can enable women to purchase nutritious food and prevent anemia. However, without
+nutritional knowledge it is challenging to purchase nutritious food, but this
+knowledge can be acquired even in the family, from older family members, antenatal
+clinics, and social networks and not necessarily in school (<xref rid="bib43" ref-type="bibr">43</xref>). Another possible explanation for this finding could be
+that those with higher education are likely to be employed, and hence spend much of
+their time performing their job, leaving them with insufficient time to prepare
+quality food and eat adequate meals each day; instead they depend on foods sold at
+their workplace, which are mostly junk foods with minimal diversity. The finding of
+this study is similar to studies in India and Indonesia that found that anemia was
+more prevalent in women with secondary-level education than in women with
+primary-level education or who were illiterate (<xref rid="bib31" ref-type="bibr">31</xref>, <xref rid="bib44" ref-type="bibr">44</xref>). However, further
+studies are needed to explore the relation between the level of education,
+nutritional knowledge, and its adherence in pregnant women.</p><p>A short interval between pregnancies in multigravidas was associated with anemia.
+This could be explained in terms of physiological changes that occur during
+pregnancy. Hormonal changes during pregnancy lead to increased plasma volume, which
+causes a reduction in hemoglobin concentration. If this situation happens frequently
+as the number of pregnancy increases, it can lead to anemia (<xref rid="bib45" ref-type="bibr">45</xref>). The finding of this study is similar to other studies
+conducted in African countries that found that women with short interpregnancy
+intervals were more likely to be anemic than their counterparts (<xref rid="bib24" ref-type="bibr">24</xref>, <xref rid="bib46" ref-type="bibr">46</xref>, <xref rid="bib47" ref-type="bibr">47</xref>).</p><p>The finding that women with inadequate dietary diversity scores were more likely to
+have anemia supports the importance of pregnant women having access to a variety of
+foods during pregnancy. This helps to promote optimal nutrition during pregnancy for
+both the pregnant woman and her fetus. Women with inadequate dietary diversity often
+struggle to consume the necessary nutrients during pregnancy to support growth and
+development of fetus (<xref rid="bib48" ref-type="bibr">48</xref>). Therefore,
+strategies to improve dietary diversity can increase nutrient adequacy, which can
+lead to a decrease in the prevalence of anemia during pregnancy. In other settings,
+dietary diversity scores have also been shown to reflect a pregnant woman's
+risk of anemia (<xref rid="bib49" ref-type="bibr">49</xref>, <xref rid="bib50" ref-type="bibr">50</xref>). Therefore, public health interventions that target
+strategies to improve dietary diversity in pregnant women can be significantly
+impactful to reduce anemia and associated comorbidities.</p><p>Women who ate &lt;3 meals/d were more likely to be anemic. This finding could
+imply that increasing daily meal frequency increases nutrient adequacy as nutrient
+demand increases during pregnancy. This finding is consistent with previous studies
+conducted in Southern Sudan and Kenya, which found that pregnant women who consumed
+≥3 meals/d had reduced risk of anemia during pregnancy (<xref rid="bib20" ref-type="bibr">20</xref>, <xref rid="bib35" ref-type="bibr">35</xref>). However,
+this finding could simply imply that eating &lt;3 meals/d was a marker for food
+insecurity, which itself increases the likelihood of anemia. Food insecurity
+certainly increases the risk of anemia in many settings, and low economic status
+within the household hampers a pregnant woman's ability to purchase adequate,
+quality food (<xref rid="bib51" ref-type="bibr">51</xref>). This can affect dietary
+diversity practices, leading to nutrient inadequacy and consequently anemia in
+pregnancy and associated risks. Therefore, household economics and nutrition-related
+problems need to be explored extensively to determine the contributing effects of
+eating habits on maternal anemia.</p><p>A major strength of this study is that it provides key baseline information about the
+prevalence of anemia in pregnant women in this setting based on point-of-care
+testing among study participants. The study also has some limitations. In the
+process of assessing the dietary diversity of study participants, only a single 24-h
+dietary recall was carried out. This might not reflect the typical dietary pattern
+of individual participants. Another limitation is that the study design was
+cross-sectional and there are issues of recall bias, whereby respondents could be
+more likely to provide answers that they believe the researcher will consider
+appropriate; this can lead to either overestimation or underestimation of their
+intakes during recall. This could have influenced the results of dietary diversity
+of the participants in this study when compared with the prevalence of anemia. Also,
+because the study participants were drawn from tertiary and secondary healthcare
+facilities, which act as referral centers for women with pregnancy and birth
+complications from other satellite facilities, several factors might limit
+generalization of the study findings. Probably the prevalence of anemia would have
+been lower if the study had been conducted in the general population. The study did
+not assess other health conditions such as malaria, hookworm infestations, HIV
+status, adherence to preventive measures such as iron supplementation, malaria
+prophylaxis, deworming, and the use of insecticide-treated bed nets, which might
+have contributed to anemia in study participants. Food security was not assessed nor
+was socioeconomic status. More discussion on food security might be warranted given
+the potential connection to consuming &lt;3 meals/d. Despite the above-mentioned
+shortcomings, this study provides important information on the prevalence of anemia
+and dietary habits associated with anemia in pregnant women in Zanzibar.</p><p>In conclusion, the prevalence of anemia (80.8%) in pregnant women attending
+ANC in government health institutions of Kivinge, Mwembeladu, and Mnazimmoja in
+Unguja Island is a severe public health problem, and is higher than the national
+prevalence. Dietary habits such as consumption of tea or coffee during meal times,
+eating &lt;3 meals/d, and inadequate dietary diversity were associated with
+anemia in the pregnant women. Other predictors of anemia were higher education
+level, multigravida status, and birth interval &lt;2 y. Key protective
+strategies should be strengthened in ANC services to reduce the burden of anemia in
+pregnant women. Nutritional counseling and education interventions should aim to
+create awareness about consumption of iron-rich foods and avoidance of tea and
+coffee at meal times. Creative community antenatal educational strategies that
+promote extra meals and dietary diversity during pregnancy are recommended.
+Community-based studies are needed to better understand why the prevalence of anemia
+in pregnancy remains high despite the availability of preventive health
+services.</p></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sup1" position="float" orientation="portrait"><label>nzaa178_Supplemental_File</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="nzaa178_supplemental_file.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="ack1"><title>ACKNOWLEDGEMENTS</title><p>The authors’ responsibilities were as follows—MMA, NSG, and AFN:
+designed the research; MMA: conducted the research; NSG, MJM: analyzed data; MMA,
+NSG, and AFN: wrote the paper; MJM: had primary responsibility for final content of
+the manuscript; and all authors: read and approved the final manuscript.</p></ack><notes id="NT1"><title>Notes</title><p>The authors reported no funding received for this study.</p><p>Author disclosures: The authors report no conflicts of interest.</p><p>Supplemental Appendix 1 is available from the “Supplementary data” link
+in the online posting of the article and from the same link in the online table of
+contents at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://academic.oup.com/cdn/">https://academic.oup.com/cdn/</ext-link>.</p><p>Abbreviations used: ANC, antenatal care; AOR, adjusted odds ratio; WDDS,
+women's dietary diversity score.</p></notes><ref-list id="ref1"><title>References</title><ref id="bib1"><label>1.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>WHO</collab></person-group>. <article-title>Haemoglobin
+concentrations for the diagnosis of anaemia and assessment of
+severity</article-title>. <source>Vitamin and Mineral Nutrition Information
+System</source>. <publisher-loc>Geneva</publisher-loc>:
+<publisher-name>World Health Organization;</publisher-name>
+<year>2011</year>.</mixed-citation></ref><ref id="bib2"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Abriha</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Yesuf</surname>
+<given-names>ME</given-names></string-name>, <string-name name-style="western"><surname>Wassie</surname>
+<given-names>MM</given-names></string-name></person-group>.
+<article-title>Prevalence and associated factors of anemia among pregnant
+women of Mekelle town: a cross sectional study</article-title>. <source>BMC
+Res Notes</source>.
+<year>2014</year>;<volume>7</volume>(<issue>1</issue>):<fpage>888</fpage>.<pub-id pub-id-type="pmid">25487251</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1756-0500-7-888</pub-id><pub-id pub-id-type="pmcid">PMC4295569</pub-id></mixed-citation></ref><ref id="bib3"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>McLean</surname>
+<given-names>E</given-names></string-name>, <string-name name-style="western"><surname>Cogswell</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Egli</surname>
+<given-names>I</given-names></string-name>, <string-name name-style="western"><surname>Wojdyla</surname>
+<given-names>D</given-names></string-name>, <string-name name-style="western"><surname>De Benoist</surname>
+<given-names>B</given-names></string-name></person-group>.
+<article-title>Worldwide prevalence of anaemia, WHO vitamin and mineral
+nutrition information system, 1993–2005</article-title>.
+<source>Public Health Nutr</source>.
+<year>2009</year>;<volume>12</volume>(<issue>4</issue>):<fpage>444</fpage>–<lpage>54</lpage>.<pub-id pub-id-type="pmid">18498676</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S1368980008002401</pub-id></mixed-citation></ref><ref id="bib4"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Alwan</surname>
+<given-names>NA</given-names></string-name>, <string-name name-style="western"><surname>Cade</surname>
+<given-names>JE</given-names></string-name>, <string-name name-style="western"><surname>McArdle</surname>
+<given-names>HJ</given-names></string-name>, <string-name name-style="western"><surname>Greenwood</surname>
+<given-names>DC</given-names></string-name>, <string-name name-style="western"><surname>Hayes</surname>
+<given-names>HE</given-names></string-name>, <string-name name-style="western"><surname>Simpson</surname>
+<given-names>NA</given-names></string-name></person-group>.
+<article-title>Maternal iron status in early pregnancy and birth outcomes:
+insights from the Baby's Vascular Health and Iron in Pregnancy
+study</article-title>. <source>Br J Nutr</source>.
+<year>2015</year>;<volume>113</volume>(<issue>12</issue>):<fpage>1985</fpage>–<lpage>92</lpage>.<pub-id pub-id-type="pmid">25946517</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0007114515001166</pub-id><pub-id pub-id-type="pmcid">PMC4498461</pub-id></mixed-citation></ref><ref id="bib5"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Black</surname>
+<given-names>RE</given-names></string-name>, <string-name name-style="western"><surname>Victora</surname>
+<given-names>CG</given-names></string-name>, <string-name name-style="western"><surname>Walker</surname>
+<given-names>SP</given-names></string-name>, <string-name name-style="western"><surname>Bhutta</surname>
+<given-names>ZA</given-names></string-name>, <string-name name-style="western"><surname>Christian</surname>
+<given-names>P</given-names></string-name>, <string-name name-style="western"><surname>De Onis</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Ezzati</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Grantham-McGregor</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Katz</surname>
+<given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Martorell</surname>
+<given-names>R</given-names></string-name><etal>et al.</etal></person-group>
+<article-title>Maternal and child undernutrition and overweight in low-income
+and middle-income countries</article-title>. <source>Lancet</source>.
+<year>2013</year>;<volume>382</volume>(<issue>9890</issue>):<fpage>427</fpage>–<lpage>51</lpage>.<pub-id pub-id-type="pmid">23746772</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(13)60937-X</pub-id></mixed-citation></ref><ref id="bib6"><label>6.</label><mixed-citation publication-type="journal">GBD 2015 D<article-title>isease and
+Injury Incidence and Prevalence Collaborators. Global, regional, and
+national incidence, prevalence, and years lived with disability for 310
+diseases and injuries, 1990–2015: a systematic analysis for the
+Global Burden of Disease study 2015</article-title>.
+<source>Lancet</source>.
+<year>2016</year>;<volume>388</volume>:<fpage>1545</fpage>–<lpage>602</lpage>.<pub-id pub-id-type="pmid">27733282</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(16)31678-6</pub-id><pub-id pub-id-type="pmcid">PMC5055577</pub-id></mixed-citation></ref><ref id="bib7"><label>7.</label><mixed-citation publication-type="book">WHO. <source>Nutritional anaemias: tools for
+effective prevention and control</source>.
+<publisher-loc>Geneva</publisher-loc>: <publisher-name>World Health
+Organization</publisher-name>; <year>2017</year>.</mixed-citation></ref><ref id="bib8"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>FAO, IFAD, UNICEF, WFP, WHO</collab></person-group>.
+<article-title>The state of food security and nutrition in the world
+2017</article-title>. <source>Building resilience for peace and food
+security</source>. <publisher-loc>Rome</publisher-loc>: <publisher-name>Food
+and Agriculture Organization of the United Nations</publisher-name>;
+<year>2017</year>.</mixed-citation></ref><ref id="bib9"><label>9.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>WHO.</collab></person-group>
+<source>Worldwide prevalence of anaemia 1993–2005: WHO Global Database on
+Anaemia.</source>
+<publisher-loc>Geneva (Switzerland)</publisher-loc>:
+<publisher-name>WHO;</publisher-name>
+<year>2008</year>.</mixed-citation></ref><ref id="bib10"><label>10.</label><mixed-citation publication-type="book">
+<article-title>Ministry of Health, Community Development, Gender, Elderly and
+Children (MoHCDGEC) [Tanzania Mainland], Ministry of Health (MoH)
+[Zanzibar], National Bureau of Statistics (NBS), Office of the Chief
+Government Statistician (OCGS), and ICF</article-title>. <source>Tanzania
+demographic and health survey and malaria indicator survey (TDHS-MIS)
+2015–2016</source>. <publisher-loc>Dar es Salaam, and Rockville
+(MD)</publisher-loc>: <publisher-name>MoHCDGEC, MoH, NBS, OCGS, and
+ICF</publisher-name>; <year>2016.</year>; </mixed-citation></ref><ref id="bib11"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>World Health Organization</collab></person-group>.
+<article-title>Worldwide prevalence of anaemia
+1993–2005</article-title>. <source>WHO global database on
+anaemia</source>. <publisher-name>WHO</publisher-name>;
+<year>2008</year>.</mixed-citation></ref><ref id="bib12"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>World Health Organization</collab></person-group>.
+<article-title>The world health report 2002: reducing risks, promoting
+healthy life</article-title>. <source>WHO;</source>.
+<year>2002</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/1357628031000116808</pub-id><pub-id pub-id-type="pmid">14741909</pub-id></mixed-citation></ref><ref id="bib13"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Oguizu</surname>
+<given-names>AD</given-names></string-name>, <string-name name-style="western"><surname>Chigbundu</surname>
+<given-names>SJ</given-names></string-name></person-group>.
+<article-title>Assessment of anaemia and dietary intake of pregnant women in
+Ikwuano local government area Abia State, Nigeria</article-title>. <source>J
+Hum Nutr Food Sci</source>.
+<year>2016</year>:<volume>4</volume>(<issue>2</issue>):<fpage>1085</fpage>.</mixed-citation></ref><ref id="bib14"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Nana</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Zema</surname>
+<given-names>T</given-names></string-name></person-group>.
+<article-title>Dietary practices and associated factors during pregnancy in
+northwestern Ethiopia</article-title>. <source>BMC Pregnancy
+Childbirth</source>.
+<year>2018</year>;<volume>18</volume>(<issue>1</issue>):<fpage>183</fpage>.<pub-id pub-id-type="pmid">29801471</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12884-018-1822-1</pub-id><pub-id pub-id-type="pmcid">PMC5970492</pub-id></mixed-citation></ref><ref id="bib15"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Salih</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Alqahtani</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Almalki</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Alfaifi</surname>
+<given-names>F</given-names></string-name>, <string-name name-style="western"><surname>Gazwani</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Faqehi</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Otaif</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Mashhour</surname>
+<given-names>K</given-names></string-name>, <string-name name-style="western"><surname>Hakami</surname>
+<given-names>N</given-names></string-name></person-group>.
+<article-title>Anemia and dietary habits among pregnant women in Jazan,
+Saudi Arabia</article-title>. <source>J Adv Med Med Res</source>.
+<year>2015</year>;<volume>10</volume>:<fpage>1</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="bib16"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>AlQuaiz</surname>
+<given-names>AM</given-names></string-name>, <string-name name-style="western"><surname>Gad Mohamed</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Khoja</surname>
+<given-names>TA</given-names></string-name>, <string-name name-style="western"><surname>AlSharif</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Shaikh</surname>
+<given-names>SA</given-names></string-name>, <string-name name-style="western"><surname>Al Mane</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Aldiris</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Kazi</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Hamad</surname>
+<given-names>D</given-names></string-name></person-group>.
+<article-title>Prevalence of anemia and associated factors in child bearing
+age women in Riyadh, Saudi Arabia</article-title>. <source>J Nutr
+Metab</source>.
+<year>2013</year>;<volume>2013</volume>:<fpage>636585</fpage>.<pub-id pub-id-type="pmid">24205435</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2013/636585</pub-id><pub-id pub-id-type="pmcid">PMC3800602</pub-id></mixed-citation></ref><ref id="bib17"><label>17.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name name-style="western"><surname>Brems</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Berg</surname>
+<given-names>A</given-names></string-name></person-group>.
+<article-title>Eating down during pregnancy: nutrition, obstetric and
+cultural considerations in the third world</article-title>. <comment>UN
+Advisory Group on Nutrition discussion paper</comment>. <publisher-loc>New
+York</publisher-loc>: <source>ACC Sub-Committee on Nutrition;</source>.
+<year>1988</year>.</mixed-citation></ref><ref id="bib18"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Kuche</surname>
+<given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Singh</surname>
+<given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Moges</surname>
+<given-names>D</given-names></string-name></person-group>.
+<article-title>Dietary practices and associated factors among pregnant women
+in Wondo Genet District, southern Ethiopia</article-title>. <source>J Pharm
+Sci Innov</source>.
+<year>2015</year>;<volume>4</volume>(<issue>5</issue>):<fpage>270</fpage>–<lpage>5</lpage>.</mixed-citation></ref><ref id="bib19"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Almurshed</surname>
+<given-names>KS</given-names></string-name>, <string-name name-style="western"><surname>Bani</surname>
+<given-names>IA</given-names></string-name>, <string-name name-style="western"><surname>Al-Kanhal</surname>
+<given-names>MA</given-names></string-name>, <string-name name-style="western"><surname>Al-Amri</surname>
+<given-names>MA</given-names></string-name></person-group>.
+<article-title>A study of maternal dietary intake during pregnancy in
+Riyadh, Saudi Arabia</article-title>. <source>J Family Community
+Med</source>.
+<year>2007</year>;<volume>14</volume>(<issue>1</issue>):<fpage>9</fpage>.<pub-id pub-id-type="pmid">23012137</pub-id><pub-id pub-id-type="pmcid">PMC3410119</pub-id></mixed-citation></ref><ref id="bib20"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Ndegwa</surname>
+<given-names>SK</given-names></string-name></person-group>.
+<article-title>Anemia and its associated factors among pregnant women
+attending antenatal clinic at Mbagathi County Hospital, Nairobi County,
+Kenya</article-title>. <source>Afr J Health Sci</source>.
+<year>2019</year>;<volume>32</volume>(<issue>1</issue>):<fpage>59</fpage>–<lpage>73</lpage>.</mixed-citation></ref><ref id="bib21"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>World Health Organization</collab></person-group>.
+<article-title>WHO recommendations on antenatal care for a positive
+pregnancy experience</article-title>. <source>WHO</source>;
+<year>2016</year>.<pub-id pub-id-type="pmid">28079998</pub-id></mixed-citation></ref><ref id="bib22"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>National Bureau of Statistics, Office of Chief Government
+Statistician</collab></person-group>. <article-title>2012 population and
+housing census. Dar es Salaam: National Bureau of
+Statistics;</article-title>. <year>2013</year>.</mixed-citation></ref><ref id="bib23"><label>23.</label><mixed-citation publication-type="other">
+<article-title>The revolutionary Government of Zanzibar. Zanzibar Strategy for
+Growth and Reduction of Poverty. Zanzibar, The revolutionary Government of
+Zanzibar</article-title>; <year>2007</year>.</mixed-citation></ref><ref id="bib24"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Ali</surname>
+<given-names>MM</given-names></string-name>, <string-name name-style="western"><surname>Ngowi</surname>
+<given-names>AF</given-names></string-name>, <string-name name-style="western"><surname>Gibore</surname>
+<given-names>NS</given-names></string-name></person-group>.
+<article-title>Prevalence and obstetric factors associated with anaemia
+among pregnant women, attending antenatal care in Unguja island,
+Tanzania</article-title>. <source>Int J Community Med Public
+Health</source>.
+<year>2019</year>;<volume>6</volume>:<fpage>950</fpage>–<lpage>7</lpage>.</mixed-citation></ref><ref id="bib25"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Hinderaker</surname>
+<given-names>SG</given-names></string-name>, <string-name name-style="western"><surname>Olsen</surname>
+<given-names>BE</given-names></string-name>, <string-name name-style="western"><surname>Bergsjø</surname>
+<given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Lie</surname>
+<given-names>RT</given-names></string-name>, <string-name name-style="western"><surname>Gasheka</surname>
+<given-names>P</given-names></string-name>, <string-name name-style="western"><surname>Kvåle</surname>
+<given-names>G</given-names></string-name></person-group>.
+<article-title>Anemia in pregnancy in the highlands of
+Tanzania</article-title>. <source>Acta Obstet Gynecol Scand</source>.
+<year>2001</year>;<volume>80</volume>(<issue>1</issue>):<fpage>18</fpage>–<lpage>26</lpage>.<pub-id pub-id-type="pmid">11167183</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1034/j.1600-0412.2001.800104.x</pub-id></mixed-citation></ref><ref id="bib26"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Loy</surname>
+<given-names>SL</given-names></string-name>, <string-name name-style="western"><surname>Marhazlina</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Azwany</surname>
+<given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Jan</surname>
+<given-names>JM</given-names></string-name></person-group>.
+<article-title>Development, validity and reproducibility of a food frequency
+questionnaire in pregnancy for the Universiti Sains Malaysia birth cohort
+study</article-title>. <source>Malays J Nutr</source>.
+<year>2011</year>;<volume>17</volume>(<issue>1</issue>):<fpage>1</fpage>–<lpage>18</lpage>.<pub-id pub-id-type="pmid">22135861</pub-id></mixed-citation></ref><ref id="bib27"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Okube</surname>
+<given-names>OT</given-names></string-name>, <string-name name-style="western"><surname>Mirie</surname>
+<given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Odhiambo</surname>
+<given-names>E</given-names></string-name>, <string-name name-style="western"><surname>Sabina</surname>
+<given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Habtu</surname>
+<given-names>M</given-names></string-name></person-group>.
+<article-title>Prevalence and factors associated with anaemia among pregnant
+women attending antenatal clinic in the second and third trimesters at
+Pumwani maternity hospital, Kenya</article-title>. <source>Open J Obstet
+Gynecol</source>.
+<year>2016</year>;<volume>06</volume>(<issue>01</issue>):<fpage>16</fpage>–<lpage>27</lpage>.</mixed-citation></ref><ref id="bib28"><label>28.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>FAO</collab></person-group>. <source>Minimum dietary diversity
+for women: a guide for measurement</source>.
+<publisher-loc>Rome</publisher-loc>: <publisher-name>FAO;</publisher-name>
+<year>2016.</year>; </mixed-citation></ref><ref id="bib29"><label>29.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name name-style="western"><surname>Targets</surname>
+<given-names>WG</given-names></string-name></person-group>.
+<source>2025: anaemia policy brief</source>.
+<publisher-loc>Geneva</publisher-loc>: <publisher-name>World Health
+Organization;</publisher-name>
+<year>2014</year>.</mixed-citation></ref><ref id="bib30"><label>30.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>World Health Organization (WHO)</collab></person-group>.
+<source>Iron deficiency anaemia assessment, prevention and control: a guide
+for programme managers</source>. <publisher-loc>Geneva
+(Switzerland)</publisher-loc>: <publisher-name>World Health
+Organization;</publisher-name>
+<year>2001.</year>; </mixed-citation></ref><ref id="bib31"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Bansal</surname>
+<given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Bedi</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Kaur</surname>
+<given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Kaur</surname>
+<given-names>K</given-names></string-name>, <string-name name-style="western"><surname>Shergill</surname>
+<given-names>HK</given-names></string-name>, <string-name name-style="western"><surname>Khaira</surname>
+<given-names>HK</given-names></string-name>, <string-name name-style="western"><surname>Suri</surname>
+<given-names>V</given-names></string-name></person-group>.
+<article-title>Prevalence and factors associated with anemia among pregnant
+women attending antenatal clinic</article-title>. <source>Adesh University J
+Med Sci Res</source>.
+<year>2020</year>;<volume>2</volume>(<issue>1</issue>):<fpage>42</fpage>–<lpage>8</lpage>.</mixed-citation></ref><ref id="bib32"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Msuya</surname>
+<given-names>SE</given-names></string-name>, <string-name name-style="western"><surname>Hussein</surname>
+<given-names>TH</given-names></string-name>, <string-name name-style="western"><surname>Uriyo</surname>
+<given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Sam</surname>
+<given-names>NE</given-names></string-name>, <string-name name-style="western"><surname>Stray-Pedersen</surname>
+<given-names>B</given-names></string-name></person-group>.
+<article-title>Anaemia among pregnant women in northern Tanzania:
+prevalence, risk factors and effect on perinatal outcomes</article-title>.
+<source>Tanzania J Hlth Res</source>.
+<year>2011</year>;<volume>13</volume>(<issue>1</issue>):<fpage>33</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4314/thrb.v13i1.60881</pub-id><pub-id pub-id-type="pmid">24409645</pub-id></mixed-citation></ref><ref id="bib33"><label>33.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name name-style="western"><surname>Belghith</surname>
+<given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Blhaj</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>De</surname>
+<given-names>Boisseson</given-names></string-name>, <string-name name-style="western"><surname>Pierre-Marie</surname>
+<given-names>A</given-names></string-name></person-group>.
+<source>Zanzibar poverty assessment</source>. <comment>[Internet]</comment>.
+<publisher-loc>Washington (DC)</publisher-loc>: <publisher-name>World Bank
+Group</publisher-name>; <year>2017</year>; <comment>[cited 2018 Feb
+22]</comment>. <comment>Available from: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://documents.worldbank.org/curated/en/778051509021699937/Zanzibar-poverty-assessment">http://documents.worldbank.org/curated/en/778051509021699937/Zanzibar-poverty-assessment</ext-link></comment>.</mixed-citation></ref><ref id="bib34"><label>34.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Stoltzfus</surname>
+<given-names>RJ</given-names></string-name>, <string-name name-style="western"><surname>Chwaya</surname>
+<given-names>HM</given-names></string-name>, <string-name name-style="western"><surname>Montresor</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Albonico</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Savioli</surname>
+<given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Tielsch</surname>
+<given-names>JM</given-names></string-name></person-group>.
+<article-title>Malaria, hookworms and recent fever are related to anemia and
+iron status indicators in 0- to 5-y old Zanzibari children and these
+relationships change with age</article-title>. <source>J Nutr</source>.
+<year>2000</year>;<volume>130</volume>(<issue>7</issue>):<fpage>1724</fpage>–<lpage>33</lpage>.<pub-id pub-id-type="pmid">10867043</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/jn/130.7.1724</pub-id></mixed-citation></ref><ref id="bib35"><label>35.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Fan</surname>
+<given-names>FS</given-names></string-name></person-group>.
+<article-title>Iron deficiency anemia due to excessive green tea
+drinking</article-title>. <source>Clin Case Rep</source>.
+<year>2016</year>;<volume>4</volume>(<issue>11</issue>):<fpage>1053</fpage>.<pub-id pub-id-type="pmid">27830072</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ccr3.707</pub-id><pub-id pub-id-type="pmcid">PMC5093162</pub-id></mixed-citation></ref><ref id="bib36"><label>36.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Baig-Ansari</surname>
+<given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Badruddin</surname>
+<given-names>SH</given-names></string-name>, <string-name name-style="western"><surname>Karmaliani</surname>
+<given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Harris</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Jehan</surname>
+<given-names>I</given-names></string-name>, <string-name name-style="western"><surname>Pasha</surname>
+<given-names>O</given-names></string-name>, <string-name name-style="western"><surname>Moss</surname>
+<given-names>N</given-names></string-name>, <string-name name-style="western"><surname>McClure</surname>
+<given-names>EM</given-names></string-name>, <string-name name-style="western"><surname>Goldenberg</surname>
+<given-names>RL</given-names></string-name></person-group>.
+<article-title>Anemia prevalence and risk factors in pregnant women in an
+urban area of Pakistan</article-title>. <source>Food Nutr Bull</source>.
+<year>2008</year>;<volume>29</volume>(<issue>2</issue>):<fpage>132</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">18693477</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/156482650802900207</pub-id><pub-id pub-id-type="pmcid">PMC3917507</pub-id></mixed-citation></ref><ref id="bib37"><label>37.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Temme</surname>
+<given-names>EH</given-names></string-name>, <string-name name-style="western"><surname>Van Hoydonck</surname>
+<given-names>PG</given-names></string-name></person-group>.
+<article-title>Tea consumption and iron status</article-title>. <source>Eur
+J Clin Nutr</source>.
+<year>2002</year>;<volume>56</volume>(<issue>5</issue>):<fpage>379</fpage>.<pub-id pub-id-type="pmid">12001007</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.ejcn.1601309</pub-id></mixed-citation></ref><ref id="bib38"><label>38.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Sung</surname>
+<given-names>ES</given-names></string-name>, <string-name name-style="western"><surname>Choi</surname>
+<given-names>CK</given-names></string-name>, <string-name name-style="western"><surname>Kim</surname>
+<given-names>NR</given-names></string-name>, <string-name name-style="western"><surname>Kim</surname>
+<given-names>SA</given-names></string-name>, <string-name name-style="western"><surname>Shin</surname>
+<given-names>MH</given-names></string-name></person-group>.
+<article-title>Association of coffee and tea with ferritin: data from the
+Korean National Health and Nutrition Examination Survey (IV and
+V)</article-title>. <source>Chonnam Med J</source>.
+<year>2018</year>;<volume>54</volume>(<issue>3</issue>):<fpage>178</fpage>–<lpage>83</lpage>.<pub-id pub-id-type="pmid">30288374</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4068/cmj.2018.54.3.178</pub-id><pub-id pub-id-type="pmcid">PMC6165914</pub-id></mixed-citation></ref><ref id="bib39"><label>39.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Bekele</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Tilahun</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Mekuria</surname>
+<given-names>A</given-names></string-name></person-group>.
+<article-title>Prevalence of anemia and its associated factors among
+pregnant women attending antenatal care in health institutions of Arba Minch
+town, Gamo Gofa Zone, Ethiopia: a cross-sectional study</article-title>.
+<source>Anemia</source>.
+<year>2016</year>;<volume>2016</volume>:<fpage>1073192</fpage>.<pub-id pub-id-type="pmid">27022481</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2016/1073192</pub-id><pub-id pub-id-type="pmcid">PMC4779815</pub-id></mixed-citation></ref><ref id="bib40"><label>40.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Wemakor</surname>
+<given-names>A</given-names></string-name></person-group>.
+<article-title>Prevalence and determinants of anaemia in pregnant women
+receiving antenatal care at a tertiary referral hospital in Northern
+Ghana</article-title>. <source>BMC Pregnancy Childbirth</source>.
+<year>2019</year>;<volume>19</volume>(<issue>1</issue>):<fpage>495</fpage>.<pub-id pub-id-type="pmid">31829146</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12884-019-2644-5</pub-id><pub-id pub-id-type="pmcid">PMC6907326</pub-id></mixed-citation></ref><ref id="bib41"><label>41.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Hasswane</surname>
+<given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Bouziane</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Mrabet</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Laamiri</surname>
+<given-names>FZ</given-names></string-name>, <string-name name-style="western"><surname>Aguenaou</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Barkat</surname>
+<given-names>A</given-names></string-name></person-group>.
+<article-title>Prevalence and factors associated with anemia pregnancy in a
+group of Moroccan pregnant women</article-title>. <source>J Biosci
+Med</source>.
+<year>2015</year>;<volume>03</volume>(<issue>10</issue>):<fpage>88</fpage>.</mixed-citation></ref><ref id="bib42"><label>42.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Hinnouho</surname>
+<given-names>GM</given-names></string-name>, <string-name name-style="western"><surname>Barffour</surname>
+<given-names>MA</given-names></string-name>, <string-name name-style="western"><surname>Wessells</surname>
+<given-names>KR</given-names></string-name>, <string-name name-style="western"><surname>Brown</surname>
+<given-names>KH</given-names></string-name>, <string-name name-style="western"><surname>Kounnavong</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Chanhthavong</surname>
+<given-names>B</given-names></string-name>, <string-name name-style="western"><surname>Ratsavong</surname>
+<given-names>K</given-names></string-name>, <string-name name-style="western"><surname>Kewcharoenwong</surname>
+<given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Hess</surname>
+<given-names>SY</given-names></string-name></person-group>.
+<article-title>Comparison of haemoglobin assessments by HemoCue and two
+automated haematology analysers in young Laotian children</article-title>.
+<source>J Clin Pathol</source>.
+<year>2018</year>;<volume>71</volume>(<issue>6</issue>):<fpage>532</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">29197856</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/jclinpath-2017-204786</pub-id><pub-id pub-id-type="pmcid">PMC5969348</pub-id></mixed-citation></ref><ref id="bib43"><label>43.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Bada</surname>
+<given-names>FO</given-names></string-name>, <string-name name-style="western"><surname>Falana</surname>
+<given-names>BA</given-names></string-name></person-group>.
+T<article-title>he impact of level of education of pregnant women on
+nutritional adherence</article-title>. <source>Med J Soc Sci</source>.
+<year>2012</year>;<volume>3</volume>(<issue>3</issue>):<fpage>335</fpage>.</mixed-citation></ref><ref id="bib44"><label>44.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Noviyanti</surname>
+<given-names>B</given-names></string-name>, <string-name name-style="western"><surname>Simanjuntak</surname>
+<given-names>HC</given-names></string-name>, <string-name name-style="western"><surname>Hutasoit</surname>
+<given-names>ES</given-names></string-name>, <string-name name-style="western"><surname>Silitonga</surname>
+<given-names>HA</given-names></string-name>, <string-name name-style="western"><surname>Julianto</surname>
+<given-names>E</given-names></string-name></person-group>.
+<article-title>The relationship between social economic levels and anemia
+events in pregnant women in Glugur Darat Health Center</article-title>.
+<source>J Matern Child Health</source>.
+<year>2019</year>;<volume>4</volume>(<issue>6</issue>):<fpage>48</fpage>.</mixed-citation></ref><ref id="bib45"><label>45.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Mirzaie</surname>
+<given-names>F</given-names></string-name>, <string-name name-style="western"><surname>Eftekhari</surname>
+<given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Goldozeian</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Mahdavinia</surname>
+<given-names>J</given-names></string-name></person-group>.
+<article-title>Prevalence of anemia risk factors in pregnant women in
+Kerman, Iran</article-title>. <source>Iran J Reprod Med</source>.
+<year>2010</year>;<volume>8</volume>(<issue>2</issue>):<fpage>66</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="bib46"><label>46.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Mangla</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Singla</surname>
+<given-names>D</given-names></string-name></person-group>.
+<article-title>Prevalence of anaemia among pregnant women in rural India: a
+longitudinal observational study</article-title>. <source>Int J Reprod
+Contracept Obstet Gynecol</source>.
+<year>2016</year>;<volume>5</volume>(<issue>10</issue>):<fpage>3500</fpage>–<lpage>5</lpage>.</mixed-citation></ref><ref id="bib47"><label>47.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Bereka</surname>
+<given-names>SG</given-names></string-name>, <string-name name-style="western"><surname>Gudeta</surname>
+<given-names>AN</given-names></string-name>, <string-name name-style="western"><surname>Reta</surname>
+<given-names>MA</given-names></string-name>, <string-name name-style="western"><surname>Ayana</surname>
+<given-names>LA</given-names></string-name></person-group>.
+<article-title>Prevalence and associated risk factors of anemia among
+pregnant women in rural part of JigJiga City, Eastern Ethiopia: a cross
+sectional study</article-title>. <source>J Pregnancy Child Health</source>.
+<year>2017</year>;<volume>4</volume>(<issue>337</issue>).</mixed-citation></ref><ref id="bib48"><label>48.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Ayensu</surname>
+<given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Annan</surname>
+<given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Lutterodt</surname>
+<given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Edusei</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Peng</surname>
+<given-names>LS</given-names></string-name></person-group>.
+<article-title>Prevalence of anaemia and low intake of dietary nutrients in
+pregnant women living in rural and urban areas in the Ashanti region of
+Ghana</article-title>. <source>PLoS One</source>.
+<year>2020</year>;<volume>15</volume>(<issue>1</issue>):<fpage>e0226026</fpage>.<pub-id pub-id-type="pmid">31978048</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0226026</pub-id><pub-id pub-id-type="pmcid">PMC6980408</pub-id></mixed-citation></ref><ref id="bib49"><label>49.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Saaka</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Rauf</surname>
+<given-names>AA</given-names></string-name></person-group>.
+<article-title>Role of dietary diversity in ensuring adequate haematological
+status during pregnancy</article-title>. <source>Int J Med Res Health
+Sci</source>.
+<year>2015</year>;<volume>4</volume>(<issue>4</issue>):<fpage>749</fpage>–<lpage>55</lpage>.</mixed-citation></ref><ref id="bib50"><label>50.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Lebso</surname>
+<given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Anato</surname>
+<given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Loha</surname>
+<given-names>E</given-names></string-name></person-group>.
+<article-title>Prevalence of anemia and associated factors among pregnant
+women in Southern Ethiopia: a community based cross-sectional
+study</article-title>. <source>PLoS One</source>.
+<year>2017</year>;<volume>12</volume>(<issue>12</issue>):<fpage>e0188783</fpage>.<pub-id pub-id-type="pmid">29228009</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0188783</pub-id><pub-id pub-id-type="pmcid">PMC5724831</pub-id></mixed-citation></ref><ref id="bib51"><label>51.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name name-style="western"><surname>Ghose</surname>
+<given-names>B</given-names></string-name>, <string-name name-style="western"><surname>Tang</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Yaya</surname>
+<given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Feng</surname>
+<given-names>Z</given-names></string-name></person-group>.
+<article-title>Association between food insecurity and anaemia among women
+of reproductive age</article-title>. <source>PeerJ</source>.
+<year>2016</year>;<volume>4</volume>:<fpage>e1945</fpage>.<pub-id pub-id-type="pmid">27168968</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7717/peerj.1945</pub-id><pub-id pub-id-type="pmcid">PMC4860303</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

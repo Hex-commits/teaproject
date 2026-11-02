@@ -1,0 +1,313 @@
+{
+ "nitrogen": [
+  {
+   "doi": "10.3389/fpls.2026.1852312",
+   "pmcid": "PMC13395992",
+   "title": "Metagenomic insights into rhizosphere microbial communities and functional gene profiles associated with the responses of tea yield and quality to nitrogen-zinc co-fertilization.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.3390/plants14111691",
+   "pmcid": "PMC12157070",
+   "title": "Belowground Interaction in Tea/Soybean Intercropping Enhances Tea Quality by Improving Soil Nutrient Dynamics.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2023.1131380",
+   "pmcid": "PMC10011619",
+   "title": "Analysis of growth resistance mechanisms and causes in tea plants (<i>Camellia sinensis</i>) in high-pH regions of Northern China.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1093/hr/uhac046",
+   "pmcid": "PMC9123240",
+   "title": "Tea plant-legume intercropping simultaneously improves soil fertility and tea quality by changing &lt;i&gt;Bacillus&lt;/i&gt; species composition.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 38,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1093/hr/uhae060",
+   "pmcid": "PMC11070726",
+   "title": "Dissection of the spatial dynamics of biosynthesis, transport, and turnover of major amino acids in tea plants (<i>Camellia sinensis</i>).",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 16,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1038/s41598-024-61883-w",
+   "pmcid": "PMC11101613",
+   "title": "Tea and Pleurotus ostreatus intercropping modulates structure of soil and root microbial communities.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/nu15010142",
+   "pmcid": "PMC9824403",
+   "title": "L-Theanine Regulates the Abundance of Amino Acid Transporters in Mice Duodenum and Jejunum via the mTOR Signaling Pathway.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/molecules26113290",
+   "pmcid": "PMC8198828",
+   "title": "Gibberellin Increases the Bud Yield and Theanine Accumulation in <i>Camellia sinensis</i> (L.) Kuntze.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 20,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12020334",
+   "pmcid": "PMC9858451",
+   "title": "Glycine-Induced Phosphorylation Plays a Pivotal Role in Energy Metabolism in Roots and Amino Acid Metabolism in Leaves of Tea Plant.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1093/hr/uhac267",
+   "pmcid": "PMC9909507",
+   "title": "Theanine, a tea-plant-specific non-proteinogenic amino acid, is involved in the regulation of lateral root development in response to nitrogen status.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 19,
+   "venue": "Horticulture research"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2022.e10179",
+   "pmcid": "PMC9404259",
+   "title": "Influence of clone and nitrogen application level on quality of green tea in some selected tea (<i>Camellia sinensis</i> (L.)O. Kuntze) in Southwest Ethiopia.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1038/s41598-025-04561-9",
+   "pmcid": "PMC12340117",
+   "title": "Investigating the spatial variability of soil parameters and mineralogical characterization in the tea growing area of Kishanganj district Bihar India.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3389/fpls.2020.00305",
+   "pmcid": "PMC7103652",
+   "title": "Physiological and Defense Responses of Tea Plants to Elevated CO<sub>2</sub>: A Review.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 24,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1038/s41598-020-63835-6",
+   "pmcid": "PMC7176667",
+   "title": "Transcriptional regulation of amino acid metabolism in response to nitrogen deficiency and nitrogen forms in tea plant root (Camellia sinensis L.).",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 58,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.1186/s12864-023-09112-y",
+   "pmcid": "PMC9847173",
+   "title": "Molecular and physiological mechanisms of tea (Camellia sinensis (L.) O. Kuntze) leaf and root in response to nitrogen deficiency.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 11,
+   "venue": "BMC genomics"
+  }
+ ],
+ "leaf_wetness": [],
+ "humidity_pest": [
+  {
+   "doi": "10.3390/foods14173038",
+   "pmcid": "PMC12427635",
+   "title": "Nano Emulsion of Essential Oils Loaded in Chitosan Coating for Controlling Anthracnose in Tomatoes (&lt;i&gt;Solanum lycopersicum&lt;/i&gt;) During Storage.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1111/1758-2229.13275",
+   "pmcid": "PMC11372289",
+   "title": "Effect of temperature on in vitro germination and growth of Colletotrichum fioriniae, a new emerging pathogen of olive fruits.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Environmental microbiology reports"
+  },
+  {
+   "doi": "10.3390/insects14030230",
+   "pmcid": "PMC10054361",
+   "title": "Population Dynamics of Insect Pests and Beneficials on Different Snap Bean Cultivars.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Insects"
+  },
+  {
+   "doi": "10.12688/f1000research.156145.2",
+   "pmcid": "PMC12149804",
+   "title": "Temporal and Spatial Dynamics of Anthracnose ( &lt;i&gt;Colletotrichum sublineolum&lt;/i&gt;) Disease on Selected Sorghum Genotypes at Assosa Zone, Western Ethiopia.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "F1000Research"
+  },
+  {
+   "doi": "10.1136/bmjopen-2023-082793",
+   "pmcid": "PMC11227792",
+   "title": "Microbial keratitis in the subtropical region of Korea: a comprehensive 12-year retrospective review at a single referral center.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 1,
+   "venue": "BMJ open"
+  },
+  {
+   "doi": "10.3389/fmicb.2023.1222844",
+   "pmcid": "PMC10483284",
+   "title": "Identification of &lt;i&gt;Colletotrichum aenigma&lt;/i&gt; as the new causal agent of leaf blight disease on &lt;i&gt;Aucuba japonica&lt;/i&gt; Thunb., and screenings of effective fungicides for its sustainable management.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in microbiology"
+  },
+  {
+   "doi": "10.3390/insects12070631",
+   "pmcid": "PMC8305230",
+   "title": "Endophytic <i>Isaria javanica</i> pf185 Persists after Spraying and Controls <i>Myzus persicae</i> (Hemiptera: Aphididae) and <i>Colletotrichum acutatum</i> (Glomerellales: Glomerellaceae) in Pepper.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Insects"
+  },
+  {
+   "doi": "10.3390/antiox8120580",
+   "pmcid": "PMC6943524",
+   "title": "Effect of Marine Bacteria and Ulvan on the Activity of Antioxidant Defense Enzymes and the Bio-Protection of Papaya Fruit against <i>Colletotrichum gloeosporioides</i>.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/s12866-019-1386-x",
+   "pmcid": "PMC6341747",
+   "title": "Diversity and biological activities of endophytic fungi associated with Catharanthus roseus.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 53,
+   "venue": "BMC microbiology"
+  }
+ ],
+ "frost_fan": [],
+ "photoperiod": [
+  {
+   "doi": "10.3389/fpls.2021.807514",
+   "pmcid": "PMC8829431",
+   "title": "Genome-Wide Identification of the <i>PMEI</i> Gene Family in Tea Plant and Functional Analysis of <i>CsPMEI2</i> and <i>CsPMEI4 T</i>hrough Ectopic Overexpression.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1186/s12870-024-04958-0",
+   "pmcid": "PMC11044350",
+   "title": "Circadian rhythm response and its effect on photosynthetic characteristics of the Lhcb family genes in tea plant.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3390/ijms25010657",
+   "pmcid": "PMC10780195",
+   "title": "Differential Response of MYB Transcription Factor Gene Transcripts to Circadian Rhythm in Tea Plants (<i>Camellia sinensis</i>).",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.3390/plants12050988",
+   "pmcid": "PMC10005489",
+   "title": "A Novel LED Light Radiation Approach Enhances Growth in Green and Albino Tea Varieties.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "plucking_interval": [
+  {
+   "doi": "10.1016/j.heliyon.2023.e14051",
+   "pmcid": "PMC10011197",
+   "title": "Effect of seasonal variation on yield and leaf quality of tea clone (Camellia sinensis (L.) O. Kuntze) in South West Ethiopia.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Heliyon"
+  }
+ ],
+ "plucking_apical": [
+  {
+   "doi": "10.3390/plants11172243",
+   "pmcid": "PMC9460862",
+   "title": "Genome-Wide Identification and Expression Analysis of <i>Isopentenyl transferase</i> Family Genes during Development and Resistance to Abiotic Stresses in Tea Plant (<i>Camellia sinensis</i>).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  }
+ ],
+ "water_iron": [
+  {
+   "doi": "10.1021/acsomega.4c04523",
+   "pmcid": "PMC11359619",
+   "title": "Microbead-Based Colorimetric and Portable Sensors for Polyphenol Detection.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "ACS omega"
+  },
+  {
+   "doi": "10.3390/molecules26144255",
+   "pmcid": "PMC8304355",
+   "title": "Effect of Ferrous Ion on Heat-Induced Aroma Deterioration of Green Tea Infusion.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fnut.2022.865991",
+   "pmcid": "PMC9047879",
+   "title": "Evaluation of Volatile Profile and <i>In Vitro</i> Antioxidant Activity of Fermented Green Tea Infusion With <i>Pleurotus sajor-caju</i> (Oyster Mushroom).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Frontiers in nutrition"
+  }
+ ]
+}

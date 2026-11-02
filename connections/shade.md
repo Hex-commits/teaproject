@@ -8,12 +8,12 @@ See [README.md](README.md) for the legend.
 
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
-| S1 | Shade → chlorophyll ↑ | **Sig.** within 5 days | Darker, bluer-green leaves; greener infusion (matcha / gyokuro look) |
+| S1 | Shade → chlorophyll ↑, a/b ratio 3.5 → 2.5 in made tea | **Sig.** within 5 days | Darker, bluer-green leaves; greener infusion (matcha / gyokuro look); the low a/b ratio marks shade-grown tea |
 | S2 | Shade → theanine, amino acids ↑ | **Sig.** within 5 days | More umami, brothy sweetness |
 | S3 | Shade → catechins, flavonol glycosides ↓ | **Sig.** | Less bitter and astringent; smoother mouthfeel |
 | S4 | Light → catechins hump-shaped | **Strong** (EGC +99 %) but **weak** for EGCG/total (+13–15 %) | Very strong sun *and* deep shade both lower catechins; moderate light maximises them |
 | S5 | Photosynthesis → EGCG | **Strong** relationship (R² ≈ 0.9) | Well-photosynthesising leaves make more of the main astringent/health catechin |
-| S6 | Shade → less photoinhibition, leaves 10–12 °C cooler | **Strong** | Healthier leaves in hot, sunny lowlands; unnecessary in cool highlands. Best at 30–40 % shade |
+| S6 | Shade → less photoinhibition, leaves 10–12 °C cooler → photosynthesis stays near its 20–35 °C optimum | **Strong** | Healthier leaves in hot, sunny lowlands; unnecessary in cool highlands. Best at 30–40 % shade |
 | S7 | Shade → caffeine ↑ | **Sig.** | Slightly more bitter and stimulating, partly offsetting S3 |
 | S8 | Shade → aroma precursors ↑ | **Sig.** | More potential for fresh, floral, "seaweed" aroma after processing |
 | S9 | Low-chlorophyll cultivars → theanine ↑, catechins ↓ | **Strong** (theanine ≥ 3 % in top cultivars) | Pale leaves taste like shaded tea without shading, but have weaker aroma |
@@ -56,8 +56,9 @@ Shade --> chlorophyll ↑ (darker green leaves)
 | Clear plastic film (little shade, blocks UV) → chlorophyll | ≠ | n.s. | same | niu2025, Fig. 1C |
 | Lower light → pigments (Chl a, b, carotenoids) | ↑ | Low light > moderate > high; "greener leaves under low light" | 'Huangdan' cuttings, climate chamber, 150/250/350 µmol m⁻² s⁻¹ | xiang2025, Fig. 1A–B |
 | 150 & 250 vs 450 & 550 µmol → pigments | ↑ | Sig. | 'Huangdan', phytotron | xiang2021, Fig. 2B |
+| Shade-grown vs sun-grown made tea → chlorophyll a/b ratio | ↓ | **≈ 2.5** (matcha, gyokuro) vs **≈ 3.5** (other green teas), p < 0.05; matcha also had the most intact chlorophylls a and b | 6 commercial green teas, HPLC–MS² | herrera2022, Fig 2 |
 
-**Tier:** B. A lower a/b ratio means relatively more chlorophyll b, which harvests light. This is the classic shade-leaf adjustment.
+**Tier:** A / B. The a/b ratio is used to authenticate matcha (herrera2022); no source links the ratio itself to colour or taste, so it stays a marker of shading. A lower a/b ratio means relatively more chlorophyll b, which harvests light. This is the classic shade-leaf adjustment.
 
 ---
 
@@ -148,6 +149,8 @@ Light (optimal) --> photosystem genes (psbA–D, GLK1) ↑ --> net photosynthesi
 | Optimum shade level | ∩ | **30–40 %** (≤ 600 m, humid Sri Lanka); ~35 % at 1,400 m | Field survey | decosta2007, citing Gamage 2007 |
 | Shade in cool highlands (Kenya) | — | "Not considered necessary" | — | decosta2007 |
 | Shade at low temperature → protects chlorophyll and Fv/Fm | protective | Claimed | — | xiang2025, Discussion |
+| Leaf temperature → photosynthesis | ∩, ↓ above the optimum | Maximum at **30–35 °C** (NE India), falls fast beyond **37 °C**, zero at **42 °C**; 37 % higher at 20 °C in the morning than at 30 °C in the afternoon; optimum 20–30 °C in irrigated tea, −0.053 µmol m⁻² s⁻¹ per °C above it | Field and chamber | decosta2007, citing Hadfield 1975, Mohotti & Lawlor 2002, Smith 1993 |
+| Leaf temperature ~ phenolics, flavonoids, tannins | co-vary (+) | p ≤ 0.01; r values only in the supplement | 22 cultivars × 3 seasons, maintenance leaves, Kurseong (Darjeeling), one randomised garden | hazra2021, Fig 3 (association, not a mechanism) |
 
 **Tier:** C (a review of primary field studies).
 
@@ -229,6 +232,8 @@ Albino and yellow cultivars (Anji Baicha / White Leaf No. 1 whitens in *cold*; H
 - **niu2025**: Niu, X., et al. (2025). Multi-omics analysis reveals the regulatory mechanism of shading on quality-related metabolites in *Camellia sinensis* cv. Lifeng. *Food Chemistry: Molecular Sciences*, *11*, 100314. https://doi.org/10.1016/j.fochms.2025.100314
 - **xiang2021**: Xiang, P., et al. (2021). Light control of catechin accumulation is mediated by photosynthetic capacity in tea plant (*Camellia sinensis*). *BMC Plant Biology*, *21*(1), 478. https://doi.org/10.1186/s12870-021-03260-7
 - **xiang2025**: Xiang, P., et al. (2025). Response of photosynthetic capacity to ecological factors and its relationship with EGCG biosynthesis of tea plant (*Camellia sinensis*). *BMC Plant Biology*, *25*(1), 199. https://doi.org/10.1186/s12870-025-06106-8
+- **herrera2022**: Herrera, M., Viera, I., & Roca, M. (2022). HPLC–MS² analysis of chlorophylls in green teas establishes differences among varieties. *Molecules*, *27*(19), 6171. https://doi.org/10.3390/molecules27196171
+- **hazra2021**: Hazra, A., Saha, S., Dasgupta, N., Kumar, R., Sengupta, C., & Das, S. (2021). Ecophysiological traits differentially modulate secondary metabolite accumulation and antioxidant properties of tea plant [*Camellia sinensis* (L.) O. Kuntze]. *Scientific Reports*, *11*(1), 2795. https://doi.org/10.1038/s41598-021-82454-3
 - **fan2024**: Fan, Y. G., et al. (2024). Multi-omics research accelerates the clarification of the formation mechanism and the influence of leaf color variation in tea (*Camellia sinensis*) plants. *Plants*, *13*(3), 426. https://doi.org/10.3390/plants13030426
 - **wu2025**: Wu, T., et al. (2025). Influencing factors and regulatory mechanisms of fresh tea leaf quality: A review. *Foods*, *14*(18), 3268. https://doi.org/10.3390/foods14183268
 - **decosta2007**: De Costa, W. A. J. M., Mohotti, A. J., & Wijeratne, M. A. (2007). Ecophysiology of tea. *Brazilian Journal of Plant Physiology*, *19*(4), 299–332. https://doi.org/10.1590/S1677-04202007000400005

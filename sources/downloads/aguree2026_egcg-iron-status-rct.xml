@@ -1,0 +1,848 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="mnfr70575" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Nutr Food Res</journal-id><journal-id journal-id-type="iso-abbrev">Mol Nutr Food Res</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">101231818</journal-id><journal-id journal-id-type="publisher-id">MNFR</journal-id><journal-title-group><journal-title>Molecular Nutrition &amp; Food Research</journal-title></journal-title-group><issn pub-type="ppub">1613-4125</issn><issn pub-type="epub">1613-4133</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13487353</article-id><article-id pub-id-type="pmcid-ver">PMC13487353.1</article-id><article-id pub-id-type="pmcaid">13487353</article-id><article-id pub-id-type="pmcaiid">13487353</article-id><article-id pub-id-type="pmid">42613905</article-id><article-id pub-id-type="doi">10.1002/mnfr.70575</article-id><article-id pub-id-type="publisher-id">MNFR70575</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Effect of Epigallocatechin Gallate Supplementation on Inflammation, Iron Status, and Metabolomic Profiles in Women With Obesity: A Pilot Randomized Controlled Trial</article-title></title-group><contrib-group><contrib id="mnfr70575-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Aguree</surname><given-names initials="S">Sixtus</given-names></name><xref rid="mnfr70575-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="mnfr70575-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>saguree@iu.edu</email></address></contrib><contrib id="mnfr70575-cr-0002" contrib-type="author"><name name-style="western"><surname>Turi</surname><given-names initials="KN">Kedir N.</given-names></name><xref rid="mnfr70575-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="mnfr70575-cr-0003" contrib-type="author"><name name-style="western"><surname>Handt</surname><given-names initials="AR">Alexandra R.</given-names></name><xref rid="mnfr70575-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="mnfr70575-cr-0004" contrib-type="author"><name name-style="western"><surname>Kohut</surname><given-names initials="M">Marian</given-names></name><xref rid="mnfr70575-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="mnfr70575-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Reddy</surname><given-names initials="MB">Manju B.</given-names></name><xref rid="mnfr70575-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>mbreddy@iastate.edu</email></address></contrib></contrib-group><aff id="mnfr70575-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Applied Health Science</named-content>
+<institution>Indiana University School of Public Health</institution>
+<city>Bloomington</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="mnfr70575-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Food Science and Human Nutrition</named-content>
+<institution>Iowa State University</institution>
+<city>Ames</city>
+<named-content content-type="country-part">Iowa</named-content>
+<country country="US">USA</country>
+</aff><aff id="mnfr70575-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Epidemiology and Biostatistics</named-content>
+<institution>Indiana University School of Public Health</institution>
+<city>Bloomington</city>
+<named-content content-type="country-part">Indiana</named-content>
+<country country="US">USA</country>
+</aff><aff id="mnfr70575-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Department of Kinesiology</named-content>
+<institution>Iowa State University</institution>
+<city>Ames</city>
+<named-content content-type="country-part">Iowa</named-content>
+<country country="US">USA</country>
+</aff><pub-date pub-type="epub"><day>18</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="ppub"><day>27</day><month>8</month><year>2026</year></pub-date><volume>70</volume><issue seq="10">16</issue><issue-id pub-id-type="pmc-issue-id">519839</issue-id><issue-id pub-id-type="doi">10.1002/mnfr.v70.16</issue-id><elocation-id>e70575</elocation-id><history><date date-type="rev-recd"><day>11</day><month>6</month><year>2026</year></date><date date-type="received"><day>17</day><month>11</month><year>2025</year></date><date date-type="accepted"><day>17</day><month>7</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>20</day><month>08</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-21 14:25:17.353"><day>21</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Molecular Nutrition &amp; Food Research</italic> published by Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MNFR-70-e70575.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MNFR-70-e70575.pdf"/><abstract><title>ABSTRACT</title><p>Obesity in women of reproductive age is often associated with low‐grade inflammation and functional iron deficiency. Epigallocatechin gallate (EGCG), a major green tea catechin, has antioxidant, anti‐inflammatory, and metabolic‐regulating properties but may also interfere with iron absorption. This randomized, double‐blind, placebo‐controlled pilot study evaluated the effects of EGCG on lipid profile, inflammation, iron status, and plasma metabolomics in women with obesity. Seventeen participants (BMI ≥30 kg/m<sup>2</sup>; age 20–44 years) received 400 mg/day EGCG (green tea extract: 98% polyphenols, 60% catechins, ∼50% EGCG) or placebo for eight weeks. Outcomes included serum lipids, inflammatory markers (CRP, IL‐6, TNF‐α, IL‐10), iron indices (ferritin, hepcidin, serum iron, transferrin saturation), glucose, and metabolomics. No between‐group difference remained significant after correction for multiple comparisons. Total cholesterol (β = −10.9 mg/dL; <italic toggle="yes">p</italic>  = 0.16) and LDL‐C (β = −9.7 mg/dL; <italic toggle="yes">p</italic>  = 0.16) showed decreases, and IL‐6 the largest, though nonsignificant, reduction (<italic toggle="yes">p</italic>  = 0.09); other cytokines and glucose were unchanged. Metabolomics identified 29 nominally differential metabolites enriched in lipid metabolism, plasmalogen biosynthesis, and mitochondrial β‐oxidation, none surviving FDR correction. Iron status was stable. These findings suggest metabolic effects of EGCG and support short‐term safety at 400 mg/day. Larger, longer trials with targeted metabolomics are warranted.</p></abstract><abstract id="mnfr70575-abs-0001" abstract-type="graphical"><p>In this 8‐week double‐blind pilot RCT, 400 mg/day EGCG in women with obesity produced favorable trends in cholesterol and stable iron status without significant changes in inflammation or glucose. Exploratory metabolomics suggested modulation of lipid and mitochondrial pathways, supporting safety and warranting larger trials.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MNFR-70-e70575-g002.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mnfr70575-kwd-0001">epigallocatechin gallate</kwd><kwd id="mnfr70575-kwd-0002">inflammation</kwd><kwd id="mnfr70575-kwd-0003">iron homeostasis</kwd><kwd id="mnfr70575-kwd-0004">lipid metabolism</kwd><kwd id="mnfr70575-kwd-0005">metabolomics</kwd><kwd id="mnfr70575-kwd-0006">obesity</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Doris A. Adams endowment chair funds from the Department of Food Science and Human Nutrition in the College of Human Sciences at Iowa State University</institution></institution-wrap>
+</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="3"/><page-count count="14"/><word-count count="8169"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>27 August 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.6 mode:remove_FC converted:19.08.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations" id="mnfr70575-dl-0001"><title>Abbreviations</title><def-item><term>albumin/globulin ratio</term><def><p>ratio of albumin to globulin</p></def></def-item><def-item><term>ALP</term><def><p>alkaline phosphatase</p></def></def-item><def-item><term>ALT</term><def><p>alanine aminotransferase</p></def></def-item><def-item><term>AST</term><def><p>aspartate aminotransferase</p></def></def-item><def-item><term>basophils</term><def><p>basophil count</p></def></def-item><def-item><term>bilirubin</term><def><p>total bilirubin concentration</p></def></def-item><def-item><term>BUN</term><def><p>blood urea nitrogen</p></def></def-item><def-item><term>creatinine</term><def><p>serum creatinine concentration</p></def></def-item><def-item><term>CRP</term><def><p>C‐reactive protein</p></def></def-item><def-item><term>eGFR</term><def><p>estimated glomerular filtration rate</p></def></def-item><def-item><term>eosinophils</term><def><p>eosinophil count</p></def></def-item><def-item><term>ferritin</term><def><p>ferritin concentration</p></def></def-item><def-item><term>globulin</term><def><p>globulin concentration in serum</p></def></def-item><def-item><term>glucose</term><def><p>blood glucose concentration</p></def></def-item><def-item><term>HDL</term><def><p>high‐density lipoprotein cholesterol</p></def></def-item><def-item><term>hematocrit</term><def><p>percentage of red blood cells in blood</p></def></def-item><def-item><term>hemoglobin</term><def><p>hemoglobin concentration</p></def></def-item><def-item><term>hepcidin</term><def><p>hepcidin concentration</p></def></def-item><def-item><term>IFN‐γ</term><def><p>interferon gamma</p></def></def-item><def-item><term>IL‐10</term><def><p>interleukin‐10</p></def></def-item><def-item><term>IL‐1β</term><def><p>interleukin‐1 beta</p></def></def-item><def-item><term>IL‐6</term><def><p>interleukin‐6</p></def></def-item><def-item><term>LDL</term><def><p>low‐density lipoprotein cholesterol</p></def></def-item><def-item><term>lymphocytes</term><def><p>lymphocyte count</p></def></def-item><def-item><term>MCHC</term><def><p>mean corpuscular hemoglobin concentration</p></def></def-item><def-item><term>MCV</term><def><p>mean corpuscular volume</p></def></def-item><def-item><term>monocytes</term><def><p>monocyte count;</p></def></def-item><def-item><term>non‐HDL cholesterol</term><def><p>total cholesterol minus HDL</p></def></def-item><def-item><term>RBC</term><def><p>red blood cell count</p></def></def-item><def-item><term>RDW</term><def><p>red blood cell distribution width</p></def></def-item><def-item><term>serum iron</term><def><p>serum iron concentration</p></def></def-item><def-item><term>TC</term><def><p>total cholesterol</p></def></def-item><def-item><term>TC/HDL ratio</term><def><p>ratio of total cholesterol to HDL</p></def></def-item><def-item><term>TIBC</term><def><p>total iron binding capacity</p></def></def-item><def-item><term>TNF‐α</term><def><p>tumor necrosis factor alpha</p></def></def-item><def-item><term>triglycerides</term><def><p>TG concentration</p></def></def-item><def-item><term>TSAT</term><def><p>transferrin saturation</p></def></def-item><def-item><term>WBC</term><def><p>white blood cell count.</p></def></def-item></def-list><sec id="mnfr70575-sec-0010"><label>1</label><title>Introduction</title><p>Obesity in women of reproductive age is a growing global health concern, commonly associated with low‐grade systemic inflammation, impaired iron regulation, and metabolic disturbances despite adequate nutritional intake [<xref rid="mnfr70575-bib-0001" ref-type="bibr">1</xref>]. Iron is a micronutrient of particular interest in this population. Paradoxically, despite adequate dietary intake, iron deficiency is common among obese women, a phenomenon now partly attributed to chronic, obesity‐driven inflammation. Inflammatory cytokines such as interleukin‐6 (IL‐6) and tumor necrosis factor‐alpha (TNF‐α) stimulate hepatic production of hepcidin, a regulatory peptide hormone that inhibits intestinal iron absorption and promotes macrophage iron sequestration. Elevated hepcidin levels produce functional iron deficiency even in the absence of anemia, impairing erythropoiesis, immune function, and overall well‐being [<xref rid="mnfr70575-bib-0002" ref-type="bibr">2</xref>, <xref rid="mnfr70575-bib-0003" ref-type="bibr">3</xref>, <xref rid="mnfr70575-bib-0004" ref-type="bibr">4</xref>, <xref rid="mnfr70575-bib-0005" ref-type="bibr">5</xref>, <xref rid="mnfr70575-bib-0006" ref-type="bibr">6</xref>, <xref rid="mnfr70575-bib-0007" ref-type="bibr">7</xref>, <xref rid="mnfr70575-bib-0008" ref-type="bibr">8</xref>].</p><p>In recent years, bioactive dietary polyphenols have received considerable attention for their potential to modulate metabolic and inflammatory processes [<xref rid="mnfr70575-bib-0009" ref-type="bibr">9</xref>, <xref rid="mnfr70575-bib-0010" ref-type="bibr">10</xref>, <xref rid="mnfr70575-bib-0011" ref-type="bibr">11</xref>]. Epigallocatechin gallate (EGCG), the principal catechin in green tea, is among the most extensively studied polyphenols [<xref rid="mnfr70575-bib-0012" ref-type="bibr">12</xref>, <xref rid="mnfr70575-bib-0013" ref-type="bibr">13</xref>, <xref rid="mnfr70575-bib-0014" ref-type="bibr">14</xref>]. Preclinical and clinical studies have demonstrated antioxidant, anti‐inflammatory, lipid‐lowering, and insulin‐sensitizing properties of EGCG [<xref rid="mnfr70575-bib-0015" ref-type="bibr">15</xref>, <xref rid="mnfr70575-bib-0016" ref-type="bibr">16</xref>, <xref rid="mnfr70575-bib-0017" ref-type="bibr">17</xref>, <xref rid="mnfr70575-bib-0018" ref-type="bibr">18</xref>, <xref rid="mnfr70575-bib-0019" ref-type="bibr">19</xref>]. At the molecular level, EGCG exerts its bioactivity through several interacting mechanisms. EGCG inhibits NF‐κB signaling and downregulates the transcription of pro‐inflammatory cytokines, thereby attenuating low‐grade inflammation. Additionally, EGCG acts as a potent reactive oxygen species (ROS) scavenger, reducing oxidative stress that is commonly elevated in obesity [<xref rid="mnfr70575-bib-0020" ref-type="bibr">20</xref>, <xref rid="mnfr70575-bib-0021" ref-type="bibr">21</xref>]. In vitro studies have demonstrated that EGCG suppresses lipopolysaccharide‐induced secretion of TNF‐α and IL‐6 in macrophages and inhibits adipogenesis in pre‐adipocyte cell lines [<xref rid="mnfr70575-bib-0015" ref-type="bibr">15</xref>, <xref rid="mnfr70575-bib-0016" ref-type="bibr">16</xref>]. In animal models, EGCG supplementation has been shown to reduce hepatic lipid accumulation, improve insulin sensitivity, and attenuate obesity‐associated inflammatory markers [<xref rid="mnfr70575-bib-0017" ref-type="bibr">17</xref>, <xref rid="mnfr70575-bib-0018" ref-type="bibr">18</xref>]. At the metabolic level, EGCG activates AMP‐activated protein kinase (AMPK), a master regulator of cellular energy homeostasis that promotes fatty acid oxidation and suppresses lipogenesis [<xref rid="mnfr70575-bib-0022" ref-type="bibr">22</xref>]. EGCG also inhibits fatty acid synthase (FAS), a key enzyme in de novo lipogenesis, which may underlie its observed effects on lipid metabolism and the metabolomic shifts in β‐oxidation pathways reported here [<xref rid="mnfr70575-bib-0023" ref-type="bibr">23</xref>, <xref rid="mnfr70575-bib-0024" ref-type="bibr">24</xref>, <xref rid="mnfr70575-bib-0025" ref-type="bibr">25</xref>]. These mechanisms collectively position EGCG as a plausible candidate for functional food interventions targeting obesity‐related metabolic dysfunction.</p><p>An important distinction exists between purified, isolated EGCG (as used in this study) and whole green tea extracts or infusions. Whole tea preparations contain a complex matrix of polyphenols, including catechins, theaflavins, and thearubigins, as well as caffeine and other bioactive compounds, which may exert synergistic or additive effects not observed with isolated EGCG alone. Studies reporting significant anti‐inflammatory or lipid‐lowering effects have often used mixed green tea catechin extracts rather than purified EGCG, which may partly explain the more modest effects observed in trials using isolated compounds [<xref rid="mnfr70575-bib-0021" ref-type="bibr">21</xref>, <xref rid="mnfr70575-bib-0026" ref-type="bibr">26</xref>]. In addition to its metabolic properties, EGCG possesses iron‐chelating capacity that may interfere with nonheme iron absorption [<xref rid="mnfr70575-bib-0021" ref-type="bibr">21</xref>, <xref rid="mnfr70575-bib-0026" ref-type="bibr">26</xref>]. While such effects may be beneficial in iron‐overload conditions, they raise concerns in populations already predisposed to functional iron deficiency, including obese women with chronic, hepcidin‐mediated iron restriction. Although some studies have reported reductions in iron absorption and ferritin with green tea catechin consumption [<xref rid="mnfr70575-bib-0013" ref-type="bibr">13</xref>, <xref rid="mnfr70575-bib-0026" ref-type="bibr">26</xref>, <xref rid="mnfr70575-bib-0027" ref-type="bibr">27</xref>], the clinical relevance of these findings at supplemental EGCG doses and their interaction with obesity‐related inflammatory pathways remains incompletely characterized.</p><p>Previous randomized controlled trials employing EGCG doses of 400–800 mg/day for 8–12 weeks have reported modest improvements in lipid profiles and inflammatory markers, though results remain inconsistent and mechanistic evidence is limited [<xref rid="mnfr70575-bib-0019" ref-type="bibr">19</xref>, <xref rid="mnfr70575-bib-0028" ref-type="bibr">28</xref>]. The selection of 400 mg/day for 8 weeks in the present study was informed by this literature: 400 mg/day represents the lower bound of the therapeutic dose range associated with measurable metabolic effects, and an 8‐week duration corresponds to the minimum period generally considered sufficient to detect changes in lipid or inflammatory biomarkers in clinical trials. These parameters were also chosen to maximize safety and participant compliance in this pilot context.</p><p>To date, clinical studies have rarely employed systemic metabolomic approaches to characterize the broader biochemical effects of EGCG supplementation. Untargeted metabolomics enables high‐resolution profiling of metabolic responses to dietary interventions and can reveal pathway‐level changes not captured by traditional clinical biomarkers [<xref rid="mnfr70575-bib-0029" ref-type="bibr">29</xref>, <xref rid="mnfr70575-bib-0030" ref-type="bibr">30</xref>]. Given these gaps, the present pilot study was designed to simultaneously evaluate the effects of 8 weeks of EGCG supplementation at 400 mg/day in women with obesity on lipid metabolism, inflammatory cytokines, iron biomarkers, and untargeted plasma metabolomics.</p></sec><sec id="mnfr70575-sec-0020"><label>2</label><title>Materials And Methods</title><sec id="mnfr70575-sec-0030"><label>2.1</label><title>Ethical Approval</title><p>The study protocol was approved by the Institutional Review Board (IRB) of Iowa State University (IRB Protocol No. 20–325). All participants provided written informed consent prior to enrollment. All procedures were conducted in accordance with the Declaration of Helsinki.</p></sec><sec id="mnfr70575-sec-0040"><label>2.2</label><title>Study Design and Population</title><p>This randomized, double‐blind, placebo‐controlled, parallel‐group pilot study was conducted over an 8‐week period at the Nutrition and Wellness Research Center at Iowa State University. The study was conducted between October 2021 and April 2023. Recruitment was conducted through flyers, online posts, and University listings. Eligible participants were women aged 20–44 years with a body mass index (BMI) between 30.0 and 39.9 kg/m<sup>2</sup> [<xref rid="mnfr70575-bib-0031" ref-type="bibr">31</xref>]. Of 186 individuals who initiated the online screening form, 92 completed it in full. Of these, 88 self‐reported height and weight; 42 had a self‐reported BMI between 30 and 40 kg/m<sup>2</sup> and were invited to an in‐person screening visit to verify BMI and eligibility. Thirty attended the in‐person screening, 23 met all eligibility criteria, and 17 completed blood screening and were randomized to the treatment (n = 8) or placebo (n = 9) arm (Figure <xref rid="mnfr70575-fig-0001" ref-type="fig">1</xref>—CONSORT Flow Diagram).</p><fig position="float" fig-type="FIGURE" id="mnfr70575-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>CONSORT flow diagram of participant screening, eligibility assessment, and randomization. Figure Legend: Flow diagram showing participant progression from initial screening through randomization. A total of 186 participants initiated screening, of whom 92 completed the screening survey. Participants were excluded sequentially for incomplete surveys, missing measurements, BMI &lt;30 kg/m<sup>2</sup>, nonattendance at the eligibility visit, ineligibility after the visit, or failure of the blood screening criteria. Overall, 17 participants were randomized, with 8 allocated to the treatment group and 9 allocated to the placebo group. CONSORT, Consolidated Standards of Reporting Trials.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="MNFR-70-e70575-g006.jpg"/></fig><p>Exclusion criteria included pregnancy or breastfeeding; hemoglobin &lt; 7.0 g/dL; current smoking; recent antibiotic use; alcohol consumption &gt; 14 drinks/week; or use of iron supplements, antioxidants, lipid‐lowering drugs, or anti‐inflammatory supplements within the past month. Additional exclusion criteria included a diagnosis of diabetes, cardiovascular, gastrointestinal, or hematologic disease, or engagement in high‐intensity physical activity ≥4 times per week. Eligibility was confirmed through online screening followed by an in‐person review including anthropometric measurements and blood chemistry analysis.</p></sec><sec id="mnfr70575-sec-0050"><label>2.3</label><title>Randomization, Blinding, and Intervention</title><p>Participants were randomized 1:1 to receive EGCG or placebo using a computer‐generated block randomization schedule stratified by age and BMI. Allocation was concealed in sequentially numbered opaque envelopes prepared by a researcher not involved in data collection or outcome assessment.</p><p>Participants in the intervention group received 400 mg/day of a highly purified green tea leaf extract (<italic toggle="yes">Camellia sinensis</italic> [L.] Kuntze) containing 98% polyphenols (60% catechins), of which approximately 50% was EGCG, generously supplied by Givaudan (South Hackensack, NJ, USA). The extract was tested by the manufacturer for heavy metals and microbial contaminants prior to use, and its polyphenol composition was verified by high‐performance liquid chromatography (HPLC). The supplement was delivered in the form of two 200 mg capsules taken together once daily in the morning with water, providing a total polyphenol dose of approximately 784 mg/day, of which ∼400 mg was EGCG. The placebo group received identical‐appearing capsules containing microcrystalline cellulose, purchased from the Allergy Research Group (distributed by PureFormulas, Miami Lakes, FL, USA). Capsules were prepared under standardized conditions at the metabolic kitchen unit.</p><p>Participants were instructed to maintain their habitual diet and physical activity throughout the study and to abstain from caffeine‐containing products, green tea, and dietary supplements. To minimize potential confounding from polyphenol‐rich foods on the metabolomic data, participants were also instructed to limit intake of foods high in polyphenols including berries, dark chocolate, and high‐polyphenol beverages (e.g., coffee, red wine) during the study period. Participants recorded their dietary intake using standardized 3‐day food records (two weekdays and one weekend day) at both baseline and week 8. These records were analyzed using validated dietary analysis software to assess macronutrient composition, energy intake, and compliance with polyphenol and caffeine restrictions (Table <xref rid="mnfr70575-supinfo-0001" ref-type="">S1</xref>). Body weight was measured at baseline and at week 8 to monitor for unintentional weight change that could independently alter metabolic or inflammatory outcomes.</p><p>Compliance with capsule intake was monitored via capsule counts returned at each study visit. Adherence to caffeine and green tea restrictions was primarily self‐reported. Participants who were &lt; 80% compliant by capsule count were to be excluded from the analysis; all 17 participants exceeded this threshold.</p></sec><sec id="mnfr70575-sec-0060"><label>2.4</label><title>Outcome Measures</title><p>Primary outcomes were changes in traditional lipid biomarkers (total cholesterol, LDL‐C, HDL‐C, and triglycerides), inflammatory cytokines (IL‐6, IL‐1β, IL‐10, TNF‐α, IFN‐γ, and hs‐CRP), and iron‐related biomarkers (hemoglobin, MCV, serum iron, ferritin, hepcidin, transferrin saturation, and total iron binding capacity). Blood samples were collected at baseline and at week 8. Secondary outcomes included untargeted metabolomic analysis of plasma to identify changes in biochemical pathways. All blood samples were collected between 08:00 and 10:00 h following an overnight fast.</p></sec><sec id="mnfr70575-sec-0070"><label>2.5</label><title>Blood Collection and Laboratory Analysis</title><p>Venous blood was collected and processed within 2 h of collection; plasma and serum were aliquoted and stored at −80°C until analysis. Samples were analyzed by a certified clinical laboratory (Quest Diagnostics, Chicago, IL, USA) for comprehensive biochemical and hematological panels, including lipid profiles, blood chemistry, liver function markers, hematologic indices, and the iron status panel (serum iron, total iron binding capacity [TIBC], and transferrin saturation [TSAT]).</p><p>Hepcidin‐25 (bioactive) was quantified by ELISA (DRG International, Inc., Springfield, NJ, USA; Cat# EIA5782R). Serum ferritin was measured using an ELISA kit from ALPCO Diagnostics (Salem, NH, USA; Cat# 11‐FERHU‐E01). CRP was measured with a kit from ALPCO Diagnostics (Cat# 30–9710S). All ELISA assays were run in duplicate per manufacturer instructions using a microplate reader (Bio‐Tek Instruments Inc., Winooski, VT, USA). Inflammatory cytokines (IL‐1β, IL‐6, IL‐10, TNF‐α, IFN‐γ) were quantified by high‐sensitivity multiplex immunoassay (MILLIPLEX Human High Sensitivity T Cell Panel, MilliporeSigma, Burlington, MA, USA) using Luminex xMAP technology. Assay sensitivity ranged from 0.11 to 8.17 pg/mL, with intra‐ and inter‐assay coefficients of variation below 10% and 15%, respectively.</p><p>Untargeted metabolomic profiling of fasting plasma samples (n = 28) was performed using high‐resolution liquid chromatography–mass spectrometry (LC‐MS). Samples underwent methanol‐based protein precipitation, sonication at 4°C, incubation, and centrifugation. The supernatant was transferred to LC‐MS vials and spiked with DL‐o‐chlorophenylalanine as an internal standard. Quality control (QC) samples were prepared from pooled extracts and processed in parallel. Analyses used a Vanquish Flex UPLC coupled with a Q Exactive Plus Orbitrap MS (Thermo Fisher Scientific) with chromatographic separation on an ACQUITY UPLC HSS T3 column (100 × 2.1 mm, 1.8 µm). Data were processed using Compound Discoverer v3.0 for feature extraction and normalization, and multivariate statistical modeling was performed using SIMCA‐P v14.1 (Umetrics).</p></sec><sec id="mnfr70575-sec-0080"><label>2.6</label><title>Statistical Analysis</title><p>Descriptive statistics are expressed as mean ± SD, geometric mean (95% CI) for right‐skewed variables, or frequency (%). Linear mixed‐effects models with fixed effects for treatment, time, and their interaction and a random intercept for participant were used for biomarker analyses. In these models the treatment × time interaction is the coefficient of interest: it estimates the difference between groups in the average change from baseline to week 8 (the mean change under EGCG minus the mean change under placebo), so that a value different from zero indicates the outcome changed differently in the two arms. With two timepoints this interaction is equivalent to a difference‐in‐differences—each participant's week‐8‐minus‐baseline change, compared between arms. For each model, the treatment × time interaction was also expressed as a standardized coefficient (the interaction estimated on the z‐scored outcome) to provide a Cohen's d–type effect size. Right‐skewed variables (triglycerides, AST, ALT, the inflammatory cytokines, ferritin, hepcidin, and CRP) were summarized as geometric means (95% CI) and modeled on the natural‐log scale. Within‐group changes were assessed by paired t‐tests. Given the pilot and exploratory nature of this study, no adjustments for multiple comparisons were applied to the clinical biomarker analyses. As sensitivity analyses, the between‐group treatment effect was re‐estimated for every outcome using baseline‐adjusted models: analysis of covariance (the week‐8 value regressed on treatment and the baseline value) and a constrained longitudinal data analysis that retains participants with a missing baseline value.</p><p>Metabolomic features were normalized and log‐transformed, then visualized using principal component analysis (PCA) for quality assessment and outlier detection. Supervised models, including Partial Least Squares Discriminant Analysis (PLS‐DA) and Orthogonal PLS‐DA (OPLS‐DA), were used to identify treatment‐related features [<xref rid="mnfr70575-bib-0032" ref-type="bibr">32</xref>]. Features with a Variable Importance in Projection (VIP) score &gt; 1.5 and unadjusted p &lt; 0.05 were considered candidate biomarkers. Pathway enrichment analysis was performed using MetaboAnalyst 5.0 with reference to the KEGG and HMDB databases [<xref rid="mnfr70575-bib-0033" ref-type="bibr">33</xref>, <xref rid="mnfr70575-bib-0034" ref-type="bibr">34</xref>]. Differential expression analysis applied thresholds of fold change &gt; 2 and unadjusted p &lt; 0.05. Benjamini–Hochberg FDR correction was subsequently applied to all metabolomic comparisons; no metabolite features remained significant after correction, confirming that all metabolomic findings are exploratory. All analyses were performed using Stata 19.5 (StataCorp, College Station, TX) and R v4.5.1 for the metabolomics [<xref rid="mnfr70575-bib-0035" ref-type="bibr">35</xref>].</p></sec></sec><sec id="mnfr70575-sec-0090"><label>3</label><title>RESULTS</title><sec id="mnfr70575-sec-0100"><label>3.1</label><title>Participant Characteristics and Compliance</title><p>Seventeen women with obesity (BMI 30–40 kg/m<sup>2</sup>), all self‐identified as White and non‐Hispanic, completed the 8‐week RCT and were included in the final analysis. Participants were assigned to the EGCG group (n = 8) or the placebo group (n = 9), with no dropouts or protocol violations reported (Figure <xref rid="mnfr70575-fig-0001" ref-type="fig">1</xref>). The majority were university students (n = 10). Baseline characteristics including age (mean = 26.5 ± 9.1 years) and BMI (34.0 ± 3.3 kg/m<sup>2</sup>) were similar between groups, although age was marginally higher in the placebo group (<italic toggle="yes">p</italic> = 0.050; Table <xref rid="mnfr70575-tbl-0001" ref-type="table">1</xref>). No significant change in body weight during the study (<italic toggle="yes">p</italic>&gt;0.90). Dietary intake estimated from 3‐day food records did not differ significantly between groups in energy or any macronutrient at either baseline or week 8, and micronutrient intake was largely comparable, with the exception of a nominally lower vitamin A intake in the EGCG group at week 8 (Table <xref rid="mnfr70575-supinfo-0001" ref-type="">S1</xref>). Intervention adherence exceeded 90% in both groups as confirmed by capsule counts. No adverse events were reported. These results confirm the short‐term safety and feasibility of 400 mg/day EGCG supplementation in young women with obesity, as evidenced by the absence of adverse events, high adherence, and stable safety laboratory parameters throughout the trial.</p><table-wrap position="float" id="mnfr70575-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Baseline biochemical, hematologic, and inflammatory variables by treatment group<xref rid="mnfr70575-tbl1-note-0001" ref-type="table-fn">
+<sup>1</sup>
+</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Variable</th><th align="center" rowspan="1" colspan="1">Reference range or cut‐off</th><th align="center" rowspan="1" colspan="1">Total (n = 17)</th><th align="center" rowspan="1" colspan="1">Placebo (n = 9)</th><th align="center" rowspan="1" colspan="1">EGCG (n = 8)</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td colspan="6" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Demographics</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Age (years)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">26.5 (9.1)</td><td align="center" rowspan="1" colspan="1">30.6 (10.9)</td><td align="center" rowspan="1" colspan="1">22.0 (3.3)</td><td align="center" rowspan="1" colspan="1">0.050</td></tr><tr><td align="left" rowspan="1" colspan="1">BMI (kg/m<sup>2</sup>)</td><td align="center" rowspan="1" colspan="1">18.5–24.9</td><td align="center" rowspan="1" colspan="1">34.0 (3.3)</td><td align="center" rowspan="1" colspan="1">34.0 (3.5)</td><td align="center" rowspan="1" colspan="1">33.9 (3.2)</td><td align="center" rowspan="1" colspan="1">0.96</td></tr><tr><td colspan="6" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Lipid Panel</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Total cholesterol (mg/dL)</td><td align="center" rowspan="1" colspan="1">&lt;200</td><td align="center" rowspan="1" colspan="1">184.2 (25.9)</td><td align="center" rowspan="1" colspan="1">190.9 (31.1)</td><td align="center" rowspan="1" colspan="1">176.8 (17.5)</td><td align="center" rowspan="1" colspan="1">0.27</td></tr><tr><td align="left" rowspan="1" colspan="1">HDL cholesterol (mg/dL)</td><td align="center" rowspan="1" colspan="1">&gt;50</td><td align="center" rowspan="1" colspan="1">53.7 (12.5)</td><td align="center" rowspan="1" colspan="1">58.0 (15.4)</td><td align="center" rowspan="1" colspan="1">48.9 (5.9)</td><td align="center" rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" rowspan="1" colspan="1">Triglycerides (mg/dL)</td><td align="center" rowspan="1" colspan="1">&lt;150</td><td align="center" rowspan="1" colspan="1">100.1 (81.8–122.5)</td><td align="center" rowspan="1" colspan="1">96.6 (68.6–136.1)</td><td align="center" rowspan="1" colspan="1">104.2 (77.7–139.5)</td><td align="center" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(Triglycerides)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">4.61 (0.10)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">4.57 (0.15)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">4.65 (0.12)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">LDL cholesterol (mg/dL)</td><td align="center" rowspan="1" colspan="1">&lt;100</td><td align="center" rowspan="1" colspan="1">109.9 (23.9)</td><td align="center" rowspan="1" colspan="1">112.3 (31.8)</td><td align="center" rowspan="1" colspan="1">107.1 (11.6)</td><td align="center" rowspan="1" colspan="1">0.67</td></tr><tr><td align="left" rowspan="1" colspan="1">TC/HDL ratio</td><td align="center" rowspan="1" colspan="1">&lt;5.0</td><td align="center" rowspan="1" colspan="1">3.5 (0.7)</td><td align="center" rowspan="1" colspan="1">3.5 (0.9)</td><td align="center" rowspan="1" colspan="1">3.6 (0.3)</td><td align="center" rowspan="1" colspan="1">0.68</td></tr><tr><td align="left" rowspan="1" colspan="1">Non‐HDL cholesterol (mg/dL)</td><td align="center" rowspan="1" colspan="1">&lt;130</td><td align="center" rowspan="1" colspan="1">130.5 (25.4)</td><td align="center" rowspan="1" colspan="1">132.9 (33.2)</td><td align="center" rowspan="1" colspan="1">127.9 (13.9)</td><td align="center" rowspan="1" colspan="1">0.70</td></tr><tr><td colspan="6" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Metabolic Panel</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Glucose (mg/dL)</td><td align="center" rowspan="1" colspan="1">65–99</td><td align="center" rowspan="1" colspan="1">91.3 (6.5)</td><td align="center" rowspan="1" colspan="1">90.0 (8.3)</td><td align="center" rowspan="1" colspan="1">92.8 (3.6)</td><td align="center" rowspan="1" colspan="1">0.40</td></tr><tr><td align="left" rowspan="1" colspan="1">BUN (mg/dL)</td><td align="center" rowspan="1" colspan="1">7–25</td><td align="center" rowspan="1" colspan="1">12.1 (3.2)</td><td align="center" rowspan="1" colspan="1">13.2 (3.6)</td><td align="center" rowspan="1" colspan="1">10.9 (2.2)</td><td align="center" rowspan="1" colspan="1">0.13</td></tr><tr><td align="left" rowspan="1" colspan="1">Creatinine (mg/dL)</td><td align="center" rowspan="1" colspan="1">0.50–1.05</td><td align="center" rowspan="1" colspan="1">0.75 (0.10)</td><td align="center" rowspan="1" colspan="1">0.75 (0.12)</td><td align="center" rowspan="1" colspan="1">0.74 (0.08)</td><td align="center" rowspan="1" colspan="1">0.87</td></tr><tr><td align="left" rowspan="1" colspan="1">eGFR (mL/min/1.73 m<sup>2</sup>)</td><td align="center" rowspan="1" colspan="1">≥60</td><td align="center" rowspan="1" colspan="1">110.4 (15.2)</td><td align="center" rowspan="1" colspan="1">107.3 (18.5)</td><td align="center" rowspan="1" colspan="1">113.8 (10.6)</td><td align="center" rowspan="1" colspan="1">0.40</td></tr><tr><td align="left" rowspan="1" colspan="1">Albumin (g/dL)</td><td align="center" rowspan="1" colspan="1">3.6–5.1</td><td align="center" rowspan="1" colspan="1">4.5 (0.3)</td><td align="center" rowspan="1" colspan="1">4.5 (0.3)</td><td align="center" rowspan="1" colspan="1">4.5 (0.3)</td><td align="center" rowspan="1" colspan="1">0.48</td></tr><tr><td align="left" rowspan="1" colspan="1">Globulin (g/dL)</td><td align="center" rowspan="1" colspan="1">1.9–3.7</td><td align="center" rowspan="1" colspan="1">2.7 (0.3)</td><td align="center" rowspan="1" colspan="1">2.7 (0.2)</td><td align="center" rowspan="1" colspan="1">2.7 (0.3)</td><td align="center" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">Albumin/Globulin ratio</td><td align="center" rowspan="1" colspan="1">1.0–2.5</td><td align="center" rowspan="1" colspan="1">1.7 (0.2)</td><td align="center" rowspan="1" colspan="1">1.6 (0.1)</td><td align="center" rowspan="1" colspan="1">1.7 (0.3)</td><td align="center" rowspan="1" colspan="1">0.38</td></tr><tr><td align="left" rowspan="1" colspan="1">Total bilirubin (mg/dL)</td><td align="center" rowspan="1" colspan="1">0.2–1.2</td><td align="center" rowspan="1" colspan="1">0.6 (0.2)</td><td align="center" rowspan="1" colspan="1">0.5 (0.2)</td><td align="center" rowspan="1" colspan="1">0.6 (0.3)</td><td align="center" rowspan="1" colspan="1">0.74</td></tr><tr><td align="left" rowspan="1" colspan="1">ALP (IU/L)</td><td align="center" rowspan="1" colspan="1">37–153</td><td align="center" rowspan="1" colspan="1">69.6 (12.4)</td><td align="center" rowspan="1" colspan="1">65.9 (12.9)</td><td align="center" rowspan="1" colspan="1">73.9 (11.1)</td><td align="center" rowspan="1" colspan="1">0.19</td></tr><tr><td align="left" rowspan="1" colspan="1">AST (IU/L)</td><td align="center" rowspan="1" colspan="1">10–35</td><td align="center" rowspan="1" colspan="1">15.9 (10.8–23.6)</td><td align="center" rowspan="1" colspan="1">13.4 (10.6–16.9)</td><td align="center" rowspan="1" colspan="1">19.4 (7.9–47.3)</td><td align="center" rowspan="1" colspan="1">0.33</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(AST)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.77 (0.19)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.59 (0.10)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.96 (0.38)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">ALT (IU/L)</td><td align="center" rowspan="1" colspan="1">6–29</td><td align="center" rowspan="1" colspan="1">15.7 (11.6–21.1)</td><td align="center" rowspan="1" colspan="1">13.4 (11.0–16.3)</td><td align="center" rowspan="1" colspan="1">18.7 (9.7–36.2)</td><td align="center" rowspan="1" colspan="1">0.25</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(ALT)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.75 (0.14)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.59 (0.08)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.93 (0.28)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td colspan="6" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Hematology (n = 16; Placebo n = 8)</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">WBC (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">3.8–10.8</td><td align="center" rowspan="1" colspan="1">7.0 (1.9)</td><td align="center" rowspan="1" colspan="1">7.2 (1.9)</td><td align="center" rowspan="1" colspan="1">6.8 (2.0)</td><td align="center" rowspan="1" colspan="1">0.69</td></tr><tr><td align="left" rowspan="1" colspan="1">RBC (×10<sup>6</sup>/µL)</td><td align="center" rowspan="1" colspan="1">3.80–5.10</td><td align="center" rowspan="1" colspan="1">4.7 (0.3)</td><td align="center" rowspan="1" colspan="1">4.6 (0.2)</td><td align="center" rowspan="1" colspan="1">4.7 (0.3)</td><td align="center" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">Hemoglobin (g/dL)</td><td align="center" rowspan="1" colspan="1">11.7–15.5</td><td align="center" rowspan="1" colspan="1">13.6 (0.8)</td><td align="center" rowspan="1" colspan="1">13.4 (0.8)</td><td align="center" rowspan="1" colspan="1">13.8 (0.8)</td><td align="center" rowspan="1" colspan="1">0.40</td></tr><tr><td align="left" rowspan="1" colspan="1">Hematocrit (%)</td><td align="center" rowspan="1" colspan="1">35–45</td><td align="center" rowspan="1" colspan="1">40.0 (2.0)</td><td align="center" rowspan="1" colspan="1">39.5 (2.2)</td><td align="center" rowspan="1" colspan="1">40.4 (1.9)</td><td align="center" rowspan="1" colspan="1">0.42</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV (fL)</td><td align="center" rowspan="1" colspan="1">80–100</td><td align="center" rowspan="1" colspan="1">85.9 (3.2)</td><td align="center" rowspan="1" colspan="1">86.3 (3.7)</td><td align="center" rowspan="1" colspan="1">85.6 (2.9)</td><td align="center" rowspan="1" colspan="1">0.68</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC (g/dL)</td><td align="center" rowspan="1" colspan="1">32–36</td><td align="center" rowspan="1" colspan="1">34.0 (0.8)</td><td align="center" rowspan="1" colspan="1">33.9 (0.7)</td><td align="center" rowspan="1" colspan="1">34.0 (0.9)</td><td align="center" rowspan="1" colspan="1">0.67</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW (%)</td><td align="center" rowspan="1" colspan="1">11.0–15.0</td><td align="center" rowspan="1" colspan="1">12.5 (0.5)</td><td align="center" rowspan="1" colspan="1">12.4 (0.4)</td><td align="center" rowspan="1" colspan="1">12.6 (0.6)</td><td align="center" rowspan="1" colspan="1">0.51</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophils (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">1.5–7.8</td><td align="center" rowspan="1" colspan="1">3.90 (1.39)</td><td align="center" rowspan="1" colspan="1">3.83 (1.49)</td><td align="center" rowspan="1" colspan="1">3.96 (1.37)</td><td align="center" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">Lymphocytes (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">0.85–3.9</td><td align="center" rowspan="1" colspan="1">2.44 (0.79)</td><td align="center" rowspan="1" colspan="1">2.66 (0.89)</td><td align="center" rowspan="1" colspan="1">2.22 (0.65)</td><td align="center" rowspan="1" colspan="1">0.28</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocytes (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">0.2–0.95</td><td align="center" rowspan="1" colspan="1">0.52 (0.18)</td><td align="center" rowspan="1" colspan="1">0.54 (0.15)</td><td align="center" rowspan="1" colspan="1">0.51 (0.21)</td><td align="center" rowspan="1" colspan="1">0.81</td></tr><tr><td align="left" rowspan="1" colspan="1">Eosinophils (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">0.015–0.50</td><td align="center" rowspan="1" colspan="1">0.106 (0.089)</td><td align="center" rowspan="1" colspan="1">0.139 (0.111)</td><td align="center" rowspan="1" colspan="1">0.072 (0.045)</td><td align="center" rowspan="1" colspan="1">0.14</td></tr><tr><td align="left" rowspan="1" colspan="1">Basophils (×10<sup>3</sup>/µL)</td><td align="center" rowspan="1" colspan="1">0.0–0.2</td><td align="center" rowspan="1" colspan="1">0.041 (0.015)</td><td align="center" rowspan="1" colspan="1">0.043 (0.014)</td><td align="center" rowspan="1" colspan="1">0.039 (0.017)</td><td align="center" rowspan="1" colspan="1">0.65</td></tr><tr><td colspan="6" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Iron Status and Inflammatory Markers</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Serum iron (µg/dL)</td><td align="center" rowspan="1" colspan="1">40–190</td><td align="center" rowspan="1" colspan="1">99.2 (42.0)</td><td align="center" rowspan="1" colspan="1">104.9 (45.3)</td><td align="center" rowspan="1" colspan="1">92.8 (40.0)</td><td align="center" rowspan="1" colspan="1">0.57</td></tr><tr><td align="left" rowspan="1" colspan="1">TIBC (µg/dL)</td><td align="center" rowspan="1" colspan="1">250–450</td><td align="center" rowspan="1" colspan="1">368.4 (54.0)</td><td align="center" rowspan="1" colspan="1">382.6 (48.0)</td><td align="center" rowspan="1" colspan="1">352.5 (59.1)</td><td align="center" rowspan="1" colspan="1">0.27</td></tr><tr><td align="left" rowspan="1" colspan="1">TSAT (%)</td><td align="center" rowspan="1" colspan="1">16–45</td><td align="center" rowspan="1" colspan="1">25.8 (13.8)</td><td align="center" rowspan="1" colspan="1">28.1 (13.0)</td><td align="center" rowspan="1" colspan="1">23.2 (15.1)</td><td align="center" rowspan="1" colspan="1">0.49</td></tr><tr><td align="left" rowspan="1" colspan="1">IFN‐γ (pg/mL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">25.5 (17.1–38.1)</td><td align="center" rowspan="1" colspan="1">20.8 (9.8–44.4)</td><td align="center" rowspan="1" colspan="1">31.1 (19.6–49.4)</td><td align="center" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(IFN‐γ)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.24 (0.19)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.04 (0.32)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.44 (0.20)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">IL‐10 (pg/mL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">22.0 (12.5–38.6)</td><td align="center" rowspan="1" colspan="1">25.1 (10.3–61.4)</td><td align="center" rowspan="1" colspan="1">19.6 (7.8–49.4)</td><td align="center" rowspan="1" colspan="1">0.65</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(IL‐10)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.09 (0.26)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.22 (0.37)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">2.97 (0.39)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">IL‐1β (pg/mL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2.5 (1.8–3.5)</td><td align="center" rowspan="1" colspan="1">2.4 (1.3–4.5)</td><td align="center" rowspan="1" colspan="1">2.6 (1.7–4.2)</td><td align="center" rowspan="1" colspan="1">0.78</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(IL‐1β)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.92 (0.16)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.87 (0.27)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.96 (0.19)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">IL‐6 (pg/mL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">2.4 (0.9–6.2)</td><td align="center" rowspan="1" colspan="1">2.2 (0.4–12.3)</td><td align="center" rowspan="1" colspan="1">2.7 (0.7–9.8)</td><td align="center" rowspan="1" colspan="1">0.82</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(IL‐6)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.88 (0.44)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.78 (0.73)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">0.99 (0.55)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">TNF‐α (pg/mL)</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">4.4 (3.6–5.6)</td><td align="center" rowspan="1" colspan="1">4.2 (2.8–6.2)</td><td align="center" rowspan="1" colspan="1">4.7 (3.5–6.5)</td><td align="center" rowspan="1" colspan="1">0.58</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(TNF‐α)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.49 (0.10)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.43 (0.17)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.55 (0.13)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Ferritin (ng/mL)</td><td align="center" rowspan="1" colspan="1">10–800</td><td align="center" rowspan="1" colspan="1">20.7 (11.1–38.4)</td><td align="center" rowspan="1" colspan="1">21.1 (9.3–47.8)</td><td align="center" rowspan="1" colspan="1">20.1 (6.1–66.2)</td><td align="center" rowspan="1" colspan="1">0.94</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(Ferritin)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.03 (0.29)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.05 (0.35)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">3.00 (0.50)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">Hepcidin (ng/mL)</td><td align="center" rowspan="1" colspan="1">0.35–80</td><td align="center" rowspan="1" colspan="1">4.0 (2.1–7.6)</td><td align="center" rowspan="1" colspan="1">3.9 (1.7–9.3)</td><td align="center" rowspan="1" colspan="1">4.1 (1.2–13.9)</td><td align="center" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(Hepcidin)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.38 (0.30)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.37 (0.38)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.40 (0.52)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr><tr><td align="left" rowspan="1" colspan="1">CRP (mg/L)</td><td align="center" rowspan="1" colspan="1">&lt;3.0</td><td align="center" rowspan="1" colspan="1">4.8 (3.4–6.8)</td><td align="center" rowspan="1" colspan="1">4.9 (2.9–8.4)</td><td align="center" rowspan="1" colspan="1">4.7 (2.6–8.4)</td><td align="center" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ln(CRP)</italic>
+</td><td align="center" rowspan="1" colspan="1"/><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.57 (0.16)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.60 (0.23)</italic>
+</td><td align="center" rowspan="1" colspan="1">
+<italic toggle="yes">1.54 (0.25)</italic>
+</td><td align="center" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot><fn id="mnfr70575-tbl1-note-0001"><label>
+<sup>1</sup>
+</label><p>Data are mean (SD) for normally distributed variables and geometric mean (95% CI) for right‐skewed variables, with the natural‐log mean (SE) shown in italics below each. Between‐group comparisons used independent t‐tests (on the log scale for skewed variables). For skewed variables the p‐value is shown once, on the geometric‐mean row, and applies equally to the natural‐log (mean, SE) row beneath it, which presents the same comparison. Hematology n = 16 (Placebo n = 8); baseline cytokines n = 16 (IL‐10 n = 15) owing to missing samples. One participant had markedly elevated baseline transaminases (AST 267, ALT 252 IU/L), retained here; excluding this participant, baseline AST and ALT geometric means were 13.3 and 13.8 IU/L. Reference ranges for the lipid, metabolic, hematology, and iron panels are the performing laboratory's (Quest Diagnostics) adult‐female intervals; the ferritin range (10–800 ng/mL) is the ALPCO ELISA (11‐FERHU‐E01) measuring range; the CRP cut‐off is the AHA/CDC cardiovascular‐risk threshold (&lt;3.0 mg/L); the hepcidin range is the DRG Hepcidin 25 ELISA measuring range; the multiplex (MILLIPLEX) cytokines have no harmonized clinical reference interval. Entries shown with ‘&lt;’, ‘&gt;’, or ‘≥’ are clinical decision cut‐offs or desirable targets (lipids, eGFR, CRP) rather than population reference intervals. Age was marginally higher in the placebo group (p = 0.050); all other baseline comparisons were nonsignificant.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="mnfr70575-sec-0110"><label>3.2</label><title>Lipid Profile</title><p>After eight weeks of supplementation, modest nonsignificant reductions in total and LDL cholesterol were observed in the EGCG group. Total cholesterol: <italic toggle="yes">β</italic> = −10.92 mg/dL (95% CI −26.30 to 4.47; <italic toggle="yes">p</italic> = 0.16); LDL cholesterol: <italic toggle="yes">β</italic> = −9.68 mg/dL (95% CI −23.33 to 3.97; <italic toggle="yes">p</italic> = 0.17). No significant differences were observed for HDL cholesterol (<italic toggle="yes">β</italic> = 0.04 mg/dL; <italic toggle="yes">p</italic> = 0.99) or triglycerides (modeled on the natural‐log scale; <italic toggle="yes">β</italic> = −0.10 log‐units; 95% CI −0.26 to 0.07; <italic toggle="yes">p</italic> = 0.24) (Table <xref rid="mnfr70575-tbl-0002" ref-type="table">2</xref>). These directional trends are consistent with the lipid‐lowering potential of EGCG but require confirmation in larger, adequately powered trials.</p><table-wrap position="float" id="mnfr70575-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Treatment × time interaction effects on clinical and laboratory parameters<xref rid="mnfr70575-tbl2-note-0001" ref-type="table-fn">
+<sup>1</sup>
+</xref>.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Outcome</th><th align="center" rowspan="1" colspan="1">B (SE)</th><th align="center" rowspan="1" colspan="1">95% CI</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">Std. β</italic>
+</th><th align="center" rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>
+</th></tr></thead><tbody><tr><td colspan="5" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Lipids and Glucose</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Total cholesterol</td><td align="center" rowspan="1" colspan="1">−10.92 (7.85)</td><td align="center" rowspan="1" colspan="1">−26.30, 4.47</td><td align="center" rowspan="1" colspan="1">−0.38</td><td align="center" rowspan="1" colspan="1">0.16</td></tr><tr><td align="left" rowspan="1" colspan="1">HDL cholesterol</td><td align="center" rowspan="1" colspan="1">0.04 (2.50)</td><td align="center" rowspan="1" colspan="1">−4.85, 4.93</td><td align="center" rowspan="1" colspan="1">0.00</td><td align="center" rowspan="1" colspan="1">0.99</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(Triglycerides)</td><td align="center" rowspan="1" colspan="1">−0.10 (0.08)</td><td align="center" rowspan="1" colspan="1">−0.26, 0.07</td><td align="center" rowspan="1" colspan="1">−0.26</td><td align="center" rowspan="1" colspan="1">0.24</td></tr><tr><td align="left" rowspan="1" colspan="1">LDL cholesterol</td><td align="center" rowspan="1" colspan="1">−9.68 (6.97)</td><td align="center" rowspan="1" colspan="1">−23.33, 3.97</td><td align="center" rowspan="1" colspan="1">−0.40</td><td align="center" rowspan="1" colspan="1">0.17</td></tr><tr><td align="left" rowspan="1" colspan="1">TC/HDL ratio</td><td align="center" rowspan="1" colspan="1">−0.09 (0.16)</td><td align="center" rowspan="1" colspan="1">−0.41, 0.23</td><td align="center" rowspan="1" colspan="1">−0.13</td><td align="center" rowspan="1" colspan="1">0.58</td></tr><tr><td align="left" rowspan="1" colspan="1">Non‐HDL cholesterol</td><td align="center" rowspan="1" colspan="1">−10.96 (6.85)</td><td align="center" rowspan="1" colspan="1">−24.38, 2.46</td><td align="center" rowspan="1" colspan="1">−0.44</td><td align="center" rowspan="1" colspan="1">0.11</td></tr><tr><td align="left" rowspan="1" colspan="1">Glucose</td><td align="center" rowspan="1" colspan="1">−1.96 (2.98)</td><td align="center" rowspan="1" colspan="1">−7.81, 3.89</td><td align="center" rowspan="1" colspan="1">−0.33</td><td align="center" rowspan="1" colspan="1">0.51</td></tr><tr><td colspan="5" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Metabolic Panel</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">BUN</td><td align="center" rowspan="1" colspan="1">2.24 (1.02)</td><td align="center" rowspan="1" colspan="1">0.24, 4.23</td><td align="center" rowspan="1" colspan="1">0.81</td><td align="center" rowspan="1" colspan="1">0.028</td></tr><tr><td align="left" rowspan="1" colspan="1">Creatinine</td><td align="center" rowspan="1" colspan="1">−0.01 (0.03)</td><td align="center" rowspan="1" colspan="1">−0.06, 0.04</td><td align="center" rowspan="1" colspan="1">−0.09</td><td align="center" rowspan="1" colspan="1">0.75</td></tr><tr><td align="left" rowspan="1" colspan="1">eGFR</td><td align="center" rowspan="1" colspan="1">0.69 (3.93)</td><td align="center" rowspan="1" colspan="1">−7.01, 8.40</td><td align="center" rowspan="1" colspan="1">0.05</td><td align="center" rowspan="1" colspan="1">0.86</td></tr><tr><td align="left" rowspan="1" colspan="1">Albumin</td><td align="center" rowspan="1" colspan="1">−0.19 (0.10)</td><td align="center" rowspan="1" colspan="1">−0.39, −0.00</td><td align="center" rowspan="1" colspan="1">−0.73</td><td align="center" rowspan="1" colspan="1">0.049</td></tr><tr><td align="left" rowspan="1" colspan="1">Globulin</td><td align="center" rowspan="1" colspan="1">−0.21 (0.11)</td><td align="center" rowspan="1" colspan="1">−0.42, 0.01</td><td align="center" rowspan="1" colspan="1">−0.63</td><td align="center" rowspan="1" colspan="1">0.059</td></tr><tr><td align="left" rowspan="1" colspan="1">Albumin/Globulin ratio</td><td align="center" rowspan="1" colspan="1">0.09 (0.08)</td><td align="center" rowspan="1" colspan="1">−0.06, 0.23</td><td align="center" rowspan="1" colspan="1">0.35</td><td align="center" rowspan="1" colspan="1">0.26</td></tr><tr><td align="left" rowspan="1" colspan="1">Total bilirubin</td><td align="center" rowspan="1" colspan="1">−0.10 (0.08)</td><td align="center" rowspan="1" colspan="1">−0.24, 0.05</td><td align="center" rowspan="1" colspan="1">−0.43</td><td align="center" rowspan="1" colspan="1">0.20</td></tr><tr><td align="left" rowspan="1" colspan="1">ALP</td><td align="center" rowspan="1" colspan="1">2.61 (6.89)</td><td align="center" rowspan="1" colspan="1">−10.90, 16.12</td><td align="center" rowspan="1" colspan="1">0.15</td><td align="center" rowspan="1" colspan="1">0.71</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(AST)</td><td align="center" rowspan="1" colspan="1">−0.17 (0.20)</td><td align="center" rowspan="1" colspan="1">−0.56, 0.21</td><td align="center" rowspan="1" colspan="1">−0.28</td><td align="center" rowspan="1" colspan="1">0.38</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(ALT)</td><td align="center" rowspan="1" colspan="1">−0.03 (0.17)</td><td align="center" rowspan="1" colspan="1">−0.36, 0.29</td><td align="center" rowspan="1" colspan="1">−0.05</td><td align="center" rowspan="1" colspan="1">0.84</td></tr><tr><td colspan="5" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Hematology</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">WBC</td><td align="center" rowspan="1" colspan="1">0.42 (0.83)</td><td align="center" rowspan="1" colspan="1">−1.21, 2.04</td><td align="center" rowspan="1" colspan="1">0.24</td><td align="center" rowspan="1" colspan="1">0.62</td></tr><tr><td align="left" rowspan="1" colspan="1">RBC</td><td align="center" rowspan="1" colspan="1">−0.11 (0.10)</td><td align="center" rowspan="1" colspan="1">−0.31, 0.09</td><td align="center" rowspan="1" colspan="1">−0.40</td><td align="center" rowspan="1" colspan="1">0.30</td></tr><tr><td align="left" rowspan="1" colspan="1">Hemoglobin</td><td align="center" rowspan="1" colspan="1">−0.24 (0.27)</td><td align="center" rowspan="1" colspan="1">−0.77, 0.30</td><td align="center" rowspan="1" colspan="1">−0.33</td><td align="center" rowspan="1" colspan="1">0.39</td></tr><tr><td align="left" rowspan="1" colspan="1">Hematocrit</td><td align="center" rowspan="1" colspan="1">−0.38 (0.83)</td><td align="center" rowspan="1" colspan="1">−2.01, 1.24</td><td align="center" rowspan="1" colspan="1">−0.20</td><td align="center" rowspan="1" colspan="1">0.64</td></tr><tr><td align="left" rowspan="1" colspan="1">MCV</td><td align="center" rowspan="1" colspan="1">0.52 (0.83)</td><td align="center" rowspan="1" colspan="1">−1.10, 2.14</td><td align="center" rowspan="1" colspan="1">0.17</td><td align="center" rowspan="1" colspan="1">0.53</td></tr><tr><td align="left" rowspan="1" colspan="1">MCHC</td><td align="center" rowspan="1" colspan="1">−0.27 (0.40)</td><td align="center" rowspan="1" colspan="1">−1.05, 0.52</td><td align="center" rowspan="1" colspan="1">−0.34</td><td align="center" rowspan="1" colspan="1">0.51</td></tr><tr><td align="left" rowspan="1" colspan="1">RDW</td><td align="center" rowspan="1" colspan="1">0.23 (0.43)</td><td align="center" rowspan="1" colspan="1">−0.61, 1.07</td><td align="center" rowspan="1" colspan="1">0.32</td><td align="center" rowspan="1" colspan="1">0.60</td></tr><tr><td align="left" rowspan="1" colspan="1">Neutrophils</td><td align="center" rowspan="1" colspan="1">−0.12 (0.56)</td><td align="center" rowspan="1" colspan="1">−1.22, 0.97</td><td align="center" rowspan="1" colspan="1">−0.10</td><td align="center" rowspan="1" colspan="1">0.82</td></tr><tr><td align="left" rowspan="1" colspan="1">Lymphocytes</td><td align="center" rowspan="1" colspan="1">0.41 (0.31)</td><td align="center" rowspan="1" colspan="1">−0.19, 1.01</td><td align="center" rowspan="1" colspan="1">0.56</td><td align="center" rowspan="1" colspan="1">0.18</td></tr><tr><td align="left" rowspan="1" colspan="1">Monocytes</td><td align="center" rowspan="1" colspan="1">0.08 (0.08)</td><td align="center" rowspan="1" colspan="1">−0.07, 0.23</td><td align="center" rowspan="1" colspan="1">0.54</td><td align="center" rowspan="1" colspan="1">0.28</td></tr><tr><td align="left" rowspan="1" colspan="1">Eosinophils</td><td align="center" rowspan="1" colspan="1">0.01 (0.01)</td><td align="center" rowspan="1" colspan="1">−0.02, 0.04</td><td align="center" rowspan="1" colspan="1">0.14</td><td align="center" rowspan="1" colspan="1">0.41</td></tr><tr><td align="left" rowspan="1" colspan="1">Basophils</td><td align="center" rowspan="1" colspan="1">0.01 (0.01)</td><td align="center" rowspan="1" colspan="1">−0.00, 0.03</td><td align="center" rowspan="1" colspan="1">0.75</td><td align="center" rowspan="1" colspan="1">0.15</td></tr><tr><td colspan="5" align="left" rowspan="1">
+<bold>
+<italic toggle="yes">Iron Metabolism and Inflammation</italic>
+</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Serum iron</td><td align="center" rowspan="1" colspan="1">1.11 (20.10)</td><td align="center" rowspan="1" colspan="1">−38.29, 40.51</td><td align="center" rowspan="1" colspan="1">0.03</td><td align="center" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" rowspan="1" colspan="1">TIBC</td><td align="center" rowspan="1" colspan="1">−18.18 (11.59)</td><td align="center" rowspan="1" colspan="1">−40.89, 4.53</td><td align="center" rowspan="1" colspan="1">−0.33</td><td align="center" rowspan="1" colspan="1">0.12</td></tr><tr><td align="left" rowspan="1" colspan="1">TSAT</td><td align="center" rowspan="1" colspan="1">5.40 (6.49)</td><td align="center" rowspan="1" colspan="1">−7.32, 18.13</td><td align="center" rowspan="1" colspan="1">0.43</td><td align="center" rowspan="1" colspan="1">0.41</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(IFN‐γ)</td><td align="center" rowspan="1" colspan="1">−0.06 (0.12)</td><td align="center" rowspan="1" colspan="1">−0.29, 0.18</td><td align="center" rowspan="1" colspan="1">−0.08</td><td align="center" rowspan="1" colspan="1">0.62</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(IL‐10)</td><td align="center" rowspan="1" colspan="1">−0.06 (0.11)</td><td align="center" rowspan="1" colspan="1">−0.28, 0.15</td><td align="center" rowspan="1" colspan="1">−0.06</td><td align="center" rowspan="1" colspan="1">0.57</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(IL‐1β)</td><td align="center" rowspan="1" colspan="1">0.01 (0.22)</td><td align="center" rowspan="1" colspan="1">−0.42, 0.44</td><td align="center" rowspan="1" colspan="1">0.02</td><td align="center" rowspan="1" colspan="1">0.96</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(IL‐6)</td><td align="center" rowspan="1" colspan="1">−0.62 (0.37)</td><td align="center" rowspan="1" colspan="1">−1.34, 0.10</td><td align="center" rowspan="1" colspan="1">−0.40</td><td align="center" rowspan="1" colspan="1">0.09</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(TNF‐α)</td><td align="center" rowspan="1" colspan="1">−0.07 (0.11)</td><td align="center" rowspan="1" colspan="1">−0.29, 0.15</td><td align="center" rowspan="1" colspan="1">−0.17</td><td align="center" rowspan="1" colspan="1">0.55</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(Ferritin)</td><td align="center" rowspan="1" colspan="1">−0.24 (0.34)</td><td align="center" rowspan="1" colspan="1">−0.90, 0.41</td><td align="center" rowspan="1" colspan="1">−0.24</td><td align="center" rowspan="1" colspan="1">0.47</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(Hepcidin)</td><td align="center" rowspan="1" colspan="1">−0.38 (0.35)</td><td align="center" rowspan="1" colspan="1">−1.05, 0.30</td><td align="center" rowspan="1" colspan="1">−0.34</td><td align="center" rowspan="1" colspan="1">0.28</td></tr><tr><td align="left" rowspan="1" colspan="1">ln(CRP)</td><td align="center" rowspan="1" colspan="1">−0.17 (0.20)</td><td align="center" rowspan="1" colspan="1">−0.57, 0.22</td><td align="center" rowspan="1" colspan="1">−0.25</td><td align="center" rowspan="1" colspan="1">0.39</td></tr></tbody></table><table-wrap-foot><fn id="mnfr70575-tbl2-note-0001"><label>
+<sup>1</sup>
+</label><p>Values are the treatment × time interaction coefficient B (SE) from linear mixed models with a random intercept for participant; Std. β is the standardized coefficient (Cohen's d metric). Skewed outcomes were modeled on the natural‐log scale (denoted ln). Two interaction terms (BUN and albumin) reached nominal significance (p &lt; 0.05); given 41 unadjusted comparisons, this is consistent with chance, and none survived correction for multiple comparisons. In baseline‐adjusted sensitivity analyses (ANCOVA and a constrained longitudinal model), neither BUN nor albumin remained significant (all p ≥ 0.067), indicating that these nominal signals were sensitive to baseline imbalance.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="mnfr70575-sec-0120"><label>3.3</label><title>Iron Status and Hematologic Indices</title><p>Iron status markers remained largely stable during the intervention. Ferritin and hepcidin (both modeled on the natural‐log scale) showed nonsignificant downward trends in the EGCG group compared to placebo (ferritin: <italic toggle="yes">β</italic> = −0.24 log‐units; p = 0.47; hepcidin: <italic toggle="yes">β</italic> = −0.38 log‐units; <italic toggle="yes">p</italic> = 0.28). Other iron indices—serum iron (<italic toggle="yes">β</italic> = 1.11 µg/dL; p = 0.96), transferrin saturation (<italic toggle="yes">β</italic> = 5.40%; p = 0.41), and TIBC (<italic toggle="yes">β</italic> = −18.18 µg/dL; <italic toggle="yes">p</italic> = 0.12)—showed no statistically significant differences between groups (Table <xref rid="mnfr70575-tbl-0002" ref-type="table">2</xref>). Hematologic parameters including hemoglobin, hematocrit, MCV, MCH, and MCHC were stable across groups (e.g., hemoglobin: <italic toggle="yes">β</italic> = −0.24 g/dL; <italic toggle="yes">p</italic> = 0.39).</p></sec><sec id="mnfr70575-sec-0130"><label>3.4</label><title>Inflammatory Markers and Glucose Metabolism</title><p>Inflammatory cytokines showed nonsignificant treatment × time interactions, all modeled on the natural‐log scale. TNF‐α: <italic toggle="yes">β</italic> = −0.07 log‐units (<italic toggle="yes">p</italic> = 0.55); hs‐CRP: <italic toggle="yes">β</italic> = −0.17 log‐units (95% CI −0.57 to 0.22; <italic toggle="yes">p</italic> = 0.39); IFN‐γ: <italic toggle="yes">β</italic> = −0.06 log‐units (p = 0.62); IL‐10: <italic toggle="yes">β</italic> = −0.06 log‐units (<italic toggle="yes">p</italic> = 0.57). The largest change was a nonsignificant decrease in IL‐6 (<italic toggle="yes">β</italic> = −0.62 log‐units; 95% CI −1.34 to 0.10; <italic toggle="yes">p</italic> = 0.09) (Table <xref rid="mnfr70575-tbl-0002" ref-type="table">2</xref>). Fasting blood glucose was not significantly altered (<italic toggle="yes">β</italic> = −1.96 mg/dL; <italic toggle="yes">p</italic> = 0.51).</p><p>Within‐group analyses (paired baseline‐to‐week‐8 comparisons within each arm) reached significance only for serum creatinine, which rose modestly in both the placebo (+0.06 mg/dL; <italic toggle="yes">p</italic> = 0.018) and EGCG (+0.06 mg/dL; <italic toggle="yes">p</italic> = 0.003) groups, with a corresponding decline in estimated GFR (placebo −8.4 mL/min/1.73 m<sup>2</sup>, <italic toggle="yes">p</italic> = 0.032; EGCG −7.8 mL/min/1.73 m<sup>2</sup>, p = 0.006). Because these changes were of similar magnitude in both arms, produced no between‐group difference (Table <xref rid="mnfr70575-tbl-0002" ref-type="table">2</xref>), and left all values within the normal range, they reflect a nontreatment‐related time effect rather than an action of EGCG. Alkaline phosphatase and MCHC increased significantly in the placebo arm only, and no inflammatory cytokine or iron marker changed significantly within either group; in particular, IL‐6 rose in the placebo arm (+74%) but not in the EGCG arm (−7%), with neither change reaching significance.</p></sec><sec id="mnfr70575-sec-0140"><label>3.5</label><title>Untargeted Metabolomics</title><p>PCA revealed no distinct clustering by treatment group or time point, suggesting subtle rather than large‐scale metabolomic shifts (Figure <xref rid="mnfr70575-fig-0002" ref-type="fig">2</xref>). Supervised models (PLS‐DA, OPLS‐DA) identified potential treatment‐ or time‐dependent features. Unadjusted univariate analyses identified 29 metabolite features with nominal p &lt; 0.05 and fold change &gt; 2 between baseline and week 8, associated with plasmalogen biosynthesis, mitochondrial β‐oxidation, phospholipid metabolism, and arachidonic acid turnover (Table <xref rid="mnfr70575-tbl-0003" ref-type="table">3</xref>; Figures <xref rid="mnfr70575-fig-0003" ref-type="fig">3</xref> and <xref rid="mnfr70575-fig-0004" ref-type="fig">4</xref>). These results are exploratory only. None of the 29 metabolite features remained statistically significant after FDR correction (Benjamini–Hochberg), and all p‐values reported for metabolomic analyses are unadjusted. The metabolomic findings should therefore be regarded as hypothesis‐generating and require confirmation in future targeted studies.</p><fig position="float" fig-type="FIGURE" id="mnfr70575-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Principal component analysis (PCA) of metabolomic profiles by treatment and timepoint. PCA score plots show the distribution of individual metabolomic profiles. Samples are colored by treatment assignment and timepoint. No distinct clustering by treatment or time was observed, suggesting the absence of a strong intervention or time‐based effect and potential technical or batch‐related variation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="MNFR-70-e70575-g001.jpg"/></fig><table-wrap position="float" id="mnfr70575-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Metabolites identified as nominally significant in linear mixed models (p &lt; 0.05).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Metabolite ID</th><th align="center" rowspan="1" colspan="1">Putative Metabolite Name</th><th align="center" rowspan="1" colspan="1">Time Effect (p‐value)</th><th align="center" rowspan="1" colspan="1">Treatment Effect (p‐value)</th><th align="center" rowspan="1" colspan="1">Interaction (Time × Treatment) (p‐value)</th><th align="center" rowspan="1" colspan="1">Notes</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">M154_T10</td><td align="center" rowspan="1" colspan="1">Unknown</td><td align="center" rowspan="1" colspan="1">0.037</td><td align="center" rowspan="1" colspan="1">0.041</td><td align="center" rowspan="1" colspan="1">0.022</td><td align="center" rowspan="1" colspan="1">Detected via LC‐MS; unannotated</td></tr><tr><td align="left" rowspan="1" colspan="1">M207_T15</td><td align="center" rowspan="1" colspan="1">Carnitine derivative</td><td align="center" rowspan="1" colspan="1">0.044</td><td align="center" rowspan="1" colspan="1">0.031</td><td align="center" rowspan="1" colspan="1">0.028</td><td align="center" rowspan="1" colspan="1">Possible lipid metabolism link</td></tr><tr><td align="left" rowspan="1" colspan="1">M132_T05</td><td align="center" rowspan="1" colspan="1">Phenylalanine‐like</td><td align="center" rowspan="1" colspan="1">0.049</td><td align="center" rowspan="1" colspan="1">0.046</td><td align="center" rowspan="1" colspan="1">0.035</td><td align="center" rowspan="1" colspan="1">Aromatic amino acid pathway</td></tr><tr><td align="left" rowspan="1" colspan="1">M189_T09</td><td align="center" rowspan="1" colspan="1">Acylcarnitine</td><td align="center" rowspan="1" colspan="1">0.039</td><td align="center" rowspan="1" colspan="1">0.043</td><td align="center" rowspan="1" colspan="1">0.029</td><td align="center" rowspan="1" colspan="1">Medium‐chain fatty acid oxidation</td></tr><tr><td align="left" rowspan="1" colspan="1">M120_T03</td><td align="center" rowspan="1" colspan="1">Unknown</td><td align="center" rowspan="1" colspan="1">0.041</td><td align="center" rowspan="1" colspan="1">0.050</td><td align="center" rowspan="1" colspan="1">0.040</td><td align="center" rowspan="1" colspan="1">Not mapped to KEGG</td></tr><tr><td align="left" rowspan="1" colspan="1">M142_T07</td><td align="center" rowspan="1" colspan="1">Glycerophosphocholine</td><td align="center" rowspan="1" colspan="1">0.028</td><td align="center" rowspan="1" colspan="1">0.037</td><td align="center" rowspan="1" colspan="1">0.033</td><td align="center" rowspan="1" colspan="1">Membrane lipid component</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig-group position="float" id="mnfr70575-fig-0003" content-type="FIGURE" orientation="portrait"><label>FIGURE 3</label><caption><p>(A) Volcano plot of within‐person timepoint comparison (paired t‐test). Each point represents a metabolite. The x‐axis shows log2 fold‐change (Time 2 vs. Time 1), and the y‐axis displays the –log10 p‐value. Red points indicate metabolites with nominal p &lt; 0.05 and absolute fold‐change ≥ 2. No metabolites remained significant after FDR adjustment. (B) Volcano Plot of Between‐Person Treatment Comparison (Unpaired t‐test). This volcano plot shows differential metabolite expression between treatment and control groups. Points with nominal p &lt; 0.05 and absolute fold‐change ≥ 2 are highlighted in red. No metabolites met the FDR threshold for statistical significance.</p></caption><fig position="anchor" fig-type="FIGURE" id="d104e2382" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="MNFR-70-e70575-g005.jpg"/></fig><fig position="anchor" fig-type="FIGURE" id="d104e2384" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="MNFR-70-e70575-g003.jpg"/></fig></fig-group><fig position="float" fig-type="FIGURE" id="mnfr70575-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Pathway overrepresentation analysis based on unadjusted mixed model results. Pathways enriched using metabolites identified as significant (unadjusted p &lt; 0.05) in the linear mixed model. Bars represent –log10 transformed p‐values for enrichment. These results are exploratory, as they rely on uncorrected metabolite inputs.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="MNFR-70-e70575-g004.jpg"/></fig></sec></sec><sec id="mnfr70575-sec-0150"><label>4</label><title>Discussion</title><p>In this randomized, double‐blind, placebo‐controlled pilot study, we investigated the effects of 8 weeks of EGCG supplementation at 400 mg/day on lipid metabolism, inflammation, iron status, and metabolomic profiles in women with obesity. While no clinical biomarker remained significant after accounting for the number of comparisons (two interaction terms, BUN and albumin, reached nominal significance at <italic toggle="yes">p</italic> &lt; 0.05, consistent with chance among the 41 unadjusted comparisons, and neither remained significant after baseline adjustment), exploratory trends suggested biologically plausible metabolic effects of EGCG, and untargeted metabolomics revealed nominally significant pathway‐level shifts. These findings are interpreted against a growing body of evidence examining the metabolic effects of purified green tea catechins in human populations.</p><p>Consistent with prior studies in individuals with metabolic syndrome and type 2 diabetes, we observed nonsignificant reductions in total and LDL cholesterol with EGCG, while HDL and triglycerides remained unchanged. These directional lipid trends are consistent with previous trials using comparable EGCG doses (225–300 mg/day over 8–12 weeks). The magnitude of the metabolic response to EGCG depends on both dose and duration. Previous RCTs have demonstrated that supplementation at doses ≥ 400–800 mg/day for ≥ 8–12 weeks is generally required to achieve statistically significant lipid or inflammatory biomarker changes [<xref rid="mnfr70575-bib-0018" ref-type="bibr">18</xref>, <xref rid="mnfr70575-bib-0028" ref-type="bibr">28</xref>, <xref rid="mnfr70575-bib-0036" ref-type="bibr">36</xref>, <xref rid="mnfr70575-bib-0037" ref-type="bibr">37</xref>, <xref rid="mnfr70575-bib-0038" ref-type="bibr">38</xref>, <xref rid="mnfr70575-bib-0039" ref-type="bibr">39</xref>].</p><p>Although our 8‐week protocol falls at the lower boundary of this effective range, our sample size (n = 17) provided insufficient statistical power to detect the modest effects expected at this dose; the observed effect sizes and confidence intervals are consistent with a true biological effect that larger trials could confirm. Earlier work from our groups and others reported selective reductions in serum amyloid A without changes in CRP or IL‐6 [<xref rid="mnfr70575-bib-0028" ref-type="bibr">28</xref>, <xref rid="mnfr70575-bib-0040" ref-type="bibr">40</xref>], suggesting biomarker‐specific rather than broad anti‐inflammatory effects, a pattern consistent with our findings.</p><p>Inflammatory cytokines (TNF‐α, IL‐6, IL‐10, hs‐CRP) showed modest nonsignificant decreases in the EGCG group. This is consistent with the emerging understanding that purified, isolated EGCG, as distinct from whole green tea extracts, exerts limited systemic anti‐inflammatory effects at clinically relevant doses [<xref rid="mnfr70575-bib-0041" ref-type="bibr">41</xref>, <xref rid="mnfr70575-bib-0042" ref-type="bibr">42</xref>]. Purified EGCG lacks the synergistic polyphenolic matrix present in whole tea preparations. Studies reporting significant reductions in CRP and IL‐6 have typically used mixed catechin extracts or EGCG combined with other bioactive compounds such as coconut oil, [<xref rid="mnfr70575-bib-0041" ref-type="bibr">41</xref>, <xref rid="mnfr70575-bib-0042" ref-type="bibr">42</xref>] suggesting that cofactors or polyphenol synergism may be required for robust anti‐inflammatory effects. It is also plausible that the mild, stable baseline inflammatory status of our participants, relatively healthy, community‐dwelling women, limited the capacity to detect meaningful cytokine shifts, as anti‐inflammatory effects are often more pronounced in populations with higher baseline inflammation [<xref rid="mnfr70575-bib-0043" ref-type="bibr">43</xref>, <xref rid="mnfr70575-bib-0044" ref-type="bibr">44</xref>].</p><p>The exploratory metabolomic findings represent the most novel contribution of this study. We identified 29 nominally differentially regulated metabolites (unadjusted <italic toggle="yes">p</italic> &lt; 0.05, fold change &gt; 2) associated with pathways central to lipid remodeling, mitochondrial β‐oxidation, plasmalogen biosynthesis, and arachidonic acid turnover (Table <xref rid="mnfr70575-tbl-0003" ref-type="table">3</xref> and Figure <xref rid="mnfr70575-fig-0004" ref-type="fig">4</xref>). These pathway‐level shifts are consistent with two principal molecular mechanisms of EGCG action: (1) AMPK activation, which promotes fatty acid β‐oxidation and suppresses de novo lipogenesis [<xref rid="mnfr70575-bib-0043" ref-type="bibr">43</xref>, <xref rid="mnfr70575-bib-0044" ref-type="bibr">44</xref>, <xref rid="mnfr70575-bib-0045" ref-type="bibr">45</xref>]; and (2) inhibition of fatty acid synthase (FAS), which reduces the synthesis of fatty acids and may redirect substrate flow toward lipid remodeling pathways, including plasmalogen synthesis [<xref rid="mnfr70575-bib-0046" ref-type="bibr">46</xref>, <xref rid="mnfr70575-bib-0047" ref-type="bibr">47</xref>]. These mechanistic interpretations are consistent with emerging omics‐based evidence showing that EGCG induces significant metabolomic shifts, including changes in lipid and phospholipid metabolism, even in the absence of detectable changes in conventional clinical markers [<xref rid="mnfr70575-bib-0048" ref-type="bibr">48</xref>, <xref rid="mnfr70575-bib-0049" ref-type="bibr">49</xref>]. It is important to emphasize, however, that none of these metabolite features survived FDR correction, and all metabolomic results must be considered exploratory and hypothesis‐generating. These findings identify candidate pathways for future targeted metabolomic and mechanistic studies but cannot be interpreted as definitive evidence of EGCG‐induced metabolic reprogramming.</p><p>Iron status remained stable throughout the 8‐week intervention, with nonsignificant downward trends in ferritin and hepcidin but no changes in serum iron, TIBC, or transferrin saturation. These results suggest that EGCG at 400 mg/day does not materially impair systemic iron availability in women with obesity over 8 weeks—a clinically important safety finding given EGCG's known iron‐chelating capacity. This finding should be contextualized within the broader literature. Studies examining high‐dose green tea extracts or habitual tea consumption have reported reductions in serum ferritin in premenopausal and postmenopausal women and in patients with thalassemia [<xref rid="mnfr70575-bib-0050" ref-type="bibr">50</xref>, <xref rid="mnfr70575-bib-0051" ref-type="bibr">51</xref>]. These effects have typically been attributed to the combined action of multiple catechins and other polyphenols in whole tea matrices, which collectively have greater iron‐chelating activity than isolated EGCG at equivalent doses. The supplement used in this study provided a highly purified EGCG‐enriched extract rather than a whole tea preparation, and supplementation was limited to 400 mg/day (EGCG) taken in capsule form, not as a tea infusion consumed with meals, which would maximize coingestion with dietary iron. Under these controlled conditions, the absence of iron status impairment is reassuring, though caution is warranted in extrapolating these results to higher doses, longer durations, or populations with more severe iron deficiency. The inclusion of hepcidin, a key regulator of systemic iron homeostasis rarely assessed in EGCG trials, strengthens the safety assessment of this study.</p><p>Several methodological considerations merit discussion. First, blood samples were collected approximately 24 h after the last EGCG dose. Given EGCG's plasma half‐life of approximately 2–5 h, circulating EGCG concentrations at the time of sampling were likely negligible. Consequently, our biomarker measurements reflect cumulative, sustained effects of EGCG rather than acute peak‐concentration responses. Transient metabolic shifts in antioxidant capacity and acute catechin‐related metabolites, which may be most evident within 1–4 h of ingestion [<xref rid="mnfr70575-bib-0052" ref-type="bibr">52</xref>, <xref rid="mnfr70575-bib-0053" ref-type="bibr">53</xref>, <xref rid="mnfr70575-bib-0054" ref-type="bibr">54</xref>], would not have been captured by this sampling protocol, representing a potential underestimation of EGCG's short‐term bioactivity. Higher doses or longer durations may be required to elicit more pronounced effects, particularly in biomarkers with slower kinetics such as inflammatory cytokines and iron indices [<xref rid="mnfr70575-bib-0018" ref-type="bibr">18</xref>, <xref rid="mnfr70575-bib-0028" ref-type="bibr">28</xref>, <xref rid="mnfr70575-bib-0036" ref-type="bibr">36</xref>, <xref rid="mnfr70575-bib-0037" ref-type="bibr">37</xref>, <xref rid="mnfr70575-bib-0038" ref-type="bibr">38</xref>, <xref rid="mnfr70575-bib-0039" ref-type="bibr">39</xref>]. Future studies should incorporate pharmacokinetically informed sampling time points to fully characterize acute and sustained metabolic effects.</p><sec id="mnfr70575-sec-0160"><label>4.1</label><title>Strengths and Limitations</title><p>This study had several important strengths. It is among the few clinical trials to simultaneously evaluate the effects of EGCG on lipid metabolism, inflammatory biomarkers, iron homeostasis, and untargeted plasma metabolomics within a single experimental design. The randomized, double‐blind, placebo‐controlled design with high adherence (&gt; 90%) and confirmed blinding integrity enhanced internal validity. The inclusion of hepcidin provides a mechanistically relevant iron‐regulatory biomarker rarely assessed in EGCG trials. The absence of adverse events confirms the short‐term safety of EGCG supplementation at 400 mg/day in this population.</p><p>Limitations include the small sample size (n = 17), which precluded adequate statistical power and limited generalizability. The study enrolled exclusively White, non‐Hispanic women, limiting applicability to other demographic groups. The 8‐week intervention period may have been insufficient to detect changes in slower‐responding endpoints such as inflammatory cytokines. The untargeted metabolomic approach was exploratory and not validated by targeted assays. Blood sampling approximately 24 h post‐dose likely missed peak catechin concentrations and associated acute bioactivity. Compliance with caffeine and green tea abstinence relied on self‐reporting rather than objective biomarkers (e.g., urinary caffeine metabolites). Finally, dietary monitoring, while conducted via 3‐day food records, could not fully account for all sources of polyphenol intake or energy balance fluctuations.</p></sec></sec><sec id="mnfr70575-sec-0170"><label>5</label><title>Conclusion</title><p>This pilot RCT found no statistically significant effects of 8‐week EGCG supplementation (400 mg/day) on lipid profiles, inflammatory markers, or iron status in women with obesity; however, clinically directional trends in total and LDL cholesterol, ferritin, and hepcidin were noted. Untargeted metabolomics revealed exploratory pathway‐level shifts in lipid remodeling and β‐oxidation that may reflect systems‐level bioactivity of EGCG not captured by conventional endpoints. All metabolomic findings are hypothesis‐generating and require confirmation. Iron status was unaffected, supporting the short‐term safety of purified EGCG at this dose in this population. Future larger‐scale, longer‐duration RCTs incorporating validated targeted metabolomics, pharmacokinetically informed sampling, and objective dietary monitoring are needed to fully characterize the metabolic effects and dose–response relationships of EGCG supplementation in women with obesity.</p><p>List of metabolites with unadjusted p‐values &lt; 0.05 from mixed‐effects models evaluating the interaction of treatment and time. These results did not retain significance after multiple testing corrections and were presented for an exploratory context.</p></sec><sec id="mnfr70575-sec-0180"><title>Author Contributions</title><p>All authors contributed to the critical review and final approval of the manuscript. <bold>S.A</bold>.: Assisted with study conception and design, participant recruitment, data collection, laboratory analysis, data analysis, interpretation, and manuscript drafting. <bold>K.N.T</bold>.: Metabolomics data processing, statistical analysis, and interpretation. <bold>A.R.H</bold>.: Study execution and laboratory support. <bold>M.K</bold>.: Study execution, laboratory analysis, and interpretation of findings. <bold>M.R</bold>.: Principal investigator, obtained funding, study conception, oversight of data collection, interpretation, and manuscript supervision.</p></sec><sec id="mnfr70575-sec-0200"><title>Funding</title><p>This research was supported internally by Doris A. Adams endowment chair funds from the Department of Food Science and Human Nutrition in the College of Human Sciences at Iowa State University. The funders played no role in the study design, data collection and analysis, decision to publish, or manuscript preparation.</p></sec><sec id="mnfr70575-sec-0210"><title>Ethics approval</title><p>The study protocol was approved by the Institutional Review Board of Iowa State University. Written informed consent was obtained from all participants prior to enrollment.</p></sec><sec sec-type="COI-statement" id="mnfr70575-sec-0220"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="mnfr70575-supinfo-0001" position="float" content-type="local-data" orientation="portrait"/><supplementary-material id="mnfr70575-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Supporting File</bold>: mnfr70575‐sup‐0001‐TableS1.docx.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MNFR-70-e70575-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="mnfr70575-sec-0190"><title>Acknowledgments</title><p>The authors gratefully acknowledge Givaudan (South Hackensack, NJ, USA) for supplying the EGCG supplement (green tea leaf extract, <italic toggle="yes">Camellia sinensis</italic> [L.] Kuntze; 98% polyphenols, 60% catechins, ∼50% EGCG) used in this study. The authors thank the participants for their time and dedication.</p></ack><sec sec-type="data-availability" id="mnfr70575-sec-0240"><title>Data Availability Statement</title><p>The datasets generated and analyzed during the current study are available from the corresponding author upon reasonable request.</p></sec><ref-list id="mnfr70575-bibl-0001"><title>References</title><ref id="mnfr70575-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0001">
+<string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Catalano</surname>
+</string-name> and <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shankar</surname>
+</string-name>, “<article-title>Obesity and Pregnancy: Mechanisms of Short‐Term and Long‐Term Adverse Consequences for Mother and Child</article-title>,” <source>BMJ</source>
+<volume>356</volume> (<year>2017</year>): <elocation-id>j1</elocation-id>, <pub-id pub-id-type="doi">10.1136/bmj.j1</pub-id>.<pub-id pub-id-type="pmid">28179267</pub-id>
+<pub-id pub-id-type="pmcid">PMC6888512</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0002">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ganz</surname>
+</string-name> and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name>, “<article-title>Hepcidin and Iron Homeostasis</article-title>,” <source>Biochimica et Biophysica Acta (BBA)—Molecular Cell Research</source>
+<volume>1823</volume> (<year>2012</year>): <fpage>1434</fpage>–<lpage>1443</lpage>, <pub-id pub-id-type="doi">10.1016/j.bbamcr.2012.01.014</pub-id>.<pub-id pub-id-type="pmid">22306005</pub-id>
+<pub-id pub-id-type="pmcid">PMC4048856</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0003">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rivera</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Gabayan</surname>
+</string-name>, et al., “<article-title>IL‐6 Mediates Hypoferremia of Inflammation by Inducing the Synthesis of the Iron Regulatory Hormone Hepcidin</article-title>,” <source>Journal of Clinical Investigation</source>
+<volume>113</volume> (<year>2004</year>): <fpage>1271</fpage>–<lpage>1276</lpage>, <pub-id pub-id-type="doi">10.1172/JCI20945</pub-id>.<pub-id pub-id-type="pmid">15124018</pub-id>
+<pub-id pub-id-type="pmcid">PMC398432</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0004">
+<string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Tussing‐Humphreys</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Nemeth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Fantuzzi</surname>
+</string-name>, et al., “<article-title>Elevated Systemic Hepcidin and Iron Depletion in Obese Premenopausal Females</article-title>,” <source>Obesity</source>
+<volume>18</volume> (<year>2010</year>): <fpage>1449</fpage>–<lpage>1456</lpage>, <pub-id pub-id-type="doi">10.1038/oby.2009.319</pub-id>.<pub-id pub-id-type="pmid">19816411</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0005">
+<string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Cepeda‐Lopez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Osendarp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Melse‐Boonstra</surname>
+</string-name>, et al., “<article-title>Sharply Higher Rates of Iron Deficiency in Obese Mexican Women and Children Are Predicted by Obesity‐Related Inflammation Rather Than by Differences in Dietary Iron Intake</article-title>,” <source>The American Journal of Clinical Nutrition</source>
+<volume>93</volume> (<year>2011</year>): <fpage>975</fpage>–<lpage>983</lpage>, <pub-id pub-id-type="doi">10.3945/ajcn.110.005439</pub-id>.<pub-id pub-id-type="pmid">21411619</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0006">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aigner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Feldman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Datz</surname>
+</string-name>, “<article-title>Obesity as an Emerging Risk Factor for Iron Deficiency</article-title>,” <source>Nutrients</source>
+<volume>6</volume> (<year>2014</year>): <fpage>3587</fpage>–<lpage>3600</lpage>, <pub-id pub-id-type="doi">10.3390/nu6093587</pub-id>.<pub-id pub-id-type="pmid">25215659</pub-id>
+<pub-id pub-id-type="pmcid">PMC4179177</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0007">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Aigner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Feldman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Datz</surname>
+</string-name>, “<article-title>Obesity as an Emerging Risk Factor for Iron Deficiency</article-title>,” <source>Nutrients</source>
+<volume>6</volume> (<year>2014</year>): <fpage>3587</fpage>–<lpage>3600</lpage>, <pub-id pub-id-type="doi">10.3390/nu6093587</pub-id>.<pub-id pub-id-type="pmid">25215659</pub-id>
+<pub-id pub-id-type="pmcid">PMC4179177</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0008">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Herter‐Aeberli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Thankachan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Bose</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Kurpad</surname>
+</string-name>, “<article-title>Increased Risk of Iron Deficiency and Reduced Iron Absorption But no Difference in Zinc, Vitamin A or B‐Vitamin Status in Obese Women in India</article-title>,” <source>European Journal of Nutrition</source>
+<volume>55</volume> (<year>2016</year>): <fpage>2411</fpage>–<lpage>2421</lpage>, <pub-id pub-id-type="doi">10.1007/s00394-015-1048-1</pub-id>.<pub-id pub-id-type="pmid">26454657</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0009">
+<string-name name-style="western">
+<given-names>I. M.</given-names>
+<surname>Zijp</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Korver</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. B.</given-names>
+<surname>Tijburg</surname>
+</string-name>, “<article-title>Effect of Tea and Other Dietary Factors on Iron Absorption</article-title>,” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>40</volume> (<year>2000</year>): <fpage>371</fpage>–<lpage>398</lpage>, <pub-id pub-id-type="doi">10.1080/10408690091189194</pub-id>.<pub-id pub-id-type="pmid">11029010</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0010">
+<string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Hunt</surname>
+</string-name> and <string-name name-style="western">
+<given-names>Z. K.</given-names>
+<surname>Roughead</surname>
+</string-name>, “<article-title>Adaptation of Iron Absorption in Men Consuming Diets With High or Low Iron Bioavailability</article-title>,” <source>The American Journal of Clinical Nutrition</source>
+<volume>71</volume> (<year>2000</year>): <fpage>94</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.1093/ajcn/71.1.94</pub-id>.<pub-id pub-id-type="pmid">10617952</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0011">
+<string-name name-style="western">
+<given-names>E. H.</given-names>
+<surname>Temme</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P. G.</given-names>
+<surname>Van Hoydonck</surname>
+</string-name>, “<article-title>Tea Consumption and Iron Status</article-title>,” <source>European Journal of Clinical Nutrition</source>
+<volume>56</volume> (<year>2002</year>): <fpage>379</fpage>–<lpage>386</lpage>, <pub-id pub-id-type="doi">10.1038/sj.ejcn.1601309</pub-id>.<pub-id pub-id-type="pmid">12001007</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0012">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Thielecke</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Boschmann</surname>
+</string-name>, “<article-title>The Potential Role of Green Tea Catechins in the Prevention of the Metabolic Syndrome—A Review</article-title>,” <source>Phytochemistry</source>
+<volume>70</volume> (<year>2009</year>): <fpage>11</fpage>–<lpage>24</lpage>, <pub-id pub-id-type="doi">10.1016/j.phytochem.2008.11.011</pub-id>.<pub-id pub-id-type="pmid">19147161</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0013">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Mokra</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Joskova</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mokry</surname>
+</string-name>, “<article-title>Therapeutic Effects of Green Tea Polyphenol (‒)‐Epigallocatechin‐3‐Gallate (EGCG) in Relation to Molecular Pathways Controlling Inflammation, Oxidative Stress, and Apoptosis</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>24</volume> (<year>2022</year>): <elocation-id>340</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms24010340</pub-id>.<pub-id pub-id-type="pmid">36613784</pub-id>
+<pub-id pub-id-type="pmcid">PMC9820274</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0014">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mukhtar</surname>
+</string-name> and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ahmad</surname>
+</string-name>, “<article-title>Tea Polyphenols: Prevention of Cancer and Optimizing Health</article-title>,” <source>The American Journal of Clinical Nutrition</source>
+<volume>71</volume> (<year>2000</year>): <fpage>1698S</fpage>–<lpage>1702S</lpage>, discussion 1703S–1694S, <pub-id pub-id-type="doi">10.1093/ajcn/71.6.1698S</pub-id>.<pub-id pub-id-type="pmid">10837321</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0015">
+<string-name name-style="western">
+<given-names>J. V.</given-names>
+<surname>Higdon</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Frei</surname>
+</string-name>, “<article-title>Tea Catechins and Polyphenols: Health Effects, Metabolism, and Antioxidant Functions</article-title>,” <source>Critical Reviews in Food Science and Nutrition</source>
+<volume>43</volume> (<year>2003</year>): <fpage>89</fpage>–<lpage>143</lpage>, <pub-id pub-id-type="doi">10.1080/10408690390826464</pub-id>.<pub-id pub-id-type="pmid">12587987</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0016">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Frei</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. V.</given-names>
+<surname>Higdon</surname>
+</string-name>, “<article-title>Antioxidant Activity of Tea Polyphenols in Vivo: Evidence From Animal Studies</article-title>,” <source>The Journal of Nutrition</source>
+<volume>133</volume> (<year>2003</year>): <fpage>3275S</fpage>–<lpage>3284S</lpage>, <pub-id pub-id-type="doi">10.1093/jn/133.10.3275S</pub-id>.<pub-id pub-id-type="pmid">14519826</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0017">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Khan</surname>
+</string-name> and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Mukhtar</surname>
+</string-name>, “<article-title>Tea Polyphenols in Promotion of Human Health</article-title>,” <source>Nutrients</source>
+<volume>11</volume> (<year>2018</year>): <elocation-id>39</elocation-id>, <pub-id pub-id-type="doi">10.3390/nu11010039</pub-id>.<pub-id pub-id-type="pmid">30585192</pub-id>
+<pub-id pub-id-type="pmcid">PMC6356332</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0018">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Basu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sanchez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Leyva</surname>
+</string-name>, et al., “<article-title>Green Tea Supplementation Affects Body Weight, Lipids, and Lipid Peroxidation in Obese Subjects With Metabolic Syndrome</article-title>,” <source>Journal of the American College of Nutrition</source>
+<volume>29</volume> (<year>2010</year>): <fpage>31</fpage>–<lpage>40</lpage>, <pub-id pub-id-type="doi">10.1080/07315724.2010.10719814</pub-id>.<pub-id pub-id-type="pmid">20595643</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0019">
+<string-name name-style="western">
+<given-names>T. M.</given-names>
+<surname>Rains</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Agarwal</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. C.</given-names>
+<surname>Maki</surname>
+</string-name>, “<article-title>Antiobesity Effects of Green Tea Catechins: A Mechanistic Review</article-title>,” <source>The Journal of Nutritional Biochemistry</source>
+<volume>22</volume> (<year>2011</year>): <fpage>1</fpage>–<lpage>7</lpage>, <pub-id pub-id-type="doi">10.1016/j.jnutbio.2010.06.006</pub-id>.<pub-id pub-id-type="pmid">21115335</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0020">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S. M.</given-names>
+<surname>Ip</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C. W.</given-names>
+<surname>Mak</surname>
+</string-name>, “<article-title>(‐)‐Epigallocatechin‐3‐gallate Suppresses Cigarette Smoke‐Induced Inflammation in Human Cardiomyocytes via ROS‐Mediated MAPK and NF‐κB Pathways</article-title>,” <source>Phytomedicine</source>
+<volume>58</volume> (<year>2019</year>): <elocation-id>152768</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.phymed.2018.11.028</pub-id>.<pub-id pub-id-type="pmid">31005721</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0021">
+<string-name name-style="western">
+<given-names>A. T.</given-names>
+<surname>Reddy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. P.</given-names>
+<surname>Lakshmi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Maruthi Prasad</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Varadacharyulu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Kodidhela</surname>
+</string-name>, “<article-title>Epigallocatechin Gallate Suppresses Inflammation in Human Coronary Artery Endothelial Cells by Inhibiting NF‐κB</article-title>,” <source>Life Sciences</source>
+<volume>258</volume> (<year>2020</year>): <elocation-id>118136</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.lfs.2020.118136</pub-id>.<pub-id pub-id-type="pmid">32726662</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0022">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Yan</surname>
+</string-name>, et al., “<article-title>EGCG Reduces Obesity and White Adipose Tissue Gain Partly Through AMPK Activation in Mice</article-title>,” <source>Frontiers in Pharmacology</source>
+<volume>9</volume> (<year>2018</year>): <elocation-id>1366</elocation-id>, <pub-id pub-id-type="doi">10.3389/fphar.2018.01366</pub-id>.<pub-id pub-id-type="pmid">30524290</pub-id>
+<pub-id pub-id-type="pmcid">PMC6262053</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0023">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Murase</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Haramizu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Shimotoyodome</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Tokimitsu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hase</surname>
+</string-name>, “<article-title>Green Tea Extract Improves Running Endurance in Mice by Stimulating Lipid Utilization During Exercise</article-title>,” <source>American Journal of Physiology‐Regulatory, Integrative and Comparative Physiology</source>
+<volume>290</volume> (<year>2006</year>): <fpage>R1550</fpage>–<lpage>R1556</lpage>, <pub-id pub-id-type="doi">10.1152/ajpregu.00752.2005</pub-id>.<pub-id pub-id-type="pmid">16410398</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0024">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name> and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Tian</surname>
+</string-name>, “<article-title>Green Tea Epigallocatechin Gallate: A Natural Inhibitor of Fatty‐Acid Synthase</article-title>,” <source>Biochemical and Biophysical Research Communications</source>
+<volume>288</volume> (<year>2001</year>): <fpage>1200</fpage>–<lpage>1206</lpage>, <pub-id pub-id-type="doi">10.1006/bbrc.2001.5923</pub-id>.<pub-id pub-id-type="pmid">11700039</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0025">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Relat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Blancafort</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Oliveras</surname>
+</string-name>, et al., “<article-title>Different Fatty Acid Metabolism Effects of (−)‐Epigallocatechin‐3‐Gallate and C75 in Adenocarcinoma Lung Cancer</article-title>,” <source>BMC Cancer</source>
+<volume>12</volume> (<year>2012</year>): <elocation-id>280</elocation-id>, <pub-id pub-id-type="doi">10.1186/1471-2407-12-280</pub-id>.<pub-id pub-id-type="pmid">22769244</pub-id>
+<pub-id pub-id-type="pmcid">PMC3500220</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0026">
+<string-name name-style="western">
+<given-names>R. F.</given-names>
+<surname>Hurrell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Reddy</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Cook</surname>
+</string-name>, “<article-title>Inhibition of Non‐Haem Iron Absorption in Man by Polyphenolic‐Containing Beverages</article-title>,” <source>British Journal of Nutrition</source>
+<volume>81</volume> (<year>1999</year>): <fpage>289</fpage>–<lpage>295</lpage>, <pub-id pub-id-type="doi">10.1017/S0007114599000537</pub-id>.<pub-id pub-id-type="pmid">10999016</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0027">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Settakorn</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hantrakool</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Petiwathayakorn</surname>
+</string-name>, et al., “<article-title>A Randomized Placebo−Controlled Clinical Trial of Oral Green Tea Epigallocatechin 3−Gallate on Erythropoiesis and Oxidative Stress in Transfusion−Dependent β−Thalassemia Patients</article-title>,” <source>Frontiers in Molecular Biosciences</source>
+<volume>10</volume> (<year>2024</year>): <fpage>2023</fpage>, <pub-id pub-id-type="doi">10.3389/fmolb.2023.1248742</pub-id>.<pub-id pub-id-type="pmcid">PMC10848917</pub-id><pub-id pub-id-type="pmid">38328786</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0028">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Basu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Sanchez</surname>
+</string-name>, et al., “<article-title>Green Tea Minimally Affects Biomarkers of Inflammation in Obese Subjects With Metabolic Syndrome</article-title>,” <source>Nutrition</source>
+<volume>27</volume> (<year>2011</year>): <fpage>206</fpage>–<lpage>213</lpage>, <pub-id pub-id-type="doi">10.1016/j.nut.2010.01.015</pub-id>.<pub-id pub-id-type="pmid">20605696</pub-id>
+<pub-id pub-id-type="pmcid">PMC2952043</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0029">
+<string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Nicholson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Holmes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Kinross</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. W.</given-names>
+<surname>Darzi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Takats</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Lindon</surname>
+</string-name>, “<article-title>Metabolic Phenotyping in Clinical and Surgical Environments</article-title>,” <source>Nature</source>
+<volume>491</volume> (<year>2012</year>): <fpage>384</fpage>–<lpage>392</lpage>, <pub-id pub-id-type="doi">10.1038/nature11708</pub-id>.<pub-id pub-id-type="pmid">23151581</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0030">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Fujimura</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kurihara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ida</surname>
+</string-name>, et al., “<article-title>Metabolomics‐Driven Nutraceutical Evaluation of Diverse Green Tea Cultivars</article-title>,” <source>PLoS ONE</source>
+<volume>6</volume> (<year>2011</year>): <elocation-id>23426</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0023426</pub-id>.<pub-id pub-id-type="pmcid">PMC3154454</pub-id><pub-id pub-id-type="pmid">21853132</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0031">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aguree</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Handt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Reddy</surname>
+</string-name>, “<article-title>P03‐001‐23 Effect of Green Tea Polyphenol Supplementation on Serum Lipids and Iron Biomarkers in Women with Obesity: Double‐Blind, Placebo‐Controlled Trial—A Pilot Study</article-title>,” <source>Current Developments in Nutrition</source>
+<volume>7</volume> (<year>2023</year>): <elocation-id>100512</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.cdnut.2023.100512</pub-id>.</mixed-citation></ref><ref id="mnfr70575-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0032">
+<string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Thévenot</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Roux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ezan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Junot</surname>
+</string-name>, “<article-title>Analysis of the Human Adult Urinary Metabolome Variations With Age, Body Mass Index, and Gender by Implementing a Comprehensive Workflow for Univariate and OPLS Statistical Analyses</article-title>,” <source>Journal of Proteome Research</source>
+<volume>14</volume> (<year>2015</year>): <fpage>3322</fpage>–<lpage>3335</lpage>, <pub-id pub-id-type="doi">10.1021/acs.jproteome.5b00354</pub-id>.<pub-id pub-id-type="pmid">26088811</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0033">
+<string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Wishart</surname>
+</string-name>, “<article-title>Metabolomics for Investigating Physiological and Pathophysiological Processes</article-title>,” <source>Physiological Reviews</source>
+<volume>99</volume> (<year>2019</year>): <fpage>1819</fpage>–<lpage>1875</lpage>, <pub-id pub-id-type="doi">10.1152/physrev.00035.2018</pub-id>.<pub-id pub-id-type="pmid">31434538</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0034">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. S.</given-names>
+<surname>Wishart</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xia</surname>
+</string-name>, “<article-title>Using MetaboAnalyst 4.0 for Comprehensive and Integrative Metabolomics Data Analysis</article-title>,” <source>Current Protocols in Bioinformatics</source>
+<volume>68</volume> (<year>2019</year>): <elocation-id>86</elocation-id>, <pub-id pub-id-type="doi">10.1002/cpbi.86</pub-id>.<pub-id pub-id-type="pmid">31756036</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0035"><label>35</label><mixed-citation publication-type="book" id="mnfr70575-cite-0035">
+<collab collab-type="authors">Team, R.C</collab>
+. (<year>2021</year>). R: A language and environment for statistical computing. <bold>
+<sc>r foundation for statistical computing</sc>
+</bold>, <publisher-loc>Vienna, Austria</publisher-loc>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.R-project.org/" ext-link-type="uri">https://www.R‐project.org/</ext-link>. .</mixed-citation></ref><ref id="mnfr70575-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0036">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Samavat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Newman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Yuan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Wu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Kurzer</surname>
+</string-name>, “<article-title>Effects of Green Tea Catechin Extract on Serum Lipids in Postmenopausal Women: A Randomized, Placebo‐Controlled Clinical Trial</article-title>,” <source>The American Journal of Clinical Nutrition</source>
+<volume>104</volume> (<year>2016</year>): <fpage>1671</fpage>–<lpage>1682</lpage>, <pub-id pub-id-type="doi">10.3945/ajcn.116.137075</pub-id>.<pub-id pub-id-type="pmid">27806972</pub-id>
+<pub-id pub-id-type="pmcid">PMC5118731</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0037">
+<string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Yazdanpanah</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Salehi‐Abargouei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Mozaffari</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Hemayati</surname>
+</string-name>, “<article-title>The Effect of Green Tea (Camellia sinensis) on Lipid Profiles and Renal Function in People With Type 2 Diabetes and Nephropathy: A Randomized Controlled Clinical Trial</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>10</volume> (<year>2023</year>): <elocation-id>1253275</elocation-id>, <pub-id pub-id-type="doi">10.3389/fnut.2023.1253275</pub-id>.<pub-id pub-id-type="pmid">38162524</pub-id>
+<pub-id pub-id-type="pmcid">PMC10755896</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0038">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hussain</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. U.</given-names>
+<surname>Rehman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Akhtar</surname>
+</string-name>, “<article-title>Therapeutic Benefits of Green Tea Extract on Various Parameters in Non‐Alcoholic Fatty Liver Disease Patients</article-title>,” <source>Pakistan Journal of Medical Sciences</source>
+<volume>33</volume> (<year>2017</year>): <fpage>931</fpage>–<lpage>936</lpage>, <pub-id pub-id-type="doi">10.12669/pjms.334.12571</pub-id>.<pub-id pub-id-type="pmid">29067068</pub-id>
+<pub-id pub-id-type="pmcid">PMC5648967</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0039">
+<string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Borges</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Papadimitriou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Duarte</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Lopes de Faria</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Lopes de Faria</surname>
+</string-name>, “<article-title>The Use of Green Tea Polyphenols for Treating Residual Albuminuria in Diabetic Nephropathy: A Double‐Blind Randomised Clinical Trial</article-title>,” <source>Scientific Reports</source>
+<volume>6</volume> (<year>2016</year>): <elocation-id>28282</elocation-id>, <pub-id pub-id-type="doi">10.1038/srep28282</pub-id>.<pub-id pub-id-type="pmid">27320846</pub-id>
+<pub-id pub-id-type="pmcid">PMC4913255</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0040">
+<string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Jorgenson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Aguree</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. L.</given-names>
+<surname>Schalinske</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. B.</given-names>
+<surname>Reddy</surname>
+</string-name>, “<article-title>Effects of Green Tea Polyphenols on Inflammation and Iron Status</article-title>,” <source>Journal of Nutritional Science</source>
+<volume>12</volume> (<year>2023</year>): <elocation-id>119</elocation-id>, <pub-id pub-id-type="doi">10.1017/jns.2023.107</pub-id>.<pub-id pub-id-type="pmcid">PMC10753450</pub-id><pub-id pub-id-type="pmid">38155809</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0041">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Benlloch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cuerda Ballester</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Drehmer</surname>
+</string-name>, et al., “<article-title>Possible Reduction of Cardiac Risk After Supplementation With Epigallocatechin Gallate and Increase of Ketone Bodies in the Blood in Patients With Multiple Sclerosis. A Pilot Study</article-title>,” <source>Nutrients</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>3792</elocation-id>, <pub-id pub-id-type="doi">10.3390/nu12123792</pub-id>.<pub-id pub-id-type="pmid">33322022</pub-id>
+<pub-id pub-id-type="pmcid">PMC7763038</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0042">
+<string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Platero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Cuerda‐Ballester</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Ibáñez</surname>
+</string-name>, et al., “<article-title>The Impact of Coconut Oil and Epigallocatechin Gallate on the Levels of IL‐6, Anxiety and Disability in Multiple Sclerosis Patients</article-title>,” <source>Nutrients</source>
+<volume>12</volume> (<year>2020</year>): <elocation-id>305</elocation-id>, <pub-id pub-id-type="doi">10.3390/nu12020305</pub-id>.<pub-id pub-id-type="pmid">31979305</pub-id>
+<pub-id pub-id-type="pmcid">PMC7070654</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0043">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Epigallocatechin‐3‐O‐gallate (EGCG) Attenuates FFAs‐Induced Peripheral Insulin Resistance Through AMPK Pathway and Insulin Signaling Pathway in Vivo</article-title>,” <source>Diabetes Research and Clinical Practice</source>
+<volume>93</volume> (<year>2011</year>): <fpage>205</fpage>–<lpage>214</lpage>, <pub-id pub-id-type="doi">10.1016/j.diabres.2011.03.036</pub-id>.<pub-id pub-id-type="pmid">21514684</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0044">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Santamarina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Oliveira</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. P.</given-names>
+<surname>Silva</surname>
+</string-name>, et al., “<article-title>Green Tea Extract Rich in Epigallocatechin‐3‐Gallate Prevents Fatty Liver by AMPK Activation via LKB1 in Mice Fed a High‐Fat Diet</article-title>,” <source>PLoS ONE</source>
+<volume>10</volume> (<year>2015</year>): <elocation-id>0141227</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pone.0141227</pub-id>.<pub-id pub-id-type="pmcid">PMC4633218</pub-id><pub-id pub-id-type="pmid">26536464</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0045">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Feng</surname>
+</string-name>, “<article-title>Green Tea and Epigallocatechin Gallate (EGCG) for the Management of Nonalcoholic Fatty Liver Diseases (NAFLD): Insights Into the Role of Oxidative Stress and Antioxidant Mechanism</article-title>,” <source>Antioxidants</source>
+<volume>10</volume> (<year>2021</year>): <elocation-id>1076</elocation-id>, <pub-id pub-id-type="doi">10.3390/antiox10071076</pub-id>.<pub-id pub-id-type="pmid">34356308</pub-id>
+<pub-id pub-id-type="pmcid">PMC8301033</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0046">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Puig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Vázquez‐Martín</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Relat</surname>
+</string-name>, et al., “<article-title>Fatty Acid Metabolism in Breast Cancer Cells: Differential Inhibitory Effects of Epigallocatechin Gallate (EGCG) and C75</article-title>,” <source>Breast Cancer Research and Treatment</source>
+<volume>109</volume> (<year>2008</year>): <fpage>471</fpage>–<lpage>479</lpage>, <pub-id pub-id-type="doi">10.1007/s10549-007-9678-5</pub-id>.<pub-id pub-id-type="pmid">17902053</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0047">
+<string-name name-style="western">
+<given-names>W. X.</given-names>
+<surname>Tian</surname>
+</string-name>, “<article-title>Inhibition of Fatty Acid Synthase by Polyphenols</article-title>,” <source>Current Medicinal Chemistry</source>
+<volume>13</volume> (<year>2006</year>): <fpage>967</fpage>–<lpage>977</lpage>, <pub-id pub-id-type="doi">10.2174/092986706776361012</pub-id>.<pub-id pub-id-type="pmid">16611078</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0048">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Araújo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ramalhete</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ribeiro</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Calado</surname>
+</string-name>, “<article-title>Plasma Versus Serum Analysis by FTIR Spectroscopy to Capture the Human Physiological State</article-title>,” <source>BioTechniques</source>
+<volume>11</volume> (<year>2022</year>): <fpage>56</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/biotech11040056</pub-id><pub-id pub-id-type="pmcid">PMC9775178</pub-id><pub-id pub-id-type="pmid">36546910</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0049">
+<string-name name-style="western">
+<given-names>A. B.</given-names>
+<surname>Hodgson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. K.</given-names>
+<surname>Randell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mahabir‐Jagessar‐T</surname>
+</string-name>, et al., “<article-title>Acute Effects of Green Tea Extract Intake on Exogenous and Endogenous Metabolites in Human Plasma</article-title>,” <source>Journal of Agricultural and Food Chemistry</source>
+<volume>62</volume> (<year>2014</year>): <fpage>1198</fpage>–<lpage>1208</lpage>, <pub-id pub-id-type="doi">10.1021/jf404872y</pub-id>.<pub-id pub-id-type="pmid">24400998</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0050">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Nanri</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hara</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Nishida</surname>
+</string-name>, et al., “<article-title>Association Between Green Tea and Coffee Consumption and Body Iron Storage in Japanese Men and Women: A Cross‐Sectional Study From the J‐MICC Study Saga</article-title>,” <source>Frontiers in Nutrition</source>
+<volume>10</volume> (<year>2023</year>): <fpage>2023</fpage>, <pub-id pub-id-type="doi">10.3389/fnut.2023.1249702</pub-id>.<pub-id pub-id-type="pmcid">PMC10449390</pub-id><pub-id pub-id-type="pmid">37637954</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0051">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Al‐Momen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. K.</given-names>
+<surname>Hussein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Al‐Attar</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Hussein</surname>
+</string-name>, “<article-title>Green Tea Influence on Iron Overload in Thalassemia Intermedia Patients: A Randomized Controlled Trial</article-title>,” <source>F1000Research</source>
+<volume>9</volume> (<year>2020</year>): <fpage>1136</fpage>, <pub-id pub-id-type="doi">10.12688/f1000research.25553.1</pub-id>.<pub-id pub-id-type="pmid">33024552</pub-id>
+<pub-id pub-id-type="pmcid">PMC7520712</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0052">
+<string-name name-style="western">
+<given-names>S. M.</given-names>
+<surname>Henning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Niu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. H.</given-names>
+<surname>Lee</surname>
+</string-name>, et al., “<article-title>Bioavailability and Antioxidant Activity of Tea Flavanols After Consumption of Green Tea, Black Tea, or a Green Tea Extract Supplement</article-title>,” <source>The American Journal of Clinical Nutrition</source>
+<volume>80</volume> (<year>2004</year>): <fpage>1558</fpage>–<lpage>1564</lpage>, <pub-id pub-id-type="doi">10.1093/ajcn/80.6.1558</pub-id>.<pub-id pub-id-type="pmid">15585768</pub-id>
+</mixed-citation></ref><ref id="mnfr70575-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0053">
+<string-name name-style="western">
+<given-names>H. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Quon</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Kim</surname>
+</string-name>, “<article-title>New Insights Into the Mechanisms of Polyphenols Beyond Antioxidant Properties; Lessons From the Green Tea Polyphenol, Epigallocatechin 3‐gallate</article-title>,” <source>Redox Biology</source>
+<volume>2</volume> (<year>2014</year>): <fpage>187</fpage>–<lpage>195</lpage>, <pub-id pub-id-type="doi">10.1016/j.redox.2013.12.022</pub-id>.<pub-id pub-id-type="pmid">24494192</pub-id>
+<pub-id pub-id-type="pmcid">PMC3909779</pub-id></mixed-citation></ref><ref id="mnfr70575-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="mnfr70575-cite-0054">
+<string-name name-style="western">
+<given-names>J. D.</given-names>
+<surname>Lambert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Lee</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Diamond</surname>
+</string-name>, et al., “<article-title>Dose‐Dependent Levels of Epigallocatechin‐3‐gallate in Human Colon Cancer Cells and Mouse Plasma and Tissues</article-title>,” <source>Drug Metabolism and Disposition</source>
+<volume>34</volume> (<year>2006</year>): <fpage>8</fpage>–<lpage>11</lpage>, <pub-id pub-id-type="doi">10.1124/dmd.104.003434</pub-id>.<pub-id pub-id-type="pmid">16204466</pub-id>
+</mixed-citation></ref></ref-list></back></article></pmc-articleset>

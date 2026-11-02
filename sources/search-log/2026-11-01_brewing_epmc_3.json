@@ -1,0 +1,454 @@
+{
+ "vessel2": [
+  {
+   "doi": "10.1038/s41598-026-54430-2",
+   "pmcid": "PMC13462970",
+   "title": "Effects of brewing conditions on the sensory and chemical properties of Turkish black tea and their interrelationships.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 0,
+   "venue": "Scientific reports"
+  },
+  {
+   "doi": "10.3390/microorganisms14092050",
+   "pmcid": "PMC13609413",
+   "title": "Effects of Nixing Pottery Storage on Microbial Community Characteristics, Quality, and Volatile Components of Liupao Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Microorganisms"
+  },
+  {
+   "doi": "10.3390/foods14132313",
+   "pmcid": "PMC12248710",
+   "title": "Determination of L-Theanine and Caffeine Contents in Tea Infusions with Different Fermentation Degrees and Brewing Conditions Using the Chromatographic Method.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1038/s41538-025-00405-y",
+   "pmcid": "PMC12064673",
+   "title": "Assessing energy and environmental impacts of Turkish-style tea brewing: efficiency, consumption, and carbon footprint.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "NPJ science of food"
+  },
+  {
+   "doi": "10.1016/j.jfda.2014.05.005",
+   "pmcid": "PMC9351758",
+   "title": "Analysis of lipophilic compounds of tea coated on the surface of clay teapots.",
+   "year": "2015",
+   "lic": "cc by-nc-nd",
+   "cites": 11,
+   "venue": "Journal of food and drug analysis"
+  }
+ ],
+ "kettle_metal": [],
+ "milk_catechin": [
+  {
+   "doi": "10.1007/s10068-026-02138-4",
+   "pmcid": "PMC13129021",
+   "title": "Influence of green tea-enriched fermentation and cold storage on yogurt's probiotic viability and metabolomic signatures.",
+   "year": "2026",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": "Food science and biotechnology"
+  },
+  {
+   "doi": "10.3390/bioengineering10091068",
+   "pmcid": "PMC10526027",
+   "title": "Milk Casein Inhibits Effect of Black Tea Galloylated Theaflavins to Inactivate SARS-CoV-2 In Vitro.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Bioengineering (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods14040679",
+   "pmcid": "PMC11854454",
+   "title": "Natural Copper Ion Scavenger: Investigation of the Hepatoprotective Effects of Green Tea Extract in Toxic-Milk Mice with Wilson's Disease Model.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods14030508",
+   "pmcid": "PMC11817395",
+   "title": "Effects of Extraction Temperature of Protein from Date Palm Pollen on the Astringency Taste of Tea.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods12081637",
+   "pmcid": "PMC10137913",
+   "title": "Study on the Interaction Mechanism of Theaflavin with Whey Protein: Multi-Spectroscopy Analysis and Molecular Docking.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/molecules28248081",
+   "pmcid": "PMC10746084",
+   "title": "Bioactive Dairy-Fermented Products and Phenolic Compounds: Together or Apart.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 12,
+   "venue": "Molecules (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1039/d3sm00169e",
+   "pmcid": "PMC10411494",
+   "title": "Tea film formation in artificial tap water.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Soft matter"
+  },
+  {
+   "doi": "10.1101/2021.09.27.461930",
+   "pmcid": null,
+   "title": "Milk casein prevents inactivation effect of black tea galloylated theaflavins on SARS-CoV-2  <i>in vitro</i>",
+   "year": "2021",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": null
+  },
+  {
+   "doi": "10.1039/d1ra03256a",
+   "pmcid": "PMC9037349",
+   "title": "Elucidation of molecular interactions of theaflavin monogallate with camel milk lactoferrin: detailed spectroscopic and dynamic simulation studies.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "RSC advances"
+  },
+  {
+   "doi": "10.1016/j.indcrop.2021.114265",
+   "pmcid": "PMC8601035",
+   "title": "Tea and coffee polyphenols and their biological properties based on the latest <i>in vitro</i> investigations.",
+   "year": "2022",
+   "lic": "cc by-nc-nd",
+   "cites": 77,
+   "venue": "Industrial crops and products"
+  },
+  {
+   "doi": "10.1016/j.jsps.2020.01.002",
+   "pmcid": "PMC7078544",
+   "title": "Molecular interaction of tea catechin with bovine \u03b2-lactoglobulin: A spectroscopic and in silico studies.",
+   "year": "2020",
+   "lic": "cc by-nc-nd",
+   "cites": 55,
+   "venue": "Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society"
+  },
+  {
+   "doi": "10.3390/antiox5030029",
+   "pmcid": "PMC5039578",
+   "title": "Effects of (+)-Catechin on the Composition, Phenolic Content and Antioxidant Activity of Full-Fat Cheese during Ripening and Recovery of (+)-Catechin after Simulated In Vitro Digestion.",
+   "year": "2016",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Antioxidants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1186/1743-7075-5-16",
+   "pmcid": "PMC2430566",
+   "title": "Physico-chemical modifications of conjugated linoleic acid for ruminal protection and oxidative stability.",
+   "year": "2008",
+   "lic": "cc by",
+   "cites": 14,
+   "venue": "Nutrition & metabolism"
+  }
+ ],
+ "milk_sensory": [
+  {
+   "doi": "10.3390/foods15040681",
+   "pmcid": "PMC12939469",
+   "title": "Deciphering the Flavor Chemistry, Processing and Quality Evaluation Methods of Milk Tea: A Comprehensive Review.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2026.104021",
+   "pmcid": "PMC13234219",
+   "title": "Optimization and flavor characterization of milk tea formulated with large-leaf yellow tea and tangerine peel: A combined fuzzy mathematical, response surface, and multimodal sensory approach.",
+   "year": "2026",
+   "lic": "cc by-nc",
+   "cites": 0,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods15193484",
+   "pmcid": "PMC13664133",
+   "title": "Influence of Jasmine Tea Scenting Cycles on Volatile Transfer and Sensory Quality in Light Milk Tea.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.fochx.2022.100453",
+   "pmcid": "PMC9516450",
+   "title": "Effect of brewing conditions on the chemical and sensory profiles of milk tea.",
+   "year": "2022",
+   "lic": "cc by-nc-nd",
+   "cites": 7,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3390/foods15142572",
+   "pmcid": "PMC13409448",
+   "title": "A Dual-Mode Nanozyme Assay Based on Photoactivated Mn-Doped Carbon Nanosheets for Rapid Evaluation of Antioxidant Responses in Tea Beverages and Dairy Tea Matrices.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": null,
+   "pmcid": null,
+   "title": "Coriander",
+   "year": "2006",
+   "lic": null,
+   "cites": 0,
+   "venue": null
+  },
+  {
+   "doi": "10.3390/foods13060927",
+   "pmcid": "PMC10969668",
+   "title": "Processing of Whole Kernel Tapioca Pearl and Milk Tea BOBA of Fresh Highland Barley: Optimization of Processing Parameters and Quality Evaluation.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 1,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods13162489",
+   "pmcid": "PMC11353574",
+   "title": "Process-Induced Molecular-Level Protein-Carbohydrate-Polyphenol Interactions in Milk-Tea Blends: A Review.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 9,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3390/foods11040566",
+   "pmcid": "PMC8870793",
+   "title": "The Sensory Quality and the Physical Properties of Functional Green Tea-Infused Yoghurt with Inulin.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2024.e35685",
+   "pmcid": "PMC11336876",
+   "title": "Enhancing the antioxidant properties of functional herbal beverages using Ultrasonic-Assisted extraction: Optimized formulation and synergistic combinations of taurine and vit. C.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 2,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1016/j.fochx.2025.102364",
+   "pmcid": "PMC11957490",
+   "title": "Exploring the effects of milk-enriched walnut soy sauce: Insights from GC-IMS and metagenomics approach to flavor and microbial shifts.",
+   "year": "2025",
+   "lic": "cc by-nc-nd",
+   "cites": 8,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.101029",
+   "pmcid": "PMC10739896",
+   "title": "Effects of adding milk to fermented black mulberry (<i>Morus nigra</i> L<i>.</i>) juice on its antioxidant activity in C2C12 cells and changes in volatile flavor compounds during storage.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.1016/j.heliyon.2022.e10260",
+   "pmcid": "PMC9420364",
+   "title": "The effect of beer and milk tea on the shear bond strength of adhesive precoated brackets: An in vitro comparative study.",
+   "year": "2022",
+   "lic": "cc by-nc-nd",
+   "cites": 3,
+   "venue": "Heliyon"
+  },
+  {
+   "doi": "10.1016/j.sdentj.2023.11.008",
+   "pmcid": "PMC10897612",
+   "title": "Influence of pH levels and beverage exposure on force decay and color stability of orthodontic elastomeric chains: An experimental study.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "The Saudi dental journal"
+  },
+  {
+   "doi": "10.3389/fphar.2025.1513105",
+   "pmcid": "PMC11850410",
+   "title": "Post-treatment of rat aflatoxicosis by camel milk and silymarin.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Frontiers in pharmacology"
+  }
+ ],
+ "milk_vascular": [
+  {
+   "doi": null,
+   "pmcid": null,
+   "title": "Licorice",
+   "year": "2006",
+   "lic": null,
+   "cites": 0,
+   "venue": null
+  },
+  {
+   "doi": null,
+   "pmcid": null,
+   "title": "Green Tea",
+   "year": "2006",
+   "lic": null,
+   "cites": 0,
+   "venue": null
+  },
+  {
+   "doi": "10.1017/s1368980024000569",
+   "pmcid": "PMC10966883",
+   "title": "Association of consumption of sugar-sweetened beverages with elevated blood pressure among college students in Yunnan Province, China.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 3,
+   "venue": "Public health nutrition"
+  },
+  {
+   "doi": "10.3390/nu15092226",
+   "pmcid": "PMC10181060",
+   "title": "Association between Dietary Patterns and Metabolic Syndrome and Modification Effect of Altitude: A Cohort Study of Tibetan Adults in China.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.33594/000000337",
+   "pmcid": "PMC8612027",
+   "title": "KCNQ5 Potassium Channel Activation Underlies Vasodilation by Tea.",
+   "year": "2021",
+   "lic": "cc by-nc-nd",
+   "cites": 18,
+   "venue": "Cellular physiology and biochemistry : international journal of experimental cellular physiology, biochemistry, and pharmacology"
+  },
+  {
+   "doi": "10.3390/nu11112635",
+   "pmcid": "PMC6893790",
+   "title": "Tea Consumption Patterns in Relation to Diet Quality among Children and Adults in the United States: Analyses of NHANES 2011-2016 Data.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 21,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.3390/nu12030787",
+   "pmcid": "PMC7146396",
+   "title": "Food Sources of Dietary Potassium in the Adult Japanese Population: The International Study of Macro-/Micronutrients and Blood Pressure (INTERMAP).",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 21,
+   "venue": "Nutrients"
+  },
+  {
+   "doi": "10.14740/gr1366",
+   "pmcid": "PMC8110241",
+   "title": "Managing Genetic Hemochromatosis: An Overview of Dietary Measures, Which May Reduce Intestinal Iron Absorption in Persons With Iron Overload.",
+   "year": "2021",
+   "lic": "cc by-nc",
+   "cites": 22,
+   "venue": "Gastroenterology research"
+  },
+  {
+   "doi": "10.1038/s41430-020-0677-5",
+   "pmcid": "PMC8189904",
+   "title": "Why has Japan become the world's most long-lived country: insights from a food and nutrition perspective.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 162,
+   "venue": "European journal of clinical nutrition"
+  },
+  {
+   "doi": "10.1186/1743-7075-10-30",
+   "pmcid": "PMC3623882",
+   "title": "Dietary patterns and metabolic syndrome in a Japanese working population.",
+   "year": "2013",
+   "lic": "cc by",
+   "cites": 44,
+   "venue": "Nutrition & metabolism"
+  }
+ ],
+ "milk_casein": [
+  {
+   "doi": "10.3390/microorganisms13081848",
+   "pmcid": "PMC12388258",
+   "title": "Effects of Dietary Tannic Acid and Tea Polyphenol Supplementation on Rumen Fermentation, Methane Emissions, Milk Protein Synthesis and Microbiota in Cows.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Microorganisms"
+  },
+  {
+   "doi": "10.3390/bioengineering10091068",
+   "pmcid": "PMC10526027",
+   "title": "Milk Casein Inhibits Effect of Black Tea Galloylated Theaflavins to Inactivate SARS-CoV-2 In Vitro.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "Bioengineering (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.1371/journal.pone.0255866",
+   "pmcid": "PMC8691620",
+   "title": "Interaction between \u03b2-lactoglobulin and EGCG under high-pressure by molecular dynamics simulation.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 15,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1101/2021.09.27.461930",
+   "pmcid": null,
+   "title": "Milk casein prevents inactivation effect of black tea galloylated theaflavins on SARS-CoV-2  <i>in vitro</i>",
+   "year": "2021",
+   "lic": "cc by-nc-nd",
+   "cites": 1,
+   "venue": null
+  },
+  {
+   "doi": "10.3389/fnut.2022.955135",
+   "pmcid": "PMC9441877",
+   "title": "Digestive stability and transport ability changes of \u03b2-lactoglobulin-catechin complexes by M cell model <i>in vitro</i>.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 6,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.1016/j.jsps.2020.01.002",
+   "pmcid": "PMC7078544",
+   "title": "Molecular interaction of tea catechin with bovine \u03b2-lactoglobulin: A spectroscopic and in silico studies.",
+   "year": "2020",
+   "lic": "cc by-nc-nd",
+   "cites": 55,
+   "venue": "Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society"
+  }
+ ]
+}

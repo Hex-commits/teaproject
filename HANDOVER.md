@@ -1,4 +1,4 @@
-# Handover: Biological Themes, Sessions 1–2 (2026-09-27; incl. fungal disease, frost, drought and heat)
+# Handover: Tea Evidence Project, Sessions 1–5 (2026-09-27 to 2026-11-02)
 
 For whoever picks this project up next, most likely a new Claude session on the next topic. Read this first, then `Notes.md` (the project brief) and `connections/README.md`.
 
@@ -9,6 +9,12 @@ The project maps the tea plant (*Camellia sinensis*) through its literature: fin
 This session covered the **biological themes** from `Notes.md`: bug-bitten leaves, shaded leaves, thick leaves, and flush order. It took them through three derived levels, ending in an interactive report. The theme is finished to a usable state. Its gaps are listed in section 6.
 
 Live report (private until shared from its Share menu): https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA
+
+**Where we stand (2026-11-02).** Every theme in `Notes.md` is covered; the user dropped Farming inputs and Safety from the list. Sections 1–19 are the history; sections 20–23 cover the last session, and "Open items" at the end lists what is left.
+- 17 theme files in `connections/` (plus README), 21 source sections in `sources/index.md` (all open access), 1,213 findings rows.
+- Evidence graph: 150 nodes, 787 edges, 733 claims from 194 documents; 42 contradicting pairs, all with a verdict.
+- Pages (all private until shared): report https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA (version 18), statistics https://claude.ai/artifact/GTVVuw2df5kmQaRrvqR2x5 (version 8), evidence map https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh (version 8), process map https://claude.ai/artifact/QzCHzwPY4gaDtbhUGQhkK7 (version 5).
+- Work since the 2026-10-03 commit (sections 20–23) is not committed; the user commits.
 
 ## 2. What was done, in order
 
@@ -43,6 +49,17 @@ python3 scripts/build_matrix.py && python3 scripts/compact_matrix.py \
 ```
 
 Then republish the HTML from the same file path to keep the same link.
+
+**Full rebuild as of 2026-11-02** (matrix, report, findings, graph, audit, pages). `BEFORE_DIR` is a scratch folder holding `nodes.csv`, `edges.csv` and `contradictions.csv` from the last commit (`git show HEAD:connections/graph/<file>`), so the audit's Before column compares against it.
+
+```bash
+python3 scripts/build_matrix.py && python3 scripts/compact_matrix.py && python3 scripts/relevance_matrix.py \
+  && python3 scripts/build_report.py && python3 scripts/export_findings.py && python3 scripts/build_graph.py \
+  && .venv/bin/python scripts/audit_graph.py BEFORE_DIR && .venv/bin/python scripts/build_graph_stats.py \
+  && python3 scripts/build_graph_map.py && python3 scripts/build_process_map.py
+```
+
+Do not pipe a step through `tail` inside this chain: the pipe hides a failed step, and the later steps then run on stale output. Republish `connections/report/leaf-to-cup.html`, `connections/graph/stats.html`, `connections/graph/map.html` and `connections/process/process-map.html` to their URLs (section 1).
 
 Useful commands:
 
@@ -103,8 +120,8 @@ The build fails on duplicate names, unknown ids, duplicate pairs, or values off 
 
 **Not done**
 
-- The report was **not visually checked** before publishing; no headless browser was available on this machine.
-- **Nothing is committed to git.** The whole project is untracked. Commit before the next topic if you want a checkpoint.
+- The report was **not visually checked** before publishing in session 1. Since session 5, headless Brave renders the pages (section 23, Tooling).
+- In session 1 nothing was committed. The project has been under git since; the user commits.
 
 ## 6. Open gaps (candidates for later)
 
@@ -118,10 +135,12 @@ The build fails on duplicate names, unknown ids, duplicate pairs, or values off 
 ## 7. Starting the next topic
 
 1. Add the theme to `Notes.md`.
-2. Search with `scripts/scholar_search.py` and log to `sources/search-log/<date>_<topic>_N.json`. Download open-access papers; if the publisher blocks it, use Europe PMC XML. Add citations to `sources/index.md` under a new numbered section.
+2. Search with `scripts/epmc_search.py LOG.json < queries.txt` (Europe PMC open-access subset) or `scripts/oa_search.py` (OpenAlex); both take "key<TAB>query" lines. Log to `sources/search-log/<date>_<topic>_*.json`. Check licences with `scripts/oa_check.py`; open access only, no bronze. Download full texts from NCBI efetch (`db=pmc`) and convert them with `scripts/jats_text.py`. Get APA citations with `scripts/crossref_cite.py` and add them to `sources/index.md` under a new numbered section.
 3. Read the papers fully. Keep numbers in `sources/reading-notes.md`.
-4. Write a theme file in `connections/` in the same format: summary table first, then chains with per-link magnitude, conditions, source location and tier.
-5. Add nodes (check `--resolve` first to avoid duplicates) and edges to the CSVs. Add groups and relevance weights where needed. Rebuild all levels, then republish the report.
+4. Write a theme file in `connections/` in the same format: summary table first, then chains with per-link magnitude, conditions, source location and tier. Every matrix edge's chain needs a finding row in a theme file.
+5. Add nodes (check `--resolve` first to avoid duplicates; a cause needs a short code) and edges to the CSVs. Add relevance weights where needed. Give every new node a row in `graph/vocabulary_curation.csv` with its topic, and list a new theme file under its topic in `graph/topics.csv`.
+6. In `graph/claim_overrides.csv`, mark review documents on tier A/B edges as "review or cited claim", and set each document's sign on a new ± edge. Give every new contradicting pair a verdict in `graph/conflict_review.csv`.
+7. Run the full rebuild (section 3), check the audit, and republish the four pages.
 
 Scratch files from this session (extracted paper text, OCR) lived in a session-specific temp folder and will not carry over. Re-extract from `sources/downloads/` if needed.
 
@@ -338,8 +357,8 @@ The Leaf to Cup report (https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA) now o
 
 The evidence graph is drawn as an explorable network: https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh (version 1). Build it with `python3 scripts/build_graph_map.py` (template `scripts/graph_map_template.html`, output `connections/graph/map.html`), then republish the same file path, or pass the URL from a new session.
 - **What it shows.** Cytoscape.js with the fCoSE layout. Each topic is a box; nodes are coloured and shaped by kind; lines are coloured by direction (raises, lowers, papers disagree, no effect), thicker with more papers, and dashed or dotted when the best evidence is a review or an inference. A switch shows one line per paper, so contradictions appear as parallel lines. Clicking a node lists its links and traces causes up or effects down (1–3 steps or all), grouped by topic. Clicking a line lists every paper's claim with magnitude, conditions, notes file, chain and citation. Filters cover topics, evidence tier, structure links, associations, variables and contested links only. The URL hash deep-links to a node (`#outcome.umami`) or a topic (`#topic.biology`).
-- **Topics are part of the vocabulary.** `connections/graph/topics.csv` lists the `Notes.md` categories in order (biology, terroir, water, cultivar, farming inputs, harvest, processing, storage, brewing, safety, drinker), plus the shared layers chemistry, cup and grower, with each topic's theme files. Every node has a `topic` in `vocabulary_curation.csv` or `variables.csv`. `nodes.csv` and the GraphML carry it. Each claim in `edges.csv` carries `theme`, the file of its chain.
-- **How nodes were assigned.** A node goes to the topic whose theme files supply most of its claims. Where `Notes.md` names an item under a topic, that wins: altitude and UV-B → terroir; nitrogen, organic fertiliser and legume green manure → farming inputs; plucking, plucking interval, pruning and tree age → harvest. Compounds go to chemistry, sensory outcomes to cup, body outcomes to drinker, and yield and pest pressure to grower. Brewing and Safety have no nodes yet.
+- **Topics are part of the vocabulary.** `connections/graph/topics.csv` lists the `Notes.md` categories in order (as of 2026-11-02: biology, terroir, water, cultivar, harvest, processing, storage, brewing, drinker; farming inputs and safety were removed, see section 22), plus the shared layers chemistry, cup and grower, with each topic's theme files. Every node has a `topic` in `vocabulary_curation.csv` or `variables.csv`. `nodes.csv` and the GraphML carry it. Each claim in `edges.csv` carries `theme`, the file of its chain.
+- **How nodes were assigned.** A node goes to the topic whose theme files supply most of its claims. Where `Notes.md` names an item under a topic, that wins: altitude and UV-B → terroir; nitrogen, organic fertiliser and legume green manure → terroir (farming inputs until 2026-11-02); plucking, plucking interval, pruning and tree age → harvest. Compounds go to chemistry, sensory outcomes to cup, body outcomes to drinker, and yield and pest pressure to grower. Brewing has 13 nodes since session 5 (9 levers and 4 canonical variables).
 - **When adding a theme.** List the new theme file under its topic in `topics.csv`, and give every new node a `topic`. `build_graph.py` stops otherwise, and suggests a topic from the node's claims.
 - **Chain ids renamed.** drinker.md used DR1–DR6, the same ids as drought-heat.md. It now uses DRINK1–DRINK6 (also in README cross-link 18 and section 16 above). `export_findings.py` accepts longer prefixes and stops if two theme files share a chain id. Graph nodes and edges were unchanged by the rename.
 - **Audit output is now stable.** Cycles are listed rotated to their smallest node and sorted, so reruns give identical files. The Before column only appears when the audit is given the pre-restructure snapshot (`audit_graph.py BEFORE_DIR`). That snapshot lives in a session scratchpad, not in the repo.
@@ -422,3 +441,100 @@ Request: check the written-out conflicts in the graph, find sources where needed
   - The stats page lists every disagreement with its verdict and reason, and has verdict bars that filter the list.
   - The evidence map shows the verdict and reason in the link panel and in the "only where papers disagree" list.
   - Republished: report version 15, stats version 5, evidence map version 5, process map version 3.
+
+## 20. Session 5: Brewing beyond water (2026-11-01)
+
+Request: the three brewing questions in `Notes.md` (temperature, steep time and leaf ratio; the vessel, e.g. Yixing clay; milk).
+- **Sources.** 19 open-access papers (index section 19; logs `search-log/2026-11-01_brewing_epmc.json` to `_epmc_4.json`), notes under "Brewing beyond water".
+- **Theme file** `connections/brewing.md`, chains BREW1–BREW8. Headline numbers:
+  - Hotter water: caffeine +29 to +60 % and theaflavins +60 % for +20–30 °C; more bitter and astringent, less umami.
+  - Steep time: caffeine +53 to +70 % from 2 to 5 min; little change later.
+  - Leaf per cup is the strongest brewing factor.
+  - Second infusion: theanine 58 %, caffeine 83 %, EGCG 106 % of the first.
+  - Cold brew: polyphenols −17 to −34 %. Tea bags: caffeine +30 to +90 %. Steel vs porcelain pot: +11–17 % extraction.
+  - Milk: less astringency and bitterness, more sweetness; health effects with milk rest on closed-access studies.
+- **Matrix.** Nine levers in category `brewing`: `brew_temperature` (BREW-T), `steep_time` (STEEP), `leaf_ratio` (LEAF-RATIO), `infusion_number` (RESTEEP), `cold_brew` (COLD-BREW), `tea_bag` (BAG), `teapot_steel` (POT-STEEL), `clay_teapot` (POT-CLAY), `milk` (MILK). 36 edges in BREW1–BREW7.
+  - Milk has no compound edges. It scores the cup directly through `relevance.csv` (astringency −0.5 ~ B, bitterness −0.5 ~ B, sweetness +0.5 ~ B).
+  - `relevance_matrix.py` `self_edges` gives brewing nodes with their own weights an identity path, as for pests. `build_report.py` leaves brewing nodes out of "What carries it".
+- **Graph.** Conflict verdicts: re-steeping → caffeine (range), re-steeping → EGCG (range), cold brew → EGCG (context).
+- **Fixed on the way.** An unquoted comma in an older `edges.csv` row (leafhopper_short → callose); a missing chain value that crashed `build_report.py`.
+- **Republished.** Report version 16, stats version 6, evidence map version 6.
+
+## 21. Session 5: Effects on the drinker, second pass, and a source-free validation (2026-11-02)
+
+- **Sources.** 19 open-access papers (index section 20; logs `search-log/2026-11-01_drinker_epmc.json` and `_2.json`), notes under "Effects on the drinker, second pass".
+- **Theme file** `connections/drinker.md` gained two chains:
+  - DRINK7, tea itself → stress and sleep: a stress marker −12 %, subjective sleep better, EEG sleep unchanged.
+  - DRINK8, brewing decides the dose: cold water extracts 44 % of the caffeine and 30 % of the EGCG per gram of leaf; hotter or longer steeps raise the caffeine + EGCG : theanine + arginine (CE/TA) ratio.
+  - DRINK2, 4, 5 and 6 gained rows (theanine trials and a meta-analysis, the CE/TA threshold, a polyphenol isotope trial at −42 %, iron-status surveys).
+- **Relevance.** caffeine → calm −0.25 ~ B; theanine → calm +0.25 ~ B; theanine → stimulant stays 0 ± A (matyus2025 meta-analysis, baba2021 added); polyphenols → iron absorption adds buerkli2022.
+- **Caution.** alzaheb2017 (adjusted OR 0.01) and gibore2021 (AOR 0.06) report implausible odds ratios; only their prevalences are used.
+- **Validation without the sources** (does the written knowledge hold up on its own?):
+  - Arithmetic of every "a → b (x %)", "×k" and log2 figure: 121 checked, no real errors.
+  - Edge sign vs the arrow in its theme-file row: 213 pairs, 22 mismatches, all explained, no flips.
+  - A domain-knowledge screen of 148 headline facts; 9 doubtful facts were checked against the papers.
+  - One real error: li2024-hs reported a range across samples, which had been read as a 55–60 % catechin loss in storage. shelf_time → total catechins is now −0.5 ~ B (was −1.0).
+  - Over-generalisations narrowed: the 96 % catechin loss is Assam CTC black tea (tea-types.md, README link 23); the PR5 theanine loss is black-tea drying.
+  - Kept on purpose: altitude → catechins −0.5 against a −50 % measurement, as the compromise across conflicting altitude studies.
+  - Evidence types corrected in `claim_overrides.csv`: cao2022-tgy (cold brew), payne2025, dashwood2025 and unno2025 had been typed as measurements.
+- **Republished.** Report version 17, stats version 7, evidence map version 7, process map version 4.
+
+## 22. Topics and brewing variables (2026-11-02)
+
+- **Topics.** The user removed Farming inputs and Safety from `Notes.md`. `graph/topics.csv` lost both rows (orders now 1–12). `nitrogen`, `organic_fert` and `legume_intercrop` moved to terroir, whose note now covers fertiliser and soil-building inputs. The evidence map's columns and lede follow (`COLUMNS` in `scripts/graph_map_template.html`).
+- **Brewing variables** in `graph/variables.csv`, with the instance links in `vocabulary_curation.csv`:
+  - `brewing_temperature`: hot brewing (`brew_temperature`) and cold brewing (`cold_brew`, inverted).
+  - `steeping_contact`: `steep_time` and `infusion_number`.
+  - `leaf_particle_size`: `tea_bag`. `brewing_vessel`: `teapot_steel` and `clay_teapot`.
+  - Three new range-dependent effects: steeping contact → caffeine, polyphenols and theanine (up within one infusion, down over later infusions).
+- **Still stale:** `connections/graph/README.md` lists farming inputs among the topics.
+
+## 23. Session 5: Dead ends and weak drivers (2026-11-02)
+
+Request: research the two weak spots from the audit. **Marker nodes** reached no outcome at all: bud_sugars, chl_ab_ratio, flush_growth, glutathione, leaf_temperature, old_leaf_share, sa, wax_alkanes. **Drivers** reached outcomes only through review claims: frost_protection, humidity, leaf_wetness, nitrogen, photoperiod_short, plucking, plucking_interval, water_iron.
+- **Sources.** 30 open-access papers read, 17 used (index section 21; logs `search-log/2026-11-02_deadends_epmc*.json` and `_openalex*.json`), notes under "Dead ends and weak drivers". The index section lists the papers read but not used, with the reason.
+- **Results.** Markers without a route 8 → 2; drivers without a tier A/B route 8 → 4.
+
+| Node | New evidence | Where |
+|---|---|---|
+| Nitrogen | Yield +35 to +54 % at 300 vs 0 kg N/ha (8 years, Rwanda); theanine ×2.25 after 10 years on poor soil, +21 to +36 % in one autumn (−7.5 % in summer); catechins fall step by step; caffeine +24 % in one trial; topsoil pH −0.37 units; polyphenols ∩ (range verdict) | terroir.md TE8 |
+| Plucking interval | 7 → 21-day rounds: annual yield −40 to −42 % (8 years, two sites) | harvest.md HV8 |
+| Machine harvesting | Yield −46 to −63 %; removing immature shoots explains most of it | harvest.md HV7 |
+| Maintenance foliage (old_leaf_share) | Cutting 15 leaves per bush per fortnight: shoot density −12 %, shoot weight −10 % | flush-order.md F8 |
+| Day length (12 vs 16 h) | Sprouting 4 days later; photosynthesis and chlorophyll −17 % (chamber seedlings; the daily light sum also differs) | flush-order.md F4 |
+| Pruning | Axillary bud grows out within 16 days; trans-zeatin up (figure) | flush-order.md F12 |
+| Bud sugars | Reserves fuel bud break (authors' claim, tier C) | flush-order.md F6 |
+| Iron in water | 4 µM Fe²⁺ during 40 min at 100 °C: green volatiles −18 to −38 %, catechins −5 %, aroma score 7.0 → 5.5. Bottled-tea conditions; small in a fresh cup | water.md WA5 |
+| Salicylic acid | Grey blight raises SA ×1.7–2.6; leaves with less SA grow larger lesions (figure) | fungal-disease.md FG10 |
+| Glutathione | Adds thickness (kokumi), umami, astringency and bitterness, but tested at 4–6× the natural cup level; weights 0.25 ~ B | bug-bitten.md B6 |
+| Leaf temperature | Photosynthesis falls above ~35 °C (review); co-varies with phenolics across cultivars (association, no causal path) | shade.md S6 |
+| Frost fans | Canopy top +1.6–2.0 °C within 20 m; frost injury not measured, so no new edge | frost-cold.md FR6 |
+| Chlorophyll a/b | 2.5 in matcha and gyokuro vs 3.5 in other green teas; a marker of shading, no link to the cup | shade.md S1 |
+| Wax alkanes | Do not set the leaf's water barrier; aroma role unproven | bug-bitten.md B8 |
+
+- **Still without measured evidence:** frost_protection, humidity, leaf_wetness and plucking (tip removal). No open primary data was found. Still unconnected on purpose: chl_ab_ratio and wax_alkanes.
+- **Matrix and graph files.**
+  - Short codes added for new cause nodes: BUD-SUGAR, LEAF-TEMP, OLD-LEAF, SA.
+  - `retarget.csv`: leaf_temperature → polyphenols is an association.
+  - `conflict_review.csv`: nitrogen → polyphenols (range).
+  - `claim_overrides.csv`: review documents on the upgraded edges (wu2025, decosta2007, hao2017, zhang2024, bai2023, ma2024) typed as cited claims; signs and scopes for cai2024-n, benti2022, hu2024-photo, gao2021-fe, herrera2022 and niu2025.
+  - terroir.md TE5 lost its sentence about the removed Farming inputs theme.
+- **Side effect: feedback loops 30 → 58.** All new loops come from SA ↔ grey blight and bud sugars ↔ bud break; 26 of them are longer chains through SA. `graph/cycles.md` still describes the 30 checked loops.
+- **Not retrieved** (open access; MDPI and ScienceDirect blocked the download, and Unpaywall knows no other copy): pan2024-spr (sprinkler frost protection, 10.3390/agriculture14122302), zheng2026-pv (solar panels over a tea field, 10.3390/agriculture16010125), xiang2026-rh (high air humidity raises catechins, 10.1016/j.envexpbot.2025.106280). The `mdpi-res.com` route from section 9 was not tried for the first two.
+- **Tooling.**
+  - Headless Brave renders the pages for a check: `"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=12000 --screenshot=OUT.png file://PAGE`. The built pages have no `</head>` or `</body>`, so append a check script at the end of a copy. macOS has no `timeout` command.
+  - Do not use a headless browser to get past publisher bot checks; the permission system refuses it.
+  - On an edge with several documents, every document's claim takes the edge's tier and the type "measured" unless `claim_overrides.csv` says otherwise.
+  - Insert new `conflict_review.csv` rows above the block of `removed` rows; the leaning is `none` when there is none.
+- **Republished.** Report version 18, stats version 8, evidence map version 8, process map version 5 (this also carries the section 22 changes).
+
+## Open items (2026-11-02)
+
+- **Blocked papers:** the three listed in section 23, plus the earlier ✗ entries in `sources/index.md`. Download by hand into `sources/downloads/`.
+- **Weak spots in the graph:** frost_protection, humidity, leaf_wetness and plucking reach outcomes only through review claims.
+- **`graph/cycles.md`** describes 30 loops; there are 58.
+- **Label map:** 333 rows are "alias only, unverified" (a 40-row sample was about 85 % right; graph/README.md).
+- **Explanatory UI text:** the report, stats page, evidence map and process map carry notes and help text that the user's global rules no longer allow in interfaces.
+- **Evidence map layout:** fCoSE gives a different arrangement on each load, and topic boxes overlap.
+- **Stale documentation:** `connections/graph/README.md` still lists farming inputs among the topics.
+- **Commit:** the last commit is from 2026-10-03 (through section 19). Everything from section 20 on, and this handover update, is uncommitted.

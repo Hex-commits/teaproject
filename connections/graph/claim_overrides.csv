@@ -107,3 +107,45 @@ pile_fermentation,theaflavins,chen2026-rp,1,Higher at the end in all four lines,
 chilling,theanine,wang2025-th,-1,Review: low temperature lowers theanine synthesis; root-to-bud transport weakest in winter,,review or cited claim
 temperature,bud_break,kimura2021,,Phenology model: initial budburst advanced 0.18–0.33 d/yr with 1981–2020 temperatures,"Japanese tea areas, 50–300 m",model assumption
 chilling,free_aa,liu2022-env,,Review: total amino acids rise under cold,,review or cited claim
+infusion_number,caffeine,zhang2026-gt3,hump,The 2nd of three infusions had the most caffeine,"Green tea, three successive infusions","measured (primary study, figure only)"
+infusion_number,caffeine,cao2022-tgy,hump,"1st short infusion lowest yield, 2nd highest leaching rate","Tieguanyin, three short infusions","measured (primary study, figure only)"
+infusion_number,egcg,zhang2026-gt3,hump,EGCG highest in the 2nd of three infusions,"Green tea, three successive infusions","measured (primary study, figure only)"
+infusion_number,theanine,zhang2026-gt3,,Theanine fell from the 1st to the 3rd infusion,"Green tea, three successive infusions","measured (primary study, figure only)"
+brew_temperature,total_catechins,cao2022-tgy,,Temperature raised catechin extraction,"Tieguanyin, 80–100 °C","measured (primary study, figure only)"
+milk,outcome:astringency,alshabib2020,,Catechin binds bovine β-lactoglobulin in its central cavity,Spectroscopy and docking,in vitro
+milk,outcome:astringency,xu2023-tfw,,"Theaflavin binds BSA, β-lactoglobulin and α-lactalbumin",Spectroscopy and docking,in vitro
+milk,outcome:astringency,wijegunawardhana2024,,"Casein–theaflavin complexes lower astringency (Brown & Wright 1963, cited)",,review or cited claim
+theanine,outcome:stimulant,matyus2025,1,Visual reaction time −15 ms; simple reaction time and Stroop n.s.,"5 RCTs, 148 healthy adults",meta-analysis
+theanine,outcome:stimulant,baba2021,0,Single-dose difference (337 vs 365 ms) mirrors a baseline gap (378 vs 411 ms); both groups improved by ~40 ms,"100.6 mg theanine, adults 50–69 years",randomised trial
+theanine,outcome:calm,hidese2019,,Within-theanine improvements; vs placebo only sleep latency p = 0.0499,"200 mg/day for 4 weeks, 30 adults, crossover",randomised trial
+theanine,outcome:calm,yoto2012,,Blunted blood-pressure rise under a mental task; tension-anxiety lower,"200 mg, 14 adults, crossover",randomised trial
+theanine,outcome:calm,unno2018-matcha,,Low-ratio matcha lowered anxiety and α-amylase vs a high-ratio matcha,"39 students, 3 g matcha a day",randomised trial
+caffeine,outcome:calm,unno2017-lcgt,,"Low-caffeine green tea: α-amylase −12 %, better sleep reports","20 adults, crossover",randomised trial
+caffeine,outcome:calm,unno2017-eld,,Low-caffeine green tea: lower morning α-amylase,"10 adults aged ~89, single arm","measured (primary study, figure only)"
+polyphenols,outcome:iron_absorption,buerkli2022,,Polyphenol supplement with black tea powder: −42 % fractional iron absorption,"14 adults with haemochromatosis, stable isotopes",measured (primary study)
+cold_brew,egcg,unno2024-ceta,-1,4 °C for 15 h: EGCG 30 % of the hot extraction per gram of leaf,Shaded green tea,
+cold_brew,egcg,orita2023,1,25 °C for 24 h vs 90 s hot: galloylated catechins +15 %,12 Kagoshima green teas,
+cold_brew,caffeine,cao2022-tgy,,Claim: caffeine is the compound most sensitive to temperature,,review or cited claim
+theanine,outcome:calm,payne2025,,Relaxation and sleep evidence inconclusive; resting alpha waves up at 50–200 mg,Meta-analysis of RCTs,meta-analysis
+theanine,outcome:calm,dashwood2025,,Review: the science does not yet match the hype,,review or cited claim
+caffeine,outcome:calm,unno2025,,Claim behind the CE/TA ratio: caffeine counteracts theanine,,review or cited claim
+nitrogen,theanine,wu2025,,Review claim,,review or cited claim
+nitrogen,theanine,cai2024-n,1,Autumn +27 % (+21 to +36 % across 150–450 kg N/ha); summer −7.5 % on average (−21 % at 150 kg N/ha),"one season; cv. Jin Xuan, Guangzhou",
+nitrogen,free_aa,cai2024-n,,Autumn +13 to +21 %; the summer text reports both −8.2 % and a rise from 34.5 to 37.4 mg/g,"autumn harvest; cv. Jin Xuan, Guangzhou",
+nitrogen,polyphenols,benti2022,1,+0.5 to +6 % over 75–300 kg N/ha (r = 0.39),"5 clones, southwest Ethiopia",
+nitrogen,polyphenols,cai2024-n,hump,"Rises to 150 (summer) or 300 kg N/ha (autumn), falls again at 450","one season; cv. Jin Xuan, Guangzhou",
+nitrogen,polyphenols,wu2025,-1,Review claim: nitrogen deficiency raises polyphenols,,review or cited claim
+nitrogen,chlorophyll,decosta2007,,"Claim (N with K), citing Krishnapillai 1986",,review or cited claim
+nitrogen,yield,chen2021-ltn,,Spring ×4.4 (225) and ×5.3 (450 kg N/ha); autumn +48 to +67 %,"field pools on a nitrogen-poor soil, 10 years",
+photoperiod_short,bud_break,decosta2007,,"Threshold claim, citing Barua 1969 and Tanton 1982",,review or cited claim
+photoperiod_short,bud_break,hao2017,,"Threshold claim, citing Barua 1969/1989",,review or cited claim
+photoperiod_short,bud_break,hu2024-photo,,"Constant light intensity, so the daily light sum differs with day length",12 h vs 16 h days (above the 11 h threshold); albino 'HuangKui' seedlings,
+photoperiod_short,photosynthesis,hu2024-photo,,"Constant light intensity, so the daily light sum differs with day length",12 h vs 16 h days (above the 11 h threshold); albino 'HuangKui' seedlings,
+photoperiod_short,chlorophyll,hu2024-photo,,"Constant light intensity, so the daily light sum differs with day length",12 h vs 16 h days (above the 11 h threshold); albino 'HuangKui' seedlings,
+grey_blight,sa,zhang2024,,Review claim: SA and SA glucose ester induced,,review or cited claim
+water_iron,glv,bai2023,,Cites Gao 2021,,review or cited claim
+water_iron,glv,ma2024,,Cites Gao 2021,,review or cited claim
+water_iron,glv,gao2021-fe,,,40 min at 100 °C (heat sterilisation of a 1:100 infusion),
+water_iron,total_catechins,gao2021-fe,,,40 min at 100 °C (heat sterilisation of a 1:100 infusion),
+shade,chl_ab_ratio,niu2025,,Sig. lower a/b after 5 days of 85 % shade; size in figure,,"measured (primary study, figure only)"
+shade,chl_ab_ratio,herrera2022,,,6 commercial green teas (2 shade-grown),

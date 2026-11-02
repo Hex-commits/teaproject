@@ -8,7 +8,7 @@ What separates the types is the order of three events: **cell damage**, **oxidat
 - **Yellow tea** is green tea kept warm and damp for 10–13 h after rolling. Heat and moisture, not enzymes, mellow it: catechins fall and sweetness peaks after about 10 h.
 - **White tea** is never fixed or rolled. The living leaf dries slowly over 1–3 days (water 73 → 35 % in 30 h) and breaks down its own flavonol glycosides.
 - **Oolong** is bruised on purpose. Three or four rounds of tossing, each followed by hours of rest, damage the leaf edges. The edges partly oxidise (about 10–60 %, depending on style), and the wound response releases the floral volatiles (nerolidol, indole, farnesene); jasmonic acid rises **×11**. Only then is the leaf fixed. Roasting afterwards trades floral aroma and theanine (**−52 to −81 %**) for roasted, sweet notes.
-- **Black tea** is rolled or cut to break every cell, then left to oxidise: **96 %** of the catechins become theaflavins and thearubigins.
+- **Black tea** is rolled or cut to break every cell, then left to oxidise: in Assam CTC tea **96 %** of the catechins were oxidised, mostly into theaflavins and thearubigins.
 - **Dark tea and ripe pu-erh** are fixed and rolled, then piled wet so that microbes supply new enzymes. This is the largest change of all (EGCG **×0.02** in ripe pu-erh).
 
 This theme follows up the Processing item in `Notes.md` ("what is special about oolong and so on"). Each chain follows one type step by step; every row says what one step hands to the next and how large the change is. The effects of single steps on the chemistry (withering degree, oxidation time, fermentation temperature, drying) are in [processing.md](processing.md), and pile fermentation and ageing are in [storage.md](storage.md). The routes are drawn as a graph in `process/` (see the README there). Only open-access sources were used. See [README.md](README.md) for the legend.
@@ -18,7 +18,7 @@ This theme follows up the Processing item in `Notes.md` ("what is special about 
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
 | SIX1 | One leaf, six teas: each type is set by one defining step | EGCG loss by step: oxidation > pile fermentation > tossing > long withering > yellowing > fixing (no change) | The later the fixing, and the more the cells are damaged before it, the less astringent and the more "made" the tea |
-| GREEN1 | Spread → fix → roll → dry | **Strong** at fixing (volatiles −76 %; umami amino acids +31 to +72 %) | Fixing keeps catechins and green colour but burns off most of the fresh aroma; chestnut and roasted notes form |
+| GREEN1 | Spread → fix → roll → dry | **Strong** at fixing (volatiles −76 %); umami amino acids +31 to +72 % from fresh leaf to finished tea, freed as heat breaks down protein | Fixing keeps catechins and green colour but burns off most of the fresh aroma; chestnut and roasted notes form |
 | WHITE1 | Long wither (30–72 h) → gentle dry | **Moderate** (water 73 → 35 % in 30 h; flavonol glycosides broken down) | No heat, no rolling: the living leaf mellows itself; floral and sweet, with more caffeine and less theanine than green tea |
 | YELLOW1 | Green-tea route + yellowing (10–13 h, 45 °C, damp) | **Moderate** (catechins ↓; sweet taste peaks at 8.0/10 after 10 h) | Green tea made sweeter and mellower by damp heat; beyond ~10 h it turns stale ("over-oxidised") |
 | OOLONG1 | Sun wither → toss and rest ×3–4 → fix → roll → dry | **Strong** (EGC −32 %, EGCG −15 %; jasmonic acid ×11; floral volatiles burst ~40 min after each tossing) | Controlled bruising gives partial oxidation (10–60 %) and wound-induced floral aroma |
@@ -59,7 +59,7 @@ Fresh leaf ─┬─ spread ─ FIX ─ roll ─ dry ─────────
 Fresh shoot (73–78 % water)
   --[spread 4–6 h, ~20 °C]--> wilted leaf: volatiles −3 %, cis-jasmone ×1.8
   --[FIX: roller or pan 200–300 °C for 2–5 min, or steam 40–50 s]--> enzymes dead; catechins and green colour kept
-        volatiles −76 % (linalool −89 %); umami amino acids +31 to +72 %
+        volatiles −76 % (linalool −89 %); umami amino acids +31 to +72 % (fresh leaf → finished tea)
   --[roll 40 min]--> twisted leaf: almost no chemical change (volatiles −1 %)
   --[shape and dry, 80–120 °C, to < 6 % water]--> green tea: volatiles +12 to +15 % while shaping, −9 % in final drying
 ```
@@ -69,7 +69,7 @@ Fresh shoot (73–78 % water)
 | Fresh shoot → spreading | — | 73–78 % water; enzymes active | Fresh shoots in three studies | deng2022-wt, Fig 1B; lin2016-shake, §3.1; deka2021, Methods |
 | Spreading → fixing: wilted leaf | ↓ | Total volatiles −3 % (168 → 164 mg/L); cis-jasmone ×1.8 (1.8 → 3.3 mg/L); linalool −13 % | Xinyang Maojian, 4–6 h at ~20 °C, industrial line | yin2022-xm, Table 1 (derived) |
 | Fixing → rolling: volatiles | ↓↓ | Total **−76 %** (164 → 39 mg/L); linalool −89 %; methyl salicylate −97 %; β-ocimene −95 %; (E)-nerolidol −40 % | Roller and hot-air fixing, 200 °C, 120 s | yin2022-xm, Table 1 (derived) |
-| → umami amino acids | ↑ | 14.96 → 19.66 (roller), 23.58 (steam + hot air), 25.77 (light-wave) mg/g (**+31 to +72 %**) | Straight-shaped green tea | xue2023, Table 1 |
+| Fresh leaf → finished green tea, by fixing method: umami amino acids | ↑ | 14.96 → 19.66 (roller), 23.58 (steam + hot air), 25.77 (light-wave) mg/g (**+31 to +72 %**); heat breaks down protein | Straight-shaped green tea | xue2023, Table 1 |
 | → EGCG | ≈ | No significant change across green-tea processing | Model route, 280 °C for 4–5 min | li2023-six, Differential metabolites |
 | Steaming: breadth of change | — | 206 of 735 metabolites change at steaming (109 up, 97 down) vs 41 at rolling, 55 at shaping and 35 at drying; amino acids, phenolic and organic acids up; lipids down | Steamed green tea (Enshi), 40–50 s, steam at 3.8–4.0 MPa | gui2023-steam, §3.2 |
 | Rolling → drying: twisted leaf | ≈ | Volatiles −1 %; the fewest metabolite changes of any step | Rolled 40 min | yin2022-xm, Table 1; gui2023-steam, §3.2 |
@@ -283,7 +283,7 @@ Maocha + water (to ~20–40 %) --[pile ~1 m, 40–60 °C, turned every ~10 days,
 ## Cross-theme links
 
 1. **Oolong tossing copies the leafhopper.** Both wound the leaf, raise jasmonic acid and release (E)-nerolidol, α-farnesene and indole (bug-bitten.md; OOLONG1). Oriental Beauty is the extreme case: leafhopper-bitten leaves, then heavy oxidation (60–80 %). (Tier A/C)
-2. **Fixing decides what survives.** Green, yellow and dark tea keep their catechins into the finished leaf because fixing comes early (SIX1); black tea loses 96 % because it comes last (BLACK1; processing.md PR3). (Tier A)
+2. **Fixing decides what survives.** Green, yellow and dark tea keep their catechins into the finished leaf because fixing comes early (SIX1); black tea loses most of them because it comes last (96 % in Assam CTC tea; BLACK1; processing.md PR3). (Tier A)
 3. **Heat after fixing costs umami everywhere.** Drying black tea removes 45 % of the theanine (processing.md PR5) and roasting oolong 52–81 % (OOLONG2). A high-theanine shaded or albino leaf (shade.md; cultivar.md CV2) keeps its advantage only as green or white tea. (Tier A/D)
 4. **Damp heat, with and without microbes.** Yellowing and pile fermentation both keep a fixed leaf warm and wet. Yellowing lowers catechins moderately in 13 h; microbial piling takes EGCG to ×0.02 in 35 days (YELLOW1; PUERH2). (Tier A/B)
 5. **White tea withers like a slow black tea.** Both lose water with living cells, and both raise caffeine during withering (+3 to +18 %, BLACK1; white tea has the most caffeine of the six types, SIX1). White tea is never rolled, so its catechins escape oxidation. (Tier A/B)

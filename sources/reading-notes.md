@@ -937,3 +937,133 @@ TEMPERATURE / THERMAL TIME
 - 19 volatiles released more after cold, among them geraniol, linalool, MeSA (Fig 1a, Table S1); nerolidol, geraniol, linalool also cited (Zhao 2020). (Z)-3-hexenol and thymol raise cytosolic Ca²⁺ and cold tolerance of neighbouring plants via CsCDPK4. Emission, not leaf content; freezing, not chilling. Tier B.
 # wang2025-th (L-theanine metabolism review; Plants)
 - §3.1: theanine synthesis best at 15–25 °C; at 38 °C synthesis enzymes fall; low temperature raises CsFd-GOGAT expression, which is negatively correlated with theanine; root-to-bud transport weakest in summer and winter, strongest in early spring (CsAAP1/2 low in winter). Glycine betaine raises theanine at low temperature. Tier C.
+# ---- Brewing beyond water (index section 19, 2026-11-01; open access; Europe PMC title and abstract search) ----
+# deng2025-lj (Longjing, premium and standard grade, 70 / 80 / 90 / 100 °C for 4 min; Food Chem X)
+- Panel: premium umami-mellow 8.10 → 5.60; standard bitterness 3.13 → 5.17, astringency 2.07 → 4.13; premium bitterness +33 %, astringency +37 %. Standard grade: caffeine +60 %, catechins +51 % (70 → 100 °C). Free amino acids rise with temperature, but the relative contents of aspartic acid (−43 %), arginine (−34 %), theanine (−25 %) and 7-methylxanthine (−21 %) fall. Flavonols and flavonol / flavone glycosides leach faster when hot. 70 °C: lightest liquor. Fig 1–3. Tier A / B.
+# cho2026-tk (Turkish black tea, 4 brands, double teapot 15–20 min; chrome-steel vs porcelain, 75 / 90 / 95 °C, pour order, spout; 2,688 cups, 7 panellists; Sci Rep)
+- 75 → 95 °C: TPC 4.1 → 5.3 %, caffeine 1.7 → 2.2 %, TF 0.10 → 0.16 %, TR 12.8 → 19.6 %; colour score 3.3 → 3.5 of 5, astringency and flavour unchanged. Steel vs porcelain: TPC 5.0 vs 4.4, caffeine 2.0 vs 1.8, TF 0.14 vs 0.12, TR 17.5 vs 15.3; colour 3.5 vs 3.3. 15 → 20 min: TPC 4.4 → 4.9 %, rest ns. Tables 1–2. Tier A.
+# cao2022-tgy (light Tieguanyin, water/tea 16–44 mL/g, 80–100 °C, 73–127 s, three successive infusions; consumers and trained panel; npj Sci Food)
+- Ratio > temperature > time for polyphenols, caffeine, amino acids, bitterness-astringency, floral note. Temperature mainly raises caffeine. 1st infusion lowest yield, 2nd highest leaching rate. Rare drinkers prefer 34–40 mL/g, 80–83 °C, 73–80 s; daily drinkers 20 mL/g, 100 °C, 100–127 s. Figures. Tier B.
+# cheng2023-hw (7 teas, 25–100 °C for 20 min, 5–720 min at 100 °C; Molecules)
+- 25 → 100 °C: catechins plus caffeine ×3–10; 90 °C close to 100 °C. Yields rise to 60–120 min; after 120 min most catechins degrade (not GA, EGC, caffeine). Caffeine 7.0–20.4 mg/g at 100 °C. Fig 2, Fig 4. Tier A / B.
+# ayakdas2025 (six tea types, 80 / 100 °C, 2 / 5 / 10 min, cup bag, teapot bag, loose leaf; mg per 200 mL; Foods)
+- Loose black caffeine 80 °C: 15 / 23 / 26; 100 °C: 18 / 22 / 24. Loose green 80 °C: 10 / 17 / 19; 100 °C: 15 / 20 / 22. Cup bag black 80 °C: 20 / 30 / 38. Green theanine 80 °C: 13 / 17 / 17; 100 °C: 12 / 16 / 17. Tables 3–4. Tier A.
+# sun2022-rta (green tea, 1–5 min, HS- and DI-SPME GC-MS; Foods)
+- Headspace volatiles rise 1 → 3 min and fall by 5 min; infusion volatiles keep rising; linalool and linalool oxide in headspace lower at 4–5 min. Best at 2–3 min. Fig 1, Table 3. Tier B.
+# zheng2026-top (Shucheng Xiaolanhua green tea; water first vs leaves first; several temperatures; Curr Res Food Sci)
+- 85 °C richest aroma. Top-brewing: TPC 101.5 vs 90.9 mg/g, higher OAVs, fresh and floral, more bitter; bottom-brewing milder, chestnut-like. EGCG binds geraniol, nonanal, α-ionone, methyl salicylate, 2-pentylfuran. Fig 3–7. Tier B.
+# zimmermann2025 (17 green teas from the German market, label instructions, two infusions; Heliyon)
+- 2nd vs 1st (medians): EGCG 106 %, ECG 96 %, EGC 72 %, EC 73 %, caffeine 83 %, theanine 58 %. Polarity predicts the order. Fig 1, Table 2. Tier A.
+# zhang2026-gt3 (green tea, three successive infusions; UPLC-MS, GC-IMS, e-tongue; J Food Sci)
+- 2nd infusion most caffeine, EGCG, ECG, amino acids; theanine and gallic acid fall 1st → 3rd; 3rd sweeter and fresher. Fig 2, Fig 4. Tier B.
+# zhang2020-dhp (Dahongpao, 9 teas, 14 infusions of 20–380 s, 5 g / 110 mL, 100 °C; Sci Rep)
+- About 70 % of caffeine in brews 1–3, nearly none after the 5th; polyphenols > 0.5 % for about 6 brews in lesser teas; amino acids steady, > 0.2 % to about the 8th; sensory > 70 % for all 14, best in the first two. Fig 1, Fig 3. Tier B.
+# orita2023 (12 Kagoshima green teas; 90 °C 90 s vs 25 °C 24 h vs 70 % ethanol; Foods)
+- Total catechins 2.97 (hot) vs 4.36 (room temperature) g/100 g; galloylated 1.36 vs 1.57; free 1.57 vs 2.83; gallate : free 1.09 vs 0.72. Fig 2–4. Tier A.
+# carloni2023 (13 European single-estate teas; cold 4–6 °C 16 h vs hot 95–100 °C 5 min; Antioxidants)
+- TPC means cold vs hot: black 2.5 vs 3.8, green 8.5 vs 10.2, white 4.4 vs 5.5 mM GAE; antioxidant capacity similar or lower cold. Table 2, Fig 3. Tier A.
+# liu2021-tw (7 Taiwanese teas cold-brewed 6 h; 108 consumers, CATA and TCATA; Foods)
+- Cold infusions milder and paler than hot, most of all for heavily oxidised oolong and black tea; lightly oxidised oolongs best cold. Fig 1. Tier B.
+# guo2024-ut (five teas in tin, glass, pottery, porcelain and purple-clay pots; Plants)
+- Best total score: green in tin 90.85, white in tin 92.55, black in porcelain 90.45, oolong in purple clay 91.55. Tin: freshest green tea; porcelain: sweetest black tea, more polyphenols; purple clay: sweet and fresh oolong and dark tea (PCA). Glass and pottery give darker liquors. Fig 1–9. Tier B.
+# chung2015-clay (zisha and zhuni teapots used for oolong; J Food Drug Anal)
+- The inside film is fatty acids (palmitic, stearic) and linear hydrocarbons from the tea's own lipids, carried by infusion and vapour. Fig 2, 4, 6. Tier B.
+# yang2022-mt (large-leaf yellow tea milk tea; tea : water, time, temperature, tea : milk; Food Chem X)
+- Tea : milk ratio is the main factor; more tea → more bitterness, astringency, sourness; lighter cups sweeter (r = 0.52) and better liked (r = 0.54); L-cysteine masks bitterness. Optimum 89.8 °C, 27 min, 1 : 39 g/mL, tea : milk 1 : 2. Fig 1–5. Tier B.
+# alshabib2020 (catechin with bovine β-lactoglobulin; Saudi Pharm J)
+- Spontaneous binding in the central cavity, mainly hydrophobic; structure of β-Lg changes. Spectroscopy and docking. Tier B (in vitro).
+# xu2023-tfw (theaflavin with BSA, β-lactoglobulin, α-lactalbumin; Foods)
+- Static quenching; docking energies −10.1, −8.4, −10.4 kcal/mol; hydrogen bonds and hydrophobic contacts. Fig 2–7. Tier B (in vitro).
+# wijegunawardhana2024 (milk–tea blend interactions; review; Foods)
+- §4.3: casein–theaflavin complexes lower astringency (Brown & Wright 1963, 1 : 1 milk : tea); proline-rich β-casein wraps EGCG; whey binds polyphenols after heat denaturation. Tier C.
+# ---- Effects on the drinker, second pass (index section 20, 2026-11-01; open access; Europe PMC abstract search) ----
+# hidese2019 (200 mg theanine a day before sleep, 4 weeks, 30 adults, double-blind crossover; Nutrients)
+- Within theanine period: SDS 45.8 → 43.2, STAI-trait 51.9 → 48.5, PSQI 9.67 → 8.30; placebo unchanged. Between-condition change tests: SDS p = 0.084, STAI-trait p = 0.13, PSQI p = 0.073; sleep latency p = 0.0499. Verbal fluency and executive function up within theanine period. Table 2–3. Tier A (the abstract reports within-group tests).
+# baba2021 (100.6 mg theanine daily for 12 weeks, adults 50–69, Cognitrax; J Med Food)
+- Single dose: Stroop part 1 simple reaction time 337 vs 365 ms (p < 0.017), but baseline 378 vs 411 ms; change ~−41 vs −46 ms. 12 weeks: no difference (328 vs 337). Table 4. Tier A, with the baseline caveat.
+# unno2017-lcgt (low-caffeine vs standard green tea, ≥ 300 mL a day brewed in room-temperature water, 20 adults aged ~51, crossover; Nutrients)
+- Caffeine in the room-temperature eluate 0.3–0.4× of standard tea; theanine ~100 mg/L after 3 h. sAA 64.7 vs 73.9 U/mL; better sleep with more low-caffeine tea; ≥ 600 mL a day needed; less accumulated fatigue. Fig 1–3. Tier A / B.
+# unno2017-eld (5 cups a day of low-caffeine green tea after standard tea, 10 adults aged ~89, single arm, portable EEG; J Clin Biochem Nutr)
+- Morning sAA lower with low-caffeine tea (p = 0.008); lower sAA went with better sleep. Fig 1–3. Tier B.
+# unno2018-matcha (matcha composition, mice, 39 students; Nutrients)
+- Mice: adrenal hypertrophy suppressed when CE/TA < 2. Students: 3 g a day in 500 mL room-temperature water; test matcha (CE/TA < 2) vs placebo matcha: STAI lower before the placement, sAA lower at university (p = 0.03). About 42 % of Japanese matcha expected to reduce stress. Tier A / B.
+# unno2024-ceta (green-tea infusion conditions and the CE/TA ratio; mice; Molecules)
+- 60 °C: CE/TA 0.83 (1 min) → 1.21 (3 min). 2 min: 0.94 at 50 °C → 1.4 at 80 °C. 2.5 vs 5 g per 100 mL: 1.11 vs 1.09. 4 °C for 15 h (double leaf) vs 80 °C for 1 min: theanine 138 vs 94, caffeine 210 vs 238, EGCG 169 vs 291, EGC 674 vs 406 mg/L; per leaf caffeine 44 %, EGCG and ECG ~30 %. Stress relief in mice needs CE/TA < 2 and theanine > 0.23 mM. Tier A.
+# uchida2024 (2 g matcha a day for 12 months, 99 older adults with subjective or mild cognitive decline, RCT; PLoS One)
+- MoCA and ADCS-ADL n.s.; social acuity −1.39 (P = 0.028); PSQI difference 0.86 (P = 0.088). Tier A.
+# baba2024-eeg (2.7 g matcha a day, 50.3 mg theanine, 71.5 mg caffeine, 4 weeks, adults 27–64, RCT; Nutrients)
+- EEG total sleep time, latency, WASO, efficiency n.s.; OSA-MA sleep satisfaction p < 0.1; BDI-II p < 0.1. Tier A.
+# yoto2012 (200 mg theanine vs 100 mg caffeine vs placebo, 14 adults, crossover; J Physiol Anthropol)
+- Theanine blunted blood-pressure rise after mental tasks in high responders; caffeine smaller; POMS tension-anxiety lower with theanine. Tier B.
+# vanderlinden2023 (1,256 adults aged 61–101, Longitudinal Aging Study Amsterdam; Nutrients)
+- Women abstaining from caffeine: more sleep disturbances (β 0.64) and short sleep (OR 2.26); none in men; likely reverse causation. Tier B (cross-sectional).
+# matyus2025 (theanine vs placebo, 5 RCTs, 148 healthy adults; J Clin Med)
+- RVIP / recognition visual reaction time MD −15.20 ms (−28.99; −1.41); simple reaction time −0.46 ms n.s.; Stroop −37.38 ms n.s. Tier A (meta-analysis).
+# alanazi2026 (CE/TA-stratified systematic review, 22 studies, 700 people; Front Nutr)
+- CE/TA around ≤ 2 most consistently associated with stress-attenuating, cortisol-related responses; GRADE low (cortisol, testosterone), very low (T:C); no matcha trial measured both hormones. Tier C.
+# buerkli2022 (polyphenol supplement of black tea powder, cocoa and grape juice extract, 14 adults with HFE haemochromatosis, stable isotopes; Eur J Nutr)
+- In vitro ~80 % iron precipitated; FIA meal 5.21 → 3.01 %, drink 16.9 → 10.3 % (~−40 %). PPS 129 mg GAE/g; black tea powder 136 mg GAE/g. Tier A.
+# aguree2026 (400 mg EGCG a day for 8 weeks, 17 women with obesity, pilot RCT; Mol Nutr Food Res)
+- Ferritin, hepcidin, serum iron, transferrin saturation stable; no between-group differences after correction. Tier A.
+# delimont2017-tan (condensed tannin 0.03–1.5 g three times a day for 4 weeks, 11 non-anaemic women, crossover; Curr Dev Nutr)
+- Iron bioavailability, Hb, ferritin unchanged (P > 0.82, 0.126, 0.83); basic proline-rich proteins and cystatins correlated with tannin dose; astringency unchanged. Tier A.
+# nyakundi2024 (160 women of childbearing age, Nandi County, Kenya; Ann Nutr Metab)
+- Anaemia 86 %, iron deficiency 45 %; 75 % drink tea with milk; more teacups AOR 7.28 (3.58–14.81); low vs high strength AOR 0.060; 3–5 vs > 5 min infusion AOR 0.318 (printed CI 0.318–0.144). Tier B.
+# gibore2021 (338 pregnant women, Unguja, Zanzibar; Curr Dev Nutr)
+- Anaemia 80.8 %; 70 % drank tea or coffee, 81 % of them at meals; not drinking with meals AOR 0.06 (0.03–0.13). Tier B.
+# alzaheb2017 (200 female students, Tabuk, Saudi Arabia; Clin Med Insights Womens Health)
+- IDA 12.5 %; tea ≥ 3 times a week 29.0 % vs ≤ 2 times 3.8 %; crude OR 0.10, adjusted OR 0.01 (0.01–0.08) for rare drinkers. Tier B.
+# sadiq2024 (356 women aged 16–35, Mekran, Balochistan, convenience sample; Cureus)
+- Anaemia in 159 of 266 tea drinkers vs 34 of 90 non-drinkers; lower Hb, MCV, MCH; unadjusted. Tier B.
+
+# ---- Dead ends and weak drivers (index section 21, 2026-11-02; open access; Europe PMC and OpenAlex) ----
+# chen2021-ltn (10-year N trial in field pools, cv. You 4, Fujian; humic acrisol, total N 0.3 g/kg; N0/112.5/225/450 kg N/ha)
+- Spring yield 1.11 → 2.60 → 4.90 → 5.88 kg/hm² (Table 1, units as printed); autumn 3.60 → 6.03. Budding density and 100-bud weight up.
+- Theanine 6.8 → 11.2 → 15.3 → 20.5 mg/g FW (×2.25 at N2, ×3.0 at N3); total FAA 8.9 → 27.5 mg/g FW (Table 3). Theanine ~75 % of FAA. Synthesis genes not up; more glutamate.
+- Total catechins, EGCG, ECG, GC, C fall step by step (Fig 3A); EC, EGC, CG unchanged; phenol:ammonia −51 to −78 %; caffeine n.s.
+- Chlorophyll a, b up (Fig 1A); benzyl alcohol, 2-phenylethanol down; (E)-nerolidol, indole lower after withering; linalool oxides up. Tier A/B.
+# cai2024-n (cv. Jin Xuan, Guangzhou, 1.2 m² plots, one season 2022; 0/150/300/450 kg N/ha)
+- Yield summer +9.9/+35.0/+15.4 %; autumn +59.3/+103.7/+60.9 % (hump, peak N300).
+- Theanine summer −7.5 % mean (N150 −21.2 %); autumn +23.1/+36.4/+20.8 %. Caffeine summer −5.2 % mean, autumn +6.2 to +10.9 %.
+- TP summer +7.2 % (N150 +19.3 %), autumn +14.5 % (N300 +21.4 %, N450 sig. down). TC summer +3 % (N150 +9.7 %), autumn −2.7 %.
+- Summer AA text inconsistent ("decreased by 8.2 %" vs "34.52 → 37.35 mg/g"). Chl a/b −21 % at N450 in summer. Tier A.
+# benti2022 (5 clones × 0–300 kg N/ha, split plot, southwest Ethiopia; green tea)
+- Polyphenols 22.25 → 23.63 % (+6.2 %), r = 0.387. Caffeine 2.20 → 2.72 % (+23.8 %), r = 0.579. Leaf N 2.38 → 3.57 %.
+- Leaf N vs cup quality r = 0.68, aroma 0.70, overall 0.67. Clone 6/8 best cup at 300 kg N/ha. Tier A.
+# dufitumukiza2020 (clone TRFK 6/8, Kitabi 2,231 m Ultisol and Mulindi 1,800 m drained peat, Rwanda, 2009–2016; 0–300 kg N/ha × 7/14/21-day rounds)
+- 8-year production functions (Table 1): Kitabi 7 d 2,272 → 3,073 kg mt/ha at 300 N (+35 %); 14 d 1,669 → 2,487 (+49 %); 21 d 1,368 → 2,100 (+54 %). Mulindi weak or no response (14 d R² 0.10).
+- Shorter rounds raised yield every year at both sites (except Mulindi in a pruning year); 7 → 21 d −40 % (Kitabi), −42 % (Mulindi). No N × interval interaction.
+- Returns < 5 kg made tea per kg N; authors advise ≤ 100 kg N/ha (Kitabi), ≤ 50 (Mulindi). Tier A.
+# ombori2020 (same TRFK 6/8 trials at 7 East African sites: Timbilil, Changoi, Arroket, Maruku, Katoke, Kitabi, Mulindi)
+- Topsoil (0–10 cm) pH, mean of 7 sites: 4.19 (0 N) → 4.03 → 3.91 → 3.83 → 3.82 (300 N); site range 3.22–4.84; decline steeper above 150 N.
+- Plucking interval no effect on soil pH or SOC. SOC rose with N; SOC vs yield r > 0.878 at most sites. Tier A.
+# pathiranage2019 (cv. TRI 2027, Ratnapura, low country Sri Lanka, 2nd year after pruning; 4 plots × 20 bushes; effects of a motorised harvester simulated by scissors)
+- Made tea (kg/ha/yr): manual 5,143; motorised 1,910 (−63 %); removal of maintenance foliage (15 leaves/bush/fortnight) 4,521 (−12 %, n.s.); removal of arimbu shoots 2,329 (−55 %); deeper cutting 4,396 (−15 %).
+- Shoot density 215 (manual) vs 190 (RMF), 147 (RAS), 161 (MMH); shoot weight 0.83 vs 0.75, 0.59, 0.63 g. Tier A.
+# pathiranage2023 (cv. TRI 4042, Sri Lanka, 1 year; three motorised harvesters vs manual)
+- Made tea 4,296 manual vs 2,087 / 1,975 / 2,297 kg/ha/yr (−46 to −54 %). Coarse leaf 0.01 % manual vs 7.1–14.8 %. Root starch and secondary-branch girth lower under all machines. Tier A.
+# hu2024-photo (2-year albino 'HuangKui' seedlings, climate chamber, 25 °C, 70–75 % RH, 200 µmol m⁻² s⁻¹ PPFD; 12/14/16/18 h days)
+- Budding 10/9/8/8 d; 1 bud + 1 leaf 16/14/12/13 d (Table 1, no statistics on days). Photosynthesis +20.73 % at 16 h vs 12 h (Fig 2C).
+- Chl a + b 0.699 / 0.734 / 0.838 / 0.784 mg/g FW (Table 2). Growth maximal at 16 h. Daily light sum not held constant. Tier A.
+# zhang2021-ipt (cv. LJ43 heavily pruned in April; second pruning in July; 6-BA spray)
+- Axillary bud of the first node below the cut grew out by 16 d (Fig 5A); tZ, tZR, iPR up in internode, tZ and tZR in node, tZ in bud at 8 d (Fig 5B–E). CsA-IPT5 variants regulate branching. Tier B.
+# sun2020-fan (oscillating 4 kW wind machine 9 m high, Anji white tea 85 cm, Zhenjiang; radiation-frost night 4–5 Dec 2019)
+- Inversion 3.0 °C (canopy top −3.3 °C vs −0.3 °C at 9 m). Canopy-top warming 1.6–2.0 °C at 10–20 m, 0.9 at 30 m, 0.5 at 40 m; bottom warmed most; frost still on top leaves. Injury not measured. Tier A (microclimate).
+# gao2021-fe (green tea 1:100, 60 °C 20 min; FeCl₂ 0/2/4 µM; then 100 °C 40 min)
+- Aroma score 8.7 untreated, 7.0 heat, 6.5 (2 µM), 5.5 (4 µM). Catechin removal (PVPP) abolished the Fe effect; Fe²⁺ + H₂O₂ needed.
+- Total catechins 1,050 → 998 µg/mL; EGCG 582 → 561 vs heat alone (Table 2). Hexenyl esters −38 %, trans-3-hexenol −18 % (Table 5); 9 new volatiles with Fe. Tier A.
+# hu2022-ugt (grey blight, Pseudopestalotiopsis camelliae-sinensis; CsUGT87E7, SA carboxyl glucosyltransferase)
+- Infection: SA ×1.7–2.6 vs water control; SGE induced at all time points; SAG up only at 48 h (Fig 1D–F).
+- Antisense-silenced leaves: less SGE and SA after infection, larger lesions at 4 and 7 dpi, lower PR genes (Fig 4). Tier A/B.
+# li2021-sa (12 cultivars; Jinxuan, Yinghong 9)
+- Leaf SA 50–300 nmol/g FW (vs < 1 in most plants unstressed); higher Sep–Nov; [²H₄]SA → SAG and MeSA; SA and SAG mostly cytosolic; stem epidermis > core. Tier B.
+# lu2022-kok (green tea kokumi, ultrafiltration, UHPLC-MS, sensory reconstitution)
+- GSH 8.50–9.80 µg/mL in 3 high-kokumi vs 5.98–6.96 in 3 low-kokumi infusions (1:50); γ-Glu-Gln 9.45–12.50 vs 5.49–7.34.
+- Added at 40 µg/mL: GSH raised kokumi, umami, astringency, bitterness; theanine enhanced kokumi (Fig 4). Tier B.
+# hazra2021 (22 cultivars at DTR&DC Kurseong, spring, rain and autumn seasons; Li 6200 gas exchange on maintenance leaves)
+- Leaf temperature associated (p ≤ 0.01) with phenolics, flavonoids, proanthocyanidins, tannins, antioxidant assays; Ci negatively with phenolics, positively with total catechins (Fig 3; r in Suppl. Table 2). Association. Tier B.
+# herrera2022 (6 commercial green teas incl. matcha, gyokuro, sencha; HPLC-hr ESI/APCI-MS²; 17 chlorophyll compounds)
+- Chlorophyll a/b ≈ 2.5 in matcha and gyokuro vs ≈ 3.5 in the rest (p < 0.05); matcha the most intact chlorophylls a and b; pheophytins etc. mark processing and storage. Tier A.
+# chen2021-cut (review of tea leaf cuticle)
+- Alkanes do not correlate with cuticular transpiration (R² −0.13 to +0.06; Table 2, Zhang 2020); aldehydes, triterpenoids, total coverage do.
+- Cuticular caffeine and triterpenoids may defend; wax ester-bound aroma precursors in tender leaves; "concrete experimental evidence is lacking" for aroma. Tier C.

@@ -1,0 +1,196 @@
+{
+ "sugar_cold": [
+  {
+   "doi": "10.3390/ijms24010202",
+   "pmcid": "PMC9820808",
+   "title": "Identification, Characterization and Expression Profiling of the RS Gene Family during the Withering Process of White Tea in the Tea Plant (<i>Camellia sinensis</i>) Reveal the Transcriptional Regulation of <i>CsRS8</i>.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 7,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1371/journal.pone.0188514",
+   "pmcid": "PMC5718485",
+   "title": "Comparative analysis of the response and gene regulation in cold resistant and susceptible tea plants.",
+   "year": "2017",
+   "lic": "cc by",
+   "cites": 44,
+   "venue": "PloS one"
+  },
+  {
+   "doi": "10.1186/s12864-020-6491-6",
+   "pmcid": "PMC6971990",
+   "title": "Comprehensive profiling of alternative splicing landscape during cold acclimation in tea plant.",
+   "year": "2020",
+   "lic": "cc by",
+   "cites": 43,
+   "venue": "BMC genomics"
+  },
+  {
+   "doi": "10.3389/fpls.2021.807514",
+   "pmcid": "PMC8829431",
+   "title": "Genome-Wide Identification of the <i>PMEI</i> Gene Family in Tea Plant and Functional Analysis of <i>CsPMEI2</i> and <i>CsPMEI4 T</i>hrough Ectopic Overexpression.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1186/s12870-018-1456-5",
+   "pmcid": "PMC6182829",
+   "title": "CsINV5, a tea vacuolar invertase gene enhances cold tolerance in transgenic Arabidopsis.",
+   "year": "2018",
+   "lic": "cc by",
+   "cites": 38,
+   "venue": "BMC plant biology"
+  }
+ ],
+ "branching_tea": [
+  {
+   "doi": "10.3390/ijms26020604",
+   "pmcid": "PMC11765265",
+   "title": "Transcriptomics and Plant Hormone Analysis Reveal the Mechanism of Branching Angle Formation in Tea Plants (<i>Camellia sinensis</i>).",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 4,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1186/s12870-021-03254-5",
+   "pmcid": "PMC8577036",
+   "title": "A novel adenylate isopentenyltransferase 5 regulates shoot branching via the ATTTA motif in Camellia sinensis.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3390/plants11172243",
+   "pmcid": "PMC9460862",
+   "title": "Genome-Wide Identification and Expression Analysis of <i>Isopentenyl transferase</i> Family Genes during Development and Resistance to Abiotic Stresses in Tea Plant (<i>Camellia sinensis</i>).",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Plants (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2021.777357",
+   "pmcid": "PMC8636117",
+   "title": "Arbuscular Mycorrhizal Fungus Alters Root System Architecture in <i>Camellia sinensis</i> L. as Revealed by RNA-Seq Analysis.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 18,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "chlab_colour2": [
+  {
+   "doi": "10.1186/s12870-024-05149-7",
+   "pmcid": "PMC11127325",
+   "title": "Greenhouse covering cultivation promotes chlorophyll accumulation of tea plant (Camellia sinensis) by activating relevant gene expression and enzyme activity.",
+   "year": "2024",
+   "lic": "cc by",
+   "cites": 8,
+   "venue": "BMC plant biology"
+  },
+  {
+   "doi": "10.3390/ijms242015070",
+   "pmcid": "PMC10606798",
+   "title": "Transcriptome and Biochemical Analyses of a Chlorophyll-Deficient Bud Mutant of Tea Plant (<i>Camellia sinensis</i>).",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "International journal of molecular sciences"
+  },
+  {
+   "doi": "10.1016/j.jare.2023.12.017",
+   "pmcid": "PMC11674787",
+   "title": "The light-harvesting chlorophyll a/b-binding proteins of photosystem II family members are responsible for temperature sensitivity and leaf color phenotype in albino tea plant.",
+   "year": "2024",
+   "lic": "cc by-nc-nd",
+   "cites": 17,
+   "venue": "Journal of advanced research"
+  }
+ ],
+ "gsh_taste": [
+  {
+   "doi": "10.3390/foods14071284",
+   "pmcid": "PMC11989215",
+   "title": "Improvement of Summer Green Tea Quality Through an Integrated Shaking and Piling Process.",
+   "year": "2025",
+   "lic": "cc by",
+   "cites": 2,
+   "venue": "Foods (Basel, Switzerland)"
+  },
+  {
+   "doi": "10.3389/fpls.2026.1873674",
+   "pmcid": "PMC13344118",
+   "title": "Cultivar-specific responses to organic selenium treatment in tea plants: insights into selenium metabolism and quality traits.",
+   "year": "2026",
+   "lic": "cc by",
+   "cites": 0,
+   "venue": "Frontiers in plant science"
+  },
+  {
+   "doi": "10.1016/j.fochx.2023.100943",
+   "pmcid": "PMC10740047",
+   "title": "Insights into the effects of fixation methods on the sensory quality of straight-shaped green tea and dynamic changes of key taste metabolites by widely targeted metabolomic analysis.",
+   "year": "2023",
+   "lic": "cc by-nc-nd",
+   "cites": 14,
+   "venue": "Food chemistry: X"
+  },
+  {
+   "doi": "10.3389/fnut.2022.1017693",
+   "pmcid": "PMC9558131",
+   "title": "Unpruning improvement the quality of tea through increasing the levels of amino acids and reducing contents of flavonoids and caffeine.",
+   "year": "2022",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Frontiers in nutrition"
+  },
+  {
+   "doi": "10.3389/fpls.2021.810888",
+   "pmcid": "PMC8797701",
+   "title": "Red Light Regulates the Metabolite Biosynthesis in the Leaves of \"Huangjinya\" Through Amino Acid and Phenylpropanoid Metabolisms.",
+   "year": "2021",
+   "lic": "cc by",
+   "cites": 10,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "wax_insect": [
+  {
+   "doi": "10.3389/fpls.2019.01705",
+   "pmcid": "PMC6978701",
+   "title": "Defensive Responses of Tea Plants (<i>Camellia sinensis</i>) Against Tea Green Leafhopper Attack: A Multi-Omics Study.",
+   "year": "2019",
+   "lic": "cc by",
+   "cites": 78,
+   "venue": "Frontiers in plant science"
+  }
+ ],
+ "frost_cover": [
+  {
+   "doi": "10.1016/j.fochx.2024.101885",
+   "pmcid": "PMC11525458",
+   "title": "Exploring the effect of greenhouse covering cultivation on the changes of sensory quality and flavor substances of green tea.",
+   "year": "2024",
+   "lic": "cc by-nc",
+   "cites": 3,
+   "venue": "Food chemistry: X"
+  }
+ ],
+ "pluck_yield_epmc": [
+  {
+   "doi": "10.1016/j.heliyon.2023.e14051",
+   "pmcid": "PMC10011197",
+   "title": "Effect of seasonal variation on yield and leaf quality of tea clone (Camellia sinensis (L.) O. Kuntze) in South West Ethiopia.",
+   "year": "2023",
+   "lic": "cc by",
+   "cites": 5,
+   "venue": "Heliyon"
+  }
+ ]
+}
