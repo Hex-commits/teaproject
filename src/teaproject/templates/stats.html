@@ -1,0 +1,827 @@
+<title>Tea Evidence Graph</title>
+<meta name="description" content="Statistics of the tea evidence graph: nodes, claims, papers, agreement and weak spots.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
+<style>
+:root {
+  --bg: #f1f4ef;
+  --surface: #fbfcf9;
+  --surface-2: #e8ede5;
+  --ink: #17221b;
+  --muted: #56655a;
+  --faint: #8a988d;
+  --line: #d3dbd0;
+  --accent: #284a78;
+  --accent-soft: #dfe6f2;
+  --pos: #357547;
+  --neg: #ad6225;
+  --conflict: #7456a3;
+  --zero: #8a988d;
+  --k-driver: #284a78;
+  --k-state: #3e7c83;
+  --k-constituent: #8d5a24;
+  --k-outcome: #8a3b5c;
+  --k-variable: #7b857d;
+  --t-a: #284a78;
+  --t-b: #6a8cc0;
+  --t-c: #b3c2d9;
+  --t-d: #d9dfe8;
+  --heat: #284a78;
+  --focus: #284a78;
+  --font-display: "Spectral", "Iowan Old Style", Georgia, serif;
+  --font-ui: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0f1411;
+    --surface: #161d18;
+    --surface-2: #1d2620;
+    --ink: #e2e9e1;
+    --muted: #a0aea3;
+    --faint: #6f7d72;
+    --line: #2a342d;
+    --accent: #93b2e2;
+    --accent-soft: #1f2a3b;
+    --pos: #62ad76;
+    --neg: #d8914c;
+    --conflict: #a98ad8;
+    --zero: #7d8b80;
+    --k-driver: #93b2e2;
+    --k-state: #74b6bd;
+    --k-constituent: #d69c5d;
+    --k-outcome: #d98aab;
+    --k-variable: #98a39b;
+    --t-a: #93b2e2;
+    --t-b: #5f81b6;
+    --t-c: #3c557c;
+    --t-d: #2b3647;
+    --heat: #93b2e2;
+    --focus: #93b2e2;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1411;
+  --surface: #161d18;
+  --surface-2: #1d2620;
+  --ink: #e2e9e1;
+  --muted: #a0aea3;
+  --faint: #6f7d72;
+  --line: #2a342d;
+  --accent: #93b2e2;
+  --accent-soft: #1f2a3b;
+  --pos: #62ad76;
+  --neg: #d8914c;
+  --conflict: #a98ad8;
+  --zero: #7d8b80;
+  --k-driver: #93b2e2;
+  --k-state: #74b6bd;
+  --k-constituent: #d69c5d;
+  --k-outcome: #d98aab;
+  --k-variable: #98a39b;
+  --t-a: #93b2e2;
+  --t-b: #5f81b6;
+  --t-c: #3c557c;
+  --t-d: #2b3647;
+  --heat: #93b2e2;
+  --focus: #93b2e2;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 56px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.5 var(--font-ui);
+  padding-inline: clamp(16px, 3vw, 40px);
+  padding-block: 28px 64px;
+}
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+a { color: var(--accent); }
+.wrap { max-width: 1240px; margin-inline: auto; display: grid; gap: 36px; }
+.num, .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+header.top { display: grid; gap: 10px; }
+.eyebrow { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 600 clamp(30px, 4.2vw, 44px)/1.08 var(--font-display); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 em { font-style: italic; font-weight: 500; color: var(--pos); }
+.lede { margin: 0; max-width: 70ch; color: var(--muted); font-size: 15px; }
+.lede a { white-space: nowrap; }
+
+nav.sections {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: var(--bg); border-bottom: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; gap: 2px 4px; padding-block: 6px;
+  margin-top: -18px;
+}
+nav.sections a {
+  text-decoration: none; color: var(--muted); font-weight: 500; font-size: 13px;
+  padding: 6px 10px; border-radius: 6px;
+}
+nav.sections a:hover { color: var(--ink); background: var(--surface-2); }
+
+section { display: grid; gap: 14px; }
+.sec-head { display: grid; gap: 4px; }
+h2 { font: 600 24px/1.2 var(--font-display); margin: 0; text-wrap: balance; }
+.sec-head p { margin: 0; color: var(--muted); max-width: 72ch; }
+h3 { font: 600 13px/1.3 var(--font-ui); margin: 0; letter-spacing: 0.02em; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.panel .note { margin: 0; color: var(--muted); font-size: 13px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.grid-main { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .grid-2, .grid-main { grid-template-columns: minmax(0, 1fr); } }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px 16px; display: grid; gap: 4px; align-content: start; }
+.tile .k { font: 500 11px/1.3 var(--font-ui); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.tile .v { font: 600 36px/1.05 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.tile .s { color: var(--muted); font-size: 12.5px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+.seg button { border: 0; background: none; padding: 6px 12px; cursor: pointer; color: var(--muted); font-weight: 500; font-size: 13px; }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); }
+.chip { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px; cursor: pointer; font-size: 12.5px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+.chip[aria-pressed="true"] { border-color: var(--accent); color: var(--ink); background: var(--accent-soft); }
+.dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
+input[type="search"], select { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 6px 10px; min-width: 0; }
+input[type="search"] { width: min(260px, 100%); }
+label.check { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); font-size: 13px; cursor: pointer; }
+
+.bars { display: grid; gap: 6px; }
+.bar-row { display: grid; grid-template-columns: minmax(96px, 34%) minmax(0, 1fr) 4.2em; gap: 10px; align-items: center; font-size: 13px; }
+.bar-row .lab { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-row .val { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12.5px; }
+.track { height: 14px; background: var(--surface-2); border-radius: 3px; display: flex; overflow: hidden; }
+.track > span { display: block; height: 100%; }
+button.bar-row { border: 0; background: none; text-align: left; padding: 3px 4px; margin: -3px -4px; border-radius: 6px; cursor: pointer; width: calc(100% + 8px); }
+button.bar-row:hover, button.bar-row[aria-pressed="true"] { background: var(--surface-2); }
+button.bar-row[aria-pressed="true"] .lab { font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.sw { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+
+.heat-wrap { overflow-x: auto; }
+table.heat { border-collapse: separate; border-spacing: 3px; font-size: 12px; }
+table.heat th { font-weight: 500; color: var(--muted); padding: 2px 6px; white-space: nowrap; }
+table.heat thead th { vertical-align: bottom; text-align: left; }
+table.heat thead th span { display: inline-block; writing-mode: vertical-rl; transform: rotate(180deg); max-height: 120px; }
+table.heat tbody th { text-align: right; }
+table.heat td { padding: 0; }
+.cell { width: 46px; height: 34px; border: 1px solid transparent; border-radius: 5px; cursor: pointer; font: 500 12px/1 var(--font-mono); font-variant-numeric: tabular-nums; }
+.cell.empty { background: var(--surface-2); color: transparent; cursor: default; opacity: 0.55; }
+.cell[aria-pressed="true"] { border-color: var(--ink); }
+.corner { font-size: 11px; color: var(--faint); text-align: left !important; }
+
+.tbl-wrap { overflow: auto; max-height: 560px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table.data { border-collapse: collapse; width: 100%; font-size: 13px; }
+table.data th { position: sticky; top: 0; background: var(--surface); text-align: left; font-weight: 500; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; z-index: 1; }
+table.data td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.data td.r, table.data th.r { text-align: right; }
+table.data tbody tr { cursor: pointer; }
+table.data tbody tr:hover td { background: var(--surface-2); }
+table.data tbody tr[aria-selected="true"] td { background: var(--accent-soft); }
+.nid { display: block; font: 400 11.5px/1.3 var(--font-mono); color: var(--faint); }
+.pill { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; white-space: nowrap; color: var(--muted); }
+.mini { width: 90px; height: 8px; border-radius: 2px; background: var(--surface-2); display: flex; overflow: hidden; }
+.mini > span { height: 100%; }
+
+.detail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 60px); max-height: calc(100vh - 80px); overflow: auto; }
+@media (max-width: 900px) { .detail { position: static; max-height: none; } }
+.detail h3.title { font: 600 18px/1.25 var(--font-display); letter-spacing: 0; }
+.kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 3px 12px; font-size: 13px; margin: 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; overflow-wrap: anywhere; }
+.statline { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.statline b { color: var(--ink); font-family: var(--font-mono); font-weight: 500; }
+.links { display: grid; gap: 4px; }
+.link { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 6px 8px; border-radius: 6px; background: var(--surface-2); font-size: 13px; align-items: start; }
+.link .who { overflow-wrap: anywhere; }
+.link .docs { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+.link .why { display: block; margin-top: 3px; color: var(--muted); font-size: 12.5px; line-height: 1.45; }
+.sg { display: inline-flex; align-items: center; gap: 3px; font: 500 11.5px/1 var(--font-mono); padding: 3px 5px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface); white-space: nowrap; }
+.sg b { font-weight: 600; }
+.sg.pos b { color: var(--pos); } .sg.neg b { color: var(--neg); } .sg.zero b { color: var(--zero); } .sg.hump b { color: var(--conflict); }
+.struct { color: var(--muted); font-style: italic; }
+.empty-msg { color: var(--muted); font-size: 13px; margin: 0; }
+
+.paper-list { display: grid; gap: 2px; max-height: 560px; overflow: auto; padding-right: 4px; }
+.paper { display: grid; grid-template-columns: minmax(0, 1fr) minmax(80px, 34%) 2.8em; gap: 10px; align-items: center; border: 0; background: none; text-align: left; padding: 6px 8px; border-radius: 6px; cursor: pointer; }
+.paper:hover, .paper[aria-pressed="true"] { background: var(--surface-2); }
+.paper .key { font: 500 12.5px/1.3 var(--font-mono); }
+.paper .cite { display: block; font-size: 12px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge { font: 500 10.5px/1 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 2px 5px; margin-left: 6px; vertical-align: 1px; }
+
+.contra { display: grid; gap: 6px; max-height: 460px; overflow: auto; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+details.grade { border-top: 1px solid var(--line); padding-top: 8px; }
+details.grade summary { cursor: pointer; font-weight: 500; display: flex; gap: 8px; align-items: baseline; }
+details.grade ol { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; font-size: 12.5px; }
+details.grade li span { color: var(--muted); }
+footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line); padding-top: 14px; }
+@media (prefers-reduced-motion: no-preference) { .track > span, .mini > span { transition: width 0.25s ease; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <span class="eyebrow" id="eyebrow">Camellia sinensis · evidence graph</span>
+    <h1>Tea evidence <em>graph</em></h1>
+    <p class="lede" id="lede">Every variable, claim and paper behind the <a href="report.html">Leaf to Cup report</a>: where the evidence is deep, where it is thin, and where papers disagree.</p>
+  </header>
+
+  <nav class="sections" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#flow">Flow</a><a href="#nodes">Nodes</a><a href="#evidence">Evidence</a><a href="#papers">Papers</a><a href="#outcomes">Outcomes</a><a href="#weak">Weak spots</a>
+  </nav>
+
+  <section id="overview" aria-labelledby="h-overview">
+    <div class="sec-head"><h2 id="h-overview">Overview</h2></div>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section id="flow" aria-labelledby="h-flow">
+    <div class="sec-head">
+      <h2 id="h-flow">Where the evidence runs</h2>
+      <p>Causal links from one stage of the chain to the next, from genotype and field to what the drinker notices. Select a cell to list its links.</p>
+    </div>
+    <div class="panel">
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Count">
+          <button type="button" id="flow-claims" aria-pressed="true">Claims</button>
+          <button type="button" id="flow-pairs" aria-pressed="false">Node pairs</button>
+        </div>
+        <label class="check"><input type="checkbox" id="flow-struct"> Include structural links (part of, precursor of, implies)</label>
+      </div>
+      <div class="heat-wrap"><table class="heat" id="heat"></table></div>
+      <p class="note" id="flow-note"></p>
+    </div>
+    <div class="panel" id="flow-detail"></div>
+  </section>
+
+  <section id="nodes" aria-labelledby="h-nodes">
+    <div class="sec-head">
+      <h2 id="h-nodes">Nodes</h2>
+      <p>Drivers are things you set or that happen; states are the plant's condition; compounds are what ends up in the leaf; outcomes are what a drinker or grower notices. Variables group the ranges and levels of one quantity.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <div class="controls" style="justify-content: space-between">
+          <h3>Nodes by</h3>
+          <div class="seg" role="group" aria-label="Group nodes by">
+            <button type="button" data-by="kind" aria-pressed="true">Kind</button>
+            <button type="button" data-by="stage" aria-pressed="false">Stage</button>
+            <button type="button" data-by="category" aria-pressed="false">Category</button>
+          </div>
+        </div>
+        <div class="bars" id="count-bars"></div>
+      </div>
+      <div class="panel">
+        <h3>Links per node</h3>
+        <div class="bars" id="deg-bars"></div>
+        <p class="note" id="deg-note"></p>
+      </div>
+    </div>
+    <div class="controls">
+      <input type="search" id="node-q" placeholder="Search nodes" aria-label="Search nodes">
+      <div class="chips" id="kind-chips" role="group" aria-label="Filter by kind"></div>
+      <select id="node-sort" aria-label="Sort nodes">
+        <option value="claims">Sort: most claims</option>
+        <option value="docs">Sort: most papers</option>
+        <option value="in">Sort: most incoming links</option>
+        <option value="out">Sort: most outgoing links</option>
+        <option value="thin">Sort: fewest papers</option>
+        <option value="name">Sort: name</option>
+      </select>
+    </div>
+    <div class="grid-main">
+      <div class="tbl-wrap">
+        <table class="data" id="node-table">
+          <thead><tr><th>Node</th><th>Kind</th><th>Stage</th><th class="r">In</th><th class="r">Out</th><th class="r">Claims</th><th class="r">Papers</th><th>Tier mix</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <aside class="panel detail" id="node-detail" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="evidence" aria-labelledby="h-evidence">
+    <div class="sec-head">
+      <h2 id="h-evidence">Evidence quality</h2>
+      <p>Tier A: primary study with numbers. B: primary study, size only in a figure. C: review or cited claim. D: inference or definition.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel"><h3>Tier by kind of claim</h3><div class="bars" id="tier-bars"></div><div class="legend" id="tier-legend"></div><p class="note" id="tier-note"></p></div>
+      <div class="panel"><h3>Type of evidence</h3><div class="bars" id="ev-bars"></div></div>
+      <div class="panel"><h3>Direction of claims</h3><div class="bars" id="sign-bars"></div><p class="note">↑ raises, ↓ lowers, 0 no effect, ∩ rises then falls (optimum in the middle).</p></div>
+      <div class="panel"><h3>Papers per node pair</h3><div class="bars" id="pair-bars"></div><div class="legend" id="pair-legend"></div><p class="note" id="pair-note"></p></div>
+    </div>
+  </section>
+
+  <section id="papers" aria-labelledby="h-papers">
+    <div class="sec-head">
+      <h2 id="h-papers">Papers</h2>
+      <p>How many claims each paper carries, split by tier. Select a paper to see its claims.</p>
+    </div>
+    <div class="controls">
+      <input type="search" id="paper-q" placeholder="Search papers" aria-label="Search papers">
+      <div class="chips" id="paper-chips" role="group" aria-label="Filter papers"></div>
+      <select id="paper-sort" aria-label="Sort papers">
+        <option value="claims">Sort: most claims</option>
+        <option value="pairs">Sort: most node pairs</option>
+        <option value="tierA">Sort: highest share of tier A</option>
+        <option value="key">Sort: key</option>
+      </select>
+    </div>
+    <div class="grid-main">
+      <div class="panel"><div class="paper-list" id="paper-list"></div><div class="legend" id="paper-legend"></div></div>
+      <aside class="panel detail" id="paper-detail" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="outcomes" aria-labelledby="h-outcomes">
+    <div class="sec-head">
+      <h2 id="h-outcomes">Outcomes</h2>
+      <p>What each outcome is built from: its direct inputs, the papers behind them, and how many drivers reach it through any causal path.</p>
+    </div>
+    <div class="grid-main">
+      <div class="panel"><div class="bars" id="out-bars"></div><div class="legend"><span><i class="sw" style="background:var(--k-constituent)"></i>direct inputs</span><span><i class="sw" style="background:var(--t-b)"></i>papers</span></div></div>
+      <aside class="panel detail" id="out-detail" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="weak" aria-labelledby="h-weak">
+    <div class="sec-head">
+      <h2 id="h-weak">Weak spots</h2>
+      <p>Where papers disagree, where a node rests on a single paper, and how well the feedback loops hold up.</p>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <h3 id="contra-title">Disagreements</h3>
+        <p class="note">Each has a verdict from the conflict review (connections/graph/conflicts.md). Range, context, weak and genuine stay ± in the matrix and count as 0 in the cup model. Select a verdict to filter.</p>
+        <div class="bars" id="contra-bars"></div>
+        <input type="search" id="contra-q" placeholder="Filter disagreements" aria-label="Filter disagreements">
+        <div class="contra" id="contra-list"></div>
+      </div>
+      <div class="panel">
+        <h3 id="cyc-title">Feedback loops</h3>
+        <div class="bars" id="cyc-bars"></div>
+        <div id="cyc-list"></div>
+      </div>
+      <div class="panel">
+        <h3 id="thin-title">Nodes resting on one paper</h3>
+        <p class="note">Select one to open it in the node table.</p>
+        <div class="chips" id="thin-chips"></div>
+      </div>
+      <div class="panel">
+        <h3 id="range-title">Effects that change with the range</h3>
+        <p class="note">Not contradictions: one range of a variable acts one way, another range the other way.</p>
+        <div class="contra" id="range-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer"></footer>
+</div>
+
+<script>
+const D = /*DATA*/;
+const KIND_ORDER = ["driver", "state", "constituent", "outcome", "aggregate", "variable"];
+const KIND_LABEL = { driver: "Driver", state: "State", constituent: "Compound", outcome: "Outcome", aggregate: "Aggregate", variable: "Variable" };
+const KIND_COLOR = { driver: "var(--k-driver)", state: "var(--k-state)", constituent: "var(--k-constituent)", outcome: "var(--k-outcome)", aggregate: "var(--k-outcome)", variable: "var(--k-variable)" };
+const STAGES = ["genotype", "field", "harvest", "plant", "leaf chemistry", "processing", "storage", "brewing", "cup", "cup (senses)", "drinker (body)", "grower"];
+const TIERS = ["A", "B", "C", "D"];
+const TIER_COLOR = { A: "var(--t-a)", B: "var(--t-b)", C: "var(--t-c)", D: "var(--t-d)" };
+const TIER_LABEL = { A: "A · measured, numbers", B: "B · measured, figure only", C: "C · review or cited", D: "D · inference" };
+const CAUSAL_STRUCT = new Set(["part_of", "precursor_of", "implies"]);
+
+const nodeById = new Map(D.nodes.map(n => [n.id, n]));
+const labelOf = id => (nodeById.get(id) || { label: id }).label.replace(/\s*\(.*\)$/, "");
+
+function el(tag, props, ...kids) {
+  const e = document.createElement(tag);
+  if (props) for (const [k, v] of Object.entries(props)) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "text") e.textContent = v;
+    else if (k === "style") e.setAttribute("style", v);
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, v === true ? "" : v);
+  }
+  for (const c of kids.flat()) if (c !== null && c !== undefined && c !== false) e.append(c.nodeType ? c : document.createTextNode(String(c)));
+  return e;
+}
+const pct = (a, b) => b ? Math.round(100 * a / b) + " %" : "–";
+function signTag(sign) {
+  const map = { "1": ["↑", "pos"], "-1": ["↓", "neg"], "0": ["0", "zero"], "hump": ["∩", "hump"] };
+  return map[sign] || ["?", "zero"];
+}
+function sgChip(sign, text, title) {
+  const [g, cls] = signTag(sign);
+  return el("span", { class: "sg " + cls, title: title || null }, el("b", { text: g }), text);
+}
+function segBar(counts, total, order, colors) {
+  const track = el("div", { class: "track" });
+  for (const k of order) {
+    const v = counts[k] || 0;
+    if (!v) continue;
+    track.append(el("span", { style: `width:${100 * v / total}%;background:${colors[k]}`, title: `${k}: ${v}` }));
+  }
+  return track;
+}
+function barRow(label, value, max, color, opts = {}) {
+  const tag = opts.onclick ? "button" : "div";
+  const row = el(tag, { class: "bar-row", type: opts.onclick ? "button" : null, onclick: opts.onclick || null, "aria-pressed": opts.onclick ? String(!!opts.pressed) : null, title: opts.title || null });
+  const track = opts.track || el("div", { class: "track" }, el("span", { style: `width:${max ? 100 * value / max : 0}%;background:${color}` }));
+  row.append(el("span", { class: "lab", text: label }), track, el("span", { class: "val", text: opts.valText !== undefined ? opts.valText : String(value) }));
+  return row;
+}
+
+/* ---------- derived data ---------- */
+const causalClaims = D.claims.filter(c => c.type === "effect" || c.type === "relevance");
+const pairSigns = new Map();
+function addPair(s, t, sign) { const k = s + "\u0000" + t; if (!pairSigns.has(k)) pairSigns.set(k, new Set()); pairSigns.get(k).add(sign); }
+causalClaims.forEach(c => addPair(c.s, c.t, c.sign));
+D.structural.filter(e => CAUSAL_STRUCT.has(e.type)).forEach(e => addPair(e.s, e.t, e.sign));
+const livePairs = [...pairSigns.entries()].filter(([, v]) => !(v.size === 1 && v.has("0"))).map(([k]) => k.split("\u0000"));
+const preds = new Map();
+livePairs.forEach(([s, t]) => { if (!preds.has(t)) preds.set(t, []); preds.get(t).push(s); });
+function driversReaching(target) {
+  const seen = new Set([target]), stack = [target], drivers = new Set();
+  while (stack.length) {
+    const x = stack.pop();
+    for (const p of preds.get(x) || []) if (!seen.has(p)) { seen.add(p); stack.push(p); if ((nodeById.get(p) || {}).kind === "driver") drivers.add(p); }
+  }
+  return drivers;
+}
+const claimPairs = new Map();
+D.claims.forEach(c => { const k = c.s + "\u0000" + c.t; if (!claimPairs.has(k)) claimPairs.set(k, []); claimPairs.get(k).push(c); });
+
+/* ---------- header and overview ---------- */
+document.getElementById("eyebrow").textContent = `Camellia sinensis · evidence graph · built ${D.built}`;
+(function overview() {
+  const kinds = {}; D.nodes.forEach(n => kinds[n.kind] = (kinds[n.kind] || 0) + 1);
+  const types = {}; D.claims.forEach(c => types[c.type] = (types[c.type] || 0) + 1);
+  const pairs = [...claimPairs.values()];
+  const single = pairs.filter(v => new Set(v.map(c => c.doc)).size === 1).length;
+  const multi = pairs.length - single;
+  const tierA = D.claims.filter(c => c.tier === "A").length;
+  const tiles = [
+    ["Nodes", D.nodes.length, `${kinds.driver || 0} drivers · ${kinds.state || 0} states · ${kinds.constituent || 0} compounds · ${(kinds.outcome || 0) + (kinds.aggregate || 0)} outcomes · ${kinds.variable || 0} variables`],
+    ["Evidence claims", D.claims.length, `${types.effect || 0} cause → node · ${types.relevance || 0} compound → outcome · ${types.association || 0} associations`],
+    ["Papers", D.docs.length, `${(D.claims.length / D.docs.length).toFixed(1)} claims per paper on average`],
+    ["Node pairs", pairs.length, `${pct(single, pairs.length)} rest on a single paper`],
+    ["Disagreements", D.contradictions.length, `${pct(D.contradictions.length, multi)} of the ${multi} pairs with 2+ papers`],
+    ["Tier A share", pct(tierA, D.claims.length), `${tierA} claims measured with numbers`],
+  ];
+  const box = document.getElementById("tiles");
+  tiles.forEach(([k, v, s]) => box.append(el("div", { class: "tile" }, el("span", { class: "k", text: k }), el("span", { class: "v", text: String(v) }), el("span", { class: "s", text: s }))));
+})();
+
+/* ---------- flow heatmap ---------- */
+const flowState = { mode: "claims", struct: false, sel: null };
+function flowData() {
+  const counts = new Map(), links = new Map();
+  const add = (s, t, rec) => {
+    const ns = nodeById.get(s), nt = nodeById.get(t);
+    if (!ns || !nt || ns.kind === "variable" || nt.kind === "variable") return;
+    const k = ns.stage + "\u0000" + nt.stage;
+    if (!links.has(k)) links.set(k, new Map());
+    const pk = s + "\u0000" + t;
+    const m = links.get(k);
+    if (!m.has(pk)) m.set(pk, []);
+    m.get(pk).push(rec);
+  };
+  causalClaims.forEach(c => add(c.s, c.t, c));
+  if (flowState.struct) D.structural.filter(e => CAUSAL_STRUCT.has(e.type)).forEach(e => add(e.s, e.t, e));
+  for (const [k, m] of links) counts.set(k, flowState.mode === "claims" ? [...m.values()].reduce((a, v) => a + v.length, 0) : m.size);
+  return { counts, links };
+}
+function renderFlow() {
+  const { counts, links } = flowData();
+  const rows = STAGES.filter(s => [...counts.keys()].some(k => k.startsWith(s + "\u0000")));
+  const cols = STAGES.filter(s => [...counts.keys()].some(k => k.endsWith("\u0000" + s)));
+  const max = Math.max(...counts.values());
+  if (!flowState.sel || !counts.has(flowState.sel)) flowState.sel = [...counts.entries()].sort((a, b) => b[1] - a[1])[0][0];
+  const table = document.getElementById("heat");
+  table.replaceChildren();
+  const head = el("tr", null, el("th", { class: "corner", scope: "col", text: "from ↓  to →" }));
+  cols.forEach(c => head.append(el("th", { scope: "col" }, el("span", { text: c }))));
+  table.append(el("thead", null, head));
+  const body = el("tbody");
+  rows.forEach(r => {
+    const tr = el("tr", null, el("th", { scope: "row", text: r }));
+    cols.forEach(c => {
+      const k = r + "\u0000" + c, v = counts.get(k) || 0;
+      if (!v) { tr.append(el("td", null, el("div", { class: "cell empty", "aria-hidden": "true" }))); return; }
+      const share = Math.round(16 + 84 * Math.sqrt(v / max));
+      const strong = share > 58;
+      tr.append(el("td", null, el("button", {
+        type: "button", class: "cell", "aria-pressed": String(k === flowState.sel),
+        "aria-label": `${r} to ${c}: ${v}`, title: `${r} → ${c}: ${v}`,
+        style: `background:color-mix(in srgb, var(--heat) ${share}%, var(--surface));color:${strong ? "var(--surface)" : "var(--ink)"}`,
+        onclick: () => { flowState.sel = k; renderFlow(); }, text: String(v)
+      })));
+    });
+    body.append(tr);
+  });
+  table.append(body);
+  const total = [...counts.values()].reduce((a, b) => a + b, 0);
+  const top = [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([k, v]) => `${k.replace("\u0000", " → ")} (${v})`);
+  document.getElementById("flow-note").textContent = `${total} ${flowState.mode === "claims" ? "claims" : "node pairs"} in total. Largest: ${top.join(", ")}.`;
+  const [fs, ft] = flowState.sel.split("\u0000");
+  const m = links.get(flowState.sel);
+  const list = [...m.entries()].map(([pk, recs]) => ({ pk, recs })).sort((a, b) => b.recs.length - a.recs.length);
+  const det = document.getElementById("flow-detail");
+  det.replaceChildren(el("h3", { text: `${fs} → ${ft}: ${list.length} node pairs, ${list.reduce((a, x) => a + x.recs.length, 0)} links` }));
+  const box = el("div", { class: "links", style: "max-height:360px;overflow:auto" });
+  list.forEach(({ pk, recs }) => {
+    const [s, t] = pk.split("\u0000");
+    box.append(el("div", { class: "link" },
+      el("span", { class: "who" }, `${labelOf(s)} → ${labelOf(t)}`),
+      el("span", { class: "docs" }, recs.map(r => r.doc === "definition" || CAUSAL_STRUCT.has(r.type) ? sgChip(r.sign, r.type.replace("_", " "), r.note) : sgChip(r.sign, r.doc, `${r.doc} · tier ${r.tier} · ${r.ev}`)))));
+  });
+  det.append(box);
+}
+document.getElementById("flow-claims").onclick = () => { flowState.mode = "claims"; setPressed("flow-claims", "flow-pairs"); renderFlow(); };
+document.getElementById("flow-pairs").onclick = () => { flowState.mode = "pairs"; setPressed("flow-pairs", "flow-claims"); renderFlow(); };
+document.getElementById("flow-struct").onchange = e => { flowState.struct = e.target.checked; renderFlow(); };
+function setPressed(on, off) { document.getElementById(on).setAttribute("aria-pressed", "true"); document.getElementById(off).setAttribute("aria-pressed", "false"); }
+
+/* ---------- nodes ---------- */
+let countBy = "kind";
+function renderCounts() {
+  const counts = {};
+  D.nodes.forEach(n => { const k = n[countBy] || "–"; counts[k] = (counts[k] || 0) + 1; });
+  const order = countBy === "kind" ? KIND_ORDER.filter(k => counts[k]) : countBy === "stage" ? STAGES.filter(k => counts[k]).concat(Object.keys(counts).filter(k => !STAGES.includes(k))) : Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+  const max = Math.max(...Object.values(counts));
+  const box = document.getElementById("count-bars");
+  box.replaceChildren(...order.map(k => barRow(countBy === "kind" ? KIND_LABEL[k] : k, counts[k], max, countBy === "kind" ? KIND_COLOR[k] : "var(--accent)")));
+}
+document.querySelectorAll("[data-by]").forEach(b => b.onclick = () => {
+  countBy = b.dataset.by;
+  document.querySelectorAll("[data-by]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  renderCounts();
+});
+(function degrees() {
+  const bins = [["no links", 0, 0], ["1–2", 1, 2], ["3–4", 3, 4], ["5–6", 5, 6], ["7–9", 7, 9], ["10–14", 10, 14], ["15–19", 15, 19], ["20 or more", 20, 1e9]];
+  const core = D.nodes.filter(n => n.kind !== "variable");
+  const deg = core.map(n => n.in + n.out);
+  const counts = bins.map(([, lo, hi]) => deg.filter(d => d >= lo && d <= hi).length);
+  const max = Math.max(...counts);
+  document.getElementById("deg-bars").replaceChildren(...bins.map(([lab], i) => barRow(lab, counts[i], max, "var(--accent)")));
+  const sorted = [...deg].sort((a, b) => a - b);
+  const median = sorted[Math.floor(sorted.length / 2)];
+  const mean = (deg.reduce((a, b) => a + b, 0) / deg.length).toFixed(1);
+  document.getElementById("deg-note").textContent = `Causal links in and out, "no effect" pairs left out. Mean ${mean}, median ${median}, maximum ${sorted[sorted.length - 1]}. ${D.nodes.filter(n => n.kind !== "variable" && n.in === 0).length} nodes have no incoming link; ${D.nodes.filter(n => n.kind !== "variable" && n.out === 0).length} have no outgoing link.`;
+})();
+
+const nodeState = { q: "", kind: "all", sort: "claims", sel: "caffeine" };
+const kindChips = document.getElementById("kind-chips");
+["all", ...KIND_ORDER].forEach(k => kindChips.append(el("button", {
+  type: "button", class: "chip", "aria-pressed": String(k === "all"), "data-kind": k,
+  onclick: () => { nodeState.kind = k; kindChips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.kind === k))); renderNodeTable(); }
+}, k === "all" ? null : el("i", { class: "dot", style: `background:${KIND_COLOR[k]}` }), k === "all" ? "All" : KIND_LABEL[k])));
+document.getElementById("node-q").oninput = e => { nodeState.q = e.target.value.toLowerCase(); renderNodeTable(); };
+document.getElementById("node-sort").onchange = e => { nodeState.sort = e.target.value; renderNodeTable(); };
+function tierMini(tiers, total) {
+  const bar = el("div", { class: "mini", title: TIERS.map(t => `${t}: ${tiers[t] || 0}`).join(" · ") });
+  if (total) TIERS.forEach(t => { if (tiers[t]) bar.append(el("span", { style: `width:${100 * tiers[t] / total}%;background:${TIER_COLOR[t]}` })); });
+  return bar;
+}
+function renderNodeTable() {
+  const q = nodeState.q;
+  let rows = D.nodes.filter(n => (nodeState.kind === "all" || n.kind === nodeState.kind) && (!q || n.id.toLowerCase().includes(q) || n.label.toLowerCase().includes(q)));
+  const by = { claims: (a, b) => b.claims - a.claims, docs: (a, b) => b.docs - a.docs, in: (a, b) => b.in - a.in, out: (a, b) => b.out - a.out, thin: (a, b) => a.docs - b.docs || b.claims - a.claims, name: (a, b) => a.label.localeCompare(b.label) }[nodeState.sort];
+  rows.sort((a, b) => by(a, b) || a.label.localeCompare(b.label));
+  const tb = document.querySelector("#node-table tbody");
+  tb.replaceChildren(...rows.map(n => {
+    const tr = el("tr", { tabindex: "0", "aria-selected": String(n.id === nodeState.sel), onclick: () => selectNode(n.id), onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); selectNode(n.id); } } },
+      el("td", null, labelOf(n.id), el("span", { class: "nid", text: n.id })),
+      el("td", null, el("span", { class: "pill" }, el("i", { class: "dot", style: `background:${KIND_COLOR[n.kind]}` }), KIND_LABEL[n.kind])),
+      el("td", { style: "color:var(--muted)", text: n.stage }),
+      el("td", { class: "r num", text: String(n.in) }), el("td", { class: "r num", text: String(n.out) }),
+      el("td", { class: "r num", text: String(n.claims) }), el("td", { class: "r num", text: String(n.docs) }),
+      el("td", null, tierMini(n.tiers, n.claims)));
+    return tr;
+  }));
+  if (!rows.length) tb.append(el("tr", null, el("td", { colspan: "8", class: "empty-msg", text: "No node matches this search." })));
+}
+function linkGroups(id, dir) {
+  const groups = new Map();
+  D.claims.forEach(c => {
+    const mine = dir === "in" ? c.t === id : c.s === id;
+    if (!mine) return;
+    const other = dir === "in" ? c.s : c.t;
+    if (!groups.has(other)) groups.set(other, []);
+    groups.get(other).push(c);
+  });
+  D.structural.forEach(e => {
+    const mine = dir === "in" ? e.t === id : e.s === id;
+    if (!mine) return;
+    const other = dir === "in" ? e.s : e.t;
+    if (!groups.has(other)) groups.set(other, []);
+    groups.get(other).push(e);
+  });
+  return [...groups.entries()].sort((a, b) => b[1].length - a[1].length);
+}
+function linkList(groups) {
+  if (!groups.length) return el("p", { class: "empty-msg", text: "None." });
+  return el("div", { class: "links" }, groups.map(([other, recs]) => el("div", { class: "link" },
+    el("span", { class: "who" }, labelOf(other), el("span", { class: "nid", text: other })),
+    el("span", { class: "docs" }, recs.map(r => r.doc === undefined || CAUSAL_STRUCT.has(r.type) || r.type === "instance_of"
+      ? el("span", { class: "sg struct", title: r.note || null }, r.type.replace("_", " "))
+      : sgChip(r.sign, r.doc + (r.tier ? " " + r.tier : ""), `${r.doc} · tier ${r.tier} · ${r.ev}${r.scope ? " · " + r.scope : ""}\n${r.basis}`))))));
+}
+function selectNode(id) {
+  nodeState.sel = id;
+  document.querySelectorAll("#node-table tbody tr").forEach(tr => tr.setAttribute("aria-selected", String(tr.querySelector(".nid") && tr.querySelector(".nid").textContent === id)));
+  const n = nodeById.get(id);
+  const det = document.getElementById("node-detail");
+  const kv = el("dl", { class: "kv" });
+  [["Measures", n.unit], ["Plus means", n.polarity], ["Range / level of", n.variable ? `${n.variable} (${n.qualifier})` : ""], ["Composite of", n.composite], ["Report groups", n.groups]].forEach(([k, v]) => { if (v) kv.append(el("dt", { text: k }), el("dd", { text: v })); });
+  det.replaceChildren(
+    el("span", { class: "eyebrow", text: `${KIND_LABEL[n.kind]} · ${n.stage}` }),
+    el("h3", { class: "title", text: n.label }),
+    el("span", { class: "nid", text: n.id }),
+    el("div", { class: "statline" }, el("span", null, el("b", { text: String(n.in) }), " incoming"), el("span", null, el("b", { text: String(n.out) }), " outgoing"), el("span", null, el("b", { text: String(n.claims) }), " claims"), el("span", null, el("b", { text: String(n.docs) }), " papers")),
+    kv,
+    el("h3", { text: "What drives it" }), linkList(linkGroups(id, "in")),
+    el("h3", { text: "What it drives" }), linkList(linkGroups(id, "out")));
+}
+
+/* ---------- evidence ---------- */
+(function evidence() {
+  const byType = { effect: {}, relevance: {}, association: {} };
+  D.claims.forEach(c => { byType[c.type][c.tier] = (byType[c.type][c.tier] || 0) + 1; });
+  const names = { effect: "Cause → node", relevance: "Compound → outcome", association: "Association" };
+  document.getElementById("tier-bars").replaceChildren(...Object.entries(byType).map(([t, cnt]) => {
+    const total = Object.values(cnt).reduce((a, b) => a + b, 0);
+    return barRow(names[t], total, 0, null, { track: segBar(cnt, total, TIERS, TIER_COLOR), valText: pct(cnt.A || 0, total) + " A" });
+  }));
+  document.getElementById("tier-legend").replaceChildren(...TIERS.map(t => el("span", null, el("i", { class: "sw", style: `background:${TIER_COLOR[t]}` }), TIER_LABEL[t])));
+  const eff = byType.effect, rel = byType.relevance;
+  const sum = o => Object.values(o).reduce((a, b) => a + b, 0);
+  document.getElementById("tier-note").textContent = `The step from compound to what you taste is the thinnest: ${pct(rel.A || 0, sum(rel))} of its claims are tier A, against ${pct(eff.A || 0, sum(eff))} for cause → node claims.`;
+  const ev = {}; D.claims.forEach(c => ev[c.ev || "–"] = (ev[c.ev || "–"] || 0) + 1);
+  const evSorted = Object.entries(ev).sort((a, b) => b[1] - a[1]);
+  const evMax = evSorted[0][1];
+  document.getElementById("ev-bars").replaceChildren(...evSorted.map(([k, v]) => barRow(k, v, evMax, k.startsWith("review") || k.startsWith("model") || k.startsWith("inference") ? "var(--t-c)" : k === "in vitro" ? "var(--conflict)" : "var(--t-a)", { title: k })));
+  const sg = { "1": 0, "-1": 0, "0": 0, "hump": 0 }; D.claims.forEach(c => sg[c.sign] = (sg[c.sign] || 0) + 1);
+  const sgMax = Math.max(...Object.values(sg));
+  const sgColor = { "1": "var(--pos)", "-1": "var(--neg)", "0": "var(--zero)", "hump": "var(--conflict)" };
+  const sgLabel = { "1": "↑ raises", "-1": "↓ lowers", "0": "0 no effect", "hump": "∩ optimum in the middle" };
+  document.getElementById("sign-bars").replaceChildren(...["1", "-1", "0", "hump"].map(k => barRow(sgLabel[k], sg[k], sgMax, sgColor[k])));
+  const byN = {};
+  for (const recs of claimPairs.values()) {
+    const n = new Set(recs.map(c => c.doc)).size;
+    const agree = new Set(recs.map(c => c.sign)).size === 1;
+    byN[n] = byN[n] || { agree: 0, disagree: 0 };
+    byN[n][agree ? "agree" : "disagree"]++;
+  }
+  const keys = Object.keys(byN).map(Number).sort((a, b) => a - b);
+  const pMax = Math.max(...keys.map(k => byN[k].agree + byN[k].disagree));
+  const colors = { agree: "var(--accent)", disagree: "var(--conflict)" };
+  document.getElementById("pair-bars").replaceChildren(...keys.map(k => {
+    const tot = byN[k].agree + byN[k].disagree;
+    const track = el("div", { class: "track" });
+    ["agree", "disagree"].forEach(s => { if (byN[k][s]) track.append(el("span", { style: `width:${100 * byN[k][s] / pMax}%;background:${colors[s]}`, title: `${s}: ${byN[k][s]}` })); });
+    return barRow(k === 1 ? "1 paper" : `${k} papers`, tot, pMax, null, { track });
+  }));
+  document.getElementById("pair-legend").replaceChildren(el("span", null, el("i", { class: "sw", style: "background:var(--accent)" }), "papers agree"), el("span", null, el("i", { class: "sw", style: "background:var(--conflict)" }), "papers disagree"));
+  const multi = keys.filter(k => k > 1).reduce((a, k) => a + byN[k].agree + byN[k].disagree, 0);
+  const dis = keys.filter(k => k > 1).reduce((a, k) => a + byN[k].disagree, 0);
+  document.getElementById("pair-note").textContent = `${pct(byN[1] ? byN[1].agree + byN[1].disagree : 0, [...claimPairs.values()].length)} of node pairs rest on one paper. Where 2 or more papers exist, ${dis} of ${multi} pairs (${pct(dis, multi)}) disagree.`;
+})();
+
+/* ---------- papers ---------- */
+const paperState = { q: "", filter: "all", sort: "claims", sel: null };
+const paperChips = document.getElementById("paper-chips");
+[["all", "All"], ["primary", "Primary studies"], ["review", "Reviews"]].forEach(([k, lab]) => paperChips.append(el("button", {
+  type: "button", class: "chip", "aria-pressed": String(k === "all"), "data-f": k,
+  onclick: () => { paperState.filter = k; paperChips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.f === k))); renderPapers(); }
+}, lab)));
+document.getElementById("paper-q").oninput = e => { paperState.q = e.target.value.toLowerCase(); renderPapers(); };
+document.getElementById("paper-sort").onchange = e => { paperState.sort = e.target.value; renderPapers(); };
+document.getElementById("paper-legend").replaceChildren(...TIERS.map(t => el("span", null, el("i", { class: "sw", style: `background:${TIER_COLOR[t]}` }), t)));
+function renderPapers() {
+  const q = paperState.q;
+  let rows = D.docs.filter(d => (paperState.filter === "all" || (paperState.filter === "review") === d.review) && (!q || d.key.toLowerCase().includes(q) || d.cite.toLowerCase().includes(q)));
+  const shareA = d => (d.tiers.A || 0) / d.claims;
+  const by = { claims: (a, b) => b.claims - a.claims, pairs: (a, b) => b.pairs - a.pairs, tierA: (a, b) => shareA(b) - shareA(a) || b.claims - a.claims, key: (a, b) => a.key.localeCompare(b.key) }[paperState.sort];
+  rows.sort((a, b) => by(a, b) || a.key.localeCompare(b.key));
+  if (!paperState.sel && rows.length) paperState.sel = rows[0].key;
+  const max = Math.max(...D.docs.map(d => d.claims));
+  const list = document.getElementById("paper-list");
+  list.replaceChildren(...rows.map(d => {
+    const track = el("div", { class: "track" });
+    TIERS.forEach(t => { if (d.tiers[t]) track.append(el("span", { style: `width:${100 * d.tiers[t] / max}%;background:${TIER_COLOR[t]}` })); });
+    return el("button", { type: "button", class: "paper", "aria-pressed": String(d.key === paperState.sel), onclick: () => { paperState.sel = d.key; renderPapers(); } },
+      el("span", null, el("span", { class: "key", text: d.key }), d.review ? el("span", { class: "badge", text: "review" }) : null, el("span", { class: "cite", text: d.cite, title: d.cite })),
+      track, el("span", { class: "val num", style: "text-align:right;color:var(--muted);font-size:12.5px", text: String(d.claims) }));
+  }));
+  if (!rows.length) list.append(el("p", { class: "empty-msg", text: "No paper matches this search." }));
+  renderPaperDetail();
+}
+function renderPaperDetail() {
+  const det = document.getElementById("paper-detail");
+  const d = D.docs.find(x => x.key === paperState.sel);
+  if (!d) { det.replaceChildren(el("p", { class: "empty-msg", text: "Select a paper." })); return; }
+  const cl = D.claims.filter(c => c.doc === d.key).sort((a, b) => (a.s + a.t).localeCompare(b.s + b.t));
+  det.replaceChildren(
+    el("span", { class: "eyebrow", text: d.review ? "Review" : "Primary study" }),
+    el("h3", { class: "title", text: d.key }),
+    el("p", { class: "note", text: d.cite }),
+    el("div", { class: "statline" }, el("span", null, el("b", { text: String(d.claims) }), " claims"), el("span", null, el("b", { text: String(d.pairs) }), " node pairs"), ...TIERS.filter(t => d.tiers[t]).map(t => el("span", null, el("b", { text: String(d.tiers[t]) }), ` tier ${t}`))),
+    el("div", { class: "links" }, cl.map(c => el("div", { class: "link" },
+      el("span", { class: "who" }, `${labelOf(c.s)} → ${labelOf(c.t)}`, el("span", { class: "nid", text: `${c.loc || "–"} · ${c.ev}` })),
+      el("span", { class: "docs" }, sgChip(c.sign, c.tier, c.basis))))));
+}
+
+/* ---------- outcomes ---------- */
+const outNodes = D.nodes.filter(n => n.kind === "outcome" || n.kind === "aggregate");
+const outState = { sel: "outcome:bitterness" };
+function renderOutcomes() {
+  const rows = outNodes.map(n => {
+    const ins = linkGroups(n.id, "in");
+    const docs = new Set(); ins.forEach(([, recs]) => recs.forEach(r => { if (r.doc && !CAUSAL_STRUCT.has(r.type)) docs.add(r.doc); }));
+    return { n, ins: ins.length, docs: docs.size, reach: driversReaching(n.id).size };
+  }).sort((a, b) => b.ins - a.ins || b.docs - a.docs);
+  const max = Math.max(...rows.map(r => Math.max(r.ins, r.docs)));
+  document.getElementById("out-bars").replaceChildren(...rows.map(r => {
+    const track = el("div", { style: "display:grid;gap:3px" },
+      el("div", { class: "track", style: "height:8px" }, el("span", { style: `width:${100 * r.ins / max}%;background:var(--k-constituent)` })),
+      el("div", { class: "track", style: "height:8px" }, el("span", { style: `width:${100 * r.docs / max}%;background:var(--t-b)` })));
+    return barRow(labelOf(r.n.id), 0, 0, null, { track, valText: `${r.ins} / ${r.docs}`, onclick: () => { outState.sel = r.n.id; renderOutcomes(); }, pressed: r.n.id === outState.sel, title: `${r.ins} direct inputs, ${r.docs} papers, reached by ${r.reach} drivers` });
+  }));
+  const r = rows.find(x => x.n.id === outState.sel) || rows[0];
+  const det = document.getElementById("out-detail");
+  det.replaceChildren(
+    el("span", { class: "eyebrow", text: `${KIND_LABEL[r.n.kind]} · ${r.n.stage}` }),
+    el("h3", { class: "title", text: r.n.label }),
+    el("div", { class: "statline" }, el("span", null, el("b", { text: String(r.ins) }), " direct inputs"), el("span", null, el("b", { text: String(r.docs) }), " papers"), el("span", null, el("b", { text: String(r.reach) }), " drivers reach it")),
+    el("h3", { text: "Direct inputs" }), linkList(linkGroups(r.n.id, "in")));
+}
+
+/* ---------- weak spots ---------- */
+(function weak() {
+  document.getElementById("contra-title").textContent = `Disagreements (${D.contradictions.length} node pairs)`;
+  const box = document.getElementById("contra-list");
+  const vOrder = ["resolved", "leaning", "range", "context", "weak", "genuine", "not reviewed"];
+  const vColor = { resolved: "var(--pos)", leaning: "var(--t-a)", range: "var(--t-b)", context: "var(--t-c)", weak: "var(--faint)", genuine: "var(--conflict)", "not reviewed": "var(--neg)" };
+  const vTip = { resolved: "a misread or misplaced claim, corrected", leaning: "the weight of evidence points one way; scored", range: "depends on dose, time or level", context: "depends on the setting", weak: "one side is only a claim, genes or a model", genuine: "measured studies disagree, no known reason", "not reviewed": "no verdict yet" };
+  const verdictOf = c => c.verdict || "not reviewed";
+  const vCount = {};
+  D.contradictions.forEach(c => { vCount[verdictOf(c)] = (vCount[verdictOf(c)] || 0) + 1; });
+  const vMax = Math.max(1, ...Object.values(vCount));
+  const cState = { q: "", v: null };
+  const render = () => {
+    document.getElementById("contra-bars").replaceChildren(...vOrder.filter(v => vCount[v]).map(v => barRow(v, vCount[v], vMax, vColor[v], { title: vTip[v], pressed: cState.v === v, onclick: () => { cState.v = cState.v === v ? null : v; render(); } })));
+    box.replaceChildren(...D.contradictions.filter(c => (!cState.v || verdictOf(c) === cState.v) && (!cState.q || (c.source + c.target + labelOf(c.source) + labelOf(c.target) + (c.explanation || "")).toLowerCase().includes(cState.q))).map(c => el("div", { class: "link" },
+      el("span", { class: "who" }, `${labelOf(c.source)} → ${labelOf(c.target)}`,
+        el("span", { class: "nid", text: c.verdict ? `${c.verdict}${c.leaning && c.leaning !== "none" ? " · leans " + c.leaning : ""}` : c.kind }),
+        c.explanation ? el("span", { class: "why", text: c.explanation }) : null),
+      el("span", { class: "docs" }, c.documents.split(" | ").map(s => { const m = s.match(/^(.*) \((.*)\)$/); return m ? sgChip(m[2], m[1]) : s; })))));
+  };
+  render();
+  document.getElementById("contra-q").oninput = e => { cState.q = e.target.value.toLowerCase(); render(); };
+
+  const grades = {};
+  D.cycles.forEach(c => { grades[c.grade] = (grades[c.grade] || 0) + 1; });
+  const order = ["supported", "partly supported", "weak", "not one loop (mixes insect and fungal systems)"].filter(g => grades[g]);
+  const gColor = { "supported": "var(--pos)", "partly supported": "var(--t-b)", "weak": "var(--t-c)", "not one loop (mixes insect and fungal systems)": "var(--conflict)" };
+  const gMax = Math.max(...Object.values(grades));
+  document.getElementById("cyc-title").textContent = `Feedback loops (${D.cycles.length} cycles, graded by their weakest link)`;
+  document.getElementById("cyc-bars").replaceChildren(...order.map(g => barRow(g, grades[g], gMax, gColor[g], { title: g })));
+  document.getElementById("cyc-list").replaceChildren(...order.map(g => el("details", { class: "grade", open: g === "supported" ? true : null },
+    el("summary", null, el("i", { class: "dot", style: `background:${gColor[g]}` }), `${g} (${grades[g]})`),
+    el("ol", null, D.cycles.filter(c => c.grade === g).map(c => el("li", null, c.cycle.split(" → ").map(labelOf).join(" → "), el("span", { text: ` · ${c.loop}; weakest: ${c.weakest.split(" → ").map(labelOf).join(" → ")}` })))))));
+
+  const thin = D.nodes.filter(n => n.kind !== "variable" && n.kind !== "outcome" && n.kind !== "aggregate" && n.docs <= 1).sort((a, b) => a.label.localeCompare(b.label));
+  document.getElementById("thin-title").textContent = `Nodes resting on one paper (${thin.length})`;
+  document.getElementById("thin-chips").replaceChildren(...thin.map(n => el("button", {
+    type: "button", class: "chip", onclick: () => {
+      nodeState.q = ""; nodeState.kind = "all"; document.getElementById("node-q").value = "";
+      kindChips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.kind === "all")));
+      renderNodeTable(); selectNode(n.id); document.getElementById("nodes").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
+  }, el("i", { class: "dot", style: `background:${KIND_COLOR[n.kind]}` }), labelOf(n.id))));
+
+  document.getElementById("range-title").textContent = `Effects that change with the range (${D.rangeDependent.length})`;
+  document.getElementById("range-list").replaceChildren(...D.rangeDependent.map(c => el("div", { class: "link" },
+    el("span", { class: "who" }, `${labelOf(c.source)} → ${labelOf(c.target)}`, el("span", { class: "nid", text: c.signs.replace(/\|/g, "·") })),
+    el("span", { class: "docs" }))));
+})();
+
+document.getElementById("footer").textContent = `Built ${D.built} from connections/graph (nodes.csv, edges.csv) by scripts/build_graph_stats.py. ${D.zeroPairs} node pairs whose every claim says "no effect" are kept as claims but not counted as links. Label map: ${D.labels.rows} document labels, ${D.labels.chain} matched to a claim, ${D.labels.alias} matched by name only, ${D.labels.none} not variables.`;
+
+renderFlow();
+renderCounts();
+renderNodeTable();
+selectNode(nodeState.sel);
+renderPapers();
+renderOutcomes();
+</script>

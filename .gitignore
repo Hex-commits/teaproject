@@ -1,2 +1,4 @@
 sources/downloads/*.pdf
 .venv/
+site/
+__pycache__/

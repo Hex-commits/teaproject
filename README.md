@@ -16,7 +16,7 @@ uv sync
 | Path                                                 | Contents                                                                              |
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | [Notes.md](Notes.md)                                 | Project brief and themes                                                              |
-| [pyproject.toml](pyproject.toml)                     | Python version and dependencies                                                       |
+| [pyproject.toml](pyproject.toml)                     | Python version, dependencies and the `tea` command                                    |
 | [sources/index.md](sources/index.md)                 | Citations and retrieval status                                                        |
 | [sources/reading-notes.md](sources/reading-notes.md) | Reading notes per paper                                                               |
 | `sources/downloads/`                                 | Full texts                                                                            |
@@ -25,9 +25,10 @@ uv sync
 | `connections/matrix/`                                | Cause × effect matrix                                                                 |
 | `connections/graph/`                                 | Evidence graph, see [connections/graph/README.md](connections/graph/README.md)        |
 | `connections/process/`                               | Processing routes, see [connections/process/README.md](connections/process/README.md) |
-| `connections/compass/`                               | Tea Compass and Aroma Wheel                                                           |
-| `connections/report/`                                | Leaf to Cup report                                                                    |
-| `scripts/`                                           | Build, search and query scripts, and page templates                                   |
+| `connections/compass/`                               | Lever categories                                                                      |
+| `src/teaproject/`                                    | The `tea` command: build steps, page builders and page templates                      |
+| `site/`                                              | Built pages                                                                           |
+| `.github/workflows/pages.yml`                        | Publishes `site/` to GitHub Pages                                                     |
 
 ## Data model
 
@@ -85,69 +86,50 @@ Definitions: verdicts in [connections/graph/conflicts.md](connections/graph/conf
 
 ## Configuration
 
-| File                                | Setting                           | Sets                        |
-| ----------------------------------- | --------------------------------- | --------------------------- |
-| `pyproject.toml`                    | `requires-python`, `dependencies` | Python version and packages |
-| `scripts/rebuild.py`                | `BUILD_STEPS`                     | Build order                 |
-| `scripts/build_graph_map.py`        | `LINKS`                           | Published page links        |
-| `scripts/build_process_map.py`      | `LINKS`                           | Published page links        |
-| `scripts/build_tea_compass.py`      | `LINKS`                           | Published page links        |
-| `scripts/build_aroma_wheel.py`      | `PAGES`                           | Published page links        |
-| `scripts/report_template.html`      | Intro paragraph                   | Published page link         |
-| `scripts/graph_stats_template.html` | Intro paragraph                   | Published page link         |
+| File                               | Setting                           | Sets                        |
+| ---------------------------------- | --------------------------------- | --------------------------- |
+| `pyproject.toml`                   | `requires-python`, `dependencies` | Python version and packages |
+| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command           |
+| `src/teaproject/build.py`          | `steps`                           | Build order                 |
+| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles       |
+| `.github/workflows/pages.yml`      | `on`                              | When the site is published  |
 
 ## Usage
 
-### Rebuild everything
+### Build
 
 ```bash
-uv run scripts/rebuild.py
+uv run tea build
 ```
 
-### Single builds
+### View
 
-| Command                               | Builds                  | Run after            |
-| ------------------------------------- | ----------------------- | -------------------- |
-| `uv run scripts/build_matrix.py`      | Cause × effect matrix   | —                    |
-| `uv run scripts/compact_matrix.py`    | Compact matrix          | —                    |
-| `uv run scripts/relevance_matrix.py`  | Relevance matrix        | —                    |
-| `uv run scripts/build_report.py`      | Leaf to Cup             | —                    |
-| `uv run scripts/export_findings.py`   | Findings table          | —                    |
-| `uv run scripts/build_graph.py`       | Evidence graph          | `export_findings.py` |
-| `uv run scripts/audit_graph.py`       | Graph audit             | `build_graph.py`     |
-| `uv run scripts/build_graph_stats.py` | Tea Evidence Graph      | `build_graph.py`     |
-| `uv run scripts/build_graph_map.py`   | Tea Evidence Map        | `build_graph.py`     |
-| `uv run scripts/build_process_map.py` | Tea Process Map         | `build_graph.py`     |
-| `uv run scripts/build_tea_compass.py` | Tea Compass             | `build_graph.py`     |
-| `uv run scripts/build_aroma_wheel.py` | Tea Compass Aroma Wheel | —                    |
+```bash
+uv run tea serve
+```
 
 ### Matrix helpers
 
-| Command                                           | Shows                   |
-| ------------------------------------------------- | ----------------------- |
-| `uv run scripts/build_matrix.py --resolve "TERM"` | The node a term maps to |
-| `uv run scripts/compact_matrix.py --scan`         | Merge candidates        |
+| Command                     | Shows                   |
+| --------------------------- | ----------------------- |
+| `uv run tea resolve "TERM"` | The node a term maps to |
+| `uv run tea scan`           | Merge candidates        |
 
 ### Pages
 
-(sourced automatically with Claude)
-| Page                    | File                                   | Published                                         |
-| ----------------------- | -------------------------------------- | ------------------------------------------------- |
-| Leaf to Cup             | `connections/report/leaf-to-cup.html`  | https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA |
-| Tea Evidence Graph      | `connections/graph/stats.html`         | https://claude.ai/artifact/GTVVuw2df5kmQaRrvqR2x5 |
-| Tea Evidence Map        | `connections/graph/map.html`           | https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh |
-| Tea Process Map         | `connections/process/process-map.html` | https://claude.ai/artifact/QzCHzwPY4gaDtbhUGQhkK7 |
-| Tea Compass             | `connections/compass/tea-compass.html` | https://claude.ai/artifact/NotmEC17Mos1ScWT3LHjM9 |
-| Tea Compass Aroma Wheel | `connections/compass/aroma-wheel.html` | https://claude.ai/artifact/9dwtxiTBs6eVwTcZJa2MHt |
+| Page                    | File                    |
+| ----------------------- | ----------------------- |
+| Tea Compass             | `site/compass.html`     |
+| Tea Compass Aroma Wheel | `site/aroma-wheel.html` |
+| Leaf to Cup             | `site/report.html`      |
+| Tea Evidence Map        | `site/map.html`         |
+| Tea Process Map         | `site/process.html`     |
+| Tea Evidence Graph      | `site/stats.html`       |
 
-Open a local build:
-
-```bash
-open connections/compass/tea-compass.html
-```
+Published: https://hex-commits.github.io/teaproject/
 
 Screenshot a local build with headless Brave:
 
 ```bash
-"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=12000 --screenshot=/tmp/tea-compass.png "file://$PWD/connections/compass/tea-compass.html"
+"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=12000 --screenshot=/tmp/tea-compass.png "file://$PWD/site/compass.html"
 ```
