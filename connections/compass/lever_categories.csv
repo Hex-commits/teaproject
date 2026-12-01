@@ -1,0 +1,72 @@
+node_id,category,setting,where
+brew_temperature,Brewing temperature,Hotter water,brew
+cold_brew,Brewing temperature,Cold brew,brew
+steep_time,Brew strength,Longer steep,brew
+leaf_ratio,Brew strength,More leaf per cup,brew
+tea_bag,Brew strength,Tea bag (broken leaf),brew
+infusion_number,Brew strength,Later re-steeps,brew
+water_minerals,Brewing water,"Hard, mineral-rich",brew
+water_alkalinity,Brewing water,Alkaline,brew
+water_iron,Brewing water,Contains iron,brew
+teapot_steel,Teapot,Steel,brew
+clay_teapot,Teapot,Yixing clay,brew
+milk,Milk,Milk added,brew
+shelf_time,Storage and ageing,Green tea kept for months,brew
+storage_temp,Storage and ageing,Green tea kept warm,brew
+aging_raw,Storage and ageing,Aged raw pu-erh or white tea,buy
+aging_ripe,Storage and ageing,Aged ripe pu-erh or dark tea,buy
+var_assamica,Plant variety,Assam type,buy
+albino_cultivar,Plant variety,Albino or yellow leaf,buy
+purple_cultivar,Plant variety,Purple leaf,buy
+theobromine_type,Plant variety,Caffeine-free relatives,buy
+tree_age,Tree age,Old or ancient trees,buy
+altitude,Altitude,High-mountain garden,buy
+summer,Harvest season,Summer,buy
+autumn,Harvest season,Autumn,buy
+late_spring,Harvest season,Later in spring,buy
+leaf_age,Leaf position,"Lower, older leaves",buy
+coarse_plucking,Leaf position,More leaves per bud,buy
+stem_inclusion,Leaf position,Stems left in,buy
+withering,Withering and oxidation,Longer withering,buy
+sun_withering,Withering and oxidation,Withering in the sun,buy
+tossing,Withering and oxidation,Tossing (oolong),buy
+oxidation,Withering and oxidation,More oxidation,buy
+ferment_temp,Withering and oxidation,Warmer oxidation,buy
+fixing,Heating,Fixing (kill-green),buy
+yellowing,Heating,Yellowing (yellow tea),buy
+drying,Heating,Drying (black tea),buy
+roasting,Heating,Roasting (oolong),buy
+pile_fermentation,Microbial fermentation,Pile fermentation (ripe pu-erh),buy
+fungal_flowering,Microbial fermentation,Golden-flower fungus (Fu brick),buy
+shade,Sun and shade,Shade-grown,buy
+intercropping,Sun and shade,Shade trees,farm
+sunshine,Sun and shade,Sunny weather,farm
+excess_light,Sun and shade,Strong sun,farm
+uvb,Sun and shade,More UV light,farm
+photoperiod_short,Sun and shade,Short days,farm
+temperature,Temperature,Warmer weather,farm
+heat,Temperature,Heat waves,farm
+chilling,Temperature,Cold spells,farm
+frost_injury,Temperature,Frost damage,farm
+drought,Rain and humidity,Drought,farm
+rain_after_drought,Rain and humidity,Rain after drought,farm
+monsoon_rain,Rain and humidity,Heavy monsoon rain,farm
+humidity,Rain and humidity,Humid air,farm
+leaf_wetness,Rain and humidity,Leaves wet for long,farm
+soil_ph,Soil and fertiliser,Less acidic soil,farm
+soil_fertility,Soil and fertiliser,Richer soil,farm
+plantation_age,Soil and fertiliser,Decades of tea on the same soil,farm
+nitrogen,Soil and fertiliser,More nitrogen,farm
+organic_fert,Soil and fertiliser,Organic instead of chemical,farm
+legume_intercrop,Soil and fertiliser,Legume cover crops,farm
+plucking,Picking and pruning,Plucking the tips,farm
+plucking_interval,Picking and pruning,Longer gaps between pickings,farm
+machine_harvest,Picking and pruning,Machine-picked,buy
+pruning,Picking and pruning,Pruned bushes,farm
+leafhopper_long,Bug-bitten,Weeks of leafhopper feeding,buy
+leafhopper_short,Bug-bitten,Brief leafhopper attack,farm
+visible_damage,Bug-bitten,Hopperburn damage,farm
+blister_blight,Fungal disease,Blister blight,farm
+leaf_spot,Fungal disease,Leaf spot,farm
+anthracnose,Fungal disease,Anthracnose,farm
+grey_blight,Fungal disease,Grey blight,farm

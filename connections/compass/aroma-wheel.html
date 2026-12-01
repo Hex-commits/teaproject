@@ -1,0 +1,698 @@
+<title>Tea Compass Aroma Wheel</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Four tea aroma notes, the compounds behind them and the levers that raise or lower them, each linked to its evidence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root {
+  --paper: #eef1ea;
+  --surface: #f8f9f5;
+  --ink: #18211b;
+  --ink-2: #4b574f;
+  --muted: #6f7a72;
+  --hair: #dce1d8;
+  --axis: #b9c1b5;
+  --raise: #2a8a6c;
+  --lower: #c55f1d;
+  --raise-fill: #237a5f;
+  --lower-fill: #b0531a;
+  --raise-soft: #b3d5c8;
+  --lower-soft: #ecc9b0;
+  --neutral: #e3e7df;
+  --on-strong: #ffffff;
+  --ring-1: #2d3a32;
+  --ring-1-text: #f3f5ef;
+  --ring-2: #dfe5db;
+  --watermark: #e1e6dc;
+  --font-display: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+  --font-ui: "Zen Kaku Gothic New", "Hiragino Sans", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0f1411;
+    --surface: #161c18;
+    --ink: #e7ece4;
+    --ink-2: #b6c0b7;
+    --muted: #8c978e;
+    --hair: #29322b;
+    --axis: #3d473f;
+    --raise: #0c9c82;
+    --lower: #d77939;
+    --raise-fill: #0c9c82;
+    --lower-fill: #d77939;
+    --raise-soft: #164a3e;
+    --lower-soft: #553a25;
+    --neutral: #222a24;
+    --on-strong: #0f1411;
+    --ring-1: #34443a;
+    --ring-1-text: #e7ece4;
+    --ring-2: #212a24;
+    --watermark: #1b221d;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1411;
+  --surface: #161c18;
+  --ink: #e7ece4;
+  --ink-2: #b6c0b7;
+  --muted: #8c978e;
+  --hair: #29322b;
+  --axis: #3d473f;
+  --raise: #0c9c82;
+  --lower: #d77939;
+  --raise-fill: #0c9c82;
+  --lower-fill: #d77939;
+  --raise-soft: #164a3e;
+  --lower-soft: #553a25;
+  --neutral: #222a24;
+  --on-strong: #0f1411;
+  --ring-1: #34443a;
+  --ring-1-text: #e7ece4;
+  --ring-2: #212a24;
+  --watermark: #1b221d;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 15.5px/1.55 var(--font-ui);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 56px;
+}
+a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: var(--axis); }
+a:hover { text-decoration-color: var(--ink); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.frame { max-width: 1120px; margin-inline: auto; display: grid; gap: 48px; }
+
+.mast { position: relative; display: grid; gap: 8px; padding-block: 6px 0; }
+.mast .mark { position: absolute; right: 0; top: -40px; font: 800 clamp(140px, 20vw, 230px)/1 var(--font-display); color: var(--watermark); pointer-events: none; user-select: none; z-index: 0; }
+.eyebrow { position: relative; margin: 0; font: 500 12px/1.3 var(--font-ui); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.eyebrow i { font-style: italic; letter-spacing: 0.04em; text-transform: none; }
+.eyebrow a { color: var(--muted); }
+h1 { position: relative; margin: 0; font: 800 clamp(46px, 7.4vw, 88px)/0.98 var(--font-display); letter-spacing: -0.01em; }
+h2 { margin: 0; font: 600 clamp(26px, 3vw, 32px)/1.15 var(--font-display); text-wrap: balance; }
+h3 { margin: 0; font: 700 11.5px/1.3 var(--font-ui); letter-spacing: 0.13em; text-transform: uppercase; color: var(--muted); }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+@media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+
+.wheel-wrap { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 12px 12px 16px; display: grid; gap: 12px; position: sticky; top: max(16px, env(safe-area-inset-top, 0px)); }
+@media (max-width: 860px) { .wheel-wrap { position: static; } }
+.wheel { display: block; width: 100%; height: auto; max-width: 660px; margin-inline: auto; touch-action: manipulation; }
+.seg { stroke: var(--surface); stroke-width: 2; cursor: pointer; transition: opacity 0.2s; }
+.seg:focus { outline: none; }
+.seg:hover, .seg:focus-visible { stroke: var(--ink); stroke-width: 2; }
+.seg.note { fill: var(--ring-1); }
+.seg.compound { fill: var(--ring-2); }
+.seg.up.strong { fill: var(--raise-fill); }
+.seg.up.mild { fill: var(--raise-soft); }
+.seg.down.strong { fill: var(--lower-fill); }
+.seg.down.mild { fill: var(--lower-soft); }
+.seg.flat { fill: url(#disputed); }
+.hatch-ground { fill: var(--neutral); }
+.hatch-line { stroke: var(--axis); stroke-width: 1.5; }
+.picking .seg.leaf:not(.on) { opacity: 0.28; }
+.seg.leaf.on { stroke: var(--ink); stroke-width: 2.5; }
+.lbl { pointer-events: none; fill: var(--ink); transition: opacity 0.2s; }
+.lbl.l1 { fill: var(--ring-1-text); font-family: var(--font-display); font-weight: 700; }
+.lbl.l2 { font-family: var(--font-ui); font-weight: 500; }
+.lbl.l3 { font-family: var(--font-ui); font-weight: 400; }
+.lbl.strong { fill: var(--on-strong); font-weight: 500; }
+.lbl.flat { fill: var(--ink-2); }
+.picking .lbl.l3:not(.on) { opacity: 0.35; }
+.centre circle { fill: var(--surface); }
+.centre.back { cursor: pointer; }
+.centre.back:hover circle { fill: var(--paper); }
+.centre:focus { outline: none; }
+.centre:focus-visible circle { stroke: var(--ink); stroke-width: 2; }
+.centre .name { fill: var(--ink); font-family: var(--font-display); font-weight: 700; }
+.centre .back-word { fill: var(--muted); font-family: var(--font-ui); font-weight: 500; letter-spacing: 0.14em; }
+@media (prefers-reduced-motion: reduce) { .seg, .lbl { transition: none; } }
+
+.key { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: 13px; color: var(--muted); }
+.key span { display: inline-flex; gap: 7px; align-items: center; }
+.sw { width: 14px; height: 10px; border-radius: 2px; background: var(--c); flex: none; }
+.sw.hatched { background: repeating-linear-gradient(45deg, var(--axis) 0 1.5px, var(--neutral) 1.5px 4.5px); }
+
+.panel { display: grid; gap: 22px; align-content: start; min-width: 0; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 13.5px; color: var(--muted); }
+.crumbs button { border: 0; background: none; padding: 2px 0; cursor: pointer; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--axis); text-underline-offset: 3px; }
+.crumbs button[aria-current] { text-decoration: none; color: var(--ink); font-weight: 700; cursor: default; }
+.overline { margin: 0 0 -14px; font: 500 12px/1.3 var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.sub { margin: -12px 0 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+.block { display: grid; gap: 10px; }
+.kick { display: flex; gap: 7px; align-items: center; }
+.mk { width: 10px; height: 10px; border-radius: 2px; background: var(--c); flex: none; }
+.mk.hatched { background: repeating-linear-gradient(45deg, var(--axis) 0 1.5px, var(--neutral) 1.5px 4.5px); }
+ul.rows { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+ul.rows > li { display: grid; gap: 4px; min-width: 0; }
+.row { width: calc(100% + 16px); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; text-align: left; border: 0; background: none; padding: 6px 8px; margin-inline: -8px; border-radius: 6px; cursor: pointer; }
+.row:hover { background: var(--paper); }
+.who { display: grid; gap: 1px; font-size: 14.5px; font-weight: 700; overflow-wrap: anywhere; }
+.who small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+.meta { display: inline-flex; gap: 8px; align-items: center; }
+.effect { display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 14.5px; }
+.effect .what { overflow-wrap: anywhere; }
+.net .effect { font-weight: 700; font-size: 15px; }
+.arrow { width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; justify-self: center; }
+.arrow.up { border-bottom: 11px solid var(--ink); }
+.arrow.down { border-top: 11px solid var(--ink); }
+.arrow.flat { width: 12px; height: 2px; border: 0; background: var(--ink-2); }
+.effect + .ev { padding-left: 26px; }
+.ev { display: grid; gap: 2px; min-width: 0; }
+.basis { margin: 0; font-size: 13px; line-height: 1.5; color: var(--ink-2); overflow-wrap: anywhere; }
+.src { margin: 0; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+.src a { color: var(--ink-2); }
+.src .tier { white-space: nowrap; }
+.tag { font-size: 11.5px; color: var(--muted); border: 1px solid var(--hair); border-radius: 999px; padding: 1px 7px; white-space: nowrap; }
+.dots { display: inline-flex; gap: 3px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--c); }
+.dots i.on { background: var(--c); }
+.links { margin: 0; padding-top: 14px; border-top: 1px solid var(--hair); display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; }
+
+.cards { display: grid; gap: 12px; }
+.card { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 14px 16px 16px; display: grid; gap: 12px; min-width: 0; }
+.card-head { display: grid; gap: 2px; text-align: left; border: 0; background: none; padding: 0; cursor: pointer; }
+.card-head .note-name { font: 600 22px/1.2 var(--font-display); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; }
+.card-head:hover .note-name { text-decoration-color: var(--axis); }
+.card-head .compounds { font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+.side { display: grid; gap: 6px; }
+.side .kick { margin: 0; font-size: 13px; font-weight: 700; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; gap: 7px; align-items: center; border: 1px solid var(--hair); background: var(--paper); border-radius: 999px; padding: 4px 11px; cursor: pointer; font-size: 13.5px; color: var(--ink-2); max-width: 100%; text-align: left; }
+.chip:hover { border-color: var(--axis); color: var(--ink); }
+
+footer { border-top: 1px solid var(--hair); padding-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 13.5px; color: var(--muted); }
+footer a { color: var(--ink-2); }
+</style>
+<div class="frame">
+  <header class="mast">
+    <span class="mark" aria-hidden="true">香</span>
+    <p class="eyebrow"><i>Camellia sinensis</i> · <a id="compass-link" href="#" target="_blank" rel="noopener">Tea Compass</a></p>
+    <h1>Aroma Wheel</h1>
+  </header>
+  <section class="layout" aria-label="Aroma wheel">
+    <div class="wheel-wrap">
+      <svg class="wheel" id="wheel" viewBox="-360 -360 720 720" role="group" aria-label="Aroma notes, their compounds and the levers that change them"></svg>
+      <div class="key">
+        <span><i class="sw" style="--c: var(--raise-fill)"></i>Raises, strong</span>
+        <span><i class="sw" style="--c: var(--raise-soft)"></i>Raises, mild</span>
+        <span><i class="sw" style="--c: var(--lower-fill)"></i>Lowers, strong</span>
+        <span><i class="sw" style="--c: var(--lower-soft)"></i>Lowers, mild</span>
+        <span><i class="sw hatched"></i>Studies disagree</span>
+      </div>
+    </div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+  </section>
+  <footer id="footer"></footer>
+</div>
+<script>
+const D = {"built":"2026-11-02","pages":{"report":"https://claude.ai/artifact/9Ztd24EMLAQdB2zT1FVZBA","map":"https://claude.ai/artifact/C192pV7fpcyX2M3U1CXPmh","compass":"https://claude.ai/artifact/NotmEC17Mos1ScWT3LHjM9","itma":"https://teamasters.org/itma-tea-aroma-wheel/"},"papers":39,"docs":{"aaqil2023":"https://doi.org/10.3390/foods12244467","bai2023":"https://doi.org/10.1016/j.fochx.2023.100681","bo2026-9y":"https://doi.org/10.3390/molecules31111937","cao2021-roast":"https://doi.org/10.1016/j.fochx.2021.100178","cheng2023":"https://doi.org/10.3390/ijms24031907","gao2021-fe":"https://doi.org/10.3390/molecules26144255","huang2025":"https://doi.org/10.3390/foods14101795","li2022":"https://doi.org/10.1016/j.fochx.2022.100289","li2026-rs":"https://doi.org/10.1016/j.fochx.2025.103389","lin2016-shake":"https://doi.org/10.1016/j.jfda.2016.01.011","liu2022-env":"https://doi.org/10.3390/horticulturae8020173","liu2024-md":"https://doi.org/10.3390/foods13213412","ma2024":"https://doi.org/10.1016/j.fochx.2023.101099","ma2025-aa":"https://doi.org/10.1016/j.crfs.2025.101038","niu2025":"https://doi.org/10.1016/j.fochms.2025.100314","ntezimana2021":"https://doi.org/10.3390/foods10112627","sanchez2020":"https://doi.org/10.1002/ffj.3571","scott2020":"https://doi.org/10.3389/fpls.2020.00636","sheibani2016":"https://doi.org/10.1002/fsn3.307","sun2022-rta":"https://doi.org/10.3390/foods11050684","wan2023":"https://doi.org/10.3390/foods12081568","wang2022-cw":"https://doi.org/10.3389/fnut.2022.1092048","wang2022-dancong":"https://doi.org/10.3390/metabo12111063","wang2022-hl":"https://doi.org/10.3390/foods11193016","wang2023-pe":"https://doi.org/10.1016/j.fochx.2023.101003","wu2022-wt":"https://doi.org/10.3390/foods11162502","wu2023-sw":"https://doi.org/10.3390/foods12122430","wu2025":"https://doi.org/10.3390/foods14183268","xu2025-raw":"https://doi.org/10.3390/foods14050829","yang2025-pf":"https://doi.org/10.3390/foods14040670","yin2022":"https://doi.org/10.3390/agronomy12051085","yin2022-xm":"https://doi.org/10.3390/foods11172682","zhang2025":"https://doi.org/10.3389/fpls.2025.1540659","zhao2020":"https://doi.org/10.3389/fpls.2019.01705","zheng2016":"https://doi.org/10.3389/fpls.2016.01858","zheng2022-wound":"https://doi.org/10.3389/fpls.2021.788469","zheng2025":"https://doi.org/10.3390/plants14152378","zheng2026-top":"https://doi.org/10.1016/j.crfs.2026.101371","zhou2025-wt":"https://doi.org/10.1016/j.fochx.2025.102846"},"notes":[{"id":"floral","name":"Floral","label":"Floral aroma","compounds":[{"id":"terpene_volatiles","name":"Terpene volatiles","label":"Terpene volatiles (floral / woody)","weight":{"i":"high positive","m":"","t":"A","s":"wang2022-dancong Table 2","b":"Linalool odour activity 1,900–3,200 ×; geraniol 18–23 ×; (E)-nerolidol 16–62 ×"},"paths":[{"lever":"altitude","i":"high positive","edge":{"i":"high positive","m":"","t":"A","s":"wang2022-dancong Table 1","b":"Linalool 422 → 701 µg/g (×1.66, log2 0.73), geraniol ×1.24; 110 m vs 730 m, oolong"}},{"lever":"leafhopper_short","i":"high positive","edge":{"i":"high positive","m":"","t":"A","s":"scott2020 Table 1","b":"Step jumps of +7.1 to +7.2 ln units (~1,000×, derived) above 0.25–0.7 insects/leaf"}},{"lever":"soil_ph","i":"low positive","edge":{"i":"low positive","m":"?","t":"C","s":"zhang2025 Discussion citing Wang 2023","b":"Aroma characteristics decline as soil pH falls (claim)"}},{"lever":"tossing","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"lin2016-shake Fig 5; zheng2022-wound Fig 1C","b":"Floral alcohols (geraniol, linalool and oxides) above the fresh-leaf level at the end of tossing; ocimene, (E)-nerolidol and α-farnesene burst ~40 min after each wounding"}},{"lever":"sun_withering","i":"low positive","edge":{"i":"low positive","m":"","t":"A","s":"wu2022-wt Table 1","b":"White tea, sun vs indoor withering: linalool 9.5 → 11.1, geraniol 30.0 → 35.3 (+17–18 %); flavour-dilution factor ×4; panel: more floral"}},{"lever":"drought","i":"none","edge":{"i":"low negative","m":"±","t":"A","s":"liu2024-md Table 1; liu2022-env §3.2 vs wu2025 §3.2.3","b":"Mild field drought (20 d without irrigation, soil water 55 %): linalool OAV −50 % (Fuding Dabai) and −5 % (Wuniuzao), geraniol −3 % and −24 %, sesquiterpenes down, linalool oxides up (liu2024-md, fresh leaves). Review: terpene synthases down, volatile terpenes ↓ (liu2022-env). Review claim: linalool, geraniol ↑ (wu2025); Cao 2007 (via ahmed2019): most aroma compounds at 54 % field capacity"}},{"lever":"chilling","i":"none","edge":{"i":"none","m":"±","t":"C","s":"zheng2016 §Results vs cheng2023 Introduction","b":"Terpene-synthase genes up under cold (zheng2016) vs claim that leaf aroma compounds fall at low temperature (cheng2023 citing ref 8)"}},{"lever":"withering","i":"none","edge":{"i":"low positive","m":"±","t":"A","s":"ntezimana2021 Table 3; wu2023-sw Table 1","b":"∩: linalool 2.20 → 3.55 µg/g at 10 h (+61 %), then 2.53 at 12 h; sun-withered black tea best at 66–69 % moisture. Quality scores also ∩ (81.3 → 86.9 → 84.6)"}},{"lever":"autumn","i":"low negative","edge":{"i":"low negative","m":"","t":"A","s":"yin2022 Table 2; huang2025 Table 3","b":"Geraniol −57 % (yin2022) and halved (huang2025); (Z)-jasmone ×0.13–0.24; linalool unchanged in both"}},{"lever":"summer","i":"low negative","edge":{"i":"low negative","m":"~","t":"B","s":"wang2022-hl Table 2","b":"Geraniol not detected in summer (0.43 % in spring), phenethyl alcohol 6.9 → 1.3 %, β-ionone lowest; relative peak areas only. Summer aroma scored lowest"}},{"lever":"roasting","i":"low negative","edge":{"i":"low negative","m":"~","t":"B","s":"cao2021-roast Fig S1; sheibani2016 Table 1","b":"Unchanged at 105 °C; at 130 °C (E)-nerolidol falls sharply and α-farnesene disappears; 120 °C for 6 h cut nerolidol and geraniol"}},{"lever":"leaf_age","i":"low negative","edge":{"i":"low negative","m":"?","t":"C","s":"wu2025 §3.2.5","b":"Review claim (monoterpenes)"}},{"lever":"coarse_plucking","i":"low negative","edge":{"i":"low negative","m":"","t":"C","s":"aaqil2023 Table 2","b":"Floral Group II volatiles (linalool, geraniol) 6.94 → 5.06 (−27 %) from bud + 2 to bud + 4 leaves"}},{"lever":"leaf_spot","i":"high negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 6B","b":"Linalool 6.96 → 3.82 µg/g, −45 % (log2 −0.87)"}},{"lever":"fixing","i":"high negative","edge":{"i":"high negative","m":"","t":"A","s":"yin2022-xm Table 1","b":"Linalool 39,634 → 4,265 µg/L (−89 %), β-ocimene −95 %, (E)-nerolidol −40 % in the fixing step (200 °C, 120 s)"}},{"lever":"aging_raw","i":"high negative","edge":{"i":"high negative","m":"","t":"A","s":"zhou2025-wt Table 1; xu2025-raw Table S4; ma2025-aa Fig 1B","b":"Linalool 676 → 255 µg/kg (−62 %, 6-yr white tea); linalool OAV 41,900 → 26,100–29,100 (raw pu-erh); floral QDA down (P < 0.01)"}}]},{"id":"total_volatiles","name":"Total volatiles","label":"Total volatiles (overall aroma load)","weight":{"i":"low positive","m":"?","t":"D","s":"inference from wan2023","b":"Less total volatile load = weaker overall aroma; no odour-activity data for the lost compounds"},"paths":[{"lever":"tea_bag","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"sanchez2020 Fig 1","b":"Broken leaves release aroma faster than full leaves, mainly in the first minutes"}},{"lever":"brew_temperature","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"sanchez2020 Fig 1; zheng2026-top Fig 3","b":"60 → 80 °C: faster and higher aroma extraction (black tea headspace); 85 °C gave the richest aroma of the temperatures tested (green tea)"}},{"lever":"steep_time","i":"none","edge":{"i":"none","m":"±","t":"B","s":"sun2022-rta Fig 1","b":"∩ above the cup: headspace volatiles rise from 1 to 3 min and fall by 5 min, while volatiles in the infusion keep rising; 2–3 min gives the most aroma"}},{"lever":"water_alkalinity","i":"none","edge":{"i":"none","m":"±","t":"B","s":"bai2023 Fig 6C","b":"∩: aroma lowest at pH 4.5 (121.9 mg/L), rising to a maximum at pH 6.5, lower again at 7.5"}},{"lever":"water_iron","i":"none","edge":{"i":"none","m":"±","t":"B","s":"bai2023 Fig 6A","b":"∩: Fe3+ 0.1 mg/L gave the most aroma; 0.2–0.4 mg/L progressively less; more kinds of volatiles with Fe"}},{"lever":"water_minerals","i":"none","edge":{"i":"none","m":"±","t":"A","s":"bai2023 Fig 5–6; ma2024 Fig 4B; sanchez2020","b":"∩: Ca up to 30 mg/L raised aroma 192.7 → 297.5 mg/L (+54 %), above it fell; very mineral water lowest (32 vs 87 mg/L); moderate waters best, pure water −32 %; hardness had the smallest effect of all brewing factors (sanchez2020)"}},{"lever":"autumn","i":"none","edge":{"i":"none","m":"±","t":"B","s":"huang2025 Fig 3 vs zheng2025 §2.4; wang2022-hl","b":"−25 to −31 % in autumn white tea (huang2025) but higher in autumn Tieguanyin (266 products, zheng2025) and more alcohols in autumn Laoshan green tea (wang2022-hl)"}},{"lever":"blister_blight","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 5B","b":"79.3 → 46.3 µg/g, −42 % (log2 −0.78); 20 new trace compounds, all < 1 µg/g"}},{"lever":"leaf_spot","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 5B","b":"79.3 → 29.3 µg/g, −63 % (log2 −1.44)"}},{"lever":"fixing","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"yin2022-xm Table 1","b":"Xinyang Maojian: 163,857 → 38,960 µg/L across the fixing step (−76 %, derived); green tea keeps 27 % of the shoot's volatiles overall"}}]},{"id":"farnesene","name":"α-farnesene","label":"α-farnesene","weight":{"i":"low positive","m":"?","t":"C","s":"scott2020 Table 1","b":"Woody / sweet / floral descriptor; no odour-activity data"},"paths":[{"lever":"leafhopper_short","i":"low positive","edge":{"i":"high positive","m":"","t":"A","s":"scott2020 Table 1","b":"+7.2 ln units at 0.31 insects/leaf"}},{"lever":"tossing","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"zheng2022-wound Fig 1C","b":"α-Farnesene rises sharply ~40 min after wounding (turnover), with indole, ocimene and (E)-nerolidol"}},{"lever":"roasting","i":"low negative","edge":{"i":"high negative","m":"~","t":"B","s":"cao2021-roast Fig S1","b":"α-Farnesene undetectable after 1 h at 130 °C (unchanged at 105 °C)"}}]},{"id":"bound_aroma","name":"Bound aroma precursors","label":"Bound aroma precursors (glycosides)","weight":{"i":"low positive","m":"?","t":"C","s":"niu2025 §3.3; zhao2020","b":"Glycoside-bound linalool/benzyl alcohol, released during processing; size depends on processing"},"paths":[{"lever":"leafhopper_long","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"zhao2020 Fig 2","b":"Up; size only in heatmap"}},{"lever":"shade","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"niu2025 §3.3","b":"Sig. (metabolomics)"}}]}]},{"id":"honey","name":"Honey","label":"Honey / fruity note","compounds":[{"id":"hotrienol","name":"Hotrienol","label":"Hotrienol (formed in processing)","weight":{"i":"high positive","m":"","t":"A","s":"wang2022-dancong Table 2","b":"Odour activity 10–24 ×; the honey note"},"paths":[{"lever":"altitude","i":"high positive","edge":{"i":"high positive","m":"","t":"A","s":"wang2022-dancong Table 1","b":"Hotrienol 1,100 → 2,664 µg/g (×2.42, log2 1.28); 110 m vs 730 m"}},{"lever":"autumn","i":"none","edge":{"i":"none","m":"±","t":"B","s":"zheng2025 Fig 1C vs wang2022-hl Table 2","b":"Higher in spring Tieguanyin (zheng2025) but ×11 in autumn Laoshan green tea (relative %, wang2022-hl)"}}]},{"id":"diendiol","name":"Diendiol I","label":"Diendiol I","weight":{"i":"low positive","m":"?","t":"C","s":"scott2020 Discussion","b":"Precursor that becomes hotrienol during processing"},"paths":[{"lever":"leafhopper_short","i":"low positive","edge":{"i":"high positive","m":"","t":"A","s":"scott2020 Table 1","b":"Slope 3.67 ln units per insect/leaf (~39×)"}}]}]},{"id":"grassy","name":"Grassy","label":"Grassy / fresh-green aroma","compounds":[{"id":"glv","name":"Green-leaf volatiles","label":"Green-leaf volatiles (grassy)","weight":{"i":"high positive","m":"","t":"B","s":"li2022 Table 2","b":"Leaf alcohol among the 'clean fragrance' odorants (high dilution factor)"},"paths":[{"lever":"visible_damage","i":"low positive","edge":{"i":"low positive","m":"","t":"A","s":"scott2020 Table 2","b":"Explains 7.7 % of volatile variation (r ≈ 0.28), p = 0.076"}},{"lever":"leaf_age","i":"low positive","edge":{"i":"low positive","m":"?","t":"C","s":"wu2025 §3.2.5","b":"Review claim (fatty-acid-derived volatiles)"}},{"lever":"coarse_plucking","i":"low positive","edge":{"i":"low positive","m":"","t":"C","s":"aaqil2023 Table 2","b":"Grassy Group I volatiles 4.63 → 5.23 (+13 %); flavour index 1.50 → 0.97"}},{"lever":"drought","i":"none","edge":{"i":"low negative","m":"±","t":"A","s":"liu2024-md Table 1 vs liu2022-env §3.2","b":"Mild field drought: (Z)-3-hexenol OAV 1.7 → not detected (Fuding Dabai), (Z)-3-hexenyl acetate 1.6 → 0.25 (Wuniuzao); green and grassy notes weaker, only 2-hexenal higher (liu2024-md, fresh leaves). Review: LOX, HPL, ADH up; green-leaf and benzenoid volatiles ↑ (liu2022-env)"}},{"lever":"water_iron","i":"low negative","edge":{"i":"low negative","m":"","t":"A","s":"gao2021-fe Table 5; bai2023 & ma2024 citing Gao 2021","b":"4 µM Fe²⁺ (0.22 mg/L) during 40 min at 100 °C vs heat alone: (Z)-3-hexenyl hexanoate and butanoate −38 %, trans-3-hexenol −18 %; 11 mostly green volatiles fell further"}},{"lever":"blister_blight","i":"high negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 6B","b":"(Z)-3-hexenyl acetate 11.3 → 3.22 µg/g, −72 % (log2 −1.81)"}}]},{"id":"total_volatiles","name":"Total volatiles","label":"Total volatiles (overall aroma load)","weight":{"i":"low positive","m":"?","t":"D","s":"inference from wan2023","b":"The largest single loss in blister blight was (Z)-3-hexenyl acetate, a green-leaf note"},"paths":[{"lever":"tea_bag","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"sanchez2020 Fig 1","b":"Broken leaves release aroma faster than full leaves, mainly in the first minutes"}},{"lever":"brew_temperature","i":"low positive","edge":{"i":"low positive","m":"~","t":"B","s":"sanchez2020 Fig 1; zheng2026-top Fig 3","b":"60 → 80 °C: faster and higher aroma extraction (black tea headspace); 85 °C gave the richest aroma of the temperatures tested (green tea)"}},{"lever":"steep_time","i":"none","edge":{"i":"none","m":"±","t":"B","s":"sun2022-rta Fig 1","b":"∩ above the cup: headspace volatiles rise from 1 to 3 min and fall by 5 min, while volatiles in the infusion keep rising; 2–3 min gives the most aroma"}},{"lever":"water_alkalinity","i":"none","edge":{"i":"none","m":"±","t":"B","s":"bai2023 Fig 6C","b":"∩: aroma lowest at pH 4.5 (121.9 mg/L), rising to a maximum at pH 6.5, lower again at 7.5"}},{"lever":"water_iron","i":"none","edge":{"i":"none","m":"±","t":"B","s":"bai2023 Fig 6A","b":"∩: Fe3+ 0.1 mg/L gave the most aroma; 0.2–0.4 mg/L progressively less; more kinds of volatiles with Fe"}},{"lever":"water_minerals","i":"none","edge":{"i":"none","m":"±","t":"A","s":"bai2023 Fig 5–6; ma2024 Fig 4B; sanchez2020","b":"∩: Ca up to 30 mg/L raised aroma 192.7 → 297.5 mg/L (+54 %), above it fell; very mineral water lowest (32 vs 87 mg/L); moderate waters best, pure water −32 %; hardness had the smallest effect of all brewing factors (sanchez2020)"}},{"lever":"autumn","i":"none","edge":{"i":"none","m":"±","t":"B","s":"huang2025 Fig 3 vs zheng2025 §2.4; wang2022-hl","b":"−25 to −31 % in autumn white tea (huang2025) but higher in autumn Tieguanyin (266 products, zheng2025) and more alcohols in autumn Laoshan green tea (wang2022-hl)"}},{"lever":"blister_blight","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 5B","b":"79.3 → 46.3 µg/g, −42 % (log2 −0.78); 20 new trace compounds, all < 1 µg/g"}},{"lever":"leaf_spot","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"wan2023 Fig 5B","b":"79.3 → 29.3 µg/g, −63 % (log2 −1.44)"}},{"lever":"fixing","i":"low negative","edge":{"i":"high negative","m":"","t":"A","s":"yin2022-xm Table 1","b":"Xinyang Maojian: 163,857 → 38,960 µg/L across the fixing step (−76 %, derived); green tea keeps 27 % of the shoot's volatiles overall"}}]}]},{"id":"aged_note","name":"Aged","label":"Aged / woody / stale aroma","compounds":[{"id":"aged_aroma","name":"Aged / woody / stale aroma","label":"Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)","weight":{"i":"high positive","m":"","t":"D","s":"definition","b":"Same thing"},"paths":[{"lever":"pile_fermentation","i":"high positive","edge":{"i":"high positive","m":"","t":"B","s":"yang2025-pf Fig 1A; wang2023-pe Fig 1A","b":"Clean fragrance → musty (10–30 days) → sweet, aged, mellow (50–60 days); fresh → 'stale' aroma (panels)"}},{"lever":"aging_raw","i":"high positive","edge":{"i":"high positive","m":"","t":"A","s":"ma2025-aa Fig 1B & 5F; wang2022-cw Fig 2C; xu2025-raw Table 2","b":"Woody, herbal, smoky QDA up (P < 0.01); 18 compounds recombined into the aged note; compressed white tea stale after 3 yr"}},{"lever":"aging_ripe","i":"low positive","edge":{"i":"low positive","m":"","t":"B","s":"bo2026-9y Table 3; li2026-rs Table 1","b":"1,2,3-trimethoxybenzene ROAV 11.6 → 15.8; cedrol (woody) rises; stale aroma 'purifies'"}}]}]}],"levers":{"altitude":{"category":"Altitude","setting":"High-mountain garden","where":"buy","notes":{"floral":{"i":"high positive","m":"","x":false},"honey":{"i":"high positive","m":"","x":false}}},"leafhopper_short":{"category":"Bug-bitten","setting":"Brief leafhopper attack","where":"farm","notes":{"floral":{"i":"high positive","m":"?","x":false},"honey":{"i":"low positive","m":"?","x":false}}},"soil_ph":{"category":"Soil and fertiliser","setting":"Less acidic soil","where":"farm","notes":{"floral":{"i":"low positive","m":"?","x":false}}},"tossing":{"category":"Withering and oxidation","setting":"Tossing (oolong)","where":"buy","notes":{"floral":{"i":"low positive","m":"?","x":false}}},"sun_withering":{"category":"Withering and oxidation","setting":"Withering in the sun","where":"buy","notes":{"floral":{"i":"low positive","m":"","x":false}}},"drought":{"category":"Rain and humidity","setting":"Drought","where":"farm","notes":{"floral":{"i":"none","m":"±","x":false},"grassy":{"i":"none","m":"±","x":false}}},"chilling":{"category":"Temperature","setting":"Cold spells","where":"farm","notes":{"floral":{"i":"none","m":"±","x":false}}},"withering":{"category":"Withering and oxidation","setting":"Longer withering","where":"buy","notes":{"floral":{"i":"none","m":"±","x":false}}},"autumn":{"category":"Harvest season","setting":"Autumn","where":"buy","notes":{"floral":{"i":"low negative","m":"±","x":false},"honey":{"i":"none","m":"±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},"summer":{"category":"Harvest season","setting":"Summer","where":"buy","notes":{"floral":{"i":"low negative","m":"~","x":false}}},"roasting":{"category":"Heating","setting":"Roasting (oolong)","where":"buy","notes":{"floral":{"i":"low negative","m":"?","x":false}}},"leaf_age":{"category":"Leaf position","setting":"Lower, older leaves","where":"buy","notes":{"floral":{"i":"low negative","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false}}},"coarse_plucking":{"category":"Leaf position","setting":"More leaves per bud","where":"buy","notes":{"floral":{"i":"low negative","m":"","x":false},"grassy":{"i":"low positive","m":"","x":false}}},"leaf_spot":{"category":"Fungal disease","setting":"Leaf spot","where":"farm","notes":{"floral":{"i":"high negative","m":"?","x":false},"grassy":{"i":"low negative","m":"?","x":false}}},"fixing":{"category":"Heating","setting":"Fixing (kill-green)","where":"buy","notes":{"floral":{"i":"high negative","m":"?","x":false},"grassy":{"i":"low negative","m":"?","x":false}}},"aging_raw":{"category":"Storage and ageing","setting":"Aged raw pu-erh or white tea","where":"buy","notes":{"floral":{"i":"high negative","m":"","x":false},"aged_note":{"i":"high positive","m":"","x":false}}},"tea_bag":{"category":"Brew strength","setting":"Tea bag (broken leaf)","where":"brew","notes":{"floral":{"i":"low positive","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false}}},"brew_temperature":{"category":"Brewing temperature","setting":"Hotter water","where":"brew","notes":{"floral":{"i":"low positive","m":"?","x":false},"grassy":{"i":"low positive","m":"?","x":false}}},"steep_time":{"category":"Brew strength","setting":"Longer steep","where":"brew","notes":{"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},"water_alkalinity":{"category":"Brewing water","setting":"Alkaline","where":"brew","notes":{"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},"water_iron":{"category":"Brewing water","setting":"Contains iron","where":"brew","notes":{"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"low negative","m":"±","x":false}}},"water_minerals":{"category":"Brewing water","setting":"Hard, mineral-rich","where":"brew","notes":{"floral":{"i":"none","m":"?±","x":false},"grassy":{"i":"none","m":"?±","x":false}}},"blister_blight":{"category":"Fungal disease","setting":"Blister blight","where":"farm","notes":{"floral":{"i":"low negative","m":"?","x":false},"grassy":{"i":"high negative","m":"?","x":false}}},"leafhopper_long":{"category":"Bug-bitten","setting":"Weeks of leafhopper feeding","where":"buy","notes":{"floral":{"i":"low positive","m":"?","x":false}}},"shade":{"category":"Sun and shade","setting":"Shade-grown","where":"buy","notes":{"floral":{"i":"low positive","m":"?","x":false}}},"visible_damage":{"category":"Bug-bitten","setting":"Hopperburn damage","where":"farm","notes":{"grassy":{"i":"low positive","m":"","x":false}}},"pile_fermentation":{"category":"Microbial fermentation","setting":"Pile fermentation (ripe pu-erh)","where":"buy","notes":{"aged_note":{"i":"high positive","m":"","x":false}}},"aging_ripe":{"category":"Storage and ageing","setting":"Aged ripe pu-erh or dark tea","where":"buy","notes":{"aged_note":{"i":"low positive","m":"","x":false}}}}};
+const TAU = Math.PI * 2;
+const WHERE = {brew: "When you brew", buy: "When you choose a tea", farm: "In the garden"};
+const PHRASE = {
+  floral: ["More floral", "Less floral"], honey: ["More honey notes", "Fewer honey notes"],
+  grassy: ["Fresher green aroma", "Less green aroma"], aged_note: ["More aged, woody notes", "Fewer aged notes"],
+};
+const RADII = {3: [[74, 146], [146, 218], [218, 352]], 2: [[74, 196], [196, 352]], 1: [[96, 352]]};
+const MIN_NOTE_SHARE = 6;
+const FAMILY = {
+  display: '"Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif',
+  ui: '"Zen Kaku Gothic New", "Hiragino Sans", "Segoe UI", system-ui, sans-serif',
+};
+const LABEL_FONT = {1: [700, 16, "display"], 2: [500, 12, "ui"], 3: [400, 11.5, "ui"]};
+const KEY_PATTERN = /\b[a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?\b/g;
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+const dir = i => i.endsWith("positive") ? 1 : i.endsWith("negative") ? -1 : 0;
+const strong = i => i.startsWith("high");
+const disputed = m => (m || "").includes("±");
+const unsure = m => /[?±]/.test(m || "");
+const slug = id => id.replaceAll("_", "-");
+const colourOf = i => dir(i) > 0 ? "var(--raise)" : dir(i) < 0 ? "var(--lower)" : "var(--muted)";
+const glyph = (i, m) => dir(i) ? (dir(i) > 0 ? "↑" : "↓").repeat(strong(i) ? 2 : 1) : disputed(m) ? "±" : "0";
+const phrase = (noteId, i, m) => dir(i) ? PHRASE[noteId][dir(i) > 0 ? 0 : 1] : disputed(m) ? "Studies disagree" : "No clear effect";
+const point = (a, r) => [r * Math.sin(a), -r * Math.cos(a)];
+const pair = ([x, y]) => `${x.toFixed(2)},${y.toFixed(2)}`;
+const visible = g => g.a1 - g.a0 > 1e-4 && g.r1 - g.r0 > 0.5;
+
+const ROOT = {key: "", depth: 0, name: "Aroma", parent: null, children: []};
+const NODES = [];
+const BY_KEY = new Map([["", ROOT]]);
+for (const note of D.notes) {
+  const noteNode = {key: slug(note.id), depth: 1, parent: ROOT, note, name: note.name, children: []};
+  for (const compound of note.compounds) {
+    const compoundNode = {key: `${noteNode.key}--${slug(compound.id)}`, depth: 2, parent: noteNode, note, compound, name: compound.name, children: []};
+    for (const path of compound.paths) {
+      const lever = D.levers[path.lever];
+      compoundNode.children.push({key: `${compoundNode.key}--${slug(path.lever)}`, depth: 3, parent: compoundNode, note, compound, path, lever,
+        name: lever.setting, marker: path.edge.m + compound.weight.m, children: []});
+    }
+    noteNode.children.push(compoundNode);
+  }
+  ROOT.children.push(noteNode);
+}
+(function index(node) {
+  for (const child of node.children) { NODES.push(child); BY_KEY.set(child.key, child); index(child); }
+})(ROOT);
+
+/** Number of outer slices under a node. */
+function leafCount(node) {
+  return node.depth === 3 ? 1 : node.children.reduce((sum, child) => sum + leafCount(child), 0);
+}
+
+/** Give every node its share of the full circle, with a floor for notes that have few slices. */
+function layout() {
+  const shares = ROOT.children.map(note => Math.max(leafCount(note), MIN_NOTE_SHARE));
+  const total = shares.reduce((a, b) => a + b, 0);
+  let at = 0;
+  ROOT.children.forEach((note, index) => {
+    const perLeaf = shares[index] / total / leafCount(note);
+    note.b0 = at;
+    for (const compound of note.children) {
+      compound.b0 = at;
+      for (const leaf of compound.children) { leaf.b0 = at; at += perLeaf; leaf.b1 = at; }
+      compound.b1 = at;
+    }
+    note.b1 = at;
+  });
+  ROOT.b0 = 0;
+  ROOT.b1 = 1;
+}
+
+/** Angles and radii of every node when the wheel is opened on the given node. */
+function targets(focus) {
+  const radii = RADII[3 - focus.depth];
+  const span = focus.b1 - focus.b0;
+  const angle = b => Math.min(1, Math.max(0, (b - focus.b0) / span)) * TAU;
+  const out = new Map([["", {r: radii[0][0]}]]);
+  for (const node of NODES) {
+    const ring = node.depth > focus.depth ? radii[node.depth - focus.depth - 1] : [radii[0][0], radii[0][0]];
+    out.set(node.key, {a0: angle(node.b0), a1: angle(node.b1), r0: ring[0], r1: ring[1]});
+  }
+  return out;
+}
+
+/** SVG path of a ring segment, drawn in two halves so a full circle also works. */
+function arcPath({a0, a1, r0, r1}) {
+  const am = (a0 + a1) / 2;
+  return `M${pair(point(a0, r1))}A${r1},${r1} 0 0 1 ${pair(point(am, r1))}A${r1},${r1} 0 0 1 ${pair(point(a1, r1))}`
+    + `L${pair(point(a1, r0))}A${r0},${r0} 0 0 0 ${pair(point(am, r0))}A${r0},${r0} 0 0 0 ${pair(point(a0, r0))}Z`;
+}
+
+/** CSS classes of a slice: its ring, and for outer slices the direction and strength of the effect. */
+function tone(node) {
+  if (node.depth === 1) return "note";
+  if (node.depth === 2) return "compound";
+  const d = dir(node.path.i);
+  return `leaf ${d > 0 ? "up" : d < 0 ? "down" : "flat"} ${d && strong(node.path.i) ? "strong" : "mild"}`;
+}
+
+/** Hover text of a slice. */
+function titleOf(node) {
+  if (node.depth === 1) return node.note.label;
+  if (node.depth === 2) return node.compound.label;
+  return `${node.lever.category} · ${node.lever.setting}\n${glyph(node.path.i, node.marker)} ${node.note.name} via ${node.compound.name}`;
+}
+
+/** Screen-reader name of a slice. */
+function ariaOf(node) {
+  if (node.depth < 3) return node.depth === 1 ? node.note.label : node.compound.label;
+  return `${node.lever.category}: ${node.lever.setting}. ${phrase(node.note.id, node.path.i, node.marker)} via ${node.compound.name}`;
+}
+
+const svg = document.getElementById("wheel");
+const panel = document.getElementById("panel");
+svg.innerHTML = `<defs><pattern id="disputed" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">`
+  + `<rect class="hatch-ground" width="6" height="6"></rect><line class="hatch-line" x1="0" y1="0" x2="0" y2="6"></line></pattern><g id="curves"></g></defs>`
+  + `<g class="arcs">${NODES.map(node => `<path data-k="${node.key}" class="seg ${tone(node)}" role="button" tabindex="0" aria-label="${esc(ariaOf(node))}"><title>${esc(titleOf(node))}</title></path>`).join("")}</g>`
+  + `<g class="labels" aria-hidden="true"></g>`
+  + `<g class="centre"><circle r="74"></circle><g class="centre-text" aria-hidden="true"></g></g>`;
+const PATH = new Map([...svg.querySelectorAll("[data-k]")].map(el => [el.dataset.k, el]));
+const labelsGroup = svg.querySelector(".labels");
+const curvesGroup = svg.querySelector("#curves");
+const centre = svg.querySelector(".centre");
+const centreText = svg.querySelector(".centre-text");
+const measure = document.createElement("canvas").getContext("2d");
+const state = {focus: ROOT, lever: null, geometry: null, animation: 0, moving: false};
+
+/** Width of a text in a canvas font. */
+function widthOf(text, font) {
+  measure.font = font;
+  return measure.measureText(text).width;
+}
+
+/** The text cut with an ellipsis to fit the room, or nothing when too little is left. */
+function fit(text, font, room) {
+  if (room <= 0) return "";
+  if (widthOf(text, font) <= room) return text;
+  let cut = text.length;
+  while (cut > 2 && widthOf(text.slice(0, cut).trimEnd() + "…", font) > room) cut--;
+  return cut > 2 ? text.slice(0, cut).trimEnd() + "…" : "";
+}
+
+/** Draw every slice at the current geometry. */
+function draw() {
+  for (const node of NODES) {
+    const g = state.geometry.get(node.key);
+    const el = PATH.get(node.key);
+    const shown = visible(g);
+    el.toggleAttribute("hidden", !shown);
+    el.setAttribute("tabindex", shown ? "0" : "-1");
+    if (shown) el.setAttribute("d", arcPath(g));
+  }
+  centre.querySelector("circle").setAttribute("r", state.geometry.get("").r.toFixed(2));
+}
+
+/** Text shown on a slice. */
+function labelText(node) {
+  return node.depth === 3 ? `${glyph(node.path.i, node.marker)} ${node.lever.setting}` : node.name;
+}
+
+/** Ratio of rendered pixels to wheel units, kept within a readable range. */
+function wheelScale() {
+  const width = svg.getBoundingClientRect().width || 720;
+  return Math.min(1.25, Math.max(0.45, width / 720));
+}
+
+/** Label every visible slice: along the arc where the name fits, otherwise along the radius, cut to fit. */
+function drawLabels() {
+  const scale = wheelScale();
+  let curves = "", labels = "";
+  for (const node of NODES) {
+    const g = state.geometry.get(node.key);
+    if (!visible(g)) continue;
+    const [weight, px, face] = LABEL_FONT[node.depth];
+    const size = px / scale;
+    const font = `${weight} ${size}px ${FAMILY[face]}`;
+    const text = labelText(node);
+    const ring = g.r1 - g.r0, mid = (g.r0 + g.r1) / 2, sweep = g.a1 - g.a0, am = (g.a0 + g.a1) / 2;
+    const leafState = node.depth === 3 ? ` ${tone(node).split(" ").slice(1).join(" ")}${node.path.lever === state.lever ? " on" : ""}` : "";
+    const cls = `lbl l${node.depth}${leafState}`;
+    if (node.depth < 3 && ring >= size * 1.6 && widthOf(text, font) <= Math.min(sweep, TAU * 0.95) * mid - 14) {
+      const lower = am > Math.PI / 2 && am < Math.PI * 1.5;
+      const half = Math.min(sweep / 2, Math.PI * 0.95);
+      const r = lower ? mid + size * 0.34 : mid - size * 0.34;
+      const from = point(lower ? am + half : am - half, r), to = point(lower ? am - half : am + half, r);
+      const id = `curve-${node.key}`;
+      curves += `<path id="${id}" d="M${pair(from)}A${r.toFixed(2)},${r.toFixed(2)} 0 ${half * 2 > Math.PI ? 1 : 0} ${lower ? 0 : 1} ${pair(to)}"></path>`;
+      labels += `<text class="${cls}" font-size="${size.toFixed(2)}"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${esc(text)}</textPath></text>`;
+      continue;
+    }
+    const leaf = node.depth === 3;
+    const anchorRadius = leaf ? g.r0 + 8 : mid;
+    if (sweep * anchorRadius < size * 1.05) continue;
+    const shown = fit(text, font, ring - (leaf ? 16 : 10));
+    if (!shown) continue;
+    const right = am < Math.PI;
+    const deg = am * 180 / Math.PI;
+    const [x, y] = point(am, anchorRadius);
+    labels += `<text class="${cls}" font-size="${size.toFixed(2)}" transform="translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${(right ? deg - 90 : deg + 90).toFixed(2)})"`
+      + ` text-anchor="${leaf ? (right ? "start" : "end") : "middle"}" dy="0.35em">${esc(shown)}</text>`;
+  }
+  curvesGroup.innerHTML = curves;
+  labelsGroup.innerHTML = labels;
+  drawCentre(scale);
+}
+
+/** The centre: the name of the open level and, below a note or compound, a way back out. */
+function drawCentre(scale) {
+  const r = state.geometry.get("").r;
+  const size = Math.min(19, 17 / scale);
+  const font = `700 ${size}px ${FAMILY.display}`;
+  const room = r * 1.62;
+  const words = state.focus.name.split(/\s+/);
+  const lines = [];
+  for (const word of words) {
+    const last = lines[lines.length - 1];
+    if (last && widthOf(`${last} ${word}`, font) <= room) lines[lines.length - 1] = `${last} ${word}`;
+    else lines.push(word);
+  }
+  const shown = lines.slice(0, 3).map((line, i, all) => fit(i === all.length - 1 && lines.length > 3 ? line + "…" : line, font, room));
+  const back = state.focus.parent ? 1 : 0;
+  const backSize = Math.min(11, 10 / scale);
+  const lineHeight = size * 1.15;
+  const height = shown.length * lineHeight + back * (backSize * 1.9);
+  let y = -height / 2 + lineHeight / 2;
+  let out = "";
+  for (const line of shown) {
+    out += `<text class="name" font-size="${size.toFixed(2)}" text-anchor="middle" dy="0.35em" y="${y.toFixed(2)}">${esc(line)}</text>`;
+    y += lineHeight;
+  }
+  if (back) out += `<text class="back-word" font-size="${backSize.toFixed(2)}" text-anchor="middle" dy="0.35em" y="${(y + backSize * 0.5).toFixed(2)}">BACK</text>`;
+  centreText.innerHTML = out;
+  centre.classList.toggle("back", !!back);
+  if (back) {
+    centre.setAttribute("role", "button");
+    centre.setAttribute("tabindex", "0");
+    centre.setAttribute("aria-label", `Back to ${state.focus.parent.depth ? state.focus.parent.name : "all notes"}`);
+  } else {
+    centre.removeAttribute("role");
+    centre.removeAttribute("tabindex");
+    centre.removeAttribute("aria-label");
+  }
+}
+
+/** Open the wheel on a node, turning the rings into place unless motion is reduced. */
+function go(focus, animate) {
+  const from = state.geometry;
+  const to = targets(focus);
+  state.focus = focus;
+  const token = ++state.animation;
+  if (!animate || !from || reducedMotion.matches) {
+    state.moving = false;
+    state.geometry = to;
+    draw();
+    drawLabels();
+    return;
+  }
+  state.moving = true;
+  labelsGroup.innerHTML = "";
+  centreText.innerHTML = "";
+  const start = performance.now(), duration = 560;
+  const ease = t => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  const mix = (a, b, t) => a + (b - a) * t;
+  const frame = now => {
+    if (token !== state.animation) return;
+    const t = ease(Math.min(1, (now - start) / duration));
+    const geometry = new Map();
+    for (const [key, end] of to) {
+      const begin = from.get(key);
+      geometry.set(key, key === "" ? {r: mix(begin.r, end.r, t)}
+        : {a0: mix(begin.a0, end.a0, t), a1: mix(begin.a1, end.a1, t), r0: mix(begin.r0, end.r0, t), r1: mix(begin.r1, end.r1, t)});
+    }
+    state.geometry = geometry;
+    draw();
+    if (t < 1) return requestAnimationFrame(frame);
+    state.moving = false;
+    state.geometry = to;
+    draw();
+    drawLabels();
+  };
+  requestAnimationFrame(frame);
+}
+
+/** Mark the outer slices of the chosen lever and fade the rest. */
+function markLever() {
+  svg.classList.toggle("picking", !!state.lever);
+  for (const node of NODES) if (node.depth === 3) PATH.get(node.key).classList.toggle("on", node.path.lever === state.lever);
+  if (!state.moving) drawLabels();
+}
+
+const arrowHTML = i => `<span class="arrow ${dir(i) > 0 ? "up" : dir(i) < 0 ? "down" : "flat"}" aria-hidden="true"></span>`;
+const dotsHTML = i => dir(i) ? `<span class="dots" style="--c: ${colourOf(i)}" aria-label="${strong(i) ? "strong" : "mild"}"><i class="on"></i><i${strong(i) ? ' class="on"' : ""}></i></span>` : "";
+const tagHTML = m => unsure(m) ? '<span class="tag">less certain</span>' : "";
+const effectHTML = (i, m, text) => `<span class="effect">${arrowHTML(i)}<span class="what">${esc(text)}</span><span class="meta">${tagHTML(m)}${dotsHTML(i)}</span></span>`;
+const sourceHTML = s => esc(s).replace(KEY_PATTERN, key => D.docs[key] ? `<a href="${esc(D.docs[key])}" target="_blank" rel="noopener">${key}</a>` : key);
+const evidenceHTML = e => `<div class="ev">${e.b ? `<p class="basis">${esc(e.b)}</p>` : ""}`
+  + `${e.s || e.t ? `<p class="src">${sourceHTML(e.s)}${e.t ? `${e.s ? " · " : ""}<span class="tier">tier ${esc(e.t)}</span>` : ""}</p>` : ""}</div>`;
+const linksHTML = links => `<p class="links">${links.map(([text, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)} ↗</a>`).join("")}</p>`;
+const byStrength = (a, b) => strong(b.i) - strong(a.i) || unsure(a.m) - unsure(b.m) || a.name.localeCompare(b.name);
+const GROUPS = [
+  {label: "Raises", mark: 'style="--c: var(--raise)"', test: r => dir(r.i) > 0},
+  {label: "Lowers", mark: 'style="--c: var(--lower)"', test: r => dir(r.i) < 0},
+  {label: "Studies disagree", mark: 'class="mk hatched"', test: r => !dir(r.i) && disputed(r.m)},
+  {label: "No clear effect", mark: 'class="mk hatched"', test: r => !dir(r.i) && !disputed(r.m)},
+];
+
+/** Lever rows split into raises, lowers and disagreements. */
+function groupsHTML(rows) {
+  return GROUPS.map(group => {
+    const members = rows.filter(group.test).sort(byStrength);
+    if (!members.length) return "";
+    const mark = group.mark.startsWith("class") ? `<span ${group.mark}></span>` : `<span class="mk" ${group.mark}></span>`;
+    return `<div class="block"><h3 class="kick">${mark}${group.label}</h3><ul class="rows">${members.map(r =>
+      `<li><button type="button" class="row" data-lever="${r.id}"><span class="who">${esc(r.lever.setting)}<small>${esc(r.lever.category)}</small></span>`
+      + `<span class="meta">${tagHTML(r.m)}${dotsHTML(r.i)}</span></button>${r.ev ? evidenceHTML(r.ev) : ""}</li>`).join("")}</ul></div>`;
+  }).join("");
+}
+
+/** Every lever with a net effect on a note. */
+function noteRows(note) {
+  return Object.entries(D.levers).filter(([, lever]) => lever.notes[note.id])
+    .map(([id, lever]) => ({id, lever, name: lever.setting, i: lever.notes[note.id].i, m: lever.notes[note.id].m}));
+}
+
+/** Path from the whole wheel to the open level. */
+function crumbsHTML() {
+  const chain = [];
+  for (let node = state.focus; node; node = node.parent) chain.unshift(node);
+  return `<nav class="crumbs" aria-label="Wheel level">${chain.map(node =>
+    `<button type="button" data-focus="${node.key}"${node === state.focus && !state.lever ? ' aria-current="true"' : ""}>${esc(node.depth ? node.name : "All notes")}</button>`)
+    .join('<span aria-hidden="true">/</span>')}</nav>`;
+}
+
+/** The whole wheel: each note with the levers that raise or lower it. */
+function overviewHTML() {
+  return `<div class="cards">${ROOT.children.map(node => {
+    const rows = noteRows(node.note).filter(r => dir(r.i));
+    const side = (sign, label, colour) => {
+      const members = rows.filter(r => dir(r.i) === sign).sort(byStrength);
+      return members.length ? `<div class="side"><p class="kick"><span class="mk" style="--c: ${colour}"></span>${label}</p><div class="chips">${members.map(r =>
+        `<button type="button" class="chip" data-lever="${r.id}" title="${esc(r.lever.category)}">${esc(r.name)}${tagHTML(r.m)}${dotsHTML(r.i)}</button>`).join("")}</div></div>` : "";
+    };
+    return `<article class="card"><button type="button" class="card-head" data-focus="${node.key}"><span class="note-name">${esc(node.note.label)}</span>`
+      + `<span class="compounds">${node.children.map(c => esc(c.compound.name)).join(" · ")}</span></button>`
+      + side(1, "Raises", "var(--raise)") + side(-1, "Lowers", "var(--lower)") + `</article>`;
+  }).join("")}</div>`;
+}
+
+/** One note: its compounds with their evidence, and every lever that changes it. */
+function noteHTML(node) {
+  const note = node.note;
+  const compounds = node.children.map(c => `<li><button type="button" class="row" data-focus="${c.key}"><span class="who">${esc(c.compound.name)}</span>`
+    + `<span class="meta">${tagHTML(c.compound.weight.m)}${dotsHTML(c.compound.weight.i)}</span></button>${evidenceHTML(c.compound.weight)}</li>`).join("");
+  return crumbsHTML() + `<h2>${esc(note.label)}</h2>`
+    + `<div class="block"><h3>Compounds</h3><ul class="rows">${compounds}</ul></div>`
+    + groupsHTML(noteRows(note))
+    + linksHTML([["Leaf to Cup report", `${D.pages.report}#${note.id}`], ["Evidence map", `${D.pages.map}#outcome.${note.id}`]]);
+}
+
+/** One compound: its effect on the note and every lever that changes it, each with its evidence. */
+function compoundHTML(node) {
+  const {note, compound} = node;
+  const weight = compound.weight;
+  const rows = compound.paths.map(p => ({id: p.lever, lever: D.levers[p.lever], name: D.levers[p.lever].setting,
+    i: disputed(p.edge.m) ? "none" : p.edge.i, m: p.edge.m, ev: p.edge}));
+  return crumbsHTML() + `<h2>${esc(compound.name)}</h2>`
+    + (compound.label !== compound.name ? `<p class="sub">${esc(compound.label)}</p>` : "")
+    + `<div class="block"><h3>${esc(note.label)}</h3><ul class="rows"><li>${effectHTML(weight.i, weight.m, phrase(note.id, weight.i, weight.m))}${evidenceHTML(weight)}</li></ul></div>`
+    + groupsHTML(rows)
+    + linksHTML([["Evidence map", `${D.pages.map}#${compound.id}`]]);
+}
+
+/** One lever: its net effect on each aroma note and each step through a compound, with the evidence. */
+function leverHTML(id) {
+  const lever = D.levers[id];
+  const leaves = NODES.filter(node => node.depth === 3 && node.path.lever === id);
+  const sections = D.notes.filter(note => lever.notes[note.id]).map(note => {
+    const net = lever.notes[note.id];
+    const steps = leaves.filter(node => node.note === note).map(node =>
+      `<li>${effectHTML(disputed(node.path.edge.m) ? "none" : node.path.edge.i, node.path.edge.m, node.compound.name)}${evidenceHTML(node.path.edge)}</li>`).join("");
+    return `<div class="block"><h3>${esc(note.label)}</h3><ul class="rows"><li class="net">${effectHTML(net.i, net.m, phrase(note.id, net.i, net.m))}</li>${steps}</ul></div>`;
+  });
+  return crumbsHTML() + `<p class="overline">${esc(lever.category)} · ${esc(WHERE[lever.where] || "")}</p><h2>${esc(lever.setting)}</h2>`
+    + sections.join("")
+    + linksHTML([["Leaf to Cup report", `${D.pages.report}#${id}`], ["Evidence map", `${D.pages.map}#${id}`]]);
+}
+
+/** Fill the side panel for the open level or the chosen lever. */
+function renderPanel() {
+  panel.innerHTML = state.lever ? leverHTML(state.lever)
+    : state.focus.depth === 0 ? overviewHTML()
+    : state.focus.depth === 1 ? noteHTML(state.focus) : compoundHTML(state.focus);
+}
+
+/** Footer with the evidence base, the sibling pages and the credit. */
+function renderFooter() {
+  document.getElementById("compass-link").href = D.pages.compass;
+  document.getElementById("footer").innerHTML = `<span>From ${D.papers} open-access studies</span>`
+    + `<a href="${esc(D.pages.compass)}" target="_blank" rel="noopener">Tea Compass</a>`
+    + `<a href="${esc(D.pages.report)}" target="_blank" rel="noopener">Leaf to Cup report</a>`
+    + `<a href="${esc(D.pages.map)}" target="_blank" rel="noopener">Evidence map</a>`
+    + `<span>Inspired by the <a href="${esc(D.pages.itma)}" target="_blank" rel="noopener">ITMA Tea Aroma Wheel</a>, © 2019 International Tea Masters Association</span>`;
+}
+
+/** Keep the open level in the page link. */
+function writeHash() {
+  try { history.replaceState(null, "", "#" + state.focus.key); } catch (err) { }
+}
+
+/** Open the wheel on a note or compound and show it in the panel. */
+function focusOn(node) {
+  state.lever = null;
+  markLever();
+  if (node !== state.focus) go(node, true);
+  renderPanel();
+  writeHash();
+}
+
+/** Choose a lever, or clear it when the same outer slice is chosen again. */
+function selectLever(id, toggle) {
+  state.lever = toggle && state.lever === id ? null : id;
+  markLever();
+  renderPanel();
+}
+
+/** Act on a click or key press inside the wheel. */
+function activate(target) {
+  if (target.closest(".centre")) {
+    if (state.focus.parent) focusOn(state.focus.parent);
+    return;
+  }
+  const el = target.closest("[data-k]");
+  if (!el) return;
+  const node = BY_KEY.get(el.dataset.k);
+  if (node.depth === 3) selectLever(node.path.lever, true);
+  else focusOn(node);
+}
+
+/** Open the level named in the page link. */
+function readHash(animate) {
+  const node = BY_KEY.get(decodeURIComponent(location.hash.slice(1)));
+  const target = node && node.depth < 3 ? node : ROOT;
+  if (target === state.focus) return;
+  state.lever = null;
+  markLever();
+  go(target, animate);
+  renderPanel();
+}
+
+svg.addEventListener("click", e => activate(e.target));
+svg.addEventListener("keydown", e => {
+  if (e.key !== "Enter" && e.key !== " ") return;
+  e.preventDefault();
+  activate(e.target);
+});
+panel.addEventListener("click", e => {
+  const focus = e.target.closest("[data-focus]");
+  if (focus) return focusOn(BY_KEY.get(focus.dataset.focus));
+  const lever = e.target.closest("[data-lever]");
+  if (lever) selectLever(lever.dataset.lever, false);
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  if (state.lever) selectLever(state.lever, true);
+  else if (state.focus.parent) focusOn(state.focus.parent);
+});
+window.addEventListener("hashchange", () => readHash(true));
+
+layout();
+state.geometry = targets(ROOT);
+draw();
+readHash(false);
+drawLabels();
+renderPanel();
+renderFooter();
+if (document.fonts) document.fonts.ready.then(() => { if (!state.moving) drawLabels(); });
+new ResizeObserver(() => requestAnimationFrame(() => { if (!state.moving) drawLabels(); })).observe(svg);
+</script>

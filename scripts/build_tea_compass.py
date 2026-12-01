@@ -3,16 +3,18 @@
 Usage:
     python3 scripts/build_tea_compass.py      write connections/compass/tea-compass.html
 
-Reads the matrix (nodes, edges, outcomes, relevance), the plain lever names in
-connections/compass/plain_names.csv, the process tables (teas, steps, transitions) and the graph's paper
-count, and injects them as JSON into scripts/tea_compass_template.html at the /*DATA*/ placeholder.
-Levers and their cup impacts are the ones the Leaf to Cup report uses (build_report.lever_group and
-relevance_matrix.propagate). The build stops when a lever has no plain name.
+Reads the matrix (nodes, edges, outcomes, relevance), the lever categories in
+connections/compass/lever_categories.csv (general category, specific setting, where it is decided), the
+process tables (teas, steps, transitions) and the graph's paper count, and injects them as JSON into
+scripts/tea_compass_template.html at the /*DATA*/ placeholder. Levers and their cup impacts are the ones
+the Leaf to Cup report uses (build_report.lever_group and relevance_matrix.propagate). The build stops
+when a lever has no category.
 """
 import csv
 import json
 import re
 import sys
+from collections import Counter
 from datetime import date
 from pathlib import Path
 
@@ -23,7 +25,7 @@ from build_report import lever_group
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = Path(__file__).resolve().parent / "tea_compass_template.html"
 OUT = ROOT / "connections" / "compass" / "tea-compass.html"
-PLAIN = ROOT / "connections" / "compass" / "plain_names.csv"
+CATEGORIES = ROOT / "connections" / "compass" / "lever_categories.csv"
 PROCESS = ROOT / "connections" / "process"
 GRAPH = ROOT / "connections" / "graph"
 KEY = re.compile(r"[a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?")
@@ -38,18 +40,31 @@ def read(path):
 
 
 def levers_data(nodes, cells):
-    """Return every lever with its plain name, where it is decided, and its impact on each outcome."""
-    plain = {r["node_id"]: r for r in read(PLAIN)}
-    levers = sorted({c for c, _ in cells if nodes[c]["category"] and lever_group(c, nodes[c])})
-    missing = [c for c in levers if c not in plain]
+    """Return (levers with category, setting, where and impact on each outcome; categories in file order).
+
+    A category is listed under the place where most of its settings are decided.
+    """
+    rows = read(CATEGORIES)
+    known = {r["node_id"]: r for r in rows}
+    levers = {c for c, _ in cells if nodes[c]["category"] and lever_group(c, nodes[c])}
+    missing = sorted(levers - set(known))
     if missing:
-        sys.exit(f"levers without a plain name in {PLAIN.name}: {missing}")
+        sys.exit(f"levers without a category in {CATEGORIES.name}: {missing}")
     out = []
-    for c in bm.ordered(set(levers), nodes, bm.CAUSE_ORDER):
+    for r in rows:
+        c = r["node_id"]
+        if c not in levers:
+            continue
         effects = {o: {"i": cell["impact"], "m": cell["marker"], "x": cell["offsetting"]}
                    for (cause, o), cell in cells.items() if cause == c}
-        out.append({"id": c, "name": plain[c]["plain"], "where": plain[c]["where"], "effects": effects})
-    return out
+        out.append({"id": c, "category": r["category"], "setting": r["setting"], "where": r["where"],
+                    "effects": effects})
+    categories = []
+    for name in dict.fromkeys(l["category"] for l in out):
+        members = [l for l in out if l["category"] == name]
+        home = Counter(l["where"] for l in members).most_common(1)[0][0]
+        categories.append({"name": name, "where": home, "levers": [l["id"] for l in members]})
+    return out, categories
 
 
 def teas_data():
@@ -91,15 +106,16 @@ def main():
     nodes, edges = bm.load()
     outcomes, weights = rm.load_csv("outcomes.csv"), rm.load_csv("relevance.csv")
     cells = rm.propagate(edges, weights, nodes)
-    levers = levers_data(nodes, cells)
+    levers, categories = levers_data(nodes, cells)
     teas = teas_data()
     data = {"built": date.today().isoformat(), "pages": LINKS, "papers": papers(),
-            "outcomes": [{"id": o["id"], "group": o["group"]} for o in outcomes], "levers": levers, "teas": teas}
+            "outcomes": [{"id": o["id"], "group": o["group"]} for o in outcomes], "levers": levers,
+            "categories": categories, "teas": teas}
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/", payload, 1)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
-    print(f"OK: {len(levers)} levers, {len(teas)} teas -> {OUT} ({len(html) // 1024} KB)")
+    print(f"OK: {len(levers)} levers in {len(categories)} categories, {len(teas)} teas -> {OUT} ({len(html) // 1024} KB)")
 
 
 if __name__ == "__main__":
