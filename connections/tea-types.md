@@ -17,7 +17,7 @@ This theme follows up the Processing item in `Notes.md` ("what is special about 
 
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
-| SIX1 | One leaf, six teas: each type is set by one defining step | EGCG loss by step: oxidation > pile fermentation > tossing > long withering > yellowing > fixing (no change) | The later the fixing, and the more the cells are damaged before it, the less astringent and the more "made" the tea |
+| SIX1 | One leaf, six teas: each type is set by one defining step | EGCG loss by step in one cultivar (Mingke No. 1) on model routes: oxidation > pile fermentation (green tea re-wetted and piled 30 days) > tossing > long withering > yellowing > fixing (no change) | The later the fixing, and the more the cells are damaged before it, the less astringent and the more "made" the tea |
 | GREEN1 | Spread → fix → roll → dry | **Strong** at fixing (volatiles −76 %); umami amino acids +31 to +72 % from fresh leaf to finished tea, freed as heat breaks down protein | Fixing keeps catechins and green colour but burns off most of the fresh aroma; chestnut and roasted notes form |
 | WHITE1 | Long wither (30–72 h) → gentle dry | **Moderate** (water 73 → 35 % in 30 h; flavonol glycosides broken down) | No heat, no rolling: the living leaf mellows itself; floral and sweet, with more caffeine and less theanine than green tea |
 | YELLOW1 | Green-tea route + yellowing (10–13 h, 45 °C, damp) | **Moderate** (catechins ↓; sweet taste peaks at 8.0/10 after 10 h) | Green tea made sweeter and mellower by damp heat; beyond ~10 h it turns stale ("over-oxidised") |

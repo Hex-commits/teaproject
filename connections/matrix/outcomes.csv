@@ -9,7 +9,7 @@ grassy,GRASSY,Grassy / fresh-green aroma,drinker,"Greener, 'clean' leafy smell; 
 aged_note,AGED,Aged / woody / stale aroma,drinker,"Woody, stale, camphor-herbal 'aged' note; prized in aged pu-erh and dark tea, a fault in green tea",Aroma
 leaf_colour,LEAF-COL,Green colour of the leaf,drinker,"Brighter, deeper green dry and infused leaf; valued in green tea (appearance 25 % of the grading score)",Look
 liquor_colour,LIQ-COL,Green-yellow infusion (not brown),drinker,Fresh green-yellow liquor; oxidation and browning turn it brown,Look
-clarity,CLARITY,Clarity of the infusion,drinker,"Clear liquor; hard water gives haze, tea cream and a surface film",Look
+clarity,CLARITY,Clarity of the infusion,drinker,Clear liquor; tap water gives haze and a surface film,Look
 brightness,BRIGHT,Brightness of a black-tea liquor,drinker,Bright orange-red liquor (theaflavins) rather than dull brown,Look
 stimulant,ALERT,Alertness and attention (caffeine kick),drinker,"Faster, more accurate attention and more alert mood for 1–2 h; caffeine does most of it",Body
 calm,CALM,Calm / stress relief,drinker,"More relaxed; claimed for theanine-rich, low-caffeine teas (e.g. gyokuro), evidence weak",Body

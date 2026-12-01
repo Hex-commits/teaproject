@@ -26,7 +26,7 @@ The third level of the derivation:
 | AGED | Aged / woody / stale aroma | drinker | Woody, stale, camphor-herbal 'aged' note; prized in aged pu-erh and dark tea, a fault in green tea |
 | LEAF-COL | Green colour of the leaf | drinker | Brighter, deeper green dry and infused leaf; valued in green tea (appearance 25 % of the grading score) |
 | LIQ-COL | Green-yellow infusion (not brown) | drinker | Fresh green-yellow liquor; oxidation and browning turn it brown |
-| CLARITY | Clarity of the infusion | drinker | Clear liquor; hard water gives haze, tea cream and a surface film |
+| CLARITY | Clarity of the infusion | drinker | Clear liquor; tap water gives haze and a surface film |
 | BRIGHT | Brightness of a black-tea liquor | drinker | Bright orange-red liquor (theaflavins) rather than dull brown |
 | ALERT | Alertness and attention (caffeine kick) | drinker | Faster, more accurate attention and more alert mood for 1–2 h; caffeine does most of it |
 | CALM | Calm / stress relief | drinker | More relaxed; claimed for theanine-rich, low-caffeine teas (e.g. gyokuro), evidence weak |
@@ -51,7 +51,7 @@ Every effect in the detailed matrix, ranked by how strongly it reaches something
 | Free amino acids (total) | **Key driver** | UMAMI ↑↑, ASTRINGE ↓, PESTS ↑? | Main umami / 'fresh-brisk' factor; highest-amino-acid tea had highest umami; Umami vs astringency r = −0.56; amino acids buffer polyphenol astringency (phenol : amino-acid ratio); Amino-acid-rich leaves attract leafhoppers |
 | Green-leaf volatiles (grassy) | **Key driver** | GRASSY ↑↑ | Leaf alcohol among the 'clean fragrance' odorants (high dilution factor) |
 | Grey blight infection (Pestalotiopsis-like fungi; wounded mature leaves) | **Key driver** | PESTS ↑↑ | Same thing |
-| Haze, tea cream and surface film (scum) | **Key driver** | CLARITY ↓↓ | Haze and film are the opposite of a clear liquor |
+| Haze and surface film (scum) | **Key driver** | CLARITY ↓↓ | Haze and film are the opposite of a clear liquor |
 | Hotrienol (formed in processing) | **Key driver** | HONEY ↑↑ | Odour activity 10–24 ×; the honey note |
 | Leafhopper pressure (population / feeding / survival) | **Key driver** | PESTS ↑↑ | Same thing |
 | Shoot growth (rate / weight) | **Key driver** | YIELD ↑↑ | Yield = shoot number × shoot weight |
@@ -176,7 +176,7 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 - **Tossing and resting (oolong zuoqing)**: less bitterness?; less astringency (drying / puckering)? (mixed); more umami / brothy freshness~; more floral aroma?; more brightness of a black-tea liquor~; more calm / stress relief?.
 - **Yellowing (menhuang: damp-heat heaping of yellow tea)**: less bitterness~; less astringency (drying / puckering)~; less green colour of the leaf~; less alertness and attention (caffeine kick)~; more calm / stress relief~; iron absorbed from a meal: sources disagree.
 - **Roasting (oolong re-firing over charcoal or in an oven)**: less bitterness; less astringency (drying / puckering)? (mixed); much less umami / brothy freshness?; less sweetness?; less floral aroma?; less green-yellow infusion (not brown); less brightness of a black-tea liquor; alertness and attention (caffeine kick): sources disagree; less calm / stress relief~; iron absorbed from a meal: sources disagree.
-- **Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days)**: less bitterness±; less astringency (drying / puckering)?± (mixed); much less umami / brothy freshness; sweetness: sources disagree; much more aged / woody / stale aroma; much less green-yellow infusion (not brown); much less brightness of a black-tea liquor±; alertness and attention (caffeine kick): sources disagree; more calm / stress relief?±; much more iron absorbed from a meal±.
+- **Microbial pile fermentation (wodui; dark tea and ripe pu-erh, 12 h to 60 days)**: less bitterness±; less astringency (drying / puckering)?± (mixed); much less umami / brothy freshness; sweetness: sources disagree; much more aged / woody / stale aroma; much less green-yellow infusion (not brown); much less brightness of a black-tea liquor±; alertness and attention (caffeine kick): sources disagree; more calm / stress relief?±; much more iron absorbed from a meal±.
 - **Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum)**: less bitterness; less astringency (drying / puckering) (mixed); much less umami / brothy freshness?; less sweetness?; alertness and attention (caffeine kick): sources disagree; calm / stress relief roughly unchanged (opposing effects cancel); more iron absorbed from a meal.
 - **Years of storage: raw pu-erh, white and other unfermented teas**: less bitterness~; less astringency (drying / puckering)? (mixed); much less umami / brothy freshness; much less floral aroma; much more aged / woody / stale aroma; much less green-yellow infusion (not brown)~; less brightness of a black-tea liquor~; more calm / stress relief?; iron absorbed from a meal roughly unchanged (opposing effects cancel).
 - **Years of storage: ripe pu-erh and dark teas (already fermented)**: less bitterness; less astringency (drying / puckering) (mixed); less umami / brothy freshness; more aged / woody / stale aroma; less brightness of a black-tea liquor~; less alertness and attention (caffeine kick); more calm / stress relief?; iron absorbed from a meal roughly unchanged (opposing effects cancel).
@@ -564,7 +564,7 @@ Rows are outcomes, columns are causes (codes as in [matrix-compact.md](matrix-co
 | HARD-W → Floral aroma | 0?± | HARD-W → Total volatiles (overall aroma load) 0±, then ↑? |
 | HARD-W → Grassy / fresh-green aroma | 0?± | HARD-W → Total volatiles (overall aroma load) 0±, then ↑? |
 | HARD-W → Green-yellow infusion (not brown) | ↓↓ | HARD-W → Browning / darkening of the infusion ↑↑, then ↓↓ |
-| HARD-W → Clarity of the infusion | ↓↓ | HARD-W → Haze, tea cream and surface film (scum) ↑↑, then ↓↓ |
+| HARD-W → Clarity of the infusion | ↓↓ | HARD-W → Haze and surface film (scum) ↑↑, then ↓↓ |
 | HARD-W → Calm / stress relief | ↑? | HARD-W → EGCG ↓↓, then ↓? |
 | HARD-W → Iron absorbed from a meal | 0± | HARD-W → Total catechins ↓↓, then ↓± |
 | IRON-W → Bitterness | ↓ | IRON-W → Total catechins ↓, then ↑ |

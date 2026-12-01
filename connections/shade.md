@@ -11,7 +11,7 @@ See [README.md](README.md) for the legend.
 | S1 | Shade → chlorophyll ↑, a/b ratio 3.5 → 2.5 in made tea | **Sig.** within 5 days | Darker, bluer-green leaves; greener infusion (matcha / gyokuro look); the low a/b ratio marks shade-grown tea |
 | S2 | Shade → theanine, amino acids ↑ | **Sig.** within 5 days | More umami, brothy sweetness |
 | S3 | Shade → catechins, flavonol glycosides ↓ | **Sig.** | Less bitter and astringent; smoother mouthfeel |
-| S4 | Light → catechins hump-shaped | **Strong** (EGC +99 %) but **weak** for EGCG/total (+13–15 %) | Very strong sun *and* deep shade both lower catechins; moderate light maximises them |
+| S4 | Light → catechins hump-shaped in cuttings under chamber light (peak at 250, lower at 150 and 550 µmol m⁻² s⁻¹) | **Strong** (EGC +99 %) but **weak** for EGCG/total (+13–15 %), 250 vs 550 µmol m⁻² s⁻¹ | Under chamber light, the strongest and the weakest level both lowered catechins; field sun was not tested |
 | S5 | Photosynthesis → EGCG | **Strong** relationship (R² ≈ 0.9) | Well-photosynthesising leaves make more of the main astringent/health catechin |
 | S6 | Shade → less photoinhibition, leaves 10–12 °C cooler → photosynthesis stays near its 20–35 °C optimum | **Strong** | Healthier leaves in hot, sunny lowlands; unnecessary in cool highlands. Best at 30–40 % shade |
 | S7 | Shade → caffeine ↑ | **Sig.** | Slightly more bitter and stimulating, partly offsetting S3 |

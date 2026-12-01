@@ -13,7 +13,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend.
 
 | # | Chain | Size of effect | What it means qualitatively |
 |---|---|---|---|
-| CV1 | Assam type vs China type → catechins ↑, flavonol glycosides ↑; caffeine and theanine ≈ | **Moderate–strong** (+47 % catechins; flavonol glycosides ×2.5–9) | Stronger, more astringent and "brisker" liquor, which is why Assam types go to black tea; no extra caffeine kick |
+| CV1 | Assam type vs China type → catechins ↑ (29 Indian cultivars, one garden), flavonol glycosides ↑ and caffeine ≈ (136 Chinese accessions), theanine ≈ (339 accessions) | **Moderate–strong** (+47 % catechins; flavonol glycosides ×2.5–9) | Stronger, more astringent and "brisker" liquor, which is why Assam types go to black tea; no extra caffeine kick in these collections |
 | CV2 | Albino / yellow cultivar → chlorophyll ↓↓, theanine ↑↑, catechins ↓, EGCG ↓ | **Strong** (theanine ×2.8, EGCG −47 %) | Pale leaf and liquor, much more umami and freshness, less bitterness; the premium "Anji white tea" style |
 | CV3 | Purple cultivar → anthocyanins ↑ | **Strong** (by definition) | Purple leaf, less green; anthocyanins survive green-tea making but are mostly lost in black-tea oxidation |
 | CV4 | Theobromine-type relatives → caffeine ≈ 0, theobromine ↑ | **Strong** (26 of 32 cocoa-tea plants caffeine-free) | No caffeine kick. The wild relatives' tea still tasted bitter and was rated below "generally acceptable" |

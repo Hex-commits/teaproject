@@ -42,15 +42,15 @@ tree_age,caffeine,long2024,-1,−19 % in 1000-yr vs decades-old tree black tea,,
 tree_age,caffeine,yang2022,1,+6 % in ancient gardens,,
 ferment_temp,theabrownins,zhu2022-fe,1,Rise faster at 35 °C,,
 pile_fermentation,thearubigins,ma2017-ss,hump,∩: 7.0 → 7.8 % at day 7 → 2.7 % at day 35,"Industrial ripe pu-erh, Yunnan, 35 days",
-pile_fermentation,thearubigins,wang2023-pe,-1,Decreased,,
-pile_fermentation,thearubigins,chen2026-rp,1,Increased in all four lines,,
-pile_fermentation,leaf_sugars,wang2023-pe,1,3.5 → 7.6 % (fungal cellulases and pectinases),,
-pile_fermentation,leaf_sugars,chen2026-rp,-1,Consumed by microbes in all four lines,,
+pile_fermentation,thearubigins,wang2023-pe,-1,Decreased,"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,thearubigins,chen2026-rp,1,Increased in all four lines,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
+pile_fermentation,leaf_sugars,wang2023-pe,1,3.5 → 7.6 % (fungal cellulases and pectinases),"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,leaf_sugars,chen2026-rp,-1,Consumed by microbes in all four lines,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
 theobromine,outcome:bitterness,ye2025,0,Bitterness reconstituted without theobromine,,
 theobromine,outcome:bitterness,zeng2022,1,Caffeine-free C. gymnogyna tea (theobromine only) was the most bitter,wild C. gymnogyna green tea,sensory panel
 theanine,outcome:stimulant,payne2025,1,Theanine alone sped choice reaction time (SMD −0.35 = faster),theanine ≥ 50 mg alone,meta-analysis
 theanine,outcome:stimulant,dodd2015,-1,With 75 mg caffeine: theanine cancelled caffeine's attention and mood gains,50 mg theanine with 75 mg caffeine,randomised trial
-pile_fermentation,caffeine,chen2026-rp,0,Variable between lines,,
+pile_fermentation,caffeine,chen2026-rp,0,Variable between lines,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
 total_catechins,anthracnose,lu2018,,"In vitro only: agar plates, 0.03–16 mg/mL; 100 % inhibition at 16 mg/mL; the aggressive C. camelliae was inhibited less than C. fructicola. In planta the resistant cultivar Zijuan has 0.79× the catechins of susceptible LJ43 (li2023)",C. camelliae and C. fructicola mycelium on PDA,in vitro
 caffeine,anthracnose,lu2018,,"In vitro only: agar plates; inhibition from 0.06 mg/mL, stronger on C. fructicola. li2023: caffeine is not induced by C. camelliae and is not a phytoalexin in tea",C. camelliae and C. fructicola mycelium on PDA,in vitro
 anthracnose,egcg,li2023,,EGCG only 70 % of control in infected leaves; EGCG and EGC showed minimal induction,"C. camelliae; Zhongcha 108 leaves, pink ring",measured in the plant
@@ -123,8 +123,8 @@ theanine,outcome:calm,unno2018-matcha,,Low-ratio matcha lowered anxiety and α-a
 caffeine,outcome:calm,unno2017-lcgt,,"Low-caffeine green tea: α-amylase −12 %, better sleep reports","20 adults, crossover",randomised trial
 caffeine,outcome:calm,unno2017-eld,,Low-caffeine green tea: lower morning α-amylase,"10 adults aged ~89, single arm","measured (primary study, figure only)"
 polyphenols,outcome:iron_absorption,buerkli2022,,Polyphenol supplement with black tea powder: −42 % fractional iron absorption,"14 adults with haemochromatosis, stable isotopes",measured (primary study)
-cold_brew,egcg,unno2024-ceta,-1,4 °C for 15 h: EGCG 30 % of the hot extraction per gram of leaf,Shaded green tea,
-cold_brew,egcg,orita2023,1,25 °C for 24 h vs 90 s hot: galloylated catechins +15 %,12 Kagoshima green teas,
+cold_brew,egcg,unno2024-ceta,-1,4 °C for 15 h: EGCG 30 % of the hot extraction per gram of leaf,Shaded green tea; 4 °C for 15 h vs 80 °C for 1 min,
+cold_brew,egcg,orita2023,1,25 °C for 24 h vs 90 s hot: galloylated catechins +15 %,12 Kagoshima green teas; 25 °C for 24 h vs 90 °C for 90 s,
 cold_brew,caffeine,cao2022-tgy,,Claim: caffeine is the compound most sensitive to temperature,,review or cited claim
 theanine,outcome:calm,payne2025,,Relaxation and sleep evidence inconclusive; resting alpha waves up at 50–200 mg,Meta-analysis of RCTs,meta-analysis
 theanine,outcome:calm,dashwood2025,,Review: the science does not yet match the hype,,review or cited claim
@@ -149,3 +149,41 @@ water_iron,glv,gao2021-fe,,,40 min at 100 °C (heat sterilisation of a 1:100 inf
 water_iron,total_catechins,gao2021-fe,,,40 min at 100 °C (heat sterilisation of a 1:100 infusion),
 shade,chl_ab_ratio,niu2025,,Sig. lower a/b after 5 days of 85 % shade; size in figure,,"measured (primary study, figure only)"
 shade,chl_ab_ratio,herrera2022,,,6 commercial green teas (2 shade-grown),
+excess_light,total_catechins,xiang2021,,,"'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹",
+excess_light,egcg,xiang2021,,,"'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹",
+excess_light,simple_catechins,xiang2021,,,"'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹",
+excess_light,photosynthesis,xiang2021,,,"'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹",
+excess_light,chlorophyll,xiang2021,,,"'Huangdan' cuttings, phytotron; 150 and 250 vs 450 and 550 µmol m⁻² s⁻¹",
+wounding,sa,zhao2020,,,"Needle-pricked leaves of potted 'Jinxuan' (local), the control for ~100 leafhoppers per cage for 3 weeks",
+farnesene,sa,wang2019,,,"'Yinghong 9' plants exposed to α-farnesene vapour (receivers), 24–36 h",
+tree_age,egcg,yang2022,,,"Ancient garden (> 100 yr) vs modern garden, same cultivar, altitude and slope; richer soil in the ancient garden",
+tree_age,egcg,chen2024-age,,,"60- vs 5-year 'Yinghong 9' bushes, same company, same April harvest and process",
+nitrogen,caffeine,benti2022,,,"Five clones, southwest Ethiopia, split plot; 300 vs 0 kg N/ha",
+autumn,terpene_volatiles,yin2022,,,Xinyang Maojian green tea,
+autumn,terpene_volatiles,huang2025,,,Sichuan white tea,
+summer,terpene_volatiles,wang2022-hl,,,Laoshan green tea (relative %),
+var_assamica,caffeine,yu2020,,,"136 Chinese accessions, var. assamica vs var. sinensis",
+var_assamica,flavonol_glycosides,yu2020,,,"136 Chinese accessions, var. assamica vs var. sinensis",
+water_minerals,infusion_turbidity,franks2019,,,"Ithaca tap water (Ca 53.6, Mg 9.5 mg/L) vs bottled or deionised water; green and black tea",
+water_minerals,infusion_turbidity,giacomin2023,,,"Surface film: green-tea films most visible in soft to moderate water, brittle in hard water",
+water_minerals,infusion_turbidity,ma2024,,,Ca²⁺ above 40 mg/L precipitating with oxalic acid (threshold cited from Xu 2013),review or cited claim
+machine_harvest,total_catechins,zhou2024-mech,,,"185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)",
+machine_harvest,flavonol_glycosides,zhou2024-mech,,,"185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)",
+machine_harvest,theanine,zhou2024-mech,,,"185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)",
+storage_temp,total_catechins,zhao2024-gt,,,"Green tea, 12 months at −20 °C vs about 25 °C vs 40 °C",
+storage_temp,chlorophyll,zhao2024-gt,,,"Green tea, 12 months at −20 °C vs about 25 °C vs 40 °C",
+cold_brew,simple_catechins,orita2023,,,12 Kagoshima green teas; 25 °C for 24 h vs 90 °C for 90 s,
+pile_fermentation,polyphenols,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,polyphenols,wang2023-pe,,,"Ancient-tree maocha, Menghai factory, 4 turnings, 36 days",
+pile_fermentation,egcg,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,total_catechins,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,total_catechins,chen2026-rp,,,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
+pile_fermentation,free_aa,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,free_aa,chen2026-rp,,,"Four factory lines, Yunnan, Nov 2023 – Jan 2024",
+pile_fermentation,caffeine,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,caffeine,wang2023-pe,,,"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,theabrownins,ma2017-ss,,,"Industrial ripe pu-erh, Yunnan, 35 days",
+pile_fermentation,theabrownins,wang2023-pe,,,"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,infusion_browning,wang2023-pe,,,"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,aged_aroma,wang2023-pe,,,"Ancient-tree maocha, Menghai, 36 days",
+pile_fermentation,flavonol_glycosides,li2018-dark,,,"Primary dark tea, Anhua, 1.1 m pile, ~28 °C, 12-h piling",

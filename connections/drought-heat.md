@@ -17,7 +17,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend. T
 | DR7 | Season-long monsoon rain ↑, late retreat → yield ↓; sunshine ↑ → yield ↑ | **Weak–moderate** (elasticities) | Across China, wet seasons and dull years lower output |
 | HT1 | Heat (35 °C) → theanine −36 % | **Strong** | Why summer tea lacks umami |
 | HT2 | Heat (38 °C) → chlorophyll −11 to −34 %, leaves scorch | **Moderate** | Duller, yellowed leaves; heat-sensitive cultivars shrivel |
-| HT3 | Warmth at equal light → catechins −4 to −12 %, caffeine −3 % (for +2–4 °C) | **Weak** | Summer tea's extra catechins come from light, not heat; heat mainly removes theanine (HT1) |
+| HT3 | Warmth at equal light → catechins −4 to −12 %, caffeine −3 % (+2–4 °C under the same ~80 % shade; Longjing 43, one summer) | **Weak** | Warmth alone did not raise catechins in this test; heat mainly removes theanine (HT1) |
 
 ---
 

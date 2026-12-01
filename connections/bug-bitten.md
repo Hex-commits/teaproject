@@ -14,10 +14,10 @@ See [README.md](README.md) for the legend.
 | B4 | Visible damage → green-leaf volatiles ↑ | **Weak** (7.7 % of variation, marginal) | Grassy / "cut leaf" smell; minor contribution |
 | B5 | Damage → EGCG, polyphenols ↓ (4 days) | **Sig.**, dose-dependent | Slightly less bitter/astringent, browner, fewer antioxidants. Reverses after weeks (B5 conflict) |
 | B6 | Leafhoppers → amino acids −59 % | **Strong** | Much less umami/brothy; bug-bitten tea tastes less "savoury-sweet" than shade-grown |
-| B7 | Saliva → salicylic acid ↑ | **Strong** (2,876 genes changed) | Plant goes into full defence mode; not explained by wounding |
+| B7 | Leafhopper feeding (3 weeks) → salicylic acid ↑; needle-pricking → no rise | **Strong** (2,876 genes changed vs 588 after needle-pricking) | Plant goes into full defence mode; the wound alone does not explain it |
 | B8 | Leafhoppers → wax C29 alkanes +44 % | **Moderate** | Tougher surface; total wax unchanged. Alkanes do not set the water barrier and have no shown effect on the cup |
 | B9 | Heavy feeding → hopperburn | **Strong** (15–50 % yield loss) | Curled, yellow, thickened, burnt-edged leaves; lower yield |
-| B10 | Wounding → α-farnesene → neighbours alerted | **Sig.** | Neighbouring leaves pre-arm defences; no proven pest reduction |
+| B10 | Wounded branches → α-farnesene; plants exposed to α-farnesene vapour → salicylic acid ↑ within 24–36 h | **Sig.** | Neighbouring plants pre-arm defences; no proven pest reduction |
 | B11 | Nerolidol vapour → defence | **Moderate–strong** (survival −34 %, feeding −43 %) | Primed plants are clearly less edible for leafhoppers and fungus |
 | B12 | Warmth, humidity, sun → more leafhoppers | **Strong** (doubling 8.7 d → 2.9 d from 15 → 30 °C) | Warm humid summers make bug-bitten tea possible; shade and heat > 35 °C suppress it |
 

@@ -13,7 +13,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend.
 |---|---|---|---|
 | WA1 | Hard / alkaline / mineral-rich water → catechins ↓ (×2.4–2.9), EGCG ↓ (×2–5) | **Strong** | Green and oolong teas come out much less bitter and astringent, and also thinner and flatter |
 | WA2 | Alkalinity and minerals → browning | **Strong** | Green tea turns from yellow-green to brown within minutes to hours |
-| WA3 | Minerals (Ca, Mg) → haze, tea cream, surface film | **Strong** | Cloudy liquor and the shiny "scum" that cracks when stirred |
+| WA3 | Tap water → haze (green tea +145 NTU, black tea +80 NTU vs bottled or deionised) and a surface film of polyphenol–ion complexes | **Strong** | Cloudy liquor and the shiny "scum"; on green tea the film is most visible in soft to moderate water and brittle in hard water |
 | WA4 | Minerals and pH → aroma: best at moderate levels | **∩ (hump)** | Very pure water and very mineral water both give weaker aroma; about 30 mg/L calcium and pH ~6.5 did best |
 | WA5 | Iron → aroma (hump), fewer green notes (claim) | **Sig.** / claimed | A trace of iron slightly raised aroma; more lowered it. No colour data |
 | WA6 | Consumers: tap-water green tea less bitter, sweeter, better liked | **Sig.** (103 panelists) | Purified water gives the "healthier" cup (2× EGCG) but a more bitter one |
@@ -60,7 +60,7 @@ Ca²⁺, Mg²⁺, dissolved solids --[↓ extraction]--> catechins stay in the l
 
 ---
 
-## WA3. Minerals → haze, tea cream and scum
+## WA3. Tap water → haze and surface film (scum)
 
 | Link | Magnitude | Source |
 |---|---|---|

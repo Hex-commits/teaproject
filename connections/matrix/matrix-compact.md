@@ -60,7 +60,7 @@ A condensed view of [matrix.md](matrix.md). Nodes that measure the same thing, o
 | TOSS | Tossing and resting (oolong zuoqing) | — |
 | YELLOW | Yellowing (menhuang: damp-heat heaping of yellow tea) | — |
 | ROAST | Roasting (oolong re-firing over charcoal or in an oven) | — |
-| PILE-FERM | Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days) | — |
+| PILE-FERM | Microbial pile fermentation (wodui; dark tea and ripe pu-erh, 12 h to 60 days) | — |
 | FLOWERING | Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum) | — |
 | AGE-RAW | Years of storage: raw pu-erh, white and other unfermented teas | — |
 | AGE-RIPE | Years of storage: ripe pu-erh and dark teas (already fermented) | — |
@@ -119,7 +119,7 @@ Rows are effects, columns are causes. Blank = no link.
 | **Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ |  | ↑↑ | ↑ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors)** | ↑~ |  |  | ↑~ | ↑↑ |  |  |  |  |  |  |  |  | 0± |  |  | ↑↑ |  |  |  | 0± | ↑? |  |  |  |  |  |  |  |  |  |  |  |  |  | ↓~ | 0± |  | ↓ |  |  | 0± | ↑ |  |  |  | ↓↓ | ↑~ |  | ↓~ |  |  | ↓↓ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↓? |  |  |  |  |  |  |  |  |  |  |  |  |  | ↓↓ |  |  |
 | **Browning / darkening of the infusion** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑ | ↑↑ |  | ↑↑~ |  |  |  | ↑↑ | ↑↑ |  | ↑ |  |  |  | ↓~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Haze, tea cream and surface film (scum)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| **Haze and surface film (scum)** |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Jasmonic acid** |  |  |  | 0 |  |  |  |  |  | ↑~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ |  | ↑? |  |  |
 | **CsDREB17 expression** |  |  |  |  |  |  | ↑~ |  |  |  |  |  |  |  |  |  |  |  |  | ↓~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | **Salicylic acid** |  |  |  | ↑~ |  |  |  |  |  | 0 |  | ↑~ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ↑↑ | ↑? |  |  |
@@ -167,7 +167,7 @@ Rows are effects, columns are causes. Blank = no link.
 | Aged / woody / stale aroma (methoxybenzenes, cedrol, linalool oxides) | — |
 | Floral / honey aroma (terpenes, diendiol I → hotrienol, bound precursors) | Diendiol I; Terpene volatiles (floral / woody); Hotrienol (formed in processing); Bound aroma precursors (glycosides) |
 | Browning / darkening of the infusion | — |
-| Haze, tea cream and surface film (scum) | — |
+| Haze and surface film (scum) | — |
 | Jasmonic acid | — |
 | CsDREB17 expression | — |
 | Salicylic acid | — |
@@ -497,7 +497,7 @@ The search compared every pair of rows (and of columns) in the detailed matrix. 
 | HARD-W → Catechins & polyphenols incl. EGCG (astringency) | ↓↓ | HARD-W → EGCG: ↓↓; HARD-W → Total catechins: ↓↓ |
 | HARD-W → Total volatiles (overall aroma load) | 0± | HARD-W → Total volatiles (overall aroma load): 0± |
 | HARD-W → Browning / darkening of the infusion | ↑↑ | HARD-W → Browning / darkening of the infusion: ↑↑ |
-| HARD-W → Haze, tea cream and surface film (scum) | ↑↑ | HARD-W → Haze, tea cream and surface film (scum): ↑↑ |
+| HARD-W → Haze and surface film (scum) | ↑↑ | HARD-W → Haze and surface film (scum): ↑↑ |
 | IRON-W → Catechins & polyphenols incl. EGCG (astringency) | ↓ | IRON-W → Total catechins: ↓ |
 | IRON-W → Green-leaf volatiles (grassy) | ↓ | IRON-W → Green-leaf volatiles (grassy): ↓ |
 | IRON-W → Total volatiles (overall aroma load) | 0± | IRON-W → Total volatiles (overall aroma load): 0± |

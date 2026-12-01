@@ -81,7 +81,7 @@ water_alkalinity,ALK-W,Brewing-water alkalinity / pH (bicarbonate),brewing,water
 water_minerals,HARD-W,"Brewing-water hardness and minerals (Ca, Mg, dissolved solids)",brewing,water hardness|hard water|mineral water|water minerals|mineralisation|total dissolved solids|calcium in water|magnesium in water
 water_iron,IRON-W,Iron in brewing water,brewing,iron in water|water iron|ferric iron|ferrous iron
 infusion_browning,,Browning / darkening of the infusion,infusion,infusion browning|darker infusion|infusion darkening|autoxidation browning
-infusion_turbidity,,"Haze, tea cream and surface film (scum)",infusion,turbidity|tea cream|tea scum|tea film|cloudiness|haze
+infusion_turbidity,,Haze and surface film (scum),infusion,turbidity|tea cream|tea scum|tea film|cloudiness|haze
 var_assamica,ASSAMICA,"Assam-type genotype (var. assamica, large leaf; vs China type / var. sinensis)",genotype,assamica|assam type|var. assamica|large-leaf variety|cambod
 albino_cultivar,ALBINO,Albino / yellow-leaf cultivar (chlorophyll-deficient shoots; vs green leaves),genotype,albino|chlorina|albino cultivar|yellow-leaf cultivar|white-leaf cultivar|anji baicha|huangjinya
 purple_cultivar,PURPLE,Purple-leaf cultivar (anthocyanin-rich shoots),genotype,purple tea|purple-leaf cultivar|zijuan
@@ -100,7 +100,7 @@ drying,DRYING,Drying / firing (black tea),processing,drying|firing|final drying
 theaflavins,,"Theaflavins (orange, 'bright' black-tea pigment)",taste,theaflavins|theaflavin|tf|tfs
 thearubigins,,Thearubigins (red-brown black-tea pigment),taste,thearubigins|thearubigin|tr|trs
 theabrownins,,Theabrownins (dark brown polymers),taste,theabrownins|theabrownin|tb|tbs
-pile_fermentation,PILE-FERM,"Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days)",storage,pile fermentation|wodui|ripe pu-erh fermentation|dark tea fermentation|solid-state fermentation of tea|post-fermentation
+pile_fermentation,PILE-FERM,"Microbial pile fermentation (wodui; dark tea and ripe pu-erh, 12 h to 60 days)",storage,pile fermentation|wodui|ripe pu-erh fermentation|dark tea fermentation|solid-state fermentation of tea|post-fermentation
 fungal_flowering,FLOWERING,Golden-flower fermentation of Fu brick tea (Eurotium / Aspergillus cristatum),storage,flowering process|golden flower|eurotium cristatum|aspergillus cristatus|fu brick fermentation
 aging_raw,AGE-RAW,"Years of storage: raw pu-erh, white and other unfermented teas",storage,raw pu-erh storage|aged white tea|aged raw tea|storage years raw pu-erh|vintage raw tea
 aging_ripe,AGE-RIPE,Years of storage: ripe pu-erh and dark teas (already fermented),storage,ripe pu-erh storage|aged ripe pu-erh|aged dark tea|storage years ripe pu-erh|vintage dark tea

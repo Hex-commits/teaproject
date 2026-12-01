@@ -19,7 +19,7 @@ Only open-access sources were used. The classic isotope trials (Hurrell 1999; Ah
 | DRINK5 | Tea with a meal → non-haem iron absorbed | **Strong** for black tea (−61 to −72 %); black-tea polyphenol supplement −42 % (isotopes); green tea −26 % (n.s.) | Drink tea between meals if iron is a concern |
 | DRINK6 | Habitual tea → iron stores | **Weak** in well-fed adults (ferritin −10 to −15 % at ≥ 3 cups/day; supplements for 4–8 weeks: no change); **stronger** where diets are poor (iron deficiency 29 % vs 4 % in frequent vs rare tea drinkers) | Matters most for women with low iron intake who drink strong tea with meals |
 | DRINK7 | Tea itself → stress, anxiety, sleep | **Small** (stress marker −12 %; subjective sleep better; EEG sleep unchanged) | A low-caffeine, theanine-rich tea may calm slightly; it does not change measured sleep |
-| DRINK8 | Brewing → what the drinker gets | Cold water: 44 % of the caffeine and 30 % of the EGCG per gram of leaf; hotter or longer steeps raise the CE/TA ratio | Cold-brewed or cool-brewed green tea is the 'calm' cup; boiling water is the 'alert' cup |
+| DRINK8 | Brewing → what the drinker gets | Cold water (4 °C for 15 h vs 80 °C for 1 min): 44 % of the caffeine and 30 % of the EGCG per gram of leaf; hotter or longer steeps raise the CE/TA ratio | Cold-brewed or cool-brewed green tea is the 'calm' cup; boiling water is the 'alert' cup |
 
 ---
 

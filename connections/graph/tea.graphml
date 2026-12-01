@@ -1515,8 +1515,8 @@
     </node>
     <node id="infusion_turbidity">
       <data key="n_kind">constituent</data>
-      <data key="n_label">Haze, tea cream and surface film (scum)</data>
-      <data key="n_variable">Haze / tea cream / film</data>
+      <data key="n_label">Haze and surface film (scum)</data>
+      <data key="n_variable">Haze / film</data>
       <data key="n_unit_or_levels">NTU or film present</data>
       <data key="n_polarity">+ = hazier</data>
       <data key="n_stage">cup</data>
@@ -1527,7 +1527,7 @@
       <data key="n_qualifier_type" />
       <data key="n_qualifier" />
       <data key="n_polarity_vs_variable" />
-      <data key="n_composite">haze; tea cream; surface film</data>
+      <data key="n_composite">haze; surface film</data>
       <data key="n_aliases">turbidity|tea cream|tea scum|tea film|cloudiness|haze</data>
       <data key="n_note" />
     </node>
@@ -1857,7 +1857,7 @@
     </node>
     <node id="pile_fermentation">
       <data key="n_kind">driver</data>
-      <data key="n_label">Microbial pile fermentation (wodui; ripe pu-erh and dark tea, ~30–60 days)</data>
+      <data key="n_label">Microbial pile fermentation (wodui; dark tea and ripe pu-erh, 12 h to 60 days)</data>
       <data key="n_variable">Microbial pile fermentation</data>
       <data key="n_unit_or_levels">days (0–60)</data>
       <data key="n_polarity">+ = longer</data>
@@ -3078,7 +3078,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">+130.5 %</data>
       <data key="e_contrast">250 vs 550 µmol</data>
-      <data key="e_scope">as S4</data>
+      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -3100,7 +3100,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">+74.7 %</data>
       <data key="e_contrast" />
-      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity</data>
+      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -3122,7 +3122,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">+74.7 %</data>
       <data key="e_contrast" />
-      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity</data>
+      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -3144,7 +3144,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">+98.9 %</data>
       <data key="e_contrast" />
-      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity</data>
+      <data key="e_scope">'Huangdan' 1-yr cuttings, phytotron, same temperature/humidity; 250 vs 550 µmol m⁻² s⁻¹</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -3166,7 +3166,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">'Huangdan' cuttings, phytotron; 150 and 250 vs 450 and 550 µmol m⁻² s⁻¹</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -4310,7 +4310,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">Sig., "prominently elevated"</data>
       <data key="e_contrast">Feeding</data>
-      <data key="e_scope">as B3</data>
+      <data key="e_scope">Needle-pricked leaves of potted 'Jinxuan' (local), the control for ~100 leafhoppers per cage for 3 weeks</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker" />
@@ -4354,7 +4354,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">Sig.; JA, ABA and ethylene unchanged</data>
       <data key="e_contrast">α-farnesene vapour</data>
-      <data key="e_scope">'Yinghong 9', 24–36 h</data>
+      <data key="e_scope">'Yinghong 9' plants exposed to α-farnesene vapour (receivers), 24–36 h</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -6026,7 +6026,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">+24 % at 300 kg N/ha (r = 0.58); one season −5 % (summer) to +7 % (autumn); no change after 10 years</data>
       <data key="e_contrast">N rate</data>
-      <data key="e_scope">Southwest Ethiopia, split plot; Guangzhou</data>
+      <data key="e_scope">Five clones, southwest Ethiopia, split plot; 300 vs 0 kg N/ha</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -9854,7 +9854,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude">Green tea about +145 NTU, black tea about +80 NTU vs bottled or deionised</data>
       <data key="e_contrast">Tap water</data>
-      <data key="e_scope" />
+      <data key="e_scope">Ithaca tap water (Ca 53.6, Mg 9.5 mg/L) vs bottled or deionised water; green and black tea</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -9876,7 +9876,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude">Polyphenols complexed with ions from tap water; green tea forms more visible films in soft/moderate water; hard water makes green-tea films brittle (break at strains an order of magnitude lower); black-tea film ~20 nm thick at all hardnesses; rooibos forms none; milk β-casein makes the film more resilient</data>
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Surface film: green-tea films most visible in soft to moderate water, brittle in hard water</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -9898,9 +9898,9 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
-      <data key="e_evidence_type">measured (primary study)</data>
-      <data key="e_tier">A</data>
+      <data key="e_scope">Ca²⁺ above 40 mg/L precipitating with oxalic acid (threshold cited from Xu 2013)</data>
+      <data key="e_evidence_type">review or cited claim</data>
+      <data key="e_tier">C</data>
       <data key="e_marker" />
       <data key="e_chain">WA3</data>
       <data key="e_theme">water.md</data>
@@ -10272,7 +10272,7 @@
       <data key="e_direction_text">↑</data>
       <data key="e_magnitude">Rutin ×4–8, quercetin 3-O-glucoside ×2.5–6, kaempferol rutinoside ×2.5–9</data>
       <data key="e_contrast">Assam vs China type</data>
-      <data key="e_scope">yu2020</data>
+      <data key="e_scope">136 Chinese accessions, var. assamica vs var. sinensis</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -10294,7 +10294,7 @@
       <data key="e_direction_text">≈</data>
       <data key="e_magnitude">No significant difference among five genetic groups</data>
       <data key="e_contrast">Assam vs China type</data>
-      <data key="e_scope">yu2020</data>
+      <data key="e_scope">136 Chinese accessions, var. assamica vs var. sinensis</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -11064,7 +11064,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Laoshan green tea (relative %)</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -11328,7 +11328,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Xinyang Maojian green tea</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -11350,7 +11350,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Sichuan white tea</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -11944,7 +11944,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker" />
@@ -11988,7 +11988,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker" />
@@ -12010,7 +12010,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">185 light-scented Tieguanyin teas (132 hand-, 53 machine-picked; reciprocating cutter)</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -12098,7 +12098,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient garden (&gt; 100 yr) vs modern garden, same cultivar, altitude and slope; richer soil in the ancient garden</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -12120,7 +12120,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">60- vs 5-year 'Yinghong 9' bushes, same company, same April harvest and process</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13242,7 +13242,7 @@
       <data key="e_direction_text">↓</data>
       <data key="e_magnitude">37.9 → 31.6 → 22.6 → 15.7 → 12.0 → 10.6 % (days 0–35; ×0.28)</data>
       <data key="e_contrast">Pile fermentation</data>
-      <data key="e_scope">Industrial ripe pu-erh, Yunnan</data>
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13264,7 +13264,7 @@
       <data key="e_direction_text">↓</data>
       <data key="e_magnitude">21.6 → 10.6 % (×0.49) in 36 days</data>
       <data key="e_contrast">Pile fermentation</data>
-      <data key="e_scope">Ancient-tree maocha, Menghai factory, 4 turnings</data>
+      <data key="e_scope">Ancient-tree maocha, Menghai factory, 4 turnings, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13308,7 +13308,7 @@
       <data key="e_direction_text">↓↓</data>
       <data key="e_magnitude">EGCG 59.7 → 11.5 (day 7) → 1.0 mg/g; ECG 39.6 → 0.6 mg/g</data>
       <data key="e_contrast">Pile fermentation</data>
-      <data key="e_scope">as ma2017-ss</data>
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13330,7 +13330,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13352,7 +13352,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Four factory lines, Yunnan, Nov 2023 – Jan 2024</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13374,7 +13374,7 @@
       <data key="e_direction_text">↓↓</data>
       <data key="e_magnitude">2.52 → 0.62 % (×0.25); down in all four production lines</data>
       <data key="e_contrast">Pile fermentation</data>
-      <data key="e_scope">same; chen2026-rp</data>
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13396,7 +13396,7 @@
       <data key="e_direction_text">↓↓</data>
       <data key="e_magnitude">2.52 → 0.62 % (×0.25); down in all four production lines</data>
       <data key="e_contrast">Pile fermentation</data>
-      <data key="e_scope">same; chen2026-rp</data>
+      <data key="e_scope">Four factory lines, Yunnan, Nov 2023 – Jan 2024</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13440,7 +13440,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13462,7 +13462,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13484,7 +13484,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Four factory lines, Yunnan, Nov 2023 – Jan 2024</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13506,7 +13506,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Industrial ripe pu-erh, Yunnan, 35 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13528,7 +13528,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13572,7 +13572,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13594,7 +13594,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Four factory lines, Yunnan, Nov 2023 – Jan 2024</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13682,7 +13682,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13704,7 +13704,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Four factory lines, Yunnan, Nov 2023 – Jan 2024</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -13770,7 +13770,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -13814,7 +13814,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Ancient-tree maocha, Menghai, 36 days</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker" />
@@ -14650,7 +14650,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Green tea, 12 months at −20 °C vs about 25 °C vs 40 °C</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -14672,7 +14672,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Green tea, 12 months at −20 °C vs about 25 °C vs 40 °C</data>
       <data key="e_evidence_type">measured (primary study, figure only)</data>
       <data key="e_tier">B</data>
       <data key="e_marker">~</data>
@@ -15816,7 +15816,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">Primary dark tea, Anhua, 1.1 m pile, ~28 °C, 12-h piling</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -16718,7 +16718,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope" />
+      <data key="e_scope">12 Kagoshima green teas; 25 °C for 24 h vs 90 °C for 90 s</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker" />
@@ -16740,7 +16740,7 @@
       <data key="e_direction_text">↓ / ↓ / ↓ less</data>
       <data key="e_magnitude">44 % of the hot extraction for caffeine, 30 % for EGCG and ECG, about 75 % for theanine and EGC; the cold brew used twice the leaf, so theanine was higher per cup (138 vs 94 mg/L)</data>
       <data key="e_contrast">4 °C for 15 h vs 80 °C for 1 min</data>
-      <data key="e_scope">Shaded green tea</data>
+      <data key="e_scope">Shaded green tea; 4 °C for 15 h vs 80 °C for 1 min</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>
@@ -16762,7 +16762,7 @@
       <data key="e_direction_text" />
       <data key="e_magnitude" />
       <data key="e_contrast" />
-      <data key="e_scope">12 Kagoshima green teas</data>
+      <data key="e_scope">12 Kagoshima green teas; 25 °C for 24 h vs 90 °C for 90 s</data>
       <data key="e_evidence_type">measured (primary study)</data>
       <data key="e_tier">A</data>
       <data key="e_marker">±</data>

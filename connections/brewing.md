@@ -16,7 +16,7 @@ Only open-access sources were used. See [README.md](README.md) for the legend.
 | BREW2 | Longer steep → caffeine and theanine rise in the first 5 min, catechins for up to 2 h | **Strong** early (caffeine +53 to +70 % from 2 to 5 min), **weak** late | The first minutes decide strength; aroma above the cup peaks at 2–3 min |
 | BREW3 | More leaf per cup → every compound ↑ | **The strongest brewing factor** | Daily tea drinkers liked twice the leaf of occasional drinkers |
 | BREW4 | Re-steeping: theanine and caffeine fall, galloylated catechins stay | **Moderate** (2nd infusion: theanine 58 %, caffeine 83 %, EGCG 106 % of the 1st) | Later infusions are relatively more astringent and less brothy and stimulating; in short gongfu steeps the 2nd is the richest |
-| BREW5 | Cold brew → milder, paler cup; polyphenols −17 to −34 % | **Moderate** | Smoother and less bitter; weak for black and heavily oxidised oolong |
+| BREW5 | Cold brew (4–6 °C for 16 h vs 95–100 °C for 5 min) → milder, paler cup; polyphenols −17 to −34 %; a 24-h brew at 25 °C extracts 47 % more catechins than 90 s at 90 °C | **Moderate** | Smoother and less bitter; weak for black and heavily oxidised oolong |
 | BREW6 | Tea bags → caffeine +30 to +90 %; broken leaf releases aroma faster | **Moderate** | A bagged cup is stronger and faster than loose leaf for the same time |
 | BREW7 | Vessel: steel vs porcelain +11–17 % extraction; purple clay favours oolong and dark tea | **Weak** | The vessel fine-tunes a cup; it does not transform it |
 | BREW8 | Milk → astringency ↓, bitterness ↓, sweetness ↑ | **Moderate** (panel), mechanism measured in vitro | Milk softens a strong black tea; whether it blunts health effects is not settled in open-access data |
