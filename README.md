@@ -28,7 +28,6 @@ uv sync
 | `connections/compass/`                               | Lever categories                                                                      |
 | `src/teaproject/`                                    | The `tea` command: build steps, page builders and page templates                      |
 | `site/`                                              | Built pages                                                                           |
-| `.github/workflows/pages.yml`                        | Publishes `site/` to GitHub Pages                                                     |
 
 ## Data model
 
@@ -86,14 +85,13 @@ Definitions: verdicts in [connections/graph/conflicts.md](connections/graph/conf
 
 ## Configuration
 
-| File                               | Setting                           | Sets                                      |
-| ---------------------------------- | --------------------------------- | ----------------------------------------- |
-| `pyproject.toml`                   | `requires-python`, `dependencies` | Supported Python versions and packages    |
-| `.python-version`                  |                                   | Python version used locally and on GitHub |
-| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command                         |
-| `src/teaproject/build.py`          | `steps`                           | Build order                               |
-| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles                     |
-| `.github/workflows/pages.yml`      | `on`                              | When the site is published                |
+| File                               | Setting                           | Sets                                   |
+| ---------------------------------- | --------------------------------- | -------------------------------------- |
+| `pyproject.toml`                   | `requires-python`, `dependencies` | Supported Python versions and packages |
+| `.python-version`                  |                                   | Python version uv uses                 |
+| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command                      |
+| `src/teaproject/build.py`          | `steps`                           | Build order                            |
+| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles                  |
 
 ## Usage
 
@@ -126,8 +124,6 @@ uv run tea serve
 | Tea Evidence Map        | `site/map.html`         |
 | Tea Process Map         | `site/process.html`     |
 | Tea Evidence Graph      | `site/stats.html`       |
-
-Published: https://hex-commits.github.io/teaproject/
 
 Screenshot a local build with headless Brave:
 
