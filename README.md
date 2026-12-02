@@ -86,13 +86,14 @@ Definitions: verdicts in [connections/graph/conflicts.md](connections/graph/conf
 
 ## Configuration
 
-| File                               | Setting                           | Sets                        |
-| ---------------------------------- | --------------------------------- | --------------------------- |
-| `pyproject.toml`                   | `requires-python`, `dependencies` | Python version and packages |
-| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command           |
-| `src/teaproject/build.py`          | `steps`                           | Build order                 |
-| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles       |
-| `.github/workflows/pages.yml`      | `on`                              | When the site is published  |
+| File                               | Setting                           | Sets                                      |
+| ---------------------------------- | --------------------------------- | ----------------------------------------- |
+| `pyproject.toml`                   | `requires-python`, `dependencies` | Supported Python versions and packages    |
+| `.python-version`                  |                                   | Python version used locally and on GitHub |
+| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command                         |
+| `src/teaproject/build.py`          | `steps`                           | Build order                               |
+| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles                     |
+| `.github/workflows/pages.yml`      | `on`                              | When the site is published                |
 
 ## Usage
 
