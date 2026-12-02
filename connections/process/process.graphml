@@ -16,7 +16,7 @@
   <key id="n_leaf" for="node" attr.name="leaf" attr.type="string" />
   <key id="n_detail" for="node" attr.name="detail" attr.type="string" />
   <key id="n_steps" for="node" attr.name="steps" attr.type="string" />
-  <key id="n_levers" for="node" attr.name="levers" attr.type="string" />
+  <key id="n_factors" for="node" attr.name="factors" attr.type="string" />
   <key id="n_compounds" for="node" attr.name="compounds" attr.type="string" />
   <key id="n_source" for="node" attr.name="source" attr.type="string" />
   <key id="n_tier" for="node" attr.name="tier" attr.type="string" />
@@ -46,7 +46,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -68,7 +68,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -90,7 +90,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -112,7 +112,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -134,7 +134,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -156,7 +156,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -178,7 +178,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -200,7 +200,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -222,7 +222,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -244,7 +244,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -266,7 +266,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -288,7 +288,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -310,7 +310,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -332,7 +332,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -354,7 +354,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -376,7 +376,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -398,7 +398,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -420,7 +420,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -442,7 +442,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -464,7 +464,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -486,7 +486,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -508,7 +508,7 @@
       <data key="n_leaf" />
       <data key="n_detail" />
       <data key="n_steps" />
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source" />
       <data key="n_tier" />
@@ -530,7 +530,7 @@
       <data key="n_leaf">Early-spring bud with 1–2 leaves</data>
       <data key="n_detail">Fixed and shaped in a flat-tea stir-frying pan; the best score came at about 70 % leaf water after spreading, while amino acids rose from 3.19 to 3.72 %</data>
       <data key="n_steps">withering|fixing</data>
-      <data key="n_levers">withering|fixing</data>
+      <data key="n_factors">withering|fixing</data>
       <data key="n_compounds">free_aa</data>
       <data key="n_source">shan2023 Introduction, Table 1, Table S1</data>
       <data key="n_tier">A</data>
@@ -552,7 +552,7 @@
       <data key="n_leaf">Bud with one leaf</data>
       <data key="n_detail">Fixing removes 76 % of the shoot's volatiles (linalool −89 %); the key odorants include (E)-nerolidol, geranylacetone, linalool, (Z)-jasmone and methyl jasmonate</data>
       <data key="n_steps">fixing|rolling</data>
-      <data key="n_levers">fixing</data>
+      <data key="n_factors">fixing</data>
       <data key="n_compounds">terpene_volatiles|total_volatiles</data>
       <data key="n_source">yin2022-xm Table 1</data>
       <data key="n_tier">A</data>
@@ -574,7 +574,7 @@
       <data key="n_leaf">A single leaf, without bud</data>
       <data key="n_detail">Inner (higher) vs outer mountain: EGCG 9.28 vs 7.93 % (+17 %, 73 samples); between cultivars the infusion's theanine differs ×2.8 (301.8 vs 108.8 µg/mL)</data>
       <data key="n_steps">fixing|drying</data>
-      <data key="n_levers">altitude</data>
+      <data key="n_factors">altitude</data>
       <data key="n_compounds">egcg|theanine</data>
       <data key="n_source">feng2024 Introduction; su2019 Table 1</data>
       <data key="n_tier">A</data>
@@ -596,7 +596,7 @@
       <data key="n_leaf">'Shidacha 2' bud with two leaves</data>
       <data key="n_detail">Across 14 production regions linalool OAV 166–889 and geraniol 12–141; theanine and glutamate (umami) and caffeine (bitterness) separate the regions. A baked green tea: grade A carries more limonene and linalool</data>
       <data key="n_steps">fixing|drying</data>
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds">terpene_volatiles|theanine</data>
       <data key="n_source">huang2024-tphk Table 2; zou2023-baked</data>
       <data key="n_tier">A</data>
@@ -618,7 +618,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Grade A baked green teas (Huangshan Maofeng, Taiping Houkui, Shucheng Xiaolanhua) have much more D-limonene and linalool than lower grades</data>
       <data key="n_steps">fixing|drying</data>
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">zou2023-baked</data>
       <data key="n_tier">B</data>
@@ -640,7 +640,7 @@
       <data key="n_leaf">Local Dongting tea populations</data>
       <data key="n_detail">95 plants form two genetic groups with high trait diversity; gene variants are linked to GCG, GC and caffeine. Taiwan's Bi-Luo-Chun defines the Taiwan green-tea sensory wheel</data>
       <data key="n_steps">fixing|rolling</data>
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source">lei2023-blc; su2021-tw Table 1</data>
       <data key="n_tier">B</data>
@@ -662,7 +662,7 @@
       <data key="n_leaf">Albino cultivar 'Baiye 1', shoots white in cool spring</data>
       <data key="n_detail">Albino and yellow cultivars: theanine ×2.8 and EGCG −47 % vs green-leaf cultivars; the white stage has more theanine and less chlorophyll than the re-greened stage</data>
       <data key="n_steps">fixing</data>
-      <data key="n_levers">albino_cultivar|temperature</data>
+      <data key="n_factors">albino_cultivar|temperature</data>
       <data key="n_compounds">theanine|chlorophyll</data>
       <data key="n_source">li2016-ab Figs 5–6; cultivar.md CV2</data>
       <data key="n_tier">A</data>
@@ -684,7 +684,7 @@
       <data key="n_leaf">Longjing 43, bud with two leaves</data>
       <data key="n_detail">Steaming changes 206 of 735 metabolites (amino acids and phenolic acids up, lipids down), far more than rolling (41), shaping (55) or drying (35)</data>
       <data key="n_steps">fixing|rolling|drying</data>
-      <data key="n_levers">fixing</data>
+      <data key="n_factors">fixing</data>
       <data key="n_compounds">free_aa</data>
       <data key="n_source">gui2023-steam §3.2</data>
       <data key="n_tier">A</data>
@@ -706,7 +706,7 @@
       <data key="n_leaf">First to autumn flush</data>
       <data key="n_detail">Theanine 20.4 mg/g in the first flush vs 3.3 mg/g in autumn bancha; CE/TA 2.1 → 14.6; about 44 mg theanine in a cup of superior sencha</data>
       <data key="n_steps">fixing|rolling|drying</data>
-      <data key="n_levers">autumn|summer</data>
+      <data key="n_factors">autumn|summer</data>
       <data key="n_compounds">theanine|egcg</data>
       <data key="n_source">unno2026-jp Table 3; unno2025 Table 3</data>
       <data key="n_tier">A</data>
@@ -728,7 +728,7 @@
       <data key="n_leaf">First flush, shaded for at least 20 days</data>
       <data key="n_detail">Leaf theanine 31 mg/g; a 60 mL cup carries about 170 mg theanine; CE/TA 0.70, the lowest of the Japanese teas</data>
       <data key="n_steps">fixing|rolling|drying</data>
-      <data key="n_levers">shade</data>
+      <data key="n_factors">shade</data>
       <data key="n_compounds">theanine|chlorophyll|egcg</data>
       <data key="n_source">unno2026-jp Tables 1, 5; unno2025 Table 3</data>
       <data key="n_tier">A</data>
@@ -750,7 +750,7 @@
       <data key="n_leaf">First flush, shaded for more than 20 days (tencha)</data>
       <data key="n_detail">Authentic matcha: theanine 41.4 mg/g vs 8.5–8.7 mg/g in lower grades (×4.8); EGCG 57 vs 76–80 mg/g; CE/TA 1.0 vs 5.7–6.2. 'Food-grade' powder is under-shaded or later-harvest</data>
       <data key="n_steps">fixing|drying</data>
-      <data key="n_levers">shade</data>
+      <data key="n_factors">shade</data>
       <data key="n_compounds">theanine|egcg|chlorophyll</data>
       <data key="n_source">unno2026-jp Tables 1–2</data>
       <data key="n_tier">C</data>
@@ -772,7 +772,7 @@
       <data key="n_leaf" />
       <data key="n_detail">About 1 mg theanine per cup (vs ~170 mg in gyokuro); CE/TA 49, the highest of the Japanese teas</data>
       <data key="n_steps">fixing|roasting</data>
-      <data key="n_levers">roasting</data>
+      <data key="n_factors">roasting</data>
       <data key="n_compounds">theanine</data>
       <data key="n_source">unno2025 Table 3</data>
       <data key="n_tier">A</data>
@@ -794,7 +794,7 @@
       <data key="n_leaf">'Pingyang Tezao'; better from 'Zhenong 801', 'Zhongcha 108', 'Jiukengzao'</data>
       <data key="n_detail">Best at 60 °C and 70 % RH for 10 h with two airings; compared with green tea, lower chlorophylls and higher pheophytins; four other cultivars made better tea than the usual 'Pingyang Tezao'</data>
       <data key="n_steps">yellowing</data>
-      <data key="n_levers">yellowing</data>
+      <data key="n_factors">yellowing</data>
       <data key="n_compounds">chlorophyll|egcg</data>
       <data key="n_source">wu2025-yt Fig 2</data>
       <data key="n_tier">A</data>
@@ -816,7 +816,7 @@
       <data key="n_leaf">Buds only</data>
       <data key="n_detail">Silver Needle and White Peony share 44 volatiles that are higher than in Shoumei; alcohols and aldehydes give the fresh, green-floral aroma</data>
       <data key="n_steps">withering|drying</data>
-      <data key="n_levers">withering</data>
+      <data key="n_factors">withering</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">chen2020-wt</data>
       <data key="n_tier">A</data>
@@ -838,7 +838,7 @@
       <data key="n_leaf">Bud with one or two leaves</data>
       <data key="n_detail">Close to Silver Needle in aroma; phenylethyl alcohol, γ-nonalactone, trans-β-ionone, a linalool oxide, α-ionone and cis-3-hexenyl butyrate separate the three grades</data>
       <data key="n_steps">withering|drying</data>
-      <data key="n_levers">withering</data>
+      <data key="n_factors">withering</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">chen2020-wt</data>
       <data key="n_tier">A</data>
@@ -860,7 +860,7 @@
       <data key="n_leaf">More than two leaves, with or without bud</data>
       <data key="n_detail">59 volatiles higher than in the bud grades. Aged white tea (any grade) loses 37 % of its amino acids in six years while caffeine holds</data>
       <data key="n_steps">withering|drying|ageing</data>
-      <data key="n_levers">withering|aging_raw</data>
+      <data key="n_factors">withering|aging_raw</data>
       <data key="n_compounds">free_aa</data>
       <data key="n_source">chen2020-wt; zhou2025-wt Table 3</data>
       <data key="n_tier">A</data>
@@ -882,7 +882,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Highest of three regions in six catechins, four flavonoids and two purine alkaloids; the regions separate on 12 compounds</data>
       <data key="n_steps">withering|drying</data>
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds">egcg|caffeine</data>
       <data key="n_source">ma2022-wt</data>
       <data key="n_tier">A</data>
@@ -904,7 +904,7 @@
       <data key="n_leaf">Tieguanyin cultivar</data>
       <data key="n_detail">Fresh Tieguanyin leaf has ×9.4 the theanine of Jinguanyin; most of the change happens at fixing; benzyl alcohol sets it apart from Dancong and Dahongpao. Traditional roasting at 130 °C cuts theanine by 81 %</data>
       <data key="n_steps">tossing|fixing|rolling|roasting</data>
-      <data key="n_levers">tossing|roasting</data>
+      <data key="n_factors">tossing|roasting</data>
       <data key="n_compounds">theanine</data>
       <data key="n_source">li2024-tgy Table 1, Fig 4; li2022-dc; cao2021-roast Table 1</data>
       <data key="n_tier">A</data>
@@ -926,7 +926,7 @@
       <data key="n_leaf">Single bushes selected from Fenghuang Shuixian</data>
       <data key="n_detail">Nine aroma types are 47–96 % alike; the most linalool of three famous oolongs, with β-ocimene, α-pinene and limonene; the empty cup keeps a nectar, ginger-like, floral scent carried by 17 key odorants</data>
       <data key="n_steps">tossing</data>
-      <data key="n_levers">tossing</data>
+      <data key="n_factors">tossing</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">zheng2024-dc; li2020-dc Table 2; li2022-dc; kun2025-dc</data>
       <data key="n_tier">A</data>
@@ -948,7 +948,7 @@
       <data key="n_leaf">A Phoenix Dancong single-bush variety</data>
       <data key="n_detail">Hotrienol 22.8 %, indole 18.9 % and a ketone found only in Ya Shi Xiang 13.1 % of its volatiles; ketones 35.9 % vs 9–20 % in four other Dancong</data>
       <data key="n_steps">tossing</data>
-      <data key="n_levers">tossing</data>
+      <data key="n_factors">tossing</data>
       <data key="n_compounds">hotrienol|terpene_volatiles</data>
       <data key="n_source">zheng2024-dc Table 1</data>
       <data key="n_tier">A</data>
@@ -970,7 +970,7 @@
       <data key="n_leaf">Leaves bitten by the tea green leafhopper</data>
       <data key="n_detail">Leafhopper feeding raises diendiol I ~39× per insect per leaf; in 'beauty tea' made from Jinguanyin, medium bite damage gave the most aroma (geraniol 24.8 mg/kg, linalool OAV 1,833)</data>
       <data key="n_steps">tossing</data>
-      <data key="n_levers">leafhopper_short|leafhopper_long</data>
+      <data key="n_factors">leafhopper_short|leafhopper_long</data>
       <data key="n_compounds">hotrienol|diendiol</data>
       <data key="n_source">su2021-tw §3.1; kong2025-lh; scott2020 (bug-bitten.md B2); sheibani2016</data>
       <data key="n_tier">A</data>
@@ -992,7 +992,7 @@
       <data key="n_leaf" />
       <data key="n_detail">The 'fragrant strip-type' oolong of the Taiwan sensory wheels (50 samples); oxidation about 10 %</data>
       <data key="n_steps">tossing|rolling</data>
-      <data key="n_levers">tossing</data>
+      <data key="n_factors">tossing</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">su2021-tw Table 1; sheibani2016</data>
       <data key="n_tier">B</data>
@@ -1014,7 +1014,7 @@
       <data key="n_leaf" />
       <data key="n_detail">73 samples from Nantou and Chiayi define the fragrant ball-type wheel</data>
       <data key="n_steps">tossing|rolling</data>
-      <data key="n_levers">altitude|tossing</data>
+      <data key="n_factors">altitude|tossing</data>
       <data key="n_compounds" />
       <data key="n_source">su2021-tw Table 1</data>
       <data key="n_tier">B</data>
@@ -1036,7 +1036,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Three pyrazines make the caramel note (omission test); higher grades carry more pyrazines and (Z)-jasmone; oxidation about 15–25 %</data>
       <data key="n_steps">tossing|rolling|roasting</data>
-      <data key="n_levers">roasting</data>
+      <data key="n_factors">roasting</data>
       <data key="n_compounds" />
       <data key="n_source">wang2023-dd; su2021-tw Table 1; sheibani2016</data>
       <data key="n_tier">A</data>
@@ -1058,7 +1058,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Grouped with Dongding and Muzha Tieguanyin in the heavy-roast ball-type sensory wheel (22 samples)</data>
       <data key="n_steps">tossing|rolling|roasting</data>
-      <data key="n_levers">roasting</data>
+      <data key="n_factors">roasting</data>
       <data key="n_compounds" />
       <data key="n_source">su2021-tw Table 1</data>
       <data key="n_tier">B</data>
@@ -1080,7 +1080,7 @@
       <data key="n_leaf">Dahongpao cultivar</data>
       <data key="n_detail">Roasting from light to full cuts theanine by 52 % and total amino acids by 35 % in Dahongpao; geraniol and furfural set it apart from Dancong and Tieguanyin</data>
       <data key="n_steps">tossing|roasting</data>
-      <data key="n_levers">roasting</data>
+      <data key="n_factors">roasting</data>
       <data key="n_compounds">theanine|theaflavins</data>
       <data key="n_source">li2022-dc; liu2021-wuyi Tables 1–3</data>
       <data key="n_tier">A</data>
@@ -1102,7 +1102,7 @@
       <data key="n_leaf">Rougui cultivar</data>
       <data key="n_detail">Linalool masks the cinnamon note (6.7 → 4.3 on the panel scale) and heat depletes linalool; amino acids peak on 10-year-old bushes</data>
       <data key="n_steps">tossing|roasting</data>
-      <data key="n_levers">roasting|tree_age</data>
+      <data key="n_factors">roasting|tree_age</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">deng2026-rg; liu2021-wuyi; zhang2026</data>
       <data key="n_tier">A</data>
@@ -1124,7 +1124,7 @@
       <data key="n_leaf">Old Shuixian bushes</data>
       <data key="n_detail">Theaspirone (OAV 500, woody), 2-acetylpyrrole (OAV 163, rice-like) and δ-decalactone (OAV 66) carry the Cong flavour; Wuyi Shuixian has more theanine (0.18 %) than Huizhou rock tea</data>
       <data key="n_steps">tossing|roasting</data>
-      <data key="n_levers">tree_age|roasting</data>
+      <data key="n_factors">tree_age|roasting</data>
       <data key="n_compounds" />
       <data key="n_source">zheng2025-lc; wu2024-rock</data>
       <data key="n_tier">A</data>
@@ -1146,7 +1146,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Dimethyl sulfide, 3-methylbutanal (malty), 2-methylpropanal and linalool have the highest odour activities; the greenest (hexanal) of three famous black teas; one year of storage lowers every key odorant except β-damascenone</data>
       <data key="n_steps">withering|rolling|oxidation|drying</data>
-      <data key="n_levers">oxidation</data>
+      <data key="n_factors">oxidation</data>
       <data key="n_compounds">terpene_volatiles|total_volatiles</data>
       <data key="n_source">tao2022-keemun; niu2022-black</data>
       <data key="n_tier">A</data>
@@ -1168,7 +1168,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Furfuryl alcohol (caramel, sweet) has the top odour activity; in Yunnan Congou, theaflavins peak after about 3.5 h of fermentation</data>
       <data key="n_steps">withering|rolling|oxidation|drying</data>
-      <data key="n_levers">oxidation</data>
+      <data key="n_factors">oxidation</data>
       <data key="n_compounds">theaflavins</data>
       <data key="n_source">niu2022-black; zhu2022-fe</data>
       <data key="n_tier">A</data>
@@ -1190,7 +1190,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Linalool has the top odour activity; methyl salicylate masks some of its floral odorants and boosts others</data>
       <data key="n_steps">withering|rolling|oxidation|drying</data>
-      <data key="n_levers">oxidation</data>
+      <data key="n_factors">oxidation</data>
       <data key="n_compounds">terpene_volatiles</data>
       <data key="n_source">niu2022-black</data>
       <data key="n_tier">A</data>
@@ -1212,7 +1212,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Guaiacol, β-caryophyllene, nerolidol and α-terpineol (OAV &gt; 1) are highest in the traditionally smoked tea; smoking only during drying gives a lighter, sweeter smoke</data>
       <data key="n_steps">withering|rolling|oxidation|drying</data>
-      <data key="n_levers" />
+      <data key="n_factors" />
       <data key="n_compounds" />
       <data key="n_source">tian2025-smoke</data>
       <data key="n_tier">A</data>
@@ -1234,7 +1234,7 @@
       <data key="n_leaf">Assam-type cultivars</data>
       <data key="n_detail">Catechins −96 % (EGCG −97 %); theaflavins peak after only 20 min of fermentation; caffeine +9 to +27 % over processing</data>
       <data key="n_steps">withering|rolling|oxidation|drying</data>
-      <data key="n_levers">var_assamica|oxidation</data>
+      <data key="n_factors">var_assamica|oxidation</data>
       <data key="n_compounds">theaflavins|egcg|caffeine</data>
       <data key="n_source">deka2021</data>
       <data key="n_tier">A</data>
@@ -1256,7 +1256,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Flowering lowers EGCG and theanine by 47 %; loose Fu tea grew 56 % more golden-flower mould than pressed</data>
       <data key="n_steps">piling|drying|pressing</data>
-      <data key="n_levers">fungal_flowering</data>
+      <data key="n_factors">fungal_flowering</data>
       <data key="n_compounds">egcg|theanine</data>
       <data key="n_source">ma2026-fu; liang2025-fu (storage.md ST3)</data>
       <data key="n_tier">A</data>
@@ -1278,7 +1278,7 @@
       <data key="n_leaf" />
       <data key="n_detail">Over 2–25 years total polyphenols, free amino acids and most catechins fall while caffeine stays; the taste mellows</data>
       <data key="n_steps">piling|drying|pressing|ageing</data>
-      <data key="n_levers">aging_ripe</data>
+      <data key="n_factors">aging_ripe</data>
       <data key="n_compounds">egcg|free_aa</data>
       <data key="n_source">xia2026-ql</data>
       <data key="n_tier">A</data>
@@ -1300,7 +1300,7 @@
       <data key="n_leaf" />
       <data key="n_detail">cis-Linalool oxide (~37 % higher than in other dark teas), methyl salicylate and 2-pentylfuran give the betel-nut note; more than 2,000 volatiles reported; kept in pottery it stays brighter</data>
       <data key="n_steps">piling|drying|ageing</data>
-      <data key="n_levers">pile_fermentation|aging_ripe</data>
+      <data key="n_factors">pile_fermentation|aging_ripe</data>
       <data key="n_compounds">aged_aroma</data>
       <data key="n_source">ye2026-aroma; ye2026-lp; mao2026-np (storage.md ST8)</data>
       <data key="n_tier">C</data>
@@ -1322,7 +1322,7 @@
       <data key="n_leaf">Leaves from very old tea trees</data>
       <data key="n_detail">Old trees have less EGCG across studies; their effect on amino acids, theanine and caffeine is disputed</data>
       <data key="n_steps">sun_drying|pressing|ageing</data>
-      <data key="n_levers">tree_age</data>
+      <data key="n_factors">tree_age</data>
       <data key="n_compounds">egcg|free_aa</data>
       <data key="n_source">harvest.md HV9 (yang2022; chen2024-age; yue2022; long2024)</data>
       <data key="n_tier">A</data>

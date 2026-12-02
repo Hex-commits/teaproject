@@ -89,7 +89,7 @@ Numbers marked **(derived)** were calculated by me from values the paper reports
 22. **Heat after fixing costs umami in every type.** Black-tea drying removes 45 % of the theanine, oolong roasting 52–81 %; a high-theanine shaded or albino leaf keeps its advantage only as green or white tea (processing.md PR5; tea-types.md OOLONG2; shade.md; cultivar.md CV2). (Tier A/D)
 23. **Fixing decides what survives.** Green, yellow and dark tea are fixed before oxidation and keep their catechins; black tea is fixed last and loses most of them, 96 % in Assam CTC tea (tea-types.md SIX1, BLACK1). (Tier A)
 24. **"Duck Shit" smells of honey.** Ya Shi Xiang's top volatile is hotrienol (22.8 %), the honey compound that leafhopper bites induce in Oriental Beauty (famous-teas.md FAMOUS3; bug-bitten.md B2). (Tier A/C)
-25. **Famous teas are levers with names.** Gyokuro and matcha are shade (theanine ×4.8 in authentic matcha), Anji Bai Cha is an albino cultivar, Oriental Beauty is leafhopper feeding, Laocong Shuixian is tree age, Dong Ding and Da Hong Pao are roasting (famous-teas.md). (Tier A/C)
+25. **Famous teas are factors with names.** Gyokuro and matcha are shade (theanine ×4.8 in authentic matcha), Anji Bai Cha is an albino cultivar, Oriental Beauty is leafhopper feeding, Laocong Shuixian is tree age, Dong Ding and Da Hong Pao are roasting (famous-teas.md). (Tier A/C)
 
 ## Open conflicts between sources
 

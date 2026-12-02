@@ -2,51 +2,18 @@
 
 Cited cause → effect chains for *Camellia sinensis*, from the garden to the cup, built from open-access papers.
 
+Result of playing around with trying to judge LLM-Models skill from extracting knowledge, from larger and complicated texts.
+
 ## Setup
 
-- [uv](https://docs.astral.sh/uv/)
-- Internet access for the search scripts and for the libraries and fonts the pages load from CDNs
+Linux/Mac UV-Install
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
 
 ```bash
 uv sync
 ```
-
-## Layout
-
-| Path                                                 | Contents                                                                              |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| [Notes.md](Notes.md)                                 | Project brief and themes                                                              |
-| [pyproject.toml](pyproject.toml)                     | Python version, dependencies and the `tea` command                                    |
-| [sources/index.md](sources/index.md)                 | Citations and retrieval status                                                        |
-| [sources/reading-notes.md](sources/reading-notes.md) | Reading notes per paper                                                               |
-| `sources/downloads/`                                 | Full texts                                                                            |
-| `sources/search-log/`                                | Search logs                                                                           |
-| `connections/<theme>.md`                             | Theme files, indexed in [connections/README.md](connections/README.md)                |
-| `connections/matrix/`                                | Cause × effect matrix                                                                 |
-| `connections/graph/`                                 | Evidence graph, see [connections/graph/README.md](connections/graph/README.md)        |
-| `connections/process/`                               | Processing routes, see [connections/process/README.md](connections/process/README.md) |
-| `connections/compass/`                               | Lever categories                                                                      |
-| `src/teaproject/`                                    | The `tea` command: build steps, page builders and page templates                      |
-| `site/`                                              | Built pages                                                                           |
-
-## Data model
-
-Edited by hand and read by the builds.
-
-### Evidence
-
-| Concept   | Meaning                                                                                        | Stored in                                  |
-| --------- | ---------------------------------------------------------------------------------------------- | ------------------------------------------ |
-| Paper     | An open-access source, cited by its key                                                        | `sources/index.md`                         |
-| Theme     | A subject from `Notes.md` with its cited chains                                                | `connections/<theme>.md`                   |
-| Chain     | A sequence of cited cause → effect links within a theme                                        | `connections/<theme>.md`                   |
-| Finding   | A single cited result                                                                          | `connections/<theme>.md`                   |
-| Node      | A cause or an effect                                                                           | `connections/matrix/nodes.csv`             |
-| Link      | A cited cause → effect relation between two nodes                                              | `connections/matrix/edges.csv`             |
-| Group     | Related nodes merged into one for the compact matrix                                           | `connections/matrix/groups.csv`            |
-| Outcome   | What a drinker or grower notices                                                               | `connections/matrix/outcomes.csv`          |
-| Relevance | How a node moves an outcome                                                                    | `connections/matrix/relevance.csv`         |
-| Lever     | A cause outside the plant's own mechanisms, with its category, setting and where it is decided | `connections/compass/lever_categories.csv` |
 
 ### Link and relevance attributes
 
@@ -85,13 +52,14 @@ Definitions: verdicts in [connections/graph/conflicts.md](connections/graph/conf
 
 ## Configuration
 
-| File                               | Setting                           | Sets                                   |
-| ---------------------------------- | --------------------------------- | -------------------------------------- |
-| `pyproject.toml`                   | `requires-python`, `dependencies` | Supported Python versions and packages |
-| `.python-version`                  |                                   | Python version uv uses                 |
-| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command                      |
-| `src/teaproject/build.py`          | `steps`                           | Build order                            |
-| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles                  |
+| File                               | Setting                           | Sets                                      |
+| ---------------------------------- | --------------------------------- | ----------------------------------------- |
+| `pyproject.toml`                   | `requires-python`, `dependencies` | Supported Python versions and packages    |
+| `.python-version`                  |                                   | Python version used locally and on GitHub |
+| `pyproject.toml`                   | `[project.scripts]`               | The `tea` command                         |
+| `src/teaproject/build.py`          | `steps`                           | Build order                               |
+| `src/teaproject/pages/__init__.py` | `PAGES`, `TITLES`                 | Page files and titles                     |
+| `.github/workflows/pages.yml`      | `on`                              | When the site is published                |
 
 ## Usage
 
@@ -118,15 +86,16 @@ uv run tea serve
 
 | Page                    | File                    |
 | ----------------------- | ----------------------- |
-| Tea Compass             | `site/compass.html`     |
-| Tea Compass Aroma Wheel | `site/aroma-wheel.html` |
+| Tea Aroma Wheel         | `site/aroma-wheel.html` |
 | Leaf to Cup             | `site/report.html`      |
 | Tea Evidence Map        | `site/map.html`         |
 | Tea Process Map         | `site/process.html`     |
 | Tea Evidence Graph      | `site/stats.html`       |
 
+Published: https://hex-commits.github.io/teaproject/
+
 Screenshot a local build with headless Brave:
 
 ```bash
-"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=12000 --screenshot=/tmp/tea-compass.png "file://$PWD/site/compass.html"
+"/Applications/Brave Browser.app/Contents/MacOS/Brave Browser" --headless=new --disable-gpu --enable-logging=stderr --v=0 --virtual-time-budget=12000 --screenshot=/tmp/tea-map.png "file://$PWD/site/map.html"
 ```

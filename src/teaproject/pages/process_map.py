@@ -87,7 +87,7 @@ def check_varieties(varieties, steps, teas, graph_ids):
         if v["tea_id"] not in teas:
             errors.append(f"{v['variety_id']}: unknown tea type {v['tea_id']}")
         errors += [f"{v['variety_id']}: unknown step {s}" for s in filter(None, v["steps"].split("|")) if s not in steps]
-        errors += [f"{v['variety_id']}: {n} is not an evidence-graph node" for col in ("levers", "compounds")
+        errors += [f"{v['variety_id']}: {n} is not an evidence-graph node" for col in ("factors", "compounds")
                    for n in filter(None, v[col].split("|")) if n not in graph_ids]
     if len({v["variety_id"] for v in varieties}) != len(varieties):
         errors.append("duplicate variety_id")
@@ -101,7 +101,7 @@ def graphml(steps, teas, transitions, varieties, path):
     ET.register_namespace("", ns)
     root = ET.Element(f"{{{ns}}}graphml")
     node_keys = ["kind", "label", "what_happens", "typical_conditions", "graph_node", "chinese", "examples",
-                 "oxidation", "defining_step", "special", "cup", "chain", "origin", "leaf", "detail", "steps", "levers",
+                 "oxidation", "defining_step", "special", "cup", "chain", "origin", "leaf", "detail", "steps", "factors",
                  "compounds", "source", "tier"]
     edge_keys = ["relation", "tea_id", "order", "handed_on", "detail", "conditions", "source", "tier"]
     for k in node_keys:
@@ -161,7 +161,7 @@ def main():
             used |= set(r["docs"])
     for v in varieties:
         used |= set(KEY.findall(v["source"]))
-    linked = {n for v in varieties for col in ("levers", "compounds") for n in v[col].split("|") if n}
+    linked = {n for v in varieties for col in ("factors", "compounds") for n in v[col].split("|") if n}
     node_labels = {n: gm.short_label(graph_nodes[n]["label"]) for n in linked}
     graphml(steps, teas, transitions, varieties, PROCESS / "process.graphml")
     themes = gm.themes_data()

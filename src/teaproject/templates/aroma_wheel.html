@@ -1,6 +1,10 @@
-<title>Tea Compass Aroma Wheel</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Four tea aroma notes, the compounds behind them and the levers that raise or lower them, each linked to its evidence.">
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Tea Aroma Wheel</title>
+<meta name="description" content="Four tea aroma notes, the compounds behind them and the factors that raise or lower them, each linked to its evidence.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
@@ -196,12 +200,12 @@ footer a { color: var(--ink-2); }
 <div class="frame">
   <header class="mast">
     <span class="mark" aria-hidden="true">香</span>
-    <p class="eyebrow"><i>Camellia sinensis</i> · <a id="compass-link" href="#" target="_blank" rel="noopener">Tea Compass</a></p>
+    <p class="eyebrow"><i>Camellia sinensis</i></p>
     <h1>Aroma Wheel</h1>
   </header>
   <section class="layout" aria-label="Aroma wheel">
     <div class="wheel-wrap">
-      <svg class="wheel" id="wheel" viewBox="-360 -360 720 720" role="group" aria-label="Aroma notes, their compounds and the levers that change them"></svg>
+      <svg class="wheel" id="wheel" viewBox="-360 -360 720 720" role="group" aria-label="Aroma notes, their compounds and the factors that change them"></svg>
       <div class="key">
         <span><i class="sw" style="--c: var(--raise-fill)"></i>Raises, strong</span>
         <span><i class="sw" style="--c: var(--raise-soft)"></i>Raises, mild</span>
@@ -253,9 +257,9 @@ for (const note of D.notes) {
   for (const compound of note.compounds) {
     const compoundNode = {key: `${noteNode.key}--${slug(compound.id)}`, depth: 2, parent: noteNode, note, compound, name: compound.name, children: []};
     for (const path of compound.paths) {
-      const lever = D.levers[path.lever];
-      compoundNode.children.push({key: `${compoundNode.key}--${slug(path.lever)}`, depth: 3, parent: compoundNode, note, compound, path, lever,
-        name: lever.setting, marker: path.edge.m + compound.weight.m, children: []});
+      const factor = D.factors[path.factor];
+      compoundNode.children.push({key: `${compoundNode.key}--${slug(path.factor)}`, depth: 3, parent: compoundNode, note, compound, path, factor,
+        name: factor.setting, marker: path.edge.m + compound.weight.m, children: []});
     }
     noteNode.children.push(compoundNode);
   }
@@ -321,13 +325,13 @@ function tone(node) {
 function titleOf(node) {
   if (node.depth === 1) return node.note.label;
   if (node.depth === 2) return node.compound.label;
-  return `${node.lever.category} · ${node.lever.setting}\n${glyph(node.path.i, node.marker)} ${node.note.name} via ${node.compound.name}`;
+  return `${node.factor.category} · ${node.factor.setting}\n${glyph(node.path.i, node.marker)} ${node.note.name} via ${node.compound.name}`;
 }
 
 /** Screen-reader name of a slice. */
 function ariaOf(node) {
   if (node.depth < 3) return node.depth === 1 ? node.note.label : node.compound.label;
-  return `${node.lever.category}: ${node.lever.setting}. ${phrase(node.note.id, node.path.i, node.marker)} via ${node.compound.name}`;
+  return `${node.factor.category}: ${node.factor.setting}. ${phrase(node.note.id, node.path.i, node.marker)} via ${node.compound.name}`;
 }
 
 const svg = document.getElementById("wheel");
@@ -343,7 +347,7 @@ const curvesGroup = svg.querySelector("#curves");
 const centre = svg.querySelector(".centre");
 const centreText = svg.querySelector(".centre-text");
 const measure = document.createElement("canvas").getContext("2d");
-const state = {focus: ROOT, lever: null, geometry: null, animation: 0, moving: false};
+const state = {focus: ROOT, factor: null, geometry: null, animation: 0, moving: false};
 
 /** Width of a text in a canvas font. */
 function widthOf(text, font) {
@@ -375,7 +379,7 @@ function draw() {
 
 /** Text shown on a slice. */
 function labelText(node) {
-  return node.depth === 3 ? `${glyph(node.path.i, node.marker)} ${node.lever.setting}` : node.name;
+  return node.depth === 3 ? `${glyph(node.path.i, node.marker)} ${node.factor.setting}` : node.name;
 }
 
 /** Ratio of rendered pixels to wheel units, kept within a readable range. */
@@ -396,7 +400,7 @@ function drawLabels() {
     const font = `${weight} ${size}px ${FAMILY[face]}`;
     const text = labelText(node);
     const ring = g.r1 - g.r0, mid = (g.r0 + g.r1) / 2, sweep = g.a1 - g.a0, am = (g.a0 + g.a1) / 2;
-    const leafState = node.depth === 3 ? ` ${tone(node).split(" ").slice(1).join(" ")}${node.path.lever === state.lever ? " on" : ""}` : "";
+    const leafState = node.depth === 3 ? ` ${tone(node).split(" ").slice(1).join(" ")}${node.path.factor === state.factor ? " on" : ""}` : "";
     const cls = `lbl l${node.depth}${leafState}`;
     if (node.depth < 3 && ring >= size * 1.6 && widthOf(text, font) <= Math.min(sweep, TAU * 0.95) * mid - 14) {
       const lower = am > Math.PI / 2 && am < Math.PI * 1.5;
@@ -501,10 +505,10 @@ function go(focus, animate) {
   requestAnimationFrame(frame);
 }
 
-/** Mark the outer slices of the chosen lever and fade the rest. */
-function markLever() {
-  svg.classList.toggle("picking", !!state.lever);
-  for (const node of NODES) if (node.depth === 3) PATH.get(node.key).classList.toggle("on", node.path.lever === state.lever);
+/** Mark the outer slices of the chosen factor and fade the rest. */
+function markFactor() {
+  svg.classList.toggle("picking", !!state.factor);
+  for (const node of NODES) if (node.depth === 3) PATH.get(node.key).classList.toggle("on", node.path.factor === state.factor);
   if (!state.moving) drawLabels();
 }
 
@@ -524,22 +528,22 @@ const GROUPS = [
   {label: "No clear effect", mark: 'class="mk hatched"', test: r => !dir(r.i) && !disputed(r.m)},
 ];
 
-/** Lever rows split into raises, lowers and disagreements. */
+/** Factor rows split into raises, lowers and disagreements. */
 function groupsHTML(rows) {
   return GROUPS.map(group => {
     const members = rows.filter(group.test).sort(byStrength);
     if (!members.length) return "";
     const mark = group.mark.startsWith("class") ? `<span ${group.mark}></span>` : `<span class="mk" ${group.mark}></span>`;
     return `<div class="block"><h3 class="kick">${mark}${group.label}</h3><ul class="rows">${members.map(r =>
-      `<li><button type="button" class="row" data-lever="${r.id}"><span class="who">${esc(r.lever.setting)}<small>${esc(r.lever.category)}</small></span>`
+      `<li><button type="button" class="row" data-factor="${r.id}"><span class="who">${esc(r.factor.setting)}<small>${esc(r.factor.category)}</small></span>`
       + `<span class="meta">${tagHTML(r.m)}${dotsHTML(r.i)}</span></button>${r.ev ? evidenceHTML(r.ev) : ""}</li>`).join("")}</ul></div>`;
   }).join("");
 }
 
-/** Every lever with a net effect on a note. */
+/** Every factor with a net effect on a note. */
 function noteRows(note) {
-  return Object.entries(D.levers).filter(([, lever]) => lever.notes[note.id])
-    .map(([id, lever]) => ({id, lever, name: lever.setting, i: lever.notes[note.id].i, m: lever.notes[note.id].m}));
+  return Object.entries(D.factors).filter(([, factor]) => factor.notes[note.id])
+    .map(([id, factor]) => ({id, factor, name: factor.setting, i: factor.notes[note.id].i, m: factor.notes[note.id].m}));
 }
 
 /** Path from the whole wheel to the open level. */
@@ -547,18 +551,18 @@ function crumbsHTML() {
   const chain = [];
   for (let node = state.focus; node; node = node.parent) chain.unshift(node);
   return `<nav class="crumbs" aria-label="Wheel level">${chain.map(node =>
-    `<button type="button" data-focus="${node.key}"${node === state.focus && !state.lever ? ' aria-current="true"' : ""}>${esc(node.depth ? node.name : "All notes")}</button>`)
+    `<button type="button" data-focus="${node.key}"${node === state.focus && !state.factor ? ' aria-current="true"' : ""}>${esc(node.depth ? node.name : "All notes")}</button>`)
     .join('<span aria-hidden="true">/</span>')}</nav>`;
 }
 
-/** The whole wheel: each note with the levers that raise or lower it. */
+/** The whole wheel: each note with the factors that raise or lower it. */
 function overviewHTML() {
   return `<div class="cards">${ROOT.children.map(node => {
     const rows = noteRows(node.note).filter(r => dir(r.i));
     const side = (sign, label, colour) => {
       const members = rows.filter(r => dir(r.i) === sign).sort(byStrength);
       return members.length ? `<div class="side"><p class="kick"><span class="mk" style="--c: ${colour}"></span>${label}</p><div class="chips">${members.map(r =>
-        `<button type="button" class="chip" data-lever="${r.id}" title="${esc(r.lever.category)}">${esc(r.name)}${tagHTML(r.m)}${dotsHTML(r.i)}</button>`).join("")}</div></div>` : "";
+        `<button type="button" class="chip" data-factor="${r.id}" title="${esc(r.factor.category)}">${esc(r.name)}${tagHTML(r.m)}${dotsHTML(r.i)}</button>`).join("")}</div></div>` : "";
     };
     return `<article class="card"><button type="button" class="card-head" data-focus="${node.key}"><span class="note-name">${esc(node.note.label)}</span>`
       + `<span class="compounds">${node.children.map(c => esc(c.compound.name)).join(" · ")}</span></button>`
@@ -566,7 +570,7 @@ function overviewHTML() {
   }).join("")}</div>`;
 }
 
-/** One note: its compounds with their evidence, and every lever that changes it. */
+/** One note: its compounds with their evidence, and every factor that changes it. */
 function noteHTML(node) {
   const note = node.note;
   const compounds = node.children.map(c => `<li><button type="button" class="row" data-focus="${c.key}"><span class="who">${esc(c.compound.name)}</span>`
@@ -577,11 +581,11 @@ function noteHTML(node) {
     + linksHTML([["Leaf to Cup report", `${D.pages.report}#${note.id}`], ["Evidence map", `${D.pages.map}#outcome.${note.id}`]]);
 }
 
-/** One compound: its effect on the note and every lever that changes it, each with its evidence. */
+/** One compound: its effect on the note and every factor that changes it, each with its evidence. */
 function compoundHTML(node) {
   const {note, compound} = node;
   const weight = compound.weight;
-  const rows = compound.paths.map(p => ({id: p.lever, lever: D.levers[p.lever], name: D.levers[p.lever].setting,
+  const rows = compound.paths.map(p => ({id: p.factor, factor: D.factors[p.factor], name: D.factors[p.factor].setting,
     i: disputed(p.edge.m) ? "none" : p.edge.i, m: p.edge.m, ev: p.edge}));
   return crumbsHTML() + `<h2>${esc(compound.name)}</h2>`
     + (compound.label !== compound.name ? `<p class="sub">${esc(compound.label)}</p>` : "")
@@ -590,33 +594,31 @@ function compoundHTML(node) {
     + linksHTML([["Evidence map", `${D.pages.map}#${compound.id}`]]);
 }
 
-/** One lever: its net effect on each aroma note and each step through a compound, with the evidence. */
-function leverHTML(id) {
-  const lever = D.levers[id];
-  const leaves = NODES.filter(node => node.depth === 3 && node.path.lever === id);
-  const sections = D.notes.filter(note => lever.notes[note.id]).map(note => {
-    const net = lever.notes[note.id];
+/** One factor: its net effect on each aroma note and each step through a compound, with the evidence. */
+function factorHTML(id) {
+  const factor = D.factors[id];
+  const leaves = NODES.filter(node => node.depth === 3 && node.path.factor === id);
+  const sections = D.notes.filter(note => factor.notes[note.id]).map(note => {
+    const net = factor.notes[note.id];
     const steps = leaves.filter(node => node.note === note).map(node =>
       `<li>${effectHTML(disputed(node.path.edge.m) ? "none" : node.path.edge.i, node.path.edge.m, node.compound.name)}${evidenceHTML(node.path.edge)}</li>`).join("");
     return `<div class="block"><h3>${esc(note.label)}</h3><ul class="rows"><li class="net">${effectHTML(net.i, net.m, phrase(note.id, net.i, net.m))}</li>${steps}</ul></div>`;
   });
-  return crumbsHTML() + `<p class="overline">${esc(lever.category)} · ${esc(WHERE[lever.where] || "")}</p><h2>${esc(lever.setting)}</h2>`
+  return crumbsHTML() + `<p class="overline">${esc(factor.category)} · ${esc(WHERE[factor.where] || "")}</p><h2>${esc(factor.setting)}</h2>`
     + sections.join("")
     + linksHTML([["Leaf to Cup report", `${D.pages.report}#${id}`], ["Evidence map", `${D.pages.map}#${id}`]]);
 }
 
-/** Fill the side panel for the open level or the chosen lever. */
+/** Fill the side panel for the open level or the chosen factor. */
 function renderPanel() {
-  panel.innerHTML = state.lever ? leverHTML(state.lever)
+  panel.innerHTML = state.factor ? factorHTML(state.factor)
     : state.focus.depth === 0 ? overviewHTML()
     : state.focus.depth === 1 ? noteHTML(state.focus) : compoundHTML(state.focus);
 }
 
 /** Footer with the evidence base, the sibling pages and the credit. */
 function renderFooter() {
-  document.getElementById("compass-link").href = D.pages.compass;
   document.getElementById("footer").innerHTML = `<span>From ${D.papers} open-access studies</span>`
-    + `<a href="${esc(D.pages.compass)}" target="_blank" rel="noopener">Tea Compass</a>`
     + `<a href="${esc(D.pages.report)}" target="_blank" rel="noopener">Leaf to Cup report</a>`
     + `<a href="${esc(D.pages.map)}" target="_blank" rel="noopener">Evidence map</a>`
     + `<span>Inspired by the <a href="${esc(D.pages.itma)}" target="_blank" rel="noopener">ITMA Tea Aroma Wheel</a>, © 2019 International Tea Masters Association</span>`;
@@ -629,17 +631,17 @@ function writeHash() {
 
 /** Open the wheel on a note or compound and show it in the panel. */
 function focusOn(node) {
-  state.lever = null;
-  markLever();
+  state.factor = null;
+  markFactor();
   if (node !== state.focus) go(node, true);
   renderPanel();
   writeHash();
 }
 
-/** Choose a lever, or clear it when the same outer slice is chosen again. */
-function selectLever(id, toggle) {
-  state.lever = toggle && state.lever === id ? null : id;
-  markLever();
+/** Choose a factor, or clear it when the same outer slice is chosen again. */
+function selectFactor(id, toggle) {
+  state.factor = toggle && state.factor === id ? null : id;
+  markFactor();
   renderPanel();
 }
 
@@ -652,7 +654,7 @@ function activate(target) {
   const el = target.closest("[data-k]");
   if (!el) return;
   const node = BY_KEY.get(el.dataset.k);
-  if (node.depth === 3) selectLever(node.path.lever, true);
+  if (node.depth === 3) selectFactor(node.path.factor, true);
   else focusOn(node);
 }
 
@@ -661,8 +663,8 @@ function readHash(animate) {
   const node = BY_KEY.get(decodeURIComponent(location.hash.slice(1)));
   const target = node && node.depth < 3 ? node : ROOT;
   if (target === state.focus) return;
-  state.lever = null;
-  markLever();
+  state.factor = null;
+  markFactor();
   go(target, animate);
   renderPanel();
 }
@@ -676,12 +678,12 @@ svg.addEventListener("keydown", e => {
 panel.addEventListener("click", e => {
   const focus = e.target.closest("[data-focus]");
   if (focus) return focusOn(BY_KEY.get(focus.dataset.focus));
-  const lever = e.target.closest("[data-lever]");
-  if (lever) selectLever(lever.dataset.lever, false);
+  const factor = e.target.closest("[data-factor]");
+  if (factor) selectFactor(factor.dataset.factor, false);
 });
 document.addEventListener("keydown", e => {
   if (e.key !== "Escape") return;
-  if (state.lever) selectLever(state.lever, true);
+  if (state.factor) selectFactor(state.factor, true);
   else if (state.focus.parent) focusOn(state.focus.parent);
 });
 window.addEventListener("hashchange", () => readHash(true));

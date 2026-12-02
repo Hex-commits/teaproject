@@ -1,6 +1,6 @@
 # Famous Teas: What Makes Each Named Tea Special
 
-Every famous tea is one of the types in [tea-types.md](tea-types.md), made from a particular leaf, in a particular place, or with a twist in the process. This list matches 37 named teas to their type and says what makes each one special, with the lever behind it where the evidence graph has one.
+Every famous tea is one of the types in [tea-types.md](tea-types.md), made from a particular leaf, in a particular place, or with a twist in the process. This list matches 37 named teas to their type and says what makes each one special, with the factor behind it where the evidence graph has one.
 
 What sets a famous tea apart usually comes down to one of four things:
 

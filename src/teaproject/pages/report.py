@@ -132,7 +132,7 @@ def compounds_table(nodes, edges, outcomes, weights):
     return rows
 
 
-LEVER_GROUPS = [
+FACTOR_GROUPS = [
     ("Cultivar & plant", "Chosen by the grower; a buyer chooses among teas"),
     ("Place, soil & weather", "Conditions of the garden and the season"),
     ("Growing practice", "The grower's decisions in the field"),
@@ -146,8 +146,8 @@ KEY = re.compile(r"\b[a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?\b")
 CITED = re.compile(r"(?:citing|via)\s+([a-z]+\d{4}[a-z]?(?:-[a-z0-9]+)?)\b")
 
 
-def lever_group(nid, node):
-    """Return the lever group of a cause, or None for mechanisms (signals, defences, physiology)."""
+def factor_group(nid, node):
+    """Return the factor group of a cause, or None for mechanisms (signals, defences, physiology)."""
     cat = node["category"]
     if cat == "genotype" or nid == "tree_age":
         return "Cultivar & plant"
@@ -180,12 +180,12 @@ def short_label(label):
 
 
 def cup_level(nodes, edges, outcomes, weights, keys):
-    """Cup-first view: per outcome, the compounds that carry it and the levers that move it."""
+    """Cup-first view: per outcome, the compounds that carry it and the factors that move it."""
     cells = rm.propagate(edges, weights, nodes)
-    levers = {c for c, _ in cells if nodes[c]["category"] and lever_group(c, nodes[c])}
+    factors = {c for c, _ in cells if nodes[c]["category"] and factor_group(c, nodes[c])}
     out_cells = {}
     for (c, o), cell in cells.items():
-        if c not in levers:
+        if c not in factors:
             continue
         paths = []
         for p in cell["paths"]:
@@ -209,23 +209,23 @@ def cup_level(nodes, edges, outcomes, weights, keys):
             "tier": w["tier"], "src": w["source"], "basis": w["basis"]})
     for v in compounds.values():
         v.sort(key=lambda r: -abs(r["w"]))
-    lever_rows = []
-    shorts = [short_label(nodes[c]["label"]) for c in levers]
+    factor_rows = []
+    shorts = [short_label(nodes[c]["label"]) for c in factors]
     ambiguous = {x for x in shorts if shorts.count(x) > 1}
-    for c in bm.ordered(levers, nodes, bm.CAUSE_ORDER):
+    for c in bm.ordered(factors, nodes, bm.CAUSE_ORDER):
         parts = []
         for o in outcomes:
             cell = cells.get((c, o["id"]))
             if cell and impact.sign(cell["impact"]):
                 parts.append(rm.phrase(o["label"], cell["impact"]))
         name = nodes[c]["label"] if short_label(nodes[c]["label"]) in ambiguous else short_label(nodes[c]["label"])
-        lever_rows.append({"id": c, "label": name, "full": nodes[c]["label"],
-                           "group": lever_group(c, nodes[c]), "category": nodes[c]["category"],
+        factor_rows.append({"id": c, "label": name, "full": nodes[c]["label"],
+                           "group": factor_group(c, nodes[c]), "category": nodes[c]["category"],
                            "aliases": [a for a in nodes[c]["aliases"].split("|") if a], "summary": parts})
     return {"outcomes": [{"id": o["id"], "label": o["label"], "short": o["short"], "group": o.get("group", ""),
                           "audience": o["audience"], "more": o["more_means"]} for o in outcomes],
-            "leverGroups": [{"id": g, "who": who} for g, who in LEVER_GROUPS],
-            "levers": lever_rows, "cells": out_cells, "compounds": compounds}
+            "factorGroups": [{"id": g, "who": who} for g, who in FACTOR_GROUPS],
+            "factors": factor_rows, "cells": out_cells, "compounds": compounds}
 
 
 def sources():

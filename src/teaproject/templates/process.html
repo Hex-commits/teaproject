@@ -1,3 +1,8 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Tea Process Map</title>
 <meta name="description" content="How one leaf becomes green, white, yellow, oolong, black, dark and pu-erh tea: every route through the processing steps, and what each step hands to the next.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -416,7 +421,7 @@ function varietyHTML(vid) {
   const v = VAR.get(vid);
   const t = TEA.get(v.tea_id);
   const steps = split(v.steps).map(s => `<button type="button" class="tag" data-step="${esc(s)}">${esc(nameOf(s))}</button>`).join("");
-  const nodes = [...split(v.levers), ...split(v.compounds)].map(n => `<a class="tag" href="${esc(evidenceLink(n))}" target="_blank" rel="noopener">${esc(D.nodeLabels[n] || n)}</a>`).join("");
+  const nodes = [...split(v.factors), ...split(v.compounds)].map(n => `<a class="tag" href="${esc(evidenceLink(n))}" target="_blank" rel="noopener">${esc(D.nodeLabels[n] || n)}</a>`).join("");
   const keys = [...new Set(v.source.match(KEY) || [])].filter(k => D.docs[k]);
   return `<button type="button" class="back" data-back>← ${esc(t.label)}</button>
     <div class="p-head" style="--c: ${teaVar(v.tea_id)}"><div class="bar"></div><span class="eyebrow">Famous tea · <button type="button" class="lnk" data-tea="${esc(v.tea_id)}">${esc(t.label)}</button></span>
@@ -424,7 +429,7 @@ function varietyHTML(vid) {
     <p class="p-text">${esc(v.special)}.</p>
     <dl class="kv"><dt>Origin</dt><dd>${esc(v.origin)}</dd>${v.leaf ? `<dt>Leaf</dt><dd>${esc(v.leaf)}</dd>` : ""}<dt>Measured</dt><dd>${esc(v.detail)}</dd><dt>Tier</dt><dd>${esc(v.tier)}</dd></dl>
     ${steps ? `<h3>Steps that make it special</h3><div class="tags">${steps}</div>` : ""}
-    ${nodes ? `<h3>Levers and compounds in the evidence map</h3><div class="tags">${nodes}</div>` : ""}
+    ${nodes ? `<h3>Factors and compounds in the evidence map</h3><div class="tags">${nodes}</div>` : ""}
     <h3>Sources</h3><p class="p-note mono">${esc(v.source)}</p>
     ${keys.length ? `<div class="cites">${keys.map(k => `<p class="cite"><b class="mono">${esc(k)}</b> ${citeHTML(D.docs[k].cite)}</p>`).join("")}</div>` : ""}`;
 }

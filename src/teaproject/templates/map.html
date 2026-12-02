@@ -1,5 +1,10 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Tea Evidence Map</title>
-<meta name="description" content="The tea evidence graph from levers through the compounds that reach the cup to taste, body and grower outcomes, with the full step-by-step graph behind a toggle.">
+<meta name="description" content="The tea evidence graph from factors through the compounds that reach the cup to taste, body and grower outcomes, with the full step-by-step graph behind a toggle.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,600;1,500&display=swap">
@@ -257,7 +262,7 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
 
   <div class="toolbar">
     <div class="seg" role="group" aria-label="View">
-      <button type="button" data-view="simple" aria-pressed="true">Levers → cup</button>
+      <button type="button" data-view="simple" aria-pressed="true">Factors → cup</button>
       <button type="button" data-view="full" aria-pressed="false">All steps</button>
     </div>
     <div class="search">
@@ -307,7 +312,7 @@ footer { color: var(--faint); font-size: 12px; border-top: 1px solid var(--line)
 
   <div class="stage">
     <div class="canvas" id="canvas">
-      <div id="cy" role="img" aria-label="Map of tea levers, compounds and outcomes grouped into topic boxes"></div>
+      <div id="cy" role="img" aria-label="Map of tea factors, compounds and outcomes grouped into topic boxes"></div>
       <div class="tools">
         <button type="button" id="z-in" title="Zoom in" aria-label="Zoom in">+</button>
         <button type="button" id="z-out" title="Zoom out" aria-label="Zoom out">−</button>
@@ -351,9 +356,9 @@ const STRUCT = {part_of: "is part of", precursor_of: "turns into", implies: "imp
 const COLUMNS = [["biology", "terroir"], ["cultivar", "harvest", "processing", "storage", "water", "brewing"], ["chemistry"], ["cup", "drinker", "grower"]];
 const OUTCOME_LAYERS = new Set(["chemistry", "cup", "drinker", "grower"]);
 const TRY = ["shade", "nitrogen", "leafhopper_long", "oxidation", "water_minerals", "outcome:umami", "outcome:iron_absorption"];
-const LEVER_SPLIT = [["biology", "terroir", "cultivar"], ["harvest", "processing", "storage", "water", "brewing"]];
+const FACTOR_SPLIT = [["biology", "terroir", "cultivar"], ["harvest", "processing", "storage", "water", "brewing"]];
 const OUTCOME_ORDER = ["cup", "drinker", "grower"];
-const LEVER_X = [0, 350], LEVER_ROW = 30, MID_X = 740, MID_ROW = 46, OUT_X = 1190, OUT_ROW = 54, BOX_GAP = 100;
+const FACTOR_X = [0, 350], FACTOR_ROW = 30, MID_X = 740, MID_ROW = 46, OUT_X = 1190, OUT_ROW = 54, BOX_GAP = 100;
 const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const FONT = '"IBM Plex Sans", "Segoe UI", system-ui, sans-serif';
 
@@ -367,9 +372,9 @@ for (const c of D.claims) {
 }
 const ROUTES = new Map((D.routes || []).map(r => [r.id, r]));
 const layerOf = id => NODE.get(id)?.layer ?? "step";
-const LEVER_TARGETS = new Set(["lever", "compound", "outcome"]);
-/** Whether a node pair belongs to the lever view: lever → lever, compound or outcome, and compound → outcome. */
-const inLeverView = p => !p.assoc && ((layerOf(p.s) === "lever" && LEVER_TARGETS.has(layerOf(p.t))) || (layerOf(p.s) === "compound" && layerOf(p.t) === "outcome"));
+const FACTOR_TARGETS = new Set(["factor", "compound", "outcome"]);
+/** Whether a node pair belongs to the factor view: factor → factor, compound or outcome, and compound → outcome. */
+const inFactorView = p => !p.assoc && ((layerOf(p.s) === "factor" && FACTOR_TARGETS.has(layerOf(p.t))) || (layerOf(p.s) === "compound" && layerOf(p.t) === "outcome"));
 const REVIEW_LABEL = {resolved: "Resolved", leaning: "Leans one way", range: "Depends on the range", context: "Depends on the setting", weak: "Weak evidence", genuine: "Unexplained", removed: "Conflict removed"};
 /** The conflict-review verdict for a link, or null. */
 const reviewOf = p => p.assoc ? null : (D.reviews?.[`${p.s}|${p.t}`] ?? null);
@@ -420,10 +425,10 @@ function summarise(p) {
 /** Whether a summarised node pair is drawn in the current view. */
 function pairShown(p, s) {
   if (!s) return false;
-  return state.view === "full" || (inLeverView(p) && s.verdict !== "none");
+  return state.view === "full" || (inFactorView(p) && s.verdict !== "none");
 }
 
-/** Whether a collapsed route is drawn: lever view only, and its weakest step passes the evidence filter. */
+/** Whether a collapsed route is drawn: factor view only, and its weakest step passes the evidence filter. */
 const routeShown = r => state.view === "simple" && TIER[r.ti] <= TIER[state.tier];
 
 /** The plant steps a collapsed route runs through, in order of first appearance. */
@@ -451,11 +456,11 @@ function topicCounts() {
   return st;
 }
 
-/** Lever-view positions: levers listed in their topic boxes in two columns on the left, compounds in the middle, outcomes on the right, each list ordered to keep lines short. */
+/** Factor-view positions: factors listed in their topic boxes in two columns on the left, compounds in the middle, outcomes on the right, each list ordered to keep lines short. */
 function simplePositions() {
   const pos = new Map();
   const outs = new Map(D.nodes.map(n => [n.id, []]));
-  for (const p of PAIRS.values()) if (inLeverView(p) && p.claims.some(c => c.sg !== 0)) outs.get(p.s).push(p.t);
+  for (const p of PAIRS.values()) if (inFactorView(p) && p.claims.some(c => c.sg !== 0)) outs.get(p.s).push(p.t);
   for (const r of ROUTES.values()) outs.get(r.s).push(r.t);
   const mean = xs => xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null;
   const centre = ids => {
@@ -479,22 +484,22 @@ function simplePositions() {
   compounds.sort((a, b) => (bary(a) ?? 1e9) - (bary(b) ?? 1e9) || shortOf(a).localeCompare(shortOf(b)));
   compounds.forEach((id, i) => pos.set(id, {x: MID_X, y: i * MID_ROW}));
   centre(compounds);
-  const leverBary = new Map(D.nodes.filter(n => n.layer === "lever").map(n => [n.id, bary(n.id)]));
-  for (const [id, b] of leverBary) {
-    if (b === null) leverBary.set(id, mean(outs.get(id).map(t => leverBary.get(t)).filter(v => v !== null && v !== undefined)));
+  const factorBary = new Map(D.nodes.filter(n => n.layer === "factor").map(n => [n.id, bary(n.id)]));
+  for (const [id, b] of factorBary) {
+    if (b === null) factorBary.set(id, mean(outs.get(id).map(t => factorBary.get(t)).filter(v => v !== null && v !== undefined)));
   }
-  LEVER_SPLIT.forEach((topics, column) => {
-    const levers = [];
+  FACTOR_SPLIT.forEach((topics, column) => {
+    const factors = [];
     y = 0;
     for (const tid of topics) {
-      const ids = D.nodes.filter(n => n.layer === "lever" && n.topic === tid).map(n => n.id);
+      const ids = D.nodes.filter(n => n.layer === "factor" && n.topic === tid).map(n => n.id);
       if (!ids.length) continue;
-      ids.sort((a, b) => (leverBary.get(a) ?? 1e9) - (leverBary.get(b) ?? 1e9) || shortOf(a).localeCompare(shortOf(b)));
-      ids.forEach(id => { pos.set(id, {x: LEVER_X[column], y}); y += LEVER_ROW; });
+      ids.sort((a, b) => (factorBary.get(a) ?? 1e9) - (factorBary.get(b) ?? 1e9) || shortOf(a).localeCompare(shortOf(b)));
+      ids.forEach(id => { pos.set(id, {x: FACTOR_X[column], y}); y += FACTOR_ROW; });
       y += BOX_GAP;
-      levers.push(...ids);
+      factors.push(...ids);
     }
-    if (levers.length) centre(levers);
+    if (factors.length) centre(factors);
   });
   return pos;
 }
@@ -546,8 +551,8 @@ function elements() {
       classes: "node" + (TOPIC.get(n.topic)?.shared ? " in-shared" : "")});
   }
   for (const p of PAIRS.values()) {
-    const fromLever = layerOf(p.s) === "lever";
-    const bend = fromLever && layerOf(p.t) === "lever" ? " ll" : fromLever && layerOf(p.t) === "outcome" ? " lo" : "";
+    const fromFactor = layerOf(p.s) === "factor";
+    const bend = fromFactor && layerOf(p.t) === "factor" ? " ll" : fromFactor && layerOf(p.t) === "outcome" ? " lo" : "";
     els.push({group: "edges", data: {id: p.id, source: p.s, target: p.t, verdict: "none", n: 1, best: "D"}, classes: "pair" + (p.assoc ? " assoc" : "") + bend});
     for (const c of p.claims) {
       els.push({group: "edges", data: {id: "c:" + c.id, source: c.s, target: c.t, verdict: claimVerdict(c), best: c.ti, claim: c.id, pv: "none"}, classes: "paper" + (p.assoc ? " assoc" : "")});
@@ -667,7 +672,7 @@ function applyFilters() {
     cy.nodes(".node").forEach(el => {
       const n = NODE.get(el.id());
       el.toggleClass("off", state.hidden.has(n.topic) || (simple ? n.layer === "step" : n.kind === "variable" && !state.variables));
-      el.toggleClass("side-l", simple && n.layer === "lever");
+      el.toggleClass("side-l", simple && n.layer === "factor");
       el.toggleClass("side-r", simple && (n.layer === "compound" || n.layer === "outcome"));
     });
     for (const p of PAIRS.values()) {
@@ -851,7 +856,7 @@ function introHTML() {
       + `<td class="num">${c.nodes}</td><td class="num">${c.links}</td><td class="num">${c.papers.size}</td></tr>`;
   }).join("");
   const tries = TRY.filter(id => NODE.has(id)).map(id => `<button type="button" class="chip" data-node="${esc(id)}">${esc(shortOf(id))}</button>`).join("");
-  return `<div class="p-head"><span class="eyebrow">Overview</span><h2>${state.view === "simple" ? "Levers → cup" : "All steps"}</h2></div>
+  return `<div class="p-head"><span class="eyebrow">Overview</span><h2>${state.view === "simple" ? "Factors → cup" : "All steps"}</h2></div>
     <div class="chips">${tries}</div>
     <h3>Topics</h3>
     <table class="topic-table"><thead><tr><th scope="col">Topic</th><th scope="col" class="r">Nodes</th><th scope="col" class="r">Links</th><th scope="col" class="r">Papers</th></tr></thead><tbody>${rows}</tbody></table>`;
@@ -1006,7 +1011,7 @@ function structHTML(sid) {
     ${e.d ? `<dl class="kv"><dt>Source</dt><dd class="mono">${esc(e.d)}</dd></dl>` : ""}`;
 }
 
-/** Collapsed-route panel: the plant steps between a lever and a compound or outcome, with the papers of each step. */
+/** Collapsed-route panel: the plant steps between a factor and a compound or outcome, with the papers of each step. */
 function routeHTML(rid) {
   const r = ROUTES.get(rid);
   const S = esc(shortOf(r.s)), T = esc(shortOf(r.t));
@@ -1148,7 +1153,7 @@ function selectionVisible() {
   return true;
 }
 
-/** Switch between the lever view and the full graph, keeping each view's arrangement. */
+/** Switch between the factor view and the full graph, keeping each view's arrangement. */
 function setView(view) {
   if (view === state.view) return;
   if (state.view === "full" && state.fullPos) cy.nodes(".node").forEach(n => state.fullPos.set(n.id(), {...n.position()}));

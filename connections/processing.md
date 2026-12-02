@@ -17,7 +17,7 @@ Pile fermentation of dark tea and ageing belong to the Storage theme (a separate
 | PR4 | Fermentation temperature ↑ → theaflavins ↓↓, thearubigins ↓ (Jinxuan black tea, one study) | **Strong** (theaflavins −58 %, thearubigins −26 %, 20 → 30 °C) | Cooler fermentation keeps the bright orange-red liquor; above about 30 °C theabrownins rise and dull it |
 | PR5 | Drying / firing of black tea → theanine and amino acids ↓ | **Strong** (theanine −45 %; fresh leaf → black tea −63 %) | Umami lost to roast / Maillard aroma |
 | PR6 | Fixing method (green tea) | **Moderate** (umami amino acids 15.0 → 19.7–25.8 mg/g) | Roller-fixed: best chestnut aroma but most bitter; light-wave: most umami, least aroma |
-| PR7 | Processing vs cultivar | Tea type R² 0.85 of volatiles vs cultivar R² 0.57 of aroma scores | Processing is the larger lever for aroma (cultivar.md CV5) |
+| PR7 | Processing vs cultivar | Tea type R² 0.85 of volatiles vs cultivar R² 0.57 of aroma scores | Processing is the larger factor for aroma (cultivar.md CV5) |
 
 ---
 

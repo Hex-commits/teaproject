@@ -1,3 +1,4 @@
+import shutil
 import subprocess
 import tempfile
 from functools import partial
@@ -7,7 +8,7 @@ from teaproject import findings, site
 from teaproject.graph import audit
 from teaproject.graph import build as graph
 from teaproject.matrix import compact, detailed, relevance
-from teaproject.pages import aroma_wheel, compass, evidence_map, process_map, report, stats
+from teaproject.pages import aroma_wheel, evidence_map, process_map, report, stats
 from teaproject.paths import ROOT, SITE
 
 COMMITTED_GRAPH_FILES = ("connections/graph/nodes.csv", "connections/graph/edges.csv")
@@ -35,7 +36,8 @@ def copy_committed_graph(snapshot_directory):
 
 def build():
     """Rebuild every data product and page, auditing the graph against the last commit."""
-    SITE.mkdir(exist_ok=True)
+    shutil.rmtree(SITE, ignore_errors=True)
+    SITE.mkdir()
     with tempfile.TemporaryDirectory() as snapshot_directory:
         before_dir = snapshot_directory if copy_committed_graph(snapshot_directory) else None
         steps = (
@@ -49,7 +51,6 @@ def build():
             ("statistics", stats.main),
             ("evidence map", evidence_map.main),
             ("process map", process_map.main),
-            ("tea compass", compass.main),
             ("aroma wheel", aroma_wheel.main),
             ("site index", site.write_index),
         )

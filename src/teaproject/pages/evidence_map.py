@@ -5,14 +5,14 @@ from datetime import date
 
 from teaproject.data import read_csv
 from teaproject.pages import PAGES
-from teaproject.pages.report import lever_group
+from teaproject.pages.report import factor_group
 from teaproject.paths import GRAPH, ROOT, SITE, TEMPLATES
 
 TEMPLATE = TEMPLATES / "map.html"
 OUT = SITE / PAGES["map"]
 CLAIM_TYPES = {"effect", "relevance", "association"}
 TIER_ORDER = "ABCD"
-SHOWN_LAYERS = {"lever", "compound", "outcome"}
+SHOWN_LAYERS = {"factor", "compound", "outcome"}
 MAX_STEPS = 3
 LINKS = {"report": PAGES["report"], "stats": PAGES["stats"]}
 
@@ -33,22 +33,22 @@ def sign(value):
 
 
 def layers_data(rows, claims):
-    """Return {node id: layer}: lever, compound (carries a cup or body outcome), outcome, or step."""
+    """Return {node id: layer}: factor, compound (carries a cup or body outcome), outcome, or step."""
     kind = {r["node_id"]: r["kind"] for r in rows}
     topic = {r["node_id"]: r["topic"] for r in rows}
-    levers = {r["node_id"] for r in rows if r["kind"] in ("driver", "state") and lever_group(r["node_id"], r)}
+    factors = {r["node_id"] for r in rows if r["kind"] in ("driver", "state") and factor_group(r["node_id"], r)}
     carriers = {c["s"] for c in claims if c["ty"] == "relevance" and topic.get(c["t"]) in ("cup", "drinker")}
     layer = {}
     for node_id in kind:
         if kind[node_id] in ("outcome", "aggregate"):
             layer[node_id] = "outcome"
-        elif node_id in levers:
-            layer[node_id] = "lever"
+        elif node_id in factors:
+            layer[node_id] = "factor"
         elif node_id in carriers:
             layer[node_id] = "compound"
         else:
             layer[node_id] = "step"
-    return layer, {r["node_id"]: lever_group(r["node_id"], r) for r in rows if r["node_id"] in levers}
+    return layer, {r["node_id"]: factor_group(r["node_id"], r) for r in rows if r["node_id"] in factors}
 
 
 def hop_signs(claims):
@@ -70,7 +70,7 @@ def hop_signs(claims):
 
 
 def routes_data(claims, layer):
-    """Return collapsed lines: lever → compound or outcome through step nodes only, when no direct link exists."""
+    """Return collapsed lines: factor → compound or outcome through step nodes only, when no direct link exists."""
     hops, direct = hop_signs(claims)
     successors = {}
     for source, target in hops:
@@ -88,7 +88,7 @@ def routes_data(claims, layer):
                 found.setdefault((path[0], target), []).append(path + [target])
 
     for node_id, node_layer in layer.items():
-        if node_layer == "lever":
+        if node_layer == "factor":
             walk([node_id])
     routes = []
     for (source, target), paths in sorted(found.items()):
@@ -197,6 +197,6 @@ def main():
     html = TEMPLATE.read_text(encoding="utf-8").replace("/*DATA*/", payload, 1)
     OUT.write_text(html, encoding="utf-8")
     shown = sum(1 for n in nodes if n["layer"] in SHOWN_LAYERS)
-    print(f"OK: {len(nodes)} nodes ({shown} in the lever view), {len(claims)} claims in {len(pairs)} links, "
+    print(f"OK: {len(nodes)} nodes ({shown} in the factor view), {len(claims)} claims in {len(pairs)} links, "
           f"{len(routes)} collapsed routes, {len(structure)} structural edges, {len(papers)} papers -> {OUT} "
           f"({len(html) // 1024} KB)")

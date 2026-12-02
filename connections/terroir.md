@@ -185,7 +185,7 @@ Nitrogen ↑ (0 → 225–300 kg N/ha/yr) --[+35 to +54 %]--> yield (flattens or
 | N rate → topsoil pH | ↓ | 4.19 → 3.82 (**−0.37 units**) at 300 vs 0 kg N/ha, mean of 7 sites; steeper above 150 kg N/ha | Clone TRFK 6/8 trials in Kenya, Tanzania and Rwanda | ombori2020, Table 3 |
 | N rate → leaf N, cup score | ↑ | Leaf N 2.4 → 3.6 %; leaf N vs overall cup quality r = 0.67 | 5 clones, green tea | benti2022, Table 3 |
 
-**What it means:** nitrogen is the farmer's strongest lever on both yield and umami. The amino-acid gain is largest where the soil is poor; in a fertilised garden the next 100–150 kg N/ha adds only 10–35 %. Catechins fall, but total polyphenols hardly move, so astringency changes less than the amino-acid gain suggests. The cost is acid soil (TE1, TE4) and, above ~200 kg N/ha, little extra yield (dufitumukiza2020 put the economic limit at 50–100 kg N/ha for Rwanda).
+**What it means:** nitrogen is the farmer's strongest factor on both yield and umami. The amino-acid gain is largest where the soil is poor; in a fertilised garden the next 100–150 kg N/ha adds only 10–35 %. Catechins fall, but total polyphenols hardly move, so astringency changes less than the amino-acid gain suggests. The cost is acid soil (TE1, TE4) and, above ~200 kg N/ha, little extra yield (dufitumukiza2020 put the economic limit at 50–100 kg N/ha for Rwanda).
 **Cup relevance:** high for umami in green and white tea, where the leaf's theanine survives processing (processing.md PR5); low for caffeine.
 **Tier:** A.
 
@@ -202,7 +202,7 @@ Nitrogen ↑ (0 → 225–300 kg N/ha/yr) --[+35 to +54 %]--> yield (flattens or
 
 ## Cross-theme links
 
-1. **Nitrogen is the common lever.** Soil fertility (TE2), legumes (TE5) and shade (shade.md S2) all raise amino acids and lower catechins; nitrogen fertiliser itself does the same in field trials (TE8: theanine ×2.3 after 10 years, +21 to +36 % in one autumn). The wine parallel (vanleeuwen2018): more N, more vigour, fewer polyphenols. (Tier C/D)
+1. **Nitrogen is the common factor.** Soil fertility (TE2), legumes (TE5) and shade (shade.md S2) all raise amino acids and lower catechins; nitrogen fertiliser itself does the same in field trials (TE8: theanine ×2.3 after 10 years, +21 to +36 % in one autumn). The wine parallel (vanleeuwen2018): more N, more vigour, fewer polyphenols. (Tier C/D)
 2. **Acid soil, blister blight and frost all concentrate in the same mountain gardens.** High, wet, acid sites give aroma (shade.md S12) but carry disease (FG6) and frost (FR1) risk. (Tier D)
 3. **Pruning feeds the soil catechins.** Pruning reduces leafhoppers (bug-bitten.md B12) and invites blister blight (FG7). Its leaf litter also acidifies and "sickens" the soil over decades (TE4). (Tier C)
 4. **Shade trees are a terroir choice.** Ancient gardens under forest cover combine shade (more amino acids), leaf litter (richer soil) and buffering against climate extremes (drought-heat.md cross-link 5). (Tier D)
